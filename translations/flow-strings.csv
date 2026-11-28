@@ -419,11 +419,11 @@ Choose Icon,,,short: about 17 letters fit
 From Photos,,,short: about 17 letters fit
 %1$s needs the PIN to leave,,,keep %1$s (filled in by Flow)
 %1$s is no longer a kids profile,,,keep %1$s (filled in by Flow)
+Couldn't read %1$s's apps,,,keep %1$s (filled in by Flow)
 Pick photos and videos,,,short: about 28 letters fit
 Photo and video access needed,,,
 No videos,,,short: about 15 letters fit
 No photos,,,short: about 15 letters fit
-Couldn't read %1$s's apps,,,keep %1$s (filled in by Flow)
 Video access needed,,,short: about 25 letters fit
 Photo access needed,,,short: about 25 letters fit
 Art from your apps,,,short: about 24 letters fit
@@ -431,9 +431,9 @@ Content access needed,,,short: about 27 letters fit
 Choose photos and videos,,,short: about 30 letters fit
 Choose a video,,,short: about 20 letters fit
 Choose a photo,,,short: about 20 letters fit
+Give the profile a name,,,short: about 29 letters fit
 Button mapping,,,short: about 20 letters fit
 Profile Photo,,,short: about 19 letters fit
-Give the profile a name,,,short: about 29 letters fit
 Recents button,,,short: about 20 letters fit
 Home button,,,short: about 17 letters fit
 Glass Settings,,,short: about 20 letters fit
@@ -445,12 +445,12 @@ Choose what Home shows. Top Shelf: what's above the dock for the app in focus. A
 "Photos and videos on this TV, in turn or shuffled (Order). Select Change for how often. Videos play with High Quality effects.",,,
 Tick the videos to show. The number is each one's place in the rotation. Videos play with High Quality effects.,,,
 Tick the photos to show. The number is each one's place in the rotation.,,,
+Adding %1$s…,,,keep %1$s (filled in by Flow)
 "Photos stored on this TV, shown in a circle from their centre. Add photos with a USB drive or an app that sends files to your TV.",,,
 "Videos stored on this TV, played muted and looping with High Quality effects; other levels show a still from it. Add videos with a USB drive or an app that sends files to your TV.",,,
 Photos stored on this TV. Add photos with a USB drive or an app that sends files to your TV.,,,
 "Give remote buttons new jobs: a press, a hold and a double press each. They work in every app. Select Add a button, then press it.",,,
 "Give remote buttons new jobs: a press, a hold and a double press each. Turn on Flow in Accessibility for them to work in apps; now only on Home.",,,
-Adding %1$s…,,,keep %1$s (filled in by Flow)
 "A mapped button stops its usual job, even for presses left Off. Double press waits a moment for the second; Remove gives the button back.",,,
 "The key %1$s presses, as if from the remote, in whichever app is in front. Needs Shizuku running.",,,keep %1$s (filled in by Flow)
 Choose what %1$s on %2$s does. Sleep needs Flow on in Accessibility; Send a key needs Shizuku.,,,keep %1$s %2$s (filled in by Flow)
@@ -462,6 +462,8 @@ Name: how it's shown everywhere on the TV. Kids Profile: leaving it asks for the
 Select an app to give it to this profile or take it away. Apps stay on the TV for everyone else. Sign in inside them in the profile.,,,
 "What shows above the dock for the app in focus: its cards, in the size you pick. App Art puts the app's own art behind them; other apps keep your wallpaper.",,,
 Flow Launcher A home for your Android TV apps.,,,
+"The language Flow's own screens use. System Default follows the TV's language. Android's own pages keep the TV's.
+%1$s translation by %2$s. Thank you!",,,keep %1$s %2$s (filled in by Flow); keep the line breaks
 The language Flow's own screens use. System Default follows the TV's language. Android's own pages keep the TV's.,,,
 "Flow's advanced settings and updates, more apps made for Flow, and About Flow.",,,
 "Apps made for Flow, by Flow's maker. Each is checked to come from Flow's maker before it's installed.",,,

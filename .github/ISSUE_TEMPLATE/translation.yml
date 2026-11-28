@@ -28,9 +28,21 @@ body:
       description: Drag your saved .csv file here.
     validations:
       required: true
+  - type: dropdown
+    id: credit_as
+    attributes:
+      label: How would you like to be credited?
+      description: Translators are thanked in Flow, under Settings › General › Language ("Turkish translation by …"), and in the release notes.
+      options:
+        - My GitHub username
+        - The name I write below
+        - Don't credit me
+      default: 0
+    validations:
+      required: true
   - type: input
     id: credit
     attributes:
-      label: Credit (optional)
-      description: How you'd like to be thanked in the release notes. Leave empty to stay anonymous.
-      placeholder: "Your name or GitHub username"
+      label: Name to show (optional)
+      description: Only if you chose "The name I write below".
+      placeholder: "Your name or nickname"
