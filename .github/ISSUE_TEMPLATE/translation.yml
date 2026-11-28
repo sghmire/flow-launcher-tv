@@ -1,0 +1,36 @@
+name: Translation
+description: Translate Flow into your language, or improve a translation.
+title: "Translation: "
+labels: [translation]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping translate Flow! It takes three steps:
+
+        1. **Download the file.** New language: [flow-strings.csv](https://github.com/sghmire/flow-launcher-tv/blob/main/translations/flow-strings.csv) (use the download button at the top right of that page). Improving one: take your language's file from the [translations folder](https://github.com/sghmire/flow-launcher-tv/tree/main/translations).
+        2. **Fill in the `translation` column.** Excel, Google Sheets or Numbers all work. You don't need to do every row; anything left empty stays in English. The [short guide](https://github.com/sghmire/flow-launcher-tv/blob/main/translations/README.md) explains the notes column (like keeping `%1$s`).
+        3. **Save it as CSV and drag it into the box below.**
+
+        Your translation ships in the next Flow update, under Settings › General › Language.
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      description: The language's name and, if you know it, its code.
+      placeholder: "German (de)"
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: Your file
+      description: Drag your saved .csv file here.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Credit (optional)
+      description: How you'd like to be thanked in the release notes. Leave empty to stay anonymous.
+      placeholder: "Your name or GitHub username"

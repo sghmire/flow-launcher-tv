@@ -160,6 +160,16 @@ Flow is a launcher, and it runs without root. Even with [Advanced mode](#advance
 - **Android's own names and screens.** For example, the name Android gives a user, or Android's switching screen.
 - **Other apps' content.** Rows like Continue Watching show what each app shares with the TV, when it shares it.
 
+## Help Translate Flow
+
+Flow can be translated into any language, and you don't need to be a developer to help.
+
+1. Download [flow-strings.csv](translations/flow-strings.csv) (or your language's file from [translations](translations/), to improve one).
+2. Fill in the translation column in Excel, Google Sheets or Numbers. Rows you leave empty stay in English.
+3. Send it with the [Translation form](https://github.com/sghmire/flow-launcher-tv/issues/new?template=translation.yml).
+
+Your language ships in the next update, under **Settings › General › Language**, and FlowTV follows it too. The [guide](translations/README.md) explains the notes column.
+
 ## Feature Requests
 
 1. Requests are welcome, but they shouldn't change Flow's Apple TV-like look and experience.
