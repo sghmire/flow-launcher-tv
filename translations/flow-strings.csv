@@ -62,12 +62,12 @@ Programme guide,,,short: about 21 letters fit
 Add a guide URL in the playlist settings,,,
 Now,,,short: about 12 letters fit
 Playback timeline. Left and right to seek. Down for controls.,,,
-Home,,,short: about 12 letters fit
-Controls,,,short: about 14 letters fit
-Profile,,,short: about 13 letters fit
 Not Playing,,,short: about 17 letters fit
 Up Next,,,short: about 13 letters fit
 Power Off,,,short: about 15 letters fit
+Home,,,short: about 12 letters fit
+Controls,,,short: about 14 letters fit
+Profile,,,short: about 13 letters fit
 Recent Apps,,,short: about 17 letters fit
 Audio,,,short: about 12 letters fit
 Search,,,short: about 12 letters fit
@@ -81,6 +81,7 @@ Sleep Timer,,,short: about 17 letters fit
 Wi-Fi,,,short: about 12 letters fit
 Not Connected,,,short: about 19 letters fit
 Ethernet,,,short: about 14 letters fit
+Restore to Home,,,short: about 21 letters fit
 Playing,,,short: about 13 letters fit
 Paused,,,short: about 12 letters fit
 Flow Control Center,,,short: about 25 letters fit
@@ -248,6 +249,9 @@ Edit Home Screen,,,short: about 22 letters fit
 Category…,,,short: about 15 letters fit
 Move to…,,,short: about 14 letters fit
 Change Icon,,,short: about 17 letters fit
+Rename App,,,short: about 16 letters fit
+App name,,,short: about 14 letters fit
+"Leave it empty for its own name, %1$s.",,,keep %1$s (filled in by Flow)
 Hide %1$s,,,keep %1$s (filled in by Flow)
 Delete App,,,short: about 16 letters fit
 This app cannot be deleted,,,
@@ -278,6 +282,78 @@ Skip this version,,,short: about 23 letters fit
 Flow Like,,,short: about 15 letters fit
 Apple TV,,,short: about 14 letters fit
 Couldn't open that,,,short: about 24 letters fit
+Open Flow App Info,,,short: about 24 letters fit
+Open Accessibility Settings,,,
+Status,,,short: about 12 letters fit
+Welcome Screen,,,short: about 20 letters fit
+Icon,,,short: about 12 letters fit
+Profiles,,,short: about 14 letters fit
+Looking for profiles,,,short: about 26 letters fit
+Add Profile,,,short: about 17 letters fit
+Kids Profile,,,short: about 18 letters fit
+Apps,,,short: about 12 letters fit
+Remove Profile,,,short: about 20 letters fit
+Looking for apps,,,short: about 22 letters fit
+No apps,,,short: about 13 letters fit
+Content Cards,,,short: about 19 letters fit
+Content Access,,,short: about 20 letters fit
+Card Size,,,short: about 15 letters fit
+App Art,,,short: about 13 letters fit
+Theme & Effects,,,short: about 21 letters fit
+App Open/Close Animation,,,short: about 30 letters fit
+Icon Depth,,,short: about 16 letters fit
+Navigation Sounds,,,short: about 23 letters fit
+Notification Banners,,,short: about 26 letters fit
+Settings Tips,,,short: about 19 letters fit
+Light from,,,short: about 16 letters fit
+Dark from,,,short: about 15 letters fit
+Time and Home Icon,,,short: about 24 letters fit
+Clock,,,short: about 12 letters fit
+Top Shelf,,,short: about 15 letters fit
+Up from the Dock,,,short: about 22 letters fit
+Arrange Apps,,,short: about 18 letters fit
+Dock Pages,,,short: about 16 letters fit
+Settings Tile,,,short: about 19 letters fit
+Dock Chevron,,,short: about 18 letters fit
+Now Playing,,,short: about 17 letters fit
+Show In,,,short: about 13 letters fit
+Immersive,,,short: about 15 letters fit
+Background,,,short: about 16 letters fit
+Transition,,,short: about 16 letters fit
+Clear with Recents,,,short: about 24 letters fit
+Add a button,,,short: about 18 letters fit
+Remove this button,,,short: about 24 letters fit
+Open an app…,,,short: about 18 letters fit
+Send a key…,,,short: about 17 letters fit
+Enter a keycode…,,,short: about 22 letters fit
+Settings Rows,,,short: about 19 letters fit
+Menus,,,short: about 12 letters fit
+Dock Corners,,,short: about 18 letters fit
+Reset Layout to Defaults,,,short: about 30 letters fit
+Glass Tint,,,short: about 16 letters fit
+Glass Folders,,,short: about 19 letters fit
+Refraction,,,short: about 16 letters fit
+Colour Split,,,short: about 18 letters fit
+Motion Effects,,,short: about 20 letters fit
+Show App Icon,,,short: about 19 letters fit
+Get More Flow Apps,,,short: about 24 letters fit
+About Flow,,,short: about 16 letters fit
+Language,,,short: about 14 letters fit
+System Default,,,short: about 20 letters fit
+Couldn't get the list,,,short: about 27 letters fit
+No apps yet,,,short: about 17 letters fit
+Version,,,short: about 13 letters fit
+Build,,,short: about 12 letters fit
+Installed,,,short: about 15 letters fit
+Updated,,,short: about 13 letters fit
+Author,,,short: about 12 letters fit
+Website,,,short: about 13 letters fit
+App info,,,short: about 14 letters fit
+Flow Photo,,,short: about 16 letters fit
+Flow Video,,,short: about 16 letters fit
+Your Photo,,,short: about 16 letters fit
+Your Video,,,short: about 16 letters fit
+Rotate,,,short: about 12 letters fit
 Use Rotation,,,short: about 18 letters fit
 Order,,,short: about 12 letters fit
 Change,,,short: about 12 letters fit
@@ -299,6 +375,7 @@ NOTIFICATIONS & HELP,,,short: about 26 letters fit
 TOP RIGHT,,,short: about 15 letters fit
 TOP SHELF,,,short: about 15 letters fit
 APPS,,,short: about 12 letters fit
+NOW PLAYING,,,short: about 17 letters fit
 YOURS,,,short: about 12 letters fit
 ROTATION,,,short: about 14 letters fit
 FROM YOUR APPS,,,short: about 20 letters fit
@@ -327,6 +404,9 @@ Not set,,,short: about 13 letters fit
 Kids,,,short: about 12 letters fit
 Allowed,,,short: about 13 letters fit
 Allow access,,,short: about 18 letters fit
+Cover Art,,,short: about 15 letters fit
+Blurred Cover,,,short: about 19 letters fit
+Cover Colours,,,short: about 19 letters fit
 Content + %1$s,,,keep %1$s (filled in by Flow)
 Content (needs access) + %1$s,,,keep %1$s (filled in by Flow)
 Android Settings,,,short: about 22 letters fit
@@ -338,6 +418,8 @@ Softer behind,,,short: about 19 letters fit
 Experimental · Live,,,short: about 25 letters fit
 Smoother,,,short: about 14 letters fit
 Try again,,,short: about 15 letters fit
+1 Page,,,short: about 12 letters fit
+%d Pages,,,keep %d (filled in by Flow)
 Unavailable,,,short: about 17 letters fit
 Shuffle,,,short: about 13 letters fit
 In turn,,,short: about 13 letters fit
@@ -346,8 +428,7 @@ Hidden,,,short: about 12 letters fit
 Unhide,,,short: about 12 letters fit
 Open Permissions and allow TV listings access,,,
 Content access settings are unavailable on this TV,,,
-1 Page,,,short: about 12 letters fit
-%d Pages,,,keep %d (filled in by Flow)
+12-hour with AM/PM,,,short: about 24 letters fit
 Content access is off. Select Content access to try again.,,,
 Glass (tvOS 27 Like),,,short: about 26 letters fit
 Translucent (tvOS 18 Like),,,
@@ -355,7 +436,6 @@ Opaque,,,short: about 12 letters fit
 Reduced Transparency,,,short: about 26 letters fit
 Reduced Motion,,,short: about 20 letters fit
 Automatic (%1$s),,,keep %1$s (filled in by Flow)
-12-hour with AM/PM,,,short: about 24 letters fit
 Matte,,,short: about 12 letters fit
 "Flat, no animations",,,short: about 25 letters fit
 "Flat, lighter",,,short: about 19 letters fit
@@ -385,9 +465,7 @@ Theme: Glass,,,short: about 18 letters fit
 Keep %1$s,,,keep %1$s (filled in by Flow)
 Open Permissions and allow Videos,,,
 Open Permissions and allow Photos,,,
-Apple TV like,,,short: about 19 letters fit
-Flow like,,,short: about 15 letters fit
-Wallpaper,,,short: about 15 letters fit
+Both,,,short: about 12 letters fit
 Flow is already your default launcher,,,
 Choose Flow as the Home app. Some TVs don't allow changing the launcher.,,,
 This TV doesn't provide default launcher settings,,,
@@ -402,6 +480,9 @@ Layout reset to defaults,,,short: about 30 letters fit
 %1$s hidden,,,keep %1$s (filled in by Flow)
 %1$s restored to Home,,,keep %1$s (filled in by Flow)
 No app art to show yet. Featured fills in as your apps recommend things,,,
+Apple TV like,,,short: about 19 letters fit
+Flow like,,,short: about 15 letters fit
+Wallpaper,,,short: about 15 letters fit
 This photo couldn't be opened,,,
 Copying your video…,,,short: about 25 letters fit
 Setting your wallpaper…,,,short: about 29 letters fit
@@ -417,9 +498,6 @@ Profile Name,,,short: about 18 letters fit
 Profile name,,,short: about 18 letters fit
 Choose Icon,,,short: about 17 letters fit
 From Photos,,,short: about 17 letters fit
-%1$s needs the PIN to leave,,,keep %1$s (filled in by Flow)
-%1$s is no longer a kids profile,,,keep %1$s (filled in by Flow)
-Couldn't read %1$s's apps,,,keep %1$s (filled in by Flow)
 Pick photos and videos,,,short: about 28 letters fit
 Photo and video access needed,,,
 No videos,,,short: about 15 letters fit
@@ -431,7 +509,8 @@ Content access needed,,,short: about 27 letters fit
 Choose photos and videos,,,short: about 30 letters fit
 Choose a video,,,short: about 20 letters fit
 Choose a photo,,,short: about 20 letters fit
-Give the profile a name,,,short: about 29 letters fit
+%1$s needs the PIN to leave,,,keep %1$s (filled in by Flow)
+%1$s is no longer a kids profile,,,keep %1$s (filled in by Flow)
 Button mapping,,,short: about 20 letters fit
 Profile Photo,,,short: about 19 letters fit
 Recents button,,,short: about 20 letters fit
@@ -441,11 +520,11 @@ Time and home icon,,,short: about 24 letters fit
 Settings,,,short: about 14 letters fit
 "Choose what Home and the app grid sit on. The grid shows it softly blurred. Featured: art from your apps' picks, a new one every 20 seconds and as Home opens.",,,
 "How the picture behind Home changes. On their own: the wallpaper's next picture, and an app's art every 10 s. As focus moves: onto an app, from app to app, and off it to the wallpaper. Press OK to change a style. Slide matches Apple TV's horizontal wipe.",,,
+"Choose where Now Playing shows: on Home, in Control Center, in both, or off. Immersive: after a while, the dock slides away and the music takes the screen. Press OK on the progress bar to minimize the widget to Control Center.",,,
 Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,,,
 "Photos and videos on this TV, in turn or shuffled (Order). Select Change for how often. Videos play with High Quality effects.",,,
 Tick the videos to show. The number is each one's place in the rotation. Videos play with High Quality effects.,,,
 Tick the photos to show. The number is each one's place in the rotation.,,,
-Adding %1$s…,,,keep %1$s (filled in by Flow)
 "Photos stored on this TV, shown in a circle from their centre. Add photos with a USB drive or an app that sends files to your TV.",,,
 "Videos stored on this TV, played muted and looping with High Quality effects; other levels show a still from it. Add videos with a USB drive or an app that sends files to your TV.",,,
 Photos stored on this TV. Add photos with a USB drive or an app that sends files to your TV.,,,
@@ -483,6 +562,9 @@ How apps below the dock are arranged. The apps in the dock stay pinned. Manual r
 How many pages of six the dock holds. Press Left or Right twice at its end to turn to the next page.,,,
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,,,
 Make yourself at home. Manage your launcher and Android settings. Press Menu on the launcher to return here.,,,
+Couldn't read %1$s's apps,,,keep %1$s (filled in by Flow)
+Give the profile a name,,,short: about 29 letters fit
+Adding %1$s…,,,keep %1$s (filled in by Flow)
 Couldn't add %1$s,,,keep %1$s (filled in by Flow)
 Added %1$s. Choose its apps.,,,keep %1$s (filled in by Flow)
 New Profile,,,short: about 17 letters fit
@@ -493,13 +575,13 @@ Remove %1$s?,,,keep %1$s (filled in by Flow)
 Remove,,,short: about 12 letters fit
 Removed %1$s,,,keep %1$s (filled in by Flow)
 Couldn't remove %1$s,,,keep %1$s (filled in by Flow)
-Show,,,short: about 12 letters fit
-Auto-hide,,,short: about 15 letters fit
-Hide,,,short: about 12 letters fit
 Your Privacy,,,short: about 18 letters fit
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only to check GitHub for its own updates, to download Shizuku when you ask, to fetch app logos from Simple Icons, and to load artwork your apps publish. Those servers see an ordinary request from your TV, as any website would, and nothing more.",,,keep the line breaks
+Show,,,short: about 12 letters fit
+Auto-hide,,,short: about 15 letters fit
+Hide,,,short: about 12 letters fit
 Using Shizuku,,,short: about 19 letters fit
 "Shizuku lets Flow do what a computer connected over adb could: change system settings, add and remove profiles, choose a profile's apps and more. Flow only does what you choose in it, but it's powerful access, so use it at your own risk.
 
@@ -509,6 +591,12 @@ A Fun Project,,,short: about 19 letters fit
 
 It borrows the feel of tvOS because we like it, but it isn't made by, affiliated with or endorsed by Apple, and isn't trying to copy it. Apple and tvOS are trademarks of Apple Inc.",,,keep the line breaks
 Settings in %1$s needs the PIN.,,,keep %1$s (filled in by Flow)
+Manual,,,short: about 12 letters fit
+Name (A–Z),,,short: about 16 letters fit
+Most Used,,,short: about 15 letters fit
+Category Folders,,,short: about 22 letters fit
+Categorized Grid,,,short: about 22 letters fit
+Install Date,,,short: about 18 letters fit
 Home Button,,,short: about 17 letters fit
 Active,,,short: about 12 letters fit
 REMOTE BUTTONS,,,short: about 20 letters fit
@@ -521,78 +609,6 @@ HOME SCREEN,,,short: about 17 letters fit
 Hide from Recents,,,short: about 23 letters fit
 %d hidden,,,keep %d (filled in by Flow)
 RECENTS,,,short: about 13 letters fit
-Manual,,,short: about 12 letters fit
-Name (A–Z),,,short: about 16 letters fit
-Most Used,,,short: about 15 letters fit
-Category Folders,,,short: about 22 letters fit
-Categorized Grid,,,short: about 22 letters fit
-Install Date,,,short: about 18 letters fit
-Open Flow App Info,,,short: about 24 letters fit
-Open Accessibility Settings,,,
-Status,,,short: about 12 letters fit
-Welcome Screen,,,short: about 20 letters fit
-Icon,,,short: about 12 letters fit
-Profiles,,,short: about 14 letters fit
-Looking for profiles,,,short: about 26 letters fit
-Add Profile,,,short: about 17 letters fit
-Kids Profile,,,short: about 18 letters fit
-Apps,,,short: about 12 letters fit
-Remove Profile,,,short: about 20 letters fit
-Looking for apps,,,short: about 22 letters fit
-No apps,,,short: about 13 letters fit
-Content Cards,,,short: about 19 letters fit
-Content Access,,,short: about 20 letters fit
-Card Size,,,short: about 15 letters fit
-App Art,,,short: about 13 letters fit
-Theme & Effects,,,short: about 21 letters fit
-App Open/Close Animation,,,short: about 30 letters fit
-Icon Depth,,,short: about 16 letters fit
-Navigation Sounds,,,short: about 23 letters fit
-Notification Banners,,,short: about 26 letters fit
-Settings Tips,,,short: about 19 letters fit
-Light from,,,short: about 16 letters fit
-Dark from,,,short: about 15 letters fit
-Time and Home Icon,,,short: about 24 letters fit
-Clock,,,short: about 12 letters fit
-Top Shelf,,,short: about 15 letters fit
-Up from the Dock,,,short: about 22 letters fit
-Arrange Apps,,,short: about 18 letters fit
-Dock Pages,,,short: about 16 letters fit
-Settings Tile,,,short: about 19 letters fit
-Add a button,,,short: about 18 letters fit
-Remove this button,,,short: about 24 letters fit
-Open an app…,,,short: about 18 letters fit
-Send a key…,,,short: about 17 letters fit
-Enter a keycode…,,,short: about 22 letters fit
-Settings Rows,,,short: about 19 letters fit
-Menus,,,short: about 12 letters fit
-Dock Corners,,,short: about 18 letters fit
-Reset Layout to Defaults,,,short: about 30 letters fit
-Glass Tint,,,short: about 16 letters fit
-Glass Folders,,,short: about 19 letters fit
-Refraction,,,short: about 16 letters fit
-Colour Split,,,short: about 18 letters fit
-Motion Effects,,,short: about 20 letters fit
-Show App Icon,,,short: about 19 letters fit
-Get More Flow Apps,,,short: about 24 letters fit
-About Flow,,,short: about 16 letters fit
-Language,,,short: about 14 letters fit
-System Default,,,short: about 20 letters fit
-Couldn't get the list,,,short: about 27 letters fit
-No apps yet,,,short: about 17 letters fit
-Version,,,short: about 13 letters fit
-Build,,,short: about 12 letters fit
-Installed,,,short: about 15 letters fit
-Updated,,,short: about 13 letters fit
-Author,,,short: about 12 letters fit
-Website,,,short: about 13 letters fit
-App info,,,short: about 14 letters fit
-Flow Photo,,,short: about 16 letters fit
-Flow Video,,,short: about 16 letters fit
-Your Photo,,,short: about 16 letters fit
-Your Video,,,short: about 16 letters fit
-Transition,,,short: about 16 letters fit
-Rotate,,,short: about 12 letters fit
 Show in Live TV,,,short: about 21 letters fit
 "Which playlist the Live TV tab shows, or all of them.",,,
 Channel layout,,,short: about 20 letters fit
@@ -789,6 +805,7 @@ Running Android %1$s (API %2$d).,,,keep %1$s %2$d (filled in by Flow)
 Cleared %.1f MB,,,keep %.1f (filled in by Flow)
 Large,,,short: about 12 letters fit
 Posters,,,short: about 13 letters fit
+Minimize,,,short: about 14 letters fit
 "Allow Flow to install apps, then select Get again.",,,
 Downloading Shizuku…,,,short: about 26 letters fit
 "That download wasn't Shizuku, so it wasn't installed",,,
