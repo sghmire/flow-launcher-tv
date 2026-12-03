@@ -1,4 +1,6 @@
 ﻿english,translation,where,notes
+Check now,,,short: about 15 letters fit
+Update available (%1$s),,,keep %1$s (filled in by Flow)
 Up to date,,,short: about 16 letters fit
 Check failed (%1$s),,,keep %1$s (filled in by Flow)
 Up to date (%1$s),,,keep %1$s (filled in by Flow)
@@ -14,8 +16,10 @@ Flow updated,,,short: about 18 letters fit
 %1$s installed,,,keep %1$s (filled in by Flow)
 %1$s couldn't be installed,,,keep %1$s (filled in by Flow)
 Update couldn't be installed,,,
-Check now,,,short: about 15 letters fit
-Update available (%1$s),,,keep %1$s (filled in by Flow)
+Right Away,,,short: about 16 letters fit
+Weekly,,,short: about 12 letters fit
+Monthly,,,short: about 13 letters fit
+Off,,,short: about 12 letters fit
 Charcoal,,,short: about 14 letters fit
 Espresso,,,short: about 14 letters fit
 Top bar,,,short: about 13 letters fit
@@ -36,7 +40,6 @@ App switch button,,,short: about 23 letters fit
 Captions button,,,short: about 21 letters fit
 Info button,,,short: about 17 letters fit
 Button %d,,,keep %d (filled in by Flow)
-Off,,,short: about 12 letters fit
 Open an app,,,short: about 17 letters fit
 App not installed,,,short: about 23 letters fit
 Send %1$s,,,keep %1$s (filled in by Flow)
@@ -64,10 +67,10 @@ Now,,,short: about 12 letters fit
 Playback timeline. Left and right to seek. Down for controls.,,,
 Not Playing,,,short: about 17 letters fit
 Up Next,,,short: about 13 letters fit
-Power Off,,,short: about 15 letters fit
 Home,,,short: about 12 letters fit
 Controls,,,short: about 14 letters fit
 Profile,,,short: about 13 letters fit
+Power Off,,,short: about 15 letters fit
 Recent Apps,,,short: about 17 letters fit
 Audio,,,short: about 12 letters fit
 Search,,,short: about 12 letters fit
@@ -274,8 +277,10 @@ Shizuku is starting: try again in a moment,,,
 App info is unavailable,,,short: about 29 letters fit
 This TV has no Usage access screen; Recents will show app icons instead,,,
 Starting Shizuku…,,,short: about 23 letters fit
-Software Update,,,short: about 21 letters fit
+Flow %1$s fixes a serious problem. Please install it now.,,,keep %1$s (filled in by Flow)
+Flow %1$s is an important fix and is ready to install.,,,keep %1$s (filled in by Flow)
 Flow %1$s is ready to install.,,,keep %1$s (filled in by Flow)
+Software Update,,,short: about 21 letters fit
 Update now,,,short: about 16 letters fit
 Later,,,short: about 12 letters fit
 Skip this version,,,short: about 23 letters fit
@@ -332,6 +337,7 @@ Immersive,,,short: about 15 letters fit
 Background,,,short: about 16 letters fit
 Transition,,,short: about 16 letters fit
 Clear with Recents,,,short: about 24 letters fit
+Ignored Apps,,,short: about 18 letters fit
 Add a button,,,short: about 18 letters fit
 Remove this button,,,short: about 24 letters fit
 Open an app…,,,short: about 18 letters fit
@@ -347,6 +353,7 @@ Refraction,,,short: about 16 letters fit
 Colour Split,,,short: about 18 letters fit
 Motion Effects,,,short: about 20 letters fit
 Show App Icon,,,short: about 19 letters fit
+Update Reminders,,,short: about 22 letters fit
 Get More Flow Apps,,,short: about 24 letters fit
 About Flow,,,short: about 16 letters fit
 Language,,,short: about 14 letters fit
@@ -416,36 +423,41 @@ Not set,,,short: about 13 letters fit
 Kids,,,short: about 12 letters fit
 Allowed,,,short: about 13 letters fit
 Allow access,,,short: about 18 letters fit
+None,,,short: about 12 letters fit
+%d ignored,,,keep %d (filled in by Flow)
 Cover Art,,,short: about 15 letters fit
 Blurred Cover,,,short: about 19 letters fit
+Blurred Wallpaper,,,short: about 23 letters fit
 Cover Colours,,,short: about 19 letters fit
 Content + %1$s,,,keep %1$s (filled in by Flow)
 Content (needs access) + %1$s,,,keep %1$s (filled in by Flow)
 Android Settings,,,short: about 22 letters fit
 Needs Shizuku,,,short: about 19 letters fit
 Custom,,,short: about 12 letters fit
+Smoother,,,short: about 14 letters fit
+Needs Android 12,,,short: about 22 letters fit
 Bends light,,,short: about 17 letters fit
 Softer behind,,,short: about 19 letters fit
 Experimental · Live,,,short: about 25 letters fit
-Smoother,,,short: about 14 letters fit
 Try again,,,short: about 15 letters fit
 Unavailable,,,short: about 17 letters fit
+1 Page,,,short: about 12 letters fit
+%d Pages,,,keep %d (filled in by Flow)
 Shuffle,,,short: about 13 letters fit
 In turn,,,short: about 13 letters fit
 %1$d of %2$d,,,keep %1$d %2$d (filled in by Flow)
-1 Page,,,short: about 12 letters fit
-%d Pages,,,keep %d (filled in by Flow)
 Hidden,,,short: about 12 letters fit
+Ignored,,,short: about 13 letters fit
 Unhide,,,short: about 12 letters fit
 Open Permissions and allow TV listings access,,,
 Content access settings are unavailable on this TV,,,
+12-hour with AM/PM,,,short: about 24 letters fit
 Content access is off. Select Content access to try again.,,,
 Glass (tvOS 27 Like),,,short: about 26 letters fit
 Translucent (tvOS 18 Like),,,
 Opaque,,,short: about 12 letters fit
 Reduced Transparency,,,short: about 26 letters fit
 Reduced Motion,,,short: about 20 letters fit
-12-hour with AM/PM,,,short: about 24 letters fit
 Automatic (%1$s),,,keep %1$s (filled in by Flow)
 Matte,,,short: about 12 letters fit
 "Flat, no animations",,,short: about 25 letters fit
@@ -471,6 +483,13 @@ Rotation is on,,,short: about 20 letters fit
 Your rotation has videos,,,short: about 30 letters fit
 Your video is set,,,short: about 23 letters fit
 Video wallpapers play,,,short: about 27 letters fit
+"%1$s needs Android 12 or newer, and this TV runs Android %2$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent (tvOS 18 Like).",,,keep %1$s %2$s (filled in by Flow)
+"Liquid, Frosted and Ultra Liquid Glass need Android 12 or newer, and this TV runs Android %1$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent (tvOS 18 Like).",,,keep %1$s (filled in by Flow)
+Clear Glass on this TV,,,short: about 28 letters fit
+Use Clear Glass,,,short: about 21 letters fit
+Use Translucent,,,short: about 21 letters fit
+Not Now,,,short: about 13 letters fit
+"%1$s with the Glass theme, which needs Android 12 or newer. This TV runs Android %2$s, so Home shows a still from each video.",,,keep %1$s %2$s (filled in by Flow)
 "%1$s with the Glass theme. With %2$s, Home shows a still from each video.",,,keep %1$s %2$s (filled in by Flow)
 Use Glass,,,short: about 15 letters fit
 Theme: Glass,,,short: about 18 letters fit
@@ -487,13 +506,15 @@ Couldn't give %1$s,,,keep %1$s (filled in by Flow)
 Couldn't take away %1$s,,,keep %1$s (filled in by Flow)
 No web browser on this TV. Visit %1$s on your phone.,,,keep %1$s (filled in by Flow)
 Layout reset to defaults,,,short: about 30 letters fit
+Apple TV like,,,short: about 19 letters fit
+Flow like,,,short: about 15 letters fit
+Wallpaper,,,short: about 15 letters fit
+%1$s won't show in Now Playing,,,keep %1$s (filled in by Flow)
+%1$s shows in Now Playing again,,,keep %1$s (filled in by Flow)
 %1$s won't show in Recents,,,keep %1$s (filled in by Flow)
 %1$s shows in Recents again,,,keep %1$s (filled in by Flow)
 %1$s hidden,,,keep %1$s (filled in by Flow)
 %1$s restored to Home,,,keep %1$s (filled in by Flow)
-Apple TV like,,,short: about 19 letters fit
-Flow like,,,short: about 15 letters fit
-Wallpaper,,,short: about 15 letters fit
 This photo couldn't be opened,,,
 Copying your video…,,,short: about 25 letters fit
 Setting your wallpaper…,,,short: about 29 letters fit
@@ -509,6 +530,8 @@ Profile Name,,,short: about 18 letters fit
 Profile name,,,short: about 18 letters fit
 Choose Icon,,,short: about 17 letters fit
 From Photos,,,short: about 17 letters fit
+%1$s needs the PIN to leave,,,keep %1$s (filled in by Flow)
+%1$s is no longer a kids profile,,,keep %1$s (filled in by Flow)
 Art from your apps,,,short: about 24 letters fit
 Content access needed,,,short: about 27 letters fit
 Pick photos and videos,,,short: about 28 letters fit
@@ -520,8 +543,6 @@ Photo access needed,,,short: about 25 letters fit
 Choose photos and videos,,,short: about 30 letters fit
 Choose a video,,,short: about 20 letters fit
 Choose a photo,,,short: about 20 letters fit
-%1$s needs the PIN to leave,,,keep %1$s (filled in by Flow)
-%1$s is no longer a kids profile,,,keep %1$s (filled in by Flow)
 Button mapping,,,short: about 20 letters fit
 Profile Photo,,,short: about 19 letters fit
 Recents button,,,short: about 20 letters fit
@@ -557,11 +578,13 @@ Flow Launcher A home for your Android TV apps.,,,
 "The language Flow's own screens use. System Default follows the TV's language. Android's own pages keep the TV's.
 %1$s translation by %2$s.",,,keep %1$s %2$s (filled in by Flow); keep the line breaks
 The language Flow's own screens use. System Default follows the TV's language. Android's own pages keep the TV's.,,,
-"Flow's advanced settings and updates, more apps made for Flow, and About Flow.",,,
+"Flow's advanced settings and updates, more apps made for Flow, and About Flow.
+Update Reminders: how often Home offers a new version. Important fixes come anyway.",,,keep the line breaks
 "Apps made for Flow, by Flow's maker. Each is checked to come from Flow's maker before it's installed.",,,
 Select an app to hide it from Home. Restore apps from Hidden Apps at the top.,,,
 Select a hidden app to restore it to Home. Your app order and appearance are preserved.,,,
 "Select an app to keep it out of Recents, even when it opens by itself. It stays on Home. Select it again to show it.",,,
+Select an app to exclude it from Now Playing. Useful for video apps that don't play in the background. Select it again to show it.,,,
 "See each app's last screen in Recent apps. Turn on Flow in Accessibility. Greyed out? In Flow's App info, open the menu and allow restricted settings.",,,
 "How apps open and close. Flow Like grows the tile to full screen. Show App Icon: turn off for a clean zoom, no app icon and no colour behind it. Apple TV zooms Home away, as tvOS does. Off opens apps at once.",,,
 "Surface Material controls how Flow draws glass, translucency and motion. Layout lets you mix and match Settings rows, Control Center, Menus and Dock corners independently of the material.",,,
@@ -716,7 +739,6 @@ Every 6 hours,,,short: about 19 letters fit
 Every 12 hours,,,short: about 20 letters fit
 Daily,,,short: about 12 letters fit
 Every 3 days,,,short: about 18 letters fit
-Weekly,,,short: about 12 letters fit
 Checking…,,,short: about 15 letters fit
 Close,,,short: about 12 letters fit
 Current,,,short: about 13 letters fit
@@ -1153,7 +1175,6 @@ Crossfade,,,short: about 15 letters fit
 Slide,,,short: about 12 letters fit
 Parallax,,,short: about 14 letters fit
 Zoom Fade,,,short: about 15 letters fit
-None,,,short: about 12 letters fit
 Welcome to Flow,,,short: about 21 letters fit
 Welcome back,,,short: about 18 letters fit
 Who's watching?,,,short: about 21 letters fit

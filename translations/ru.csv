@@ -1,4 +1,6 @@
 ﻿english,translation,where,notes
+Check now,Проверить сейчас,,short: about 15 letters fit
+Update available (%1$s),Доступно обновление (%1$s),,keep %1$s (filled in by Flow)
 Up to date,Актуальная версия,,short: about 16 letters fit
 Check failed (%1$s),Не удалось проверить (%1$s),,keep %1$s (filled in by Flow)
 Up to date (%1$s),Актуальная версия (%1$s),,keep %1$s (filled in by Flow)
@@ -14,8 +16,10 @@ Flow updated,Flow обновлён,,short: about 18 letters fit
 %1$s installed,%1$s установлено,,keep %1$s (filled in by Flow)
 %1$s couldn't be installed,Не удалось установить %1$s,,keep %1$s (filled in by Flow)
 Update couldn't be installed,Не удалось установить обновление,,
-Check now,Проверить сейчас,,short: about 15 letters fit
-Update available (%1$s),Доступно обновление (%1$s),,keep %1$s (filled in by Flow)
+Right Away,Сразу,,short: about 16 letters fit
+Weekly,Еженедельно,,short: about 12 letters fit
+Monthly,Ежемесячно,,short: about 13 letters fit
+Off,Выкл.,,short: about 12 letters fit
 Charcoal,Угольный,,short: about 14 letters fit
 Espresso,Эспрессо,,short: about 14 letters fit
 Top bar,Верхняя панель,,short: about 13 letters fit
@@ -36,7 +40,6 @@ App switch button,Кнопка переключения приложений,,sh
 Captions button,Кнопка субтитров,,short: about 21 letters fit
 Info button,Кнопка информации,,short: about 17 letters fit
 Button %d,Кнопка %d,,keep %d (filled in by Flow)
-Off,Выкл.,,short: about 12 letters fit
 Open an app,Открыть приложение,,short: about 17 letters fit
 App not installed,Приложение не установлено,,short: about 23 letters fit
 Send %1$s,Отправить %1$s,,keep %1$s (filled in by Flow)
@@ -64,10 +67,10 @@ Now,Сейчас,,short: about 12 letters fit
 Playback timeline. Left and right to seek. Down for controls.,Шкала воспроизведения. Влево и вправо — перемотка. Вниз — элементы управления.,,
 Not Playing,Не воспроизводится,,short: about 17 letters fit
 Up Next,Далее,,short: about 13 letters fit
-Power Off,Выключить,,short: about 15 letters fit
 Home,Главная,,short: about 12 letters fit
 Controls,Управление,,short: about 14 letters fit
 Profile,Профиль,,short: about 13 letters fit
+Power Off,Выключить,,short: about 15 letters fit
 Recent Apps,Недавние приложения,,short: about 17 letters fit
 Audio,Звук,,short: about 12 letters fit
 Search,Поиск,,short: about 12 letters fit
@@ -274,8 +277,10 @@ Shizuku is starting: try again in a moment,Shizuku запускается. По�
 App info is unavailable,Информация о приложении недоступна,,short: about 29 letters fit
 This TV has no Usage access screen; Recents will show app icons instead,На этом телевизоре нет экрана статистики использования; вместо него в разделе «Недавние» будут показаны значки приложений,,
 Starting Shizuku…,Запуск Shizuku…,,short: about 23 letters fit
-Software Update,Обновление ПО,,short: about 21 letters fit
+Flow %1$s fixes a serious problem. Please install it now.,Flow %1$s исправляет серьёзную проблему. Установите обновление сейчас.,,keep %1$s (filled in by Flow)
+Flow %1$s is an important fix and is ready to install.,"Flow %1$s — важное исправление, оно готово к установке.",,keep %1$s (filled in by Flow)
 Flow %1$s is ready to install.,Flow %1$s готов к установке.,,keep %1$s (filled in by Flow)
+Software Update,Обновление ПО,,short: about 21 letters fit
 Update now,Обновить сейчас,,short: about 16 letters fit
 Later,Позже,,short: about 12 letters fit
 Skip this version,Пропустить эту версию,,short: about 23 letters fit
@@ -332,6 +337,7 @@ Immersive,Погружение,,short: about 15 letters fit
 Background,Фон,,short: about 16 letters fit
 Transition,Переход,,short: about 16 letters fit
 Clear with Recents,Закрывать с недавними,,short: about 24 letters fit
+Ignored Apps,Игнорируемые приложения,,short: about 18 letters fit
 Add a button,Добавить кнопку,,short: about 18 letters fit
 Remove this button,Удалить эту кнопку,,short: about 24 letters fit
 Open an app…,Открыть приложение…,,short: about 18 letters fit
@@ -347,6 +353,7 @@ Refraction,Преломление,,short: about 16 letters fit
 Colour Split,Разделение цветов,,short: about 18 letters fit
 Motion Effects,Эффекты движения,,short: about 20 letters fit
 Show App Icon,Показывать значок приложения,,short: about 19 letters fit
+Update Reminders,Напоминать обновить,,short: about 22 letters fit
 Get More Flow Apps,Другие приложения Flow,,short: about 24 letters fit
 About Flow,О Flow,,short: about 16 letters fit
 Language,Язык,,short: about 14 letters fit
@@ -416,36 +423,41 @@ Not set,Не задано,,short: about 13 letters fit
 Kids,Детские,,short: about 12 letters fit
 Allowed,Разрешено,,short: about 13 letters fit
 Allow access,Разрешить доступ,,short: about 18 letters fit
+None,Нет,,short: about 12 letters fit
+%d ignored,%d игнорируется,,keep %d (filled in by Flow)
 Cover Art,Обложка трека,,short: about 15 letters fit
 Blurred Cover,Размытая обложка,,short: about 19 letters fit
+Blurred Wallpaper,Размытые обои,,short: about 23 letters fit
 Cover Colours,Цвета обложки,,short: about 19 letters fit
 Content + %1$s,Контент + %1$s,,keep %1$s (filled in by Flow)
 Content (needs access) + %1$s,Контент (требуется доступ) + %1$s,,keep %1$s (filled in by Flow)
 Android Settings,Настройки Android,,short: about 22 letters fit
 Needs Shizuku,Требуется Shizuku,,short: about 19 letters fit
 Custom,Свои,,short: about 12 letters fit
+Smoother,Плавнее,,short: about 14 letters fit
+Needs Android 12,Нужен Android 12,,short: about 22 letters fit
 Bends light,Преломляет свет,,short: about 17 letters fit
 Softer behind,Более мягкий фон,,short: about 19 letters fit
 Experimental · Live,Экспериментально · В реальном времени,,short: about 25 letters fit
-Smoother,Плавнее,,short: about 14 letters fit
 Try again,Повторить попытку,,short: about 15 letters fit
 Unavailable,Недоступно,,short: about 17 letters fit
+1 Page,1 страница,,short: about 12 letters fit
+%d Pages,%d стр.,,keep %d (filled in by Flow)
 Shuffle,Перемешать,,short: about 13 letters fit
 In turn,По очереди,,short: about 13 letters fit
 %1$d of %2$d,%1$d из %2$d,,keep %1$d %2$d (filled in by Flow)
-1 Page,1 страница,,short: about 12 letters fit
-%d Pages,%d стр.,,keep %d (filled in by Flow)
 Hidden,Скрыто,,short: about 12 letters fit
+Ignored,Игнорируется,,short: about 13 letters fit
 Unhide,Показать,,short: about 12 letters fit
 Open Permissions and allow TV listings access,Откройте раздел «Разрешения» и разрешите доступ к телепрограмме,,
 Content access settings are unavailable on this TV,Настройки доступа к контенту недоступны на этом телевизоре,,
+12-hour with AM/PM,12-часовой формат с AM/PM,,short: about 24 letters fit
 Content access is off. Select Content access to try again.,"Доступ к контенту отключён. Выберите «Доступ к контенту», чтобы повторить попытку.",,
 Glass (tvOS 27 Like),Стекло (в стиле tvOS 27),,short: about 26 letters fit
 Translucent (tvOS 18 Like),Полупрозрачный (в стиле tvOS 18),,
 Opaque,Непрозрачный,,short: about 12 letters fit
 Reduced Transparency,Уменьшенная прозрачность,,short: about 26 letters fit
 Reduced Motion,Сокращение движения,,short: about 20 letters fit
-12-hour with AM/PM,12-часовой формат с AM/PM,,short: about 24 letters fit
 Automatic (%1$s),Автоматически (%1$s),,keep %1$s (filled in by Flow)
 Matte,Матовый,,short: about 12 letters fit
 "Flat, no animations","Плоский, без анимации",,short: about 25 letters fit
@@ -472,6 +484,13 @@ Rotation is on,Ротация включена,,short: about 20 letters fit
 Your rotation has videos,В ротации есть видео,,short: about 30 letters fit
 Your video is set,Видео выбрано,,short: about 23 letters fit
 Video wallpapers play,Воспроизводятся видеообои,,short: about 27 letters fit
+"%1$s needs Android 12 or newer, and this TV runs Android %2$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent (tvOS 18 Like).","Для «%1$s» нужен Android 12 или новее, а на этом телевизоре Android %2$s. Здесь «Стекло» отображается как «Прозрачное стекло»: всё видно насквозь, но без размытия. Для матового вида выберите «Полупрозрачный (в стиле tvOS 18)».",,keep %1$s %2$s (filled in by Flow)
+"Liquid, Frosted and Ultra Liquid Glass need Android 12 or newer, and this TV runs Android %1$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent (tvOS 18 Like).","Для Liquid Glass, «Матового стекла» и Ультра Liquid нужен Android 12 или новее, а на этом телевизоре Android %1$s. Здесь «Стекло» отображается как «Прозрачное стекло»: всё видно насквозь, но без размытия. Для матового вида выберите «Полупрозрачный (в стиле tvOS 18)».",,keep %1$s (filled in by Flow)
+Clear Glass on this TV,Прозрачное стекло на этом ТВ,,short: about 28 letters fit
+Use Clear Glass,Прозрачное стекло,,short: about 21 letters fit
+Use Translucent,Полупрозрачный,,short: about 21 letters fit
+Not Now,Не сейчас,,short: about 13 letters fit
+"%1$s with the Glass theme, which needs Android 12 or newer. This TV runs Android %2$s, so Home shows a still from each video.","%1$s с темой «Стекло», для которой нужен Android 12 или новее. На этом телевизоре Android %2$s, поэтому на главном экране отображается стоп-кадр каждого видео.",,keep %1$s %2$s (filled in by Flow)
 "%1$s with the Glass theme. With %2$s, Home shows a still from each video.",%1$s с темой «Стекло». При выборе %2$s на главном экране отображается стоп-кадр каждого видео.,,keep %1$s %2$s (filled in by Flow)
 Use Glass,Использовать стекло,,short: about 15 letters fit
 Theme: Glass,Тема: «Стекло»,,short: about 18 letters fit
@@ -488,13 +507,15 @@ Couldn't give %1$s,Не удалось предоставить разрешен
 Couldn't take away %1$s,Не удалось отозвать разрешение %1$s,,keep %1$s (filled in by Flow)
 No web browser on this TV. Visit %1$s on your phone.,На этом телевизоре нет браузера. Откройте %1$s на телефоне.,,keep %1$s (filled in by Flow)
 Layout reset to defaults,Раскладка сброшена к настройкам по умолчанию,,short: about 30 letters fit
+Apple TV like,В стиле Apple TV,,short: about 19 letters fit
+Flow like,В стиле Flow,,short: about 15 letters fit
+Wallpaper,Обои,,short: about 15 letters fit
+%1$s won't show in Now Playing,%1$s больше не будет отображаться в «Сейчас играет»,,keep %1$s (filled in by Flow)
+%1$s shows in Now Playing again,%1$s снова отображается в «Сейчас играет»,,keep %1$s (filled in by Flow)
 %1$s won't show in Recents,%1$s не будет отображаться в разделе «Недавние»,,keep %1$s (filled in by Flow)
 %1$s shows in Recents again,%1$s снова отображается в разделе «Недавние»,,keep %1$s (filled in by Flow)
 %1$s hidden,%1$s скрыто,,keep %1$s (filled in by Flow)
 %1$s restored to Home,%1$s возвращено на главный экран,,keep %1$s (filled in by Flow)
-Apple TV like,В стиле Apple TV,,short: about 19 letters fit
-Flow like,В стиле Flow,,short: about 15 letters fit
-Wallpaper,Обои,,short: about 15 letters fit
 This photo couldn't be opened,Не удалось открыть эту фотографию,,
 Copying your video…,Копирование видео…,,short: about 25 letters fit
 Setting your wallpaper…,Установка обоев…,,short: about 29 letters fit
@@ -510,6 +531,8 @@ Profile Name,Название профиля,,short: about 18 letters fit
 Profile name,Название профиля,,short: about 18 letters fit
 Choose Icon,Выбрать значок,,short: about 17 letters fit
 From Photos,Из фотографий,,short: about 17 letters fit
+%1$s needs the PIN to leave,Для выхода из профиля %1$s требуется PIN-код,,keep %1$s (filled in by Flow)
+%1$s is no longer a kids profile,Профиль %1$s больше не является детским,,keep %1$s (filled in by Flow)
 Art from your apps,Изображения из ваших приложений,,short: about 24 letters fit
 Content access needed,Требуется доступ к контенту,,short: about 27 letters fit
 Pick photos and videos,Выбрать фото и видео,,short: about 28 letters fit
@@ -521,8 +544,6 @@ Photo access needed,Требуется доступ к фото,,short: about 25
 Choose photos and videos,Выбрать фото и видео,,short: about 30 letters fit
 Choose a video,Выбрать видео,,short: about 20 letters fit
 Choose a photo,Выбрать фотографию,,short: about 20 letters fit
-%1$s needs the PIN to leave,Для выхода из профиля %1$s требуется PIN-код,,keep %1$s (filled in by Flow)
-%1$s is no longer a kids profile,Профиль %1$s больше не является детским,,keep %1$s (filled in by Flow)
 Button mapping,Назначение кнопок,,short: about 20 letters fit
 Profile Photo,Фото профиля,,short: about 19 letters fit
 Recents button,Кнопка «Недавние»,,short: about 20 letters fit
@@ -559,11 +580,14 @@ Flow Launcher A home for your Android TV apps.,Flow Launcher — главный 
 %1$s translation by %2$s.","Язык экранов самого Flow. «По умолчанию» использует язык телевизора. Системные страницы Android остаются на языке телевизора.
 Перевод %1$s — %2$s.",,keep %1$s %2$s (filled in by Flow); keep the line breaks
 The language Flow's own screens use. System Default follows the TV's language. Android's own pages keep the TV's.,Язык экранов самого Flow. «По умолчанию» использует язык телевизора. Системные страницы Android остаются на языке телевизора.,,
-"Flow's advanced settings and updates, more apps made for Flow, and About Flow.","Расширенные настройки и обновления Flow, другие приложения от разработчика Flow и сведения о Flow.",,
+"Flow's advanced settings and updates, more apps made for Flow, and About Flow.
+Update Reminders: how often Home offers a new version. Important fixes come anyway.","Расширенные настройки и обновления Flow, другие приложения от разработчика Flow и сведения о Flow.
+«Напоминать обновить»: как часто главный экран предлагает новую версию. Важные исправления предлагаются всегда.",,keep the line breaks
 "Apps made for Flow, by Flow's maker. Each is checked to come from Flow's maker before it's installed.",Приложения для Flow от его разработчика. Перед установкой каждое приложение проверяется на подлинность источника.,,
 Select an app to hide it from Home. Restore apps from Hidden Apps at the top.,"Выберите приложение, чтобы скрыть его с главного экрана. Восстановить приложения можно в разделе «Скрытые приложения» вверху.",,
 Select a hidden app to restore it to Home. Your app order and appearance are preserved.,"Выберите скрытое приложение, чтобы вернуть его на главный экран. Порядок приложений и оформление сохранятся.",,
 "Select an app to keep it out of Recents, even when it opens by itself. It stays on Home. Select it again to show it.","Выберите приложение, чтобы скрыть его из списка недавних, даже если оно запускается автоматически. На главном экране оно останется. Выберите его ещё раз, чтобы вернуть в список.",,
+Select an app to exclude it from Now Playing. Useful for video apps that don't play in the background. Select it again to show it.,"Выберите приложение, чтобы исключить его из «Сейчас играет». Полезно для видеоприложений без фонового воспроизведения. Выберите снова, чтобы вернуть.",,
 "See each app's last screen in Recent apps. Turn on Flow in Accessibility. Greyed out? In Flow's App info, open the menu and allow restricted settings.","Просматривайте последние экраны приложений в разделе «Недавние». Включите Flow в разделе «Специальные возможности». Если пункт неактивен, откройте меню в информации о приложении Flow и разрешите ограниченные настройки.",,
 "How apps open and close. Flow Like grows the tile to full screen. Show App Icon: turn off for a clean zoom, no app icon and no colour behind it. Apple TV zooms Home away, as tvOS does. Off opens apps at once.","Анимация открытия и закрытия приложений. Flow Like разворачивает плитку на весь экран. «Показывать значок приложения»: отключите для чистого увеличения без значка и цветного фона. Apple TV плавно отодвигает главный экран, как tvOS. «Выкл.» открывает приложения сразу.",,
 "Surface Material controls how Flow draws glass, translucency and motion. Layout lets you mix and match Settings rows, Control Center, Menus and Dock corners independently of the material.","«Материал поверхности» управляет отображением стекла, прозрачности и анимации в Flow. В разделе «Раскладка» можно независимо настраивать строки раздела «Настройки», Пункт управления, меню и скругления дока — независимо от выбранного материала.",,
@@ -727,7 +751,6 @@ Every 6 hours,Каждые 6 часов,,short: about 19 letters fit
 Every 12 hours,Каждые 12 часов,,short: about 20 letters fit
 Daily,Ежедневно,,short: about 12 letters fit
 Every 3 days,Каждые 3 дня,,short: about 18 letters fit
-Weekly,Еженедельно,,short: about 12 letters fit
 Checking…,Проверка…,,short: about 15 letters fit
 Close,Закрыть,,short: about 12 letters fit
 Current,Текущий,,short: about 13 letters fit
@@ -1164,7 +1187,6 @@ Crossfade,Плавное растворение,,short: about 15 letters fit
 Slide,Скольжение,,short: about 12 letters fit
 Parallax,Параллакс,,short: about 14 letters fit
 Zoom Fade,Увеличение с растворением,,short: about 15 letters fit
-None,Нет,,short: about 12 letters fit
 Welcome to Flow,Добро пожаловать в Flow,,short: about 21 letters fit
 Welcome back,С возвращением,,short: about 18 letters fit
 Who's watching?,Кто смотрит?,,short: about 21 letters fit

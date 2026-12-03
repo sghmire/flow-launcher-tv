@@ -1,4 +1,6 @@
 ﻿english,translation,where,notes
+Check now,Şimdi denetle,,short: about 15 letters fit
+Update available (%1$s),Güncelleme var (%1$s),,keep %1$s (filled in by Flow)
 Up to date,Güncel,,short: about 16 letters fit
 Check failed (%1$s),Denetim başarısız (%1$s),,keep %1$s (filled in by Flow)
 Up to date (%1$s),Güncel (%1$s),,keep %1$s (filled in by Flow)
@@ -14,8 +16,10 @@ Flow updated,Flow güncellendi,,short: about 18 letters fit
 %1$s installed,%1$s yüklendi,,keep %1$s (filled in by Flow)
 %1$s couldn't be installed,%1$s yüklenemedi,,keep %1$s (filled in by Flow)
 Update couldn't be installed,Güncelleme yüklenemedi,,
-Check now,Şimdi denetle,,short: about 15 letters fit
-Update available (%1$s),Güncelleme var (%1$s),,keep %1$s (filled in by Flow)
+Right Away,Hemen,,short: about 16 letters fit
+Weekly,Haftalık,,short: about 12 letters fit
+Monthly,Aylık,,short: about 13 letters fit
+Off,Kapalı,,short: about 12 letters fit
 Charcoal,Kömür,,short: about 14 letters fit
 Espresso,Espresso,,short: about 14 letters fit
 Top bar,Üst çubuk,,short: about 13 letters fit
@@ -36,7 +40,6 @@ App switch button,Uygulama değiştir tuşu,,short: about 23 letters fit
 Captions button,Altyazı tuşu,,short: about 21 letters fit
 Info button,Bilgi tuşu,,short: about 17 letters fit
 Button %d,%d. tuş,,keep %d (filled in by Flow)
-Off,Kapalı,,short: about 12 letters fit
 Open an app,Uygulama aç,,short: about 17 letters fit
 App not installed,Uygulama yüklü değil,,short: about 23 letters fit
 Send %1$s,%1$s gönder,,keep %1$s (filled in by Flow)
@@ -64,10 +67,10 @@ Now,Şimdi,,short: about 12 letters fit
 Playback timeline. Left and right to seek. Down for controls.,Oynatma zaman çizelgesi. İleri geri sarmak için Sol/Sağ. Kontroller için Aşağı.,,
 Not Playing,Oynatılmıyor,,short: about 17 letters fit
 Up Next,Sırada,,short: about 13 letters fit
-Power Off,Kapat,,short: about 15 letters fit
 Home,Ana ekran,,short: about 12 letters fit
 Controls,Kontroller,,short: about 14 letters fit
 Profile,Profil,,short: about 13 letters fit
+Power Off,Kapat,,short: about 15 letters fit
 Recent Apps,Son uygulamalar,,short: about 17 letters fit
 Audio,Ses,,short: about 12 letters fit
 Search,Ara,,short: about 12 letters fit
@@ -274,8 +277,10 @@ Shizuku is starting: try again in a moment,Shizuku başlıyor: birazdan tekrar d
 App info is unavailable,Uygulama bilgisi yok,,short: about 29 letters fit
 This TV has no Usage access screen; Recents will show app icons instead,Bu TV'de kullanım erişimi ekranı yok; son uygulamalar bunun yerine uygulama simgelerini gösterir,,
 Starting Shizuku…,Shizuku başlatılıyor…,,short: about 23 letters fit
-Software Update,Yazılım güncellemesi,,short: about 21 letters fit
+Flow %1$s fixes a serious problem. Please install it now.,Flow %1$s ciddi bir sorunu düzeltiyor. Lütfen şimdi yükleyin.,,keep %1$s (filled in by Flow)
+Flow %1$s is an important fix and is ready to install.,Flow %1$s önemli bir düzeltme içeriyor ve yüklenmeye hazır.,,keep %1$s (filled in by Flow)
 Flow %1$s is ready to install.,Flow %1$s yüklenmeye hazır.,,keep %1$s (filled in by Flow)
+Software Update,Yazılım güncellemesi,,short: about 21 letters fit
 Update now,Şimdi güncelle,,short: about 16 letters fit
 Later,Sonra,,short: about 12 letters fit
 Skip this version,Bu sürümü atla,,short: about 23 letters fit
@@ -332,6 +337,7 @@ Immersive,Sürükleyici,,short: about 15 letters fit
 Background,Arka plan,,short: about 16 letters fit
 Transition,Geçiş,,short: about 16 letters fit
 Clear with Recents,Son uygulamalarla temizle,,short: about 24 letters fit
+Ignored Apps,Yoksayılan Uygulamalar,,short: about 18 letters fit
 Add a button,Tuş ekle,,short: about 18 letters fit
 Remove this button,Bu tuşu kaldır,,short: about 24 letters fit
 Open an app…,Uygulama aç…,,short: about 18 letters fit
@@ -347,6 +353,7 @@ Refraction,Kırılma,,short: about 16 letters fit
 Colour Split,Renk ayrımı,,short: about 18 letters fit
 Motion Effects,Hareket efektleri,,short: about 20 letters fit
 Show App Icon,Simgeyi göster,,short: about 19 letters fit
+Update Reminders,Güncelleme hatırlatma,,short: about 22 letters fit
 Get More Flow Apps,Flow uygulamaları edin,,short: about 24 letters fit
 About Flow,Flow hakkında,,short: about 16 letters fit
 Language,Dil,,short: about 14 letters fit
@@ -416,36 +423,41 @@ Not set,Ayarlı değil,,short: about 13 letters fit
 Kids,Çocuk,,short: about 12 letters fit
 Allowed,İzin verildi,,short: about 13 letters fit
 Allow access,Erişime izin ver,,short: about 18 letters fit
+None,Yok,,short: about 12 letters fit
+%d ignored,%d yoksayıldı,,keep %d (filled in by Flow)
 Cover Art,Kapak görseli,,short: about 15 letters fit
 Blurred Cover,Bulanık kapak,,short: about 19 letters fit
+Blurred Wallpaper,Bulanık Duvar Kağıdı,,short: about 23 letters fit
 Cover Colours,Kapak renkleri,,short: about 19 letters fit
 Content + %1$s,İçerik + %1$s,,keep %1$s (filled in by Flow)
 Content (needs access) + %1$s,İçerik (erişim gerekir) + %1$s,,keep %1$s (filled in by Flow)
 Android Settings,Android Ayarları,,short: about 22 letters fit
 Needs Shizuku,Shizuku gerekir,,short: about 19 letters fit
 Custom,Özel,,short: about 12 letters fit
+Smoother,Daha akıcı,,short: about 14 letters fit
+Needs Android 12,Android 12 gerekir,,short: about 22 letters fit
 Bends light,Işığı kırar,,short: about 17 letters fit
 Softer behind,Arkasını yumuşatır,,short: about 19 letters fit
 Experimental · Live,Deneysel · Canlı,,short: about 25 letters fit
-Smoother,Daha akıcı,,short: about 14 letters fit
 Try again,Tekrar dene,,short: about 15 letters fit
 Unavailable,Kullanılamıyor,,short: about 17 letters fit
+1 Page,1 sayfa,,short: about 12 letters fit
+%d Pages,%d sayfa,,keep %d (filled in by Flow)
 Shuffle,Karıştır,,short: about 13 letters fit
 In turn,Sırayla,,short: about 13 letters fit
 %1$d of %2$d,%1$d / %2$d,,keep %1$d %2$d (filled in by Flow)
-1 Page,1 sayfa,,short: about 12 letters fit
-%d Pages,%d sayfa,,keep %d (filled in by Flow)
 Hidden,Gizli,,short: about 12 letters fit
+Ignored,Yoksayıldı,,short: about 13 letters fit
 Unhide,Geri göster,,short: about 12 letters fit
 Open Permissions and allow TV listings access,İzinler'i açın ve TV yayın bilgileri erişimine izin verin,,
 Content access settings are unavailable on this TV,Bu TV'de içerik erişimi ayarları kullanılamıyor,,
+12-hour with AM/PM,12 saat (AM/PM),,short: about 24 letters fit
 Content access is off. Select Content access to try again.,İçerik erişimi kapalı. Tekrar denemek için İçerik erişimi'ni seçin.,,
 Glass (tvOS 27 Like),Cam (tvOS 27 tarzı),,short: about 26 letters fit
 Translucent (tvOS 18 Like),Yarı saydam (tvOS 18 tarzı),,
 Opaque,Opak,,short: about 12 letters fit
 Reduced Transparency,Azaltılmış saydamlık,,short: about 26 letters fit
 Reduced Motion,Azaltılmış hareket,,short: about 20 letters fit
-12-hour with AM/PM,12 saat (AM/PM),,short: about 24 letters fit
 Automatic (%1$s),Otomatik (%1$s),,keep %1$s (filled in by Flow)
 Matte,Mat,,short: about 12 letters fit
 "Flat, no animations","Düz, animasyonsuz",,short: about 25 letters fit
@@ -472,6 +484,13 @@ Rotation is on,Döndürme açık,,short: about 20 letters fit
 Your rotation has videos,Döndürmenizde video var,,short: about 30 letters fit
 Your video is set,Videonuz ayarlandı,,short: about 23 letters fit
 Video wallpapers play,Video duvar kağıtları oynar,,short: about 27 letters fit
+"%1$s needs Android 12 or newer, and this TV runs Android %2$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent (tvOS 18 Like).","%1$s için Android 12 veya üstü gerekir; bu TV'de Android %2$s var. Burada Cam, Berrak Cam olarak görünür: saydam, ama bulanıklık olmadan. Buzlu bir görünüm için Yarı saydam (tvOS 18 tarzı) seçeneğini kullanın.",,keep %1$s %2$s (filled in by Flow)
+"Liquid, Frosted and Ultra Liquid Glass need Android 12 or newer, and this TV runs Android %1$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent (tvOS 18 Like).","Sıvı Cam, Buzlu Cam ve Ultra Sıvı için Android 12 veya üstü gerekir; bu TV'de Android %1$s var. Burada Cam, Berrak Cam olarak görünür: saydam, ama bulanıklık olmadan. Buzlu bir görünüm için Yarı saydam (tvOS 18 tarzı) seçeneğini kullanın.",,keep %1$s (filled in by Flow)
+Clear Glass on this TV,Bu TV'de Berrak Cam,,short: about 28 letters fit
+Use Clear Glass,Berrak Cam'ı kullan,,short: about 21 letters fit
+Use Translucent,Yarı saydamı kullan,,short: about 21 letters fit
+Not Now,Şimdi değil,,short: about 13 letters fit
+"%1$s with the Glass theme, which needs Android 12 or newer. This TV runs Android %2$s, so Home shows a still from each video.","Cam temasıyla %1$s; bu tema Android 12 veya üstünü gerektirir. Bu TV'de Android %2$s var, bu yüzden ana ekran her videodan bir kare gösterir.",,keep %1$s %2$s (filled in by Flow)
 "%1$s with the Glass theme. With %2$s, Home shows a still from each video.",Cam temasıyla %1$s. %2$s ile ana ekran her videodan bir kare gösterir.,,keep %1$s %2$s (filled in by Flow)
 Use Glass,Cam'ı kullan,,short: about 15 letters fit
 Theme: Glass,Tema: Cam,,short: about 18 letters fit
@@ -488,13 +507,15 @@ Couldn't give %1$s,%1$s verilemedi,,keep %1$s (filled in by Flow)
 Couldn't take away %1$s,%1$s geri alınamadı,,keep %1$s (filled in by Flow)
 No web browser on this TV. Visit %1$s on your phone.,Bu TV'de web tarayıcı yok. Telefonunuzdan %1$s adresini ziyaret edin.,,keep %1$s (filled in by Flow)
 Layout reset to defaults,Düzen varsayılana sıfırlandı,,short: about 30 letters fit
+Apple TV like,Apple TV tarzı,,short: about 19 letters fit
+Flow like,Flow tarzı,,short: about 15 letters fit
+Wallpaper,Duvar kağıdı,,short: about 15 letters fit
+%1$s won't show in Now Playing,%1$s artık Şimdi Çalıyor'da görünmeyecek,,keep %1$s (filled in by Flow)
+%1$s shows in Now Playing again,%1$s artık Şimdi Çalıyor'da tekrar görünecek,,keep %1$s (filled in by Flow)
 %1$s won't show in Recents,%1$s son uygulamalarda görünmez,,keep %1$s (filled in by Flow)
 %1$s shows in Recents again,%1$s yeniden son uygulamalarda görünür,,keep %1$s (filled in by Flow)
 %1$s hidden,%1$s gizlendi,,keep %1$s (filled in by Flow)
 %1$s restored to Home,%1$s ana ekrana geri kondu,,keep %1$s (filled in by Flow)
-Apple TV like,Apple TV tarzı,,short: about 19 letters fit
-Flow like,Flow tarzı,,short: about 15 letters fit
-Wallpaper,Duvar kağıdı,,short: about 15 letters fit
 This photo couldn't be opened,Bu fotoğraf açılamadı,,
 Copying your video…,Videonuz kopyalanıyor…,,short: about 25 letters fit
 Setting your wallpaper…,Duvar kağıdınız ayarlanıyor…,,short: about 29 letters fit
@@ -510,6 +531,8 @@ Profile Name,Profil adı,,short: about 18 letters fit
 Profile name,Profil adı,,short: about 18 letters fit
 Choose Icon,Simge seç,,short: about 17 letters fit
 From Photos,Fotoğraflardan,,short: about 17 letters fit
+%1$s needs the PIN to leave,%1$s profilinden çıkmak için PIN gerekir,,keep %1$s (filled in by Flow)
+%1$s is no longer a kids profile,%1$s artık çocuk profili değil,,keep %1$s (filled in by Flow)
 Art from your apps,Uygulama görselleri,,short: about 24 letters fit
 Content access needed,İçerik erişimi gerekir,,short: about 27 letters fit
 Pick photos and videos,Fotoğraf ve video seçin,,short: about 28 letters fit
@@ -521,8 +544,6 @@ Photo access needed,Fotoğraf erişimi gerekir,,short: about 25 letters fit
 Choose photos and videos,Fotoğraf ve video seçin,,short: about 30 letters fit
 Choose a video,Bir video seçin,,short: about 20 letters fit
 Choose a photo,Bir fotoğraf seçin,,short: about 20 letters fit
-%1$s needs the PIN to leave,%1$s profilinden çıkmak için PIN gerekir,,keep %1$s (filled in by Flow)
-%1$s is no longer a kids profile,%1$s artık çocuk profili değil,,keep %1$s (filled in by Flow)
 Button mapping,Tuş eşleme,,short: about 20 letters fit
 Profile Photo,Profil fotoğrafı,,short: about 19 letters fit
 Recents button,Son uygulamalar tuşu,,short: about 20 letters fit
@@ -559,11 +580,14 @@ Flow Launcher A home for your Android TV apps.,Flow Launcher: Android TV uygulam
 %1$s translation by %2$s.","Flow'un kendi ekranlarının kullandığı dil. Sistem varsayılanı TV'nin dilini izler. Android'in kendi sayfaları TV'nin dilini korur.
 %1$s çevirisi: %2$s.",,keep %1$s %2$s (filled in by Flow); keep the line breaks
 The language Flow's own screens use. System Default follows the TV's language. Android's own pages keep the TV's.,Flow'un kendi ekranlarının kullandığı dil. Sistem varsayılanı TV'nin dilini izler. Android'in kendi sayfaları TV'nin dilini korur.,,
-"Flow's advanced settings and updates, more apps made for Flow, and About Flow.","Flow'un gelişmiş ayarları ve güncellemeleri, Flow için yapılmış daha fazla uygulama ve Flow hakkında bilgiler.",,
+"Flow's advanced settings and updates, more apps made for Flow, and About Flow.
+Update Reminders: how often Home offers a new version. Important fixes come anyway.","Flow'un gelişmiş ayarları ve güncellemeleri, Flow için yapılmış daha fazla uygulama ve Flow hakkında bilgiler.
+Güncelleme hatırlatma: ana ekranın yeni sürümü ne sıklıkla önereceği. Önemli düzeltmeler her durumda gelir.",,keep the line breaks
 "Apps made for Flow, by Flow's maker. Each is checked to come from Flow's maker before it's installed.",Flow'un yapımcısı tarafından Flow için yapılmış uygulamalar. Her biri yüklenmeden önce Flow'un yapımcısından geldiği doğrulanır.,,
 Select an app to hide it from Home. Restore apps from Hidden Apps at the top.,Ana ekrandan gizlemek için bir uygulama seçin. Uygulamaları üstteki Gizli uygulamalar bölümünden geri getirin.,,
 Select a hidden app to restore it to Home. Your app order and appearance are preserved.,Ana ekrana geri getirmek için gizli bir uygulama seçin. Uygulama sıranız ve görünümünüz korunur.,,
 "Select an app to keep it out of Recents, even when it opens by itself. It stays on Home. Select it again to show it.",Kendiliğinden açılsa bile son uygulamalarda görünmemesi için bir uygulama seçin. Ana ekranda kalır. Tekrar göstermek için yeniden seçin.,,
+Select an app to exclude it from Now Playing. Useful for video apps that don't play in the background. Select it again to show it.,Şimdi Çalıyor'dan hariç tutmak için bir uygulama seçin. Arka planda oynatmayan video uygulamaları için yararlıdır. Tekrar göstermek için yeniden seçin.,,
 "See each app's last screen in Recent apps. Turn on Flow in Accessibility. Greyed out? In Flow's App info, open the menu and allow restricted settings.",Son uygulamalarda her uygulamanın son ekranını görebilirsiniz. Erişilebilirlik'te Flow'u açın. Soluk mu görünüyor? Flow'un Uygulama bilgisi'nde menüyü açıp kısıtlı ayarlara izin verin.,,
 "How apps open and close. Flow Like grows the tile to full screen. Show App Icon: turn off for a clean zoom, no app icon and no colour behind it. Apple TV zooms Home away, as tvOS does. Off opens apps at once.","Uygulamaların nasıl açılıp kapandığı. Flow tarzı, kutucuğu tam ekrana büyütür. Simgeyi göster: temiz bir yakınlaşma için kapatın; böylece uygulama simgesi ve arkasında renk görünmez. Apple TV, tvOS'ta olduğu gibi ana ekranı uzaklaştırır. Kapalı, uygulamaları hemen açar.",,
 "Surface Material controls how Flow draws glass, translucency and motion. Layout lets you mix and match Settings rows, Control Center, Menus and Dock corners independently of the material.","Yüzey malzemesi, Flow'un camı, saydamlığı ve hareketi nasıl çizdiğini denetler. Düzen ile ayar satırlarını, Kontrol Merkezi'ni, menüleri ve dock köşelerini malzemeden bağımsız olarak karıştırıp eşleştirebilirsiniz.",,
@@ -727,7 +751,6 @@ Every 6 hours,6 saatte bir,,short: about 19 letters fit
 Every 12 hours,12 saatte bir,,short: about 20 letters fit
 Daily,Günlük,,short: about 12 letters fit
 Every 3 days,3 günde bir,,short: about 18 letters fit
-Weekly,Haftalık,,short: about 12 letters fit
 Checking…,Denetleniyor…,,short: about 15 letters fit
 Close,Kapat,,short: about 12 letters fit
 Current,Geçerli,,short: about 13 letters fit
@@ -1164,7 +1187,6 @@ Crossfade,Çapraz geçiş,,short: about 15 letters fit
 Slide,Kaydırma,,short: about 12 letters fit
 Parallax,Paralaks,,short: about 14 letters fit
 Zoom Fade,Yakınlaşma,,short: about 15 letters fit
-None,Yok,,short: about 12 letters fit
 Welcome to Flow,Flow'a hoş geldiniz,,short: about 21 letters fit
 Welcome back,Tekrar hoş geldiniz,,short: about 18 letters fit
 Who's watching?,Kim izliyor?,,short: about 21 letters fit
