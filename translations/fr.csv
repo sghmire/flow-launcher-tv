@@ -250,7 +250,6 @@ Control Center,Centre de contrôle,,short: about 20 letters fit
 Loading apps…,Chargement des apps…,,short: about 19 letters fit
 Starting services…,Démarrage des services…,,short: about 24 letters fit
 Loading %1$s's apps…,Chargement des apps de %1$s…,,keep %1$s (filled in by Flow)
-Applying appearance…,Application de l'apparence…,,short: about 26 letters fit
 Home Screen,Écran d'accueil,,short: about 17 letters fit
 Edit Home Screen,Modifier l'accueil,,short: about 22 letters fit
 Category…,Catégorie…,,short: about 15 letters fit
@@ -316,10 +315,12 @@ Apps,Apps,,short: about 12 letters fit
 Remove Profile,Supprimer le profil,,short: about 20 letters fit
 Looking for apps,Recherche des apps…,,short: about 22 letters fit
 No apps,Aucune app,,short: about 13 letters fit
+Default for Apps,Par défaut pour les apps,,short: about 22 letters fit
 No apps with content yet,Aucune app avec contenu,,short: about 30 letters fit
 Content Access,Accès au contenu,,short: about 20 letters fit
 Card Size,Taille des cartes,,short: about 15 letters fit
 Full Screen Details,Détails plein écran,,short: about 25 letters fit
+Title Placement,Position du titre,,short: about 21 letters fit
 Trailers,Bandes-annonces,,short: about 14 letters fit
 Trailer Sound,Son de la bande-annonce,,short: about 19 letters fit
 Theme & Effects,Thème et effets,,short: about 21 letters fit
@@ -461,11 +462,11 @@ Automatic (%1$s),Automatique (%1$s),,keep %1$s (filled in by Flow)
 Try again,Réessayer,,short: about 15 letters fit
 Unavailable,Indisponible,,short: about 17 letters fit
 Needs TMDB key,Clé TMDB requise,,short: about 20 letters fit
+1 Page,1 page,,short: about 12 letters fit
+%d Pages,%d pages,,keep %d (filled in by Flow)
 None installed,Aucun installé,,short: about 20 letters fit
 Shuffle,Aléatoire,,short: about 13 letters fit
 In turn,À la suite,,short: about 13 letters fit
-1 Page,1 page,,short: about 12 letters fit
-%d Pages,%d pages,,keep %d (filled in by Flow)
 %1$d of %2$d,%1$d sur %2$d,,keep %1$d %2$d (filled in by Flow)
 Hidden,Masqué,,short: about 12 letters fit
 Ignored,Ignoré,,short: about 13 letters fit
@@ -619,11 +620,11 @@ Select an app to exclude it from Now Playing. Useful for video apps that don't p
 "See each app's last screen in Recent apps. Turn on Flow in Accessibility. Greyed out? In Flow's App info, open the menu and allow restricted settings.","Affichez le dernier écran de chaque app dans Récents. Activez Flow dans Accessibilité. Grisé ? Dans Infos app de Flow, ouvrez le menu et autorisez les paramètres restreints.",,
 "How apps open and close. Flow Like grows the tile to full screen. Show App Icon: turn off for a clean zoom, no app icon and no colour behind it. Apple TV zooms Home away, as tvOS does. Off opens apps at once.",Animation d'ouverture et de fermeture des apps. Style Flow agrandit la vignette en plein écran. Afficher l'icône : désactivez pour un zoom épuré. Apple TV éloigne l'accueil comme tvOS. Désactivé ouvre instantanément.,,
 "Surface Material controls how Flow draws glass, translucency and motion. Layout lets you mix and match Settings rows, Control Center, Menus and Dock corners independently of the material.","Matériau de surface règle le rendu du verre, de la translucidité et des mouvements. Disposition permet de personnaliser les lignes, le Centre de contrôle, les menus et les coins du Dock séparément.",,
+Couldn't read %1$s's apps,Impossible de lire les apps de %1$s,,keep %1$s (filled in by Flow)
 "Flow turns light at the first time and dark at the second, every day. Press to move a time on by an hour.","Flow passe en mode clair à la première heure et en mode sombre à la seconde, chaque jour. Appuyez pour avancer d'une heure.",,
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
 Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","Verre liquide déforme l'arrière-plan. Verre clair est plus léger et fluide. Verre dépoli adoucit les images chargées. Ultra liquide (Expérimental) : optique pleine résolution et vidéo en direct ; ses réglages apparaissent dessous.
 Teinte : intensité de la teinte du verre. Dossiers : transparence des vignettes de dossiers.",,keep the line breaks
-Couldn't read %1$s's apps,Impossible de lire les apps de %1$s,,keep %1$s (filled in by Flow)
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose, as on Apple TV. Icon Depth: how raised the app tiles look.","Choisissez un thème sombre ou clair et un fond d'écran. Automatique alterne aux heures définies. Effets règle le matériau et la profondeur.
 Sons de navigation : un léger clic au déplacement et à la sélection, comme sur Apple TV. Profondeur d'icônes : relief des vignettes.",,keep the line breaks
@@ -686,14 +687,17 @@ Categories taken off the pill row; their channels stay in All channels.,Catégor
 Auto refresh,Actualisation auto,,short: about 18 letters fit
 Checked when FlowTV opens and every 30 minutes while it's open.,Vérifié à l'ouverture de FlowTV puis toutes les 30 minutes tant qu'il est ouvert.,,
 Playlists,Playlists,,short: about 15 letters fit
+Added playlists,Listes ajoutées,,short: about 21 letters fit
+1 playlist,1 playlist,,short: about 16 letters fit
+%d playlists,%d playlists,,keep %d (filled in by Flow)
 Add playlist,Ajouter playlist,,short: about 18 letters fit
 Add an M3U playlist by its link.,Ajoutez une playlist M3U via son lien.,,
+Add Xtream Codes,Ajouter Xtream Codes,,short: about 22 letters fit
+"Sign in with your Xtream Codes server, username and password.","Connectez-vous avec votre serveur, nom d'utilisateur et mot de passe Xtream Codes.",,
 Refresh all playlists,Actualiser les playlists,,short: about 27 letters fit
 Showing %1$s,Affichage : %1$s,,keep %1$s (filled in by Flow)
 Off  ·  Tab hidden,Désactivé · Onglet masqué,,short: about 24 letters fit
 No playlists,Aucune playlist,,short: about 18 letters fit
-1 playlist,1 playlist,,short: about 16 letters fit
-%d playlists,%d playlists,,keep %d (filled in by Flow)
 No playlists yet,Aucune playlist encore,,short: about 22 letters fit
 "1 playlist, %2$d channels","1 playlist, %2$d chaînes",,keep %2$d (filled in by Flow)
 "%1$d playlists, %2$d channels","%1$d playlists, %2$d chaînes",,keep %1$d %2$d (filled in by Flow)
@@ -710,12 +714,15 @@ Select a category to put its pill back on Live TV.,Sélectionnez une catégorie 
 No hidden categories,Aucune catégorie masquée,,short: about 26 letters fit
 All categories are shown on Live TV.,Toutes les catégories sont affichées dans TV en direct.,,
 Select to put %1$s back on the category row.,Sélectionnez pour remettre %1$s dans la barre des catégories.,,keep %1$s (filled in by Flow)
+Add an M3U or Xtream playlist.,Ajoutez une liste M3U ou Xtream.,,
 Show only this playlist on the Live TV tab.,Afficher uniquement cette playlist dans l'onglet TV en direct.,,
 Refresh,Actualiser,,short: about 13 letters fit
 Refreshing…,Actualisation…,,short: about 17 letters fit
 Playlist,Playlist,,short: about 14 letters fit
 Change how this playlist is named in FlowTV.,Modifiez le nom de cette playlist dans FlowTV.,,
 Rename playlist,Renommer la playlist,,short: about 21 letters fit
+Xtream login,Connexion Xtream,,short: about 18 letters fit
+Now %1$s. Credentials stay hidden.,Actuellement %1$s. Les identifiants restent masqués.,,keep %1$s (filled in by Flow)
 Change URL,Changer l'URL,,short: about 16 letters fit
 Now %1$s. The full link stays hidden.,Actuellement %1$s. Le lien complet reste masqué.,,keep %1$s (filled in by Flow)
 Change playlist URL,Changer l'URL playlist,,short: about 25 letters fit
@@ -734,29 +741,31 @@ Paste the M3U link from your IPTV provider. Only its host is ever shown.,Collez 
 Name (optional),Nom (facultatif),,short: about 21 letters fit
 Living room,Salon,,short: about 17 letters fit
 Use a link that starts with http:// or https://,Utilisez un lien commençant par http:// ou https://,,
+"Enter the server URL, username and password from your IPTV provider. Credentials stay hidden.","Saisissez l'URL du serveur, le nom d'utilisateur et le mot de passe de votre fournisseur IPTV. Les identifiants restent masqués.",,
+Server URL,URL du serveur,,short: about 16 letters fit
+Username,Nom d'utilisateur,,short: about 14 letters fit
+Use a server address that starts with http:// or https://,Utilisez une adresse serveur commençant par http:// ou https://,,
+Enter a username,Saisissez un nom d'utilisateur,,short: about 22 letters fit
+"Now %1$s. Enter updated server, username and password.","Actuellement %1$s. Saisissez le serveur, le nom d'utilisateur et le mot de passe mis à jour.",,keep %1$s (filled in by Flow)
 Enter a name,Saisissez un nom,,short: about 18 letters fit
-This channel isn't available right now,Cette chaîne n'est pas disponible pour le moment,,
-❚❚  Paused,❚❚  En pause,,short: about 16 letters fit
-Reconnecting…,Reconnexion…,,short: about 19 letters fit
-Track %d,Piste %d,,keep %d (filled in by Flow)
-Stereo,Stéréo,,short: about 12 letters fit
-This channel has one audio track,Cette chaîne n'a qu'une seule piste audio,,
-No subtitles on this channel,Aucun sous-titre sur cette chaîne,,
-Subtitles,Sous-titres,,short: about 15 letters fit
 ◀ ▶  Guide,◀ ▶  Guide,,short: about 16 letters fit
 Behind live,En différé,,short: about 17 letters fit
-Reload channel,Recharger chaîne,,short: about 20 letters fit
-Back to channels,Retour aux chaînes,,short: about 22 letters fit
-Favorites,Favoris,,short: about 15 letters fit
-All channels,Toutes les chaînes,,short: about 18 letters fit
+Search channels,Rechercher des chaînes,,short: about 21 letters fit
+Leave blank to clear search.,Laissez vide pour effacer la recherche.,,
+Channel name,Nom de la chaîne,,short: about 18 letters fit
+Type a channel name…,Saisissez un nom de chaîne…,,short: about 26 letters fit
+Categories,Catégories,,short: about 16 letters fit
 Hide category,Masquer catégorie,,short: about 19 letters fit
 Its channels stay in All channels,Ses chaînes restent dans Toutes les chaînes,,
 "No playlists yet.
-Add an M3U playlist in Settings.","Aucune playlist encore.
-Ajoutez une playlist M3U dans Paramètres.",,keep the line breaks
+Add an M3U or Xtream playlist in Settings.","Aucune liste pour le moment.
+Ajoutez une liste M3U ou Xtream dans Réglages.",,keep the line breaks
 Loading playlist…,Chargement playlist…,,short: about 23 letters fit
 Couldn't load %1$s,Impossible de charger %1$s,,keep %1$s (filled in by Flow)
 No channels match “%1$s”.,Aucune chaîne ne correspond à « %1$s ».,,keep %1$s (filled in by Flow)
+"No favorite channels yet.
+Long-press a channel to add it to Favorites.","Aucune chaîne favorite pour le moment.
+Appuyez longuement sur une chaîne pour l'ajouter aux Favoris.",,keep the line breaks
 No channels here.,Aucune chaîne ici.,,short: about 23 letters fit
 Now: %1$s,En cours : %1$s,,keep %1$s (filled in by Flow)
 Remove from Favorites,Retirer des favoris,,short: about 27 letters fit
@@ -771,6 +780,16 @@ Show channel,Afficher chaîne,,short: about 18 letters fit
 Hide channel,Masquer chaîne,,short: about 18 letters fit
 Loading…,Chargement…,,short: about 14 letters fit
 Referer,Référent,,short: about 13 letters fit
+This channel isn't available right now,Cette chaîne n'est pas disponible pour le moment,,
+❚❚  Paused,❚❚  En pause,,short: about 16 letters fit
+Reconnecting…,Reconnexion…,,short: about 19 letters fit
+Track %d,Piste %d,,keep %d (filled in by Flow)
+Stereo,Stéréo,,short: about 12 letters fit
+This channel has one audio track,Cette chaîne n'a qu'une seule piste audio,,
+No subtitles on this channel,Aucun sous-titre sur cette chaîne,,
+Subtitles,Sous-titres,,short: about 15 letters fit
+Reload channel,Recharger chaîne,,short: about 20 letters fit
+Back to channels,Retour aux chaînes,,short: about 22 letters fit
 Music and videos playing in your apps show here.,La musique et les vidéos en cours dans vos apps s'affichent ici.,,
 No channels in this playlist,Aucune chaîne dans cette playlist,,
 Not a web address,Adresse web invalide,,short: about 23 letters fit
@@ -886,6 +905,8 @@ Left and Right to browse · OK to open,Gauche et Droite pour parcourir · OK pou
 Title Only,Titre seul,,short: about 16 letters fit
 With Details,Avec détails,,short: about 18 letters fit
 With Summary,Avec résumé,,short: about 18 letters fit
+Full Screen Only,Plein écran uniquement,,short: about 22 letters fit
+Above Dock,Au-dessus du dock,,short: about 16 letters fit
 Flow can't pair on this Android version. Start Shizuku from the Shizuku app.,Flow ne peut pas s'associer sur cette version d'Android. Démarrez Shizuku depuis l'app Shizuku.,,
 Flow couldn't pair. Choose Pair device with pairing code again.,Impossible d'associer Flow. Choisissez à nouveau Associer l'appareil avec un code d'appairage.,,
 Flow is paired. Starting Shizuku…,Flow est associé. Démarrage de Shizuku…,,
@@ -989,9 +1010,9 @@ Show Paired Devices,Afficher les appareils,,short: about 25 letters fit
 PAIRED DEVICES,APPAREILS ASSOCIÉS,,short: about 20 letters fit
 No paired devices,Aucun appareil associé,,short: about 23 letters fit
 Pair a Remote or Device,Associer télécommande/app.,,short: about 29 letters fit
+"Rotation plays what's picked in Wallpaper › Rotate: photos and videos, or only one kind. Left and Right skip.","La rotation lit ce qui est choisi dans Fond d'écran › Rotation : photos, vidéos ou les deux. Gauche et Droite passent au suivant.",,
 Control TV (HDMI-CEC),Contrôler TV (HDMI-CEC),,short: about 27 letters fit
 TV CONTROL,CONTRÔLE TV,,short: about 16 letters fit
-"Rotation plays what's picked in Wallpaper › Rotate: photos and videos, or only one kind. Left and Right skip.","La rotation lit ce qui est choisi dans Fond d'écran › Rotation : photos, vidéos ou les deux. Gauche et Droite passent au suivant.",,
 Headphones,Casque,,short: about 16 letters fit
 Speaker,Haut-parleur,,short: about 13 letters fit
 "Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.","Dossiers, disposition de l'accueil et tous les réglages, conservés sur ce téléviseur. Avant chaque mise à jour, Flow crée une sauvegarde automatique. Stockage TV garde des copies dans Download › Flow Backups.",,
@@ -1007,23 +1028,23 @@ How long each photo stays before the next one fades in. Videos play to their end
 Available,Disponible,,short: about 15 letters fit
 %1$s of %2$s,%1$s sur %2$s,,keep %1$s %2$s (filled in by Flow)
 How this TV connects to the internet. Wi‑Fi networks opens Android's page to join or forget one.,Comment ce téléviseur se connecte à Internet. Réseaux Wi-Fi ouvre la page Android pour rejoindre ou oublier un réseau.,,
+"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.","Télécommandes, manettes et casques associés à ce téléviseur, et actions des boutons. Les boutons nécessitent Flow dans Accessibilité.",,
 Date and Time,Date et heure,,short: about 19 letters fit
 REGION,RÉGION,,short: about 12 letters fit
-"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.","Télécommandes, manettes et casques associés à ce téléviseur, et actions des boutons. Les boutons nécessitent Flow dans Accessibilité.",,
 Back Up Now,Sauvegarder,,short: about 17 letters fit
 Your Backup,Votre sauvegarde,,short: about 17 letters fit
 Couldn't save a backup,Échec de la sauvegarde,,short: about 28 letters fit
+"Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.","Apps installées et espace utilisé. Masquer apps les retire de l'accueil. Sélectionnez-en une pour ses autorisations, son stockage et ses notifications.",,
 TV Storage,Stockage TV,,short: about 16 letters fit
 Copies On,Copies actives,,short: about 15 letters fit
-"Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.","Apps installées et espace utilisé. Masquer apps les retire de l'accueil. Sélectionnez-en une pour ses autorisations, son stockage et ses notifications.",,
 No backups yet,Aucune sauvegarde,,short: about 20 letters fit
 RESTORE,RESTAURER,,short: about 13 letters fit
 Shown after the TV sits idle. Off goes straight to sleep instead.,Affiché après une période d'inactivité. Désactivé met directement en veille.,,
 Restore,Restaurer,,short: about 13 letters fit
 "Flow's folders, Home's layout and settings go back to how they were then. Flow restarts.","Les dossiers, la disposition de l'accueil et les réglages de Flow reviennent à cet état. Flow va redémarrer.",,
 Couldn't restore this backup,Impossible de restaurer cette sauvegarde,,
-"This backup is removed from the TV, its copy on TV Storage too. It can't be brought back.","Cette sauvegarde est supprimée du téléviseur, ainsi que sa copie dans le stockage TV. Cette action est irréversible.",,
 "How long the TV waits, idle, before the screen saver starts.",Délai d'inactivité avant le lancement de l'économiseur d'écran.,,
+"This backup is removed from the TV, its copy on TV Storage too. It can't be brought back.","Cette sauvegarde est supprimée du téléviseur, ainsi que sa copie dans le stockage TV. Cette action est irréversible.",,
 Couldn't delete this backup,Impossible de supprimer cette sauvegarde,,
 "How long the TV stays on, idle, before it goes to sleep.",Délai d'inactivité avant la mise en veille du téléviseur.,,
 Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,Adapte la fréquence d'images du téléviseur à celle de la vidéo. Fluide uniquement bascule seulement sans écran noir.,,
@@ -1072,6 +1093,7 @@ Start After,Démarrer après,,short: about 17 letters fit
 Preview,Aperçu,,short: about 13 letters fit
 Mix,Mixte,,short: about 12 letters fit
 Shows,Afficher,,short: about 12 letters fit
+Pure Black (OLED),Noir pur (OLED),,short: about 23 letters fit
 Wallpaper (no photos picked),Fond d'écran (aucune photo choisie),,
 Wallpaper (no videos picked),Fond d'écran (aucune vidéo choisie),,
 Wallpaper (no photos or videos picked),Fond d'écran (aucune photo ni vidéo),,
@@ -1178,7 +1200,8 @@ Nothing found. Search again,Aucun résultat. Rechercher à nouveau,,
 Keyboard Languages,Langues du clavier,,short: about 24 letters fit
 Other network,Autre réseau,,short: about 19 letters fit
 Shizuku stopped. Start it again in the Shizuku app to join networks here.,Shizuku s'est arrêté. Relancez-le dans l'app Shizuku pour rejoindre des réseaux ici.,,
-Live TV,TV en direct,,short: about 13 letters fit
+All channels,Toutes les chaînes,,short: about 18 letters fit
+Favorites,Favoris,,short: about 15 letters fit
 Icon and name,Icône et nom,,short: about 19 letters fit
 Icon on dark,Icône sur fond sombre,,short: about 18 letters fit
 Name only,Nom uniquement,,short: about 15 letters fit
@@ -1261,3 +1284,5 @@ See your recent apps,Voir vos apps récentes,,short: about 26 letters fit
 Allow Usage access so Recents can show the apps you used lately.,Autorisez l'accès aux données d'utilisation pour que Récents affiche vos dernières apps.,,
 Open settings,Ouvrir paramètres,,short: about 19 letters fit
 Not now,Pas maintenant,,short: about 13 letters fit
+Invalid Xtream username or password,Nom d'utilisateur ou mot de passe Xtream invalide,,
+Account status: %1$s,État du compte : %1$s,,keep %1$s (filled in by Flow)

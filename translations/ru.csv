@@ -250,7 +250,6 @@ Control Center,Центр управления,,short: about 20 letters fit
 Loading apps…,Загрузка приложений…,,short: about 19 letters fit
 Starting services…,Запуск служб…,,short: about 24 letters fit
 Loading %1$s's apps…,Загрузка приложений %1$s…,,keep %1$s (filled in by Flow)
-Applying appearance…,Применение оформления…,,short: about 26 letters fit
 Home Screen,Главный экран,,short: about 17 letters fit
 Edit Home Screen,Изменить главный экран,,short: about 22 letters fit
 Category…,Категория…,,short: about 15 letters fit
@@ -316,10 +315,12 @@ Apps,Приложения,,short: about 12 letters fit
 Remove Profile,Удалить профиль,,short: about 20 letters fit
 Looking for apps,Поиск приложений,,short: about 22 letters fit
 No apps,Нет приложений,,short: about 13 letters fit
+Default for Apps,По умолчанию для приложений,,short: about 22 letters fit
 No apps with content yet,Пока нет приложений с контентом,,short: about 30 letters fit
 Content Access,Доступ к контенту,,short: about 20 letters fit
 Card Size,Размер карточек,,short: about 15 letters fit
 Full Screen Details,Детали на весь экран,,short: about 25 letters fit
+Title Placement,Положение заголовка,,short: about 21 letters fit
 Trailers,Трейлеры,,short: about 14 letters fit
 Trailer Sound,Звук трейлера,,short: about 19 letters fit
 Theme & Effects,Тема и эффекты,,short: about 21 letters fit
@@ -461,11 +462,11 @@ Automatic (%1$s),Автоматически (%1$s),,keep %1$s (filled in by Flow
 Try again,Повторить попытку,,short: about 15 letters fit
 Unavailable,Недоступно,,short: about 17 letters fit
 Needs TMDB key,Нужен ключ TMDB,,short: about 20 letters fit
+1 Page,1 страница,,short: about 12 letters fit
+%d Pages,%d стр.,,keep %d (filled in by Flow)
 None installed,Не установлены,,short: about 20 letters fit
 Shuffle,Перемешать,,short: about 13 letters fit
 In turn,По очереди,,short: about 13 letters fit
-1 Page,1 страница,,short: about 12 letters fit
-%d Pages,%d стр.,,keep %d (filled in by Flow)
 %1$d of %2$d,%1$d из %2$d,,keep %1$d %2$d (filled in by Flow)
 Hidden,Скрыто,,short: about 12 letters fit
 Ignored,Игнорируется,,short: about 13 letters fit
@@ -619,11 +620,11 @@ Select an app to exclude it from Now Playing. Useful for video apps that don't p
 "See each app's last screen in Recent apps. Turn on Flow in Accessibility. Greyed out? In Flow's App info, open the menu and allow restricted settings.","Просматривайте последние экраны приложений в разделе «Недавние». Включите Flow в разделе «Специальные возможности». Если пункт неактивен, откройте меню в информации о приложении Flow и разрешите ограниченные настройки.",,
 "How apps open and close. Flow Like grows the tile to full screen. Show App Icon: turn off for a clean zoom, no app icon and no colour behind it. Apple TV zooms Home away, as tvOS does. Off opens apps at once.","Анимация открытия и закрытия приложений. Flow Like разворачивает плитку на весь экран. «Показывать значок приложения»: отключите для чистого увеличения без значка и цветного фона. Apple TV плавно отодвигает главный экран, как tvOS. «Выкл.» открывает приложения сразу.",,
 "Surface Material controls how Flow draws glass, translucency and motion. Layout lets you mix and match Settings rows, Control Center, Menus and Dock corners independently of the material.","«Материал поверхности» управляет отображением стекла, прозрачности и анимации в Flow. В разделе «Раскладка» можно независимо настраивать строки раздела «Настройки», Пункт управления, меню и скругления дока — независимо от выбранного материала.",,
+Couldn't read %1$s's apps,Не удалось прочитать список приложений профиля %1$s,,keep %1$s (filled in by Flow)
 "Flow turns light at the first time and dark at the second, every day. Press to move a time on by an hour.","Flow переключается на светлое оформление в первое указанное время и на тёмное — во второе, каждый день. Нажмите, чтобы сдвинуть время на час вперёд.",,
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
 Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","Liquid Glass преломляет изображение за стеклом. Clear Glass выглядит светлее и плавнее. Frosted Glass смягчает фон и подходит для насыщенных изображений. Ultra Liquid (экспериментально): оптика в полном разрешении и видео в реальном времени; отдельные настройки отображаются ниже.
 Оттенок: степень тонирования стекла. Папки: прозрачность плиток папок.",,keep the line breaks
-Couldn't read %1$s's apps,Не удалось прочитать список приложений профиля %1$s,,keep %1$s (filled in by Flow)
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose, as on Apple TV. Icon Depth: how raised the app tiles look.","Выберите тёмное или светлое оформление и обои. Автоматический режим переключает их в заданное время. Эффекты определяют материал и глубину элементов Flow.
 Звуки навигации: тихий сигнал при перемещении и щелчок при выборе, как на Apple TV. Глубина значков: насколько объёмно выглядят плитки приложений.",,keep the line breaks
@@ -686,14 +687,17 @@ Categories taken off the pill row; their channels stay in All channels.,"Кат�
 Auto refresh,Автообновление,,short: about 18 letters fit
 Checked when FlowTV opens and every 30 minutes while it's open.,"Проверка при запуске FlowTV и каждые 30 минут, пока приложение открыто.",,
 Playlists,Плейлисты,,short: about 15 letters fit
+Added playlists,Добавленные плейлисты,,short: about 21 letters fit
+1 playlist,1 плейлист,,short: about 16 letters fit
+%d playlists,Плейлистов: %d,,keep %d (filled in by Flow)
 Add playlist,Добавить плейлист,,short: about 18 letters fit
 Add an M3U playlist by its link.,Добавьте плейлист M3U по ссылке.,,
+Add Xtream Codes,Добавить Xtream Codes,,short: about 22 letters fit
+"Sign in with your Xtream Codes server, username and password.","Войдите с помощью сервера, имени пользователя и пароля Xtream Codes.",,
 Refresh all playlists,Обновить все плейлисты,,short: about 27 letters fit
 Showing %1$s,Показано: %1$s,,keep %1$s (filled in by Flow)
 Off  ·  Tab hidden,Выкл.  ·  Вкладка скрыта,,short: about 24 letters fit
 No playlists,Нет плейлистов,,short: about 18 letters fit
-1 playlist,1 плейлист,,short: about 16 letters fit
-%d playlists,Плейлистов: %d,,keep %d (filled in by Flow)
 No playlists yet,Плейлистов пока нет,,short: about 22 letters fit
 "1 playlist, %2$d channels","1 плейлист, каналов: %2$d",,keep %2$d (filled in by Flow)
 "%1$d playlists, %2$d channels","Плейлистов: %1$d, каналов: %2$d",,keep %1$d %2$d (filled in by Flow)
@@ -710,12 +714,15 @@ Select a category to put its pill back on Live TV.,"Выберите катег�
 No hidden categories,Нет скрытых категорий,,short: about 26 letters fit
 All categories are shown on Live TV.,На вкладке Live TV отображаются все категории.,,
 Select to put %1$s back on the category row.,"Выберите, чтобы вернуть %1$s в строку категорий.",,keep %1$s (filled in by Flow)
+Add an M3U or Xtream playlist.,Добавьте плейлист M3U или Xtream.,,
 Show only this playlist on the Live TV tab.,Показывать на вкладке Live TV только этот плейлист.,,
 Refresh,Обновить,,short: about 13 letters fit
 Refreshing…,Обновление…,,short: about 17 letters fit
 Playlist,Плейлист,,short: about 14 letters fit
 Change how this playlist is named in FlowTV.,Измените название этого плейлиста в FlowTV.,,
 Rename playlist,Переименовать плейлист,,short: about 21 letters fit
+Xtream login,Вход Xtream,,short: about 18 letters fit
+Now %1$s. Credentials stay hidden.,Сейчас %1$s. Учётные данные скрыты.,,keep %1$s (filled in by Flow)
 Change URL,Изменить URL,,short: about 16 letters fit
 Now %1$s. The full link stays hidden.,Сейчас: %1$s. Полная ссылка скрыта.,,keep %1$s (filled in by Flow)
 Change playlist URL,Изменить URL плейлиста,,short: about 25 letters fit
@@ -734,29 +741,31 @@ Paste the M3U link from your IPTV provider. Only its host is ever shown.,Вст�
 Name (optional),Название (необязательно),,short: about 21 letters fit
 Living room,Гостиная,,short: about 17 letters fit
 Use a link that starts with http:// or https://,"Используйте ссылку, начинающуюся с http:// или https://",,
+"Enter the server URL, username and password from your IPTV provider. Credentials stay hidden.","Введите URL сервера, имя пользователя и пароль от вашего IPTV-провайдера. Учётные данные скрыты.",,
+Server URL,URL сервера,,short: about 16 letters fit
+Username,Имя пользователя,,short: about 14 letters fit
+Use a server address that starts with http:// or https://,"Используйте адрес сервера, начинающийся с http:// или https://",,
+Enter a username,Введите имя пользователя,,short: about 22 letters fit
+"Now %1$s. Enter updated server, username and password.","Сейчас %1$s. Введите обновлённые сервер, имя пользователя и пароль.",,keep %1$s (filled in by Flow)
 Enter a name,Введите название,,short: about 18 letters fit
-This channel isn't available right now,Этот канал сейчас недоступен,,
-❚❚  Paused,❚❚  Пауза,,short: about 16 letters fit
-Reconnecting…,Повторное подключение…,,short: about 19 letters fit
-Track %d,Дорожка %d,,keep %d (filled in by Flow)
-Stereo,Стерео,,short: about 12 letters fit
-This channel has one audio track,У этого канала одна аудиодорожка,,
-No subtitles on this channel,У этого канала нет субтитров,,
-Subtitles,Субтитры,,short: about 15 letters fit
 ◀ ▶  Guide,◀ ▶  Программа,,short: about 16 letters fit
 Behind live,Отставание от эфира,,short: about 17 letters fit
-Reload channel,Перезагрузить канал,,short: about 20 letters fit
-Back to channels,Назад к каналам,,short: about 22 letters fit
-Favorites,Избранное,,short: about 15 letters fit
-All channels,Все каналы,,short: about 18 letters fit
+Search channels,Поиск каналов,,short: about 21 letters fit
+Leave blank to clear search.,"Оставьте пустым, чтобы сбросить поиск.",,
+Channel name,Название канала,,short: about 18 letters fit
+Type a channel name…,Введите название канала…,,short: about 26 letters fit
+Categories,Категории,,short: about 16 letters fit
 Hide category,Скрыть категорию,,short: about 19 letters fit
 Its channels stay in All channels,Её каналы останутся в разделе «Все каналы»,,
 "No playlists yet.
-Add an M3U playlist in Settings.","Плейлистов пока нет.
-Добавьте плейлист M3U в настройках.",,keep the line breaks
+Add an M3U or Xtream playlist in Settings.","Плейлистов пока нет.
+Добавьте плейлист M3U или Xtream в Настройках.",,keep the line breaks
 Loading playlist…,Загрузка плейлиста…,,short: about 23 letters fit
 Couldn't load %1$s,Не удалось загрузить %1$s,,keep %1$s (filled in by Flow)
 No channels match “%1$s”.,Нет каналов по запросу «%1$s».,,keep %1$s (filled in by Flow)
+"No favorite channels yet.
+Long-press a channel to add it to Favorites.","Избранных каналов пока нет.
+Удерживайте канал, чтобы добавить его в Избранное.",,keep the line breaks
 No channels here.,Здесь нет каналов.,,short: about 23 letters fit
 Now: %1$s,Сейчас: %1$s,,keep %1$s (filled in by Flow)
 Remove from Favorites,Убрать из избранного,,short: about 27 letters fit
@@ -771,6 +780,16 @@ Show channel,Показать канал,,short: about 18 letters fit
 Hide channel,Скрыть канал,,short: about 18 letters fit
 Loading…,Загрузка…,,short: about 14 letters fit
 Referer,Referer,,short: about 13 letters fit
+This channel isn't available right now,Этот канал сейчас недоступен,,
+❚❚  Paused,❚❚  Пауза,,short: about 16 letters fit
+Reconnecting…,Повторное подключение…,,short: about 19 letters fit
+Track %d,Дорожка %d,,keep %d (filled in by Flow)
+Stereo,Стерео,,short: about 12 letters fit
+This channel has one audio track,У этого канала одна аудиодорожка,,
+No subtitles on this channel,У этого канала нет субтитров,,
+Subtitles,Субтитры,,short: about 15 letters fit
+Reload channel,Перезагрузить канал,,short: about 20 letters fit
+Back to channels,Назад к каналам,,short: about 22 letters fit
 Music and videos playing in your apps show here.,"Здесь отображаются музыка и видео, воспроизводимые в ваших приложениях.",,
 No channels in this playlist,В этом плейлисте нет каналов,,
 Not a web address,Неверный веб-адрес,,short: about 23 letters fit
@@ -886,6 +905,8 @@ Left and Right to browse · OK to open,Влево и вправо — листа
 Title Only,Только название,,short: about 16 letters fit
 With Details,С подробностями,,short: about 18 letters fit
 With Summary,С описанием,,short: about 18 letters fit
+Full Screen Only,Только на весь экран,,short: about 22 letters fit
+Above Dock,Над доком,,short: about 16 letters fit
 Flow can't pair on this Android version. Start Shizuku from the Shizuku app.,На этой версии Android Flow не может выполнить сопряжение. Запустите Shizuku из приложения Shizuku.,,
 Flow couldn't pair. Choose Pair device with pairing code again.,Не удалось выполнить сопряжение Flow. Снова выберите «Подключить устройство с помощью кода сопряжения».,,
 Flow is paired. Starting Shizuku…,Flow сопряжён. Запуск Shizuku…,,
@@ -989,9 +1010,9 @@ Show Paired Devices,Показать сопряжённые устройства
 PAIRED DEVICES,СОПРЯЖЁННЫЕ УСТРОЙСТВА,,short: about 20 letters fit
 No paired devices,Нет сопряжённых устройств,,short: about 23 letters fit
 Pair a Remote or Device,Подключить пульт или устройство,,short: about 29 letters fit
+"Rotation plays what's picked in Wallpaper › Rotate: photos and videos, or only one kind. Left and Right skip.",Ротация воспроизводит выбранное в разделе «Обои › Ротация»: фото и видео или только один тип. Кнопки «Влево» и «Вправо» переключают элементы.,,
 Control TV (HDMI-CEC),Управление телевизором (HDMI-CEC),,short: about 27 letters fit
 TV CONTROL,УПРАВЛЕНИЕ ТВ,,short: about 16 letters fit
-"Rotation plays what's picked in Wallpaper › Rotate: photos and videos, or only one kind. Left and Right skip.",Ротация воспроизводит выбранное в разделе «Обои › Ротация»: фото и видео или только один тип. Кнопки «Влево» и «Вправо» переключают элементы.,,
 Headphones,Наушники,,short: about 16 letters fit
 Speaker,Динамик,,short: about 13 letters fit
 "Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.","Папки, расположение главного экрана и все настройки, сохранённые на этом телевизоре. Перед каждым обновлением Flow автоматически создаёт резервную копию с указанием версии. Копии на телевизоре хранятся в Download › Flow Backups.",,
@@ -1007,23 +1028,23 @@ How long each photo stays before the next one fades in. Videos play to their end
 Available,Доступно,,short: about 15 letters fit
 %1$s of %2$s,%1$s из %2$s,,keep %1$s %2$s (filled in by Flow)
 How this TV connects to the internet. Wi‑Fi networks opens Android's page to join or forget one.,Как телевизор подключается к интернету. Раздел «Сети Wi-Fi» открывает страницу Android для подключения к сети или удаления сохранённой сети.,,
+"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.","Пульты, геймпады и наушники, сопряжённые с телевизором, а также назначение кнопок пульта. Для работы кнопок необходимо включить Flow в разделе «Специальные возможности».",,
 Date and Time,Дата и время,,short: about 19 letters fit
 REGION,РЕГИОН,,short: about 12 letters fit
-"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.","Пульты, геймпады и наушники, сопряжённые с телевизором, а также назначение кнопок пульта. Для работы кнопок необходимо включить Flow в разделе «Специальные возможности».",,
 Back Up Now,Создать резервную копию,,short: about 17 letters fit
 Your Backup,Ваша резервная копия,,short: about 17 letters fit
 Couldn't save a backup,Не удалось сохранить резервную копию,,short: about 28 letters fit
+"Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.","Приложения на этом телевизоре и занимаемое ими место. Функция «Скрыть приложения» убирает их с главного экрана. Выберите приложение, чтобы открыть его разрешения, хранилище и уведомления.",,
 TV Storage,Память телевизора,,short: about 16 letters fit
 Copies On,Копии включены,,short: about 15 letters fit
-"Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.","Приложения на этом телевизоре и занимаемое ими место. Функция «Скрыть приложения» убирает их с главного экрана. Выберите приложение, чтобы открыть его разрешения, хранилище и уведомления.",,
 No backups yet,Резервных копий пока нет,,short: about 20 letters fit
 RESTORE,ВОССТАНОВЛЕНИЕ,,short: about 13 letters fit
 Shown after the TV sits idle. Off goes straight to sleep instead.,"Отображается, когда телевизор бездействует. При выключении заставки телевизор сразу переходит в спящий режим.",,
 Restore,Восстановить,,short: about 13 letters fit
 "Flow's folders, Home's layout and settings go back to how they were then. Flow restarts.","Папки Flow, расположение главного экрана и настройки вернутся к состоянию на тот момент. Flow перезапустится.",,
 Couldn't restore this backup,Не удалось восстановить эту резервную копию,,
-"This backup is removed from the TV, its copy on TV Storage too. It can't be brought back.","Эта резервная копия будет удалена с телевизора, включая её копию в памяти телевизора. Восстановить её будет нельзя.",,
 "How long the TV waits, idle, before the screen saver starts.",Через какое время бездействия запускается заставка.,,
+"This backup is removed from the TV, its copy on TV Storage too. It can't be brought back.","Эта резервная копия будет удалена с телевизора, включая её копию в памяти телевизора. Восстановить её будет нельзя.",,
 Couldn't delete this backup,Не удалось удалить эту резервную копию,,
 "How long the TV stays on, idle, before it goes to sleep.",Через какое время бездействия телевизор переходит в спящий режим.,,
 Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,"Переключает телевизор на частоту кадров исходного видео. Режим «Плавное переключение» меняет частоту только тогда, когда это возможно без чёрного экрана.",,
@@ -1072,6 +1093,7 @@ Start After,Запуск через,,short: about 17 letters fit
 Preview,Предпросмотр,,short: about 13 letters fit
 Mix,Микс,,short: about 12 letters fit
 Shows,Шоу,,short: about 12 letters fit
+Pure Black (OLED),Чистый чёрный (OLED),,short: about 23 letters fit
 Wallpaper (no photos picked),Обои (фото не выбраны),,
 Wallpaper (no videos picked),Обои (видео не выбраны),,
 Wallpaper (no photos or videos picked),Обои (фото и видео не выбраны),,
@@ -1178,7 +1200,8 @@ Nothing found. Search again,Ничего не найдено. Повторите
 Keyboard Languages,Языки клавиатуры,,short: about 24 letters fit
 Other network,Другая сеть,,short: about 19 letters fit
 Shizuku stopped. Start it again in the Shizuku app to join networks here.,"Shizuku остановлен. Запустите его снова в приложении Shizuku, чтобы подключаться к сетям отсюда.",,
-Live TV,Live TV,,short: about 13 letters fit
+All channels,Все каналы,,short: about 18 letters fit
+Favorites,Избранное,,short: about 15 letters fit
 Icon and name,Значок и название,,short: about 19 letters fit
 Icon on dark,Значок на тёмном фоне,,short: about 18 letters fit
 Name only,Только название,,short: about 15 letters fit
@@ -1261,3 +1284,5 @@ See your recent apps,Просмотр недавно открытых прило
 Allow Usage access so Recents can show the apps you used lately.,"Разрешите доступ к статистике использования, чтобы в разделе «Недавние» отображались приложения, которыми вы недавно пользовались.",,
 Open settings,Открыть настройки,,short: about 19 letters fit
 Not now,Не сейчас,,short: about 13 letters fit
+Invalid Xtream username or password,Неверное имя пользователя или пароль Xtream,,
+Account status: %1$s,Статус аккаунта: %1$s,,keep %1$s (filled in by Flow)

@@ -250,7 +250,6 @@ Control Center,Kontrol Merkezi,,short: about 20 letters fit
 Loading apps…,Yükleniyor…,,short: about 19 letters fit
 Starting services…,Hizmetler başlatılıyor…,,short: about 24 letters fit
 Loading %1$s's apps…,%1$s uygulamaları yükleniyor…,,keep %1$s (filled in by Flow)
-Applying appearance…,Görünüm uygulanıyor…,,short: about 26 letters fit
 Home Screen,Ana ekran,,short: about 17 letters fit
 Edit Home Screen,Ana ekranı düzenle,,short: about 22 letters fit
 Category…,Kategori…,,short: about 15 letters fit
@@ -316,10 +315,12 @@ Apps,Uygulamalar,,short: about 12 letters fit
 Remove Profile,Profili kaldır,,short: about 20 letters fit
 Looking for apps,Uygulamalar aranıyor,,short: about 22 letters fit
 No apps,Uygulama yok,,short: about 13 letters fit
+Default for Apps,Uygulamalar için varsayılan,,short: about 22 letters fit
 No apps with content yet,Henüz içeriği olan uygulama yok,,short: about 30 letters fit
 Content Access,İçerik erişimi,,short: about 20 letters fit
 Card Size,Kart boyutu,,short: about 15 letters fit
 Full Screen Details,Tam Ekran Ayrıntıları,,short: about 25 letters fit
+Title Placement,Başlık Konumu,,short: about 21 letters fit
 Trailers,Fragmanlar,,short: about 14 letters fit
 Trailer Sound,Fragman Sesi,,short: about 19 letters fit
 Theme & Effects,Tema ve efektler,,short: about 21 letters fit
@@ -461,11 +462,11 @@ Automatic (%1$s),Otomatik (%1$s),,keep %1$s (filled in by Flow)
 Try again,Tekrar dene,,short: about 15 letters fit
 Unavailable,Kullanılamıyor,,short: about 17 letters fit
 Needs TMDB key,TMDB anahtarı gerek,,short: about 20 letters fit
+1 Page,1 sayfa,,short: about 12 letters fit
+%d Pages,%d sayfa,,keep %d (filled in by Flow)
 None installed,Yüklü değil,,short: about 20 letters fit
 Shuffle,Karıştır,,short: about 13 letters fit
 In turn,Sırayla,,short: about 13 letters fit
-1 Page,1 sayfa,,short: about 12 letters fit
-%d Pages,%d sayfa,,keep %d (filled in by Flow)
 %1$d of %2$d,%1$d / %2$d,,keep %1$d %2$d (filled in by Flow)
 Hidden,Gizli,,short: about 12 letters fit
 Ignored,Yoksayıldı,,short: about 13 letters fit
@@ -619,11 +620,11 @@ Select an app to exclude it from Now Playing. Useful for video apps that don't p
 "See each app's last screen in Recent apps. Turn on Flow in Accessibility. Greyed out? In Flow's App info, open the menu and allow restricted settings.",Son uygulamalarda her uygulamanın son ekranını görebilirsiniz. Erişilebilirlik'te Flow'u açın. Soluk mu görünüyor? Flow'un Uygulama bilgisi'nde menüyü açıp kısıtlı ayarlara izin verin.,,
 "How apps open and close. Flow Like grows the tile to full screen. Show App Icon: turn off for a clean zoom, no app icon and no colour behind it. Apple TV zooms Home away, as tvOS does. Off opens apps at once.","Uygulamaların nasıl açılıp kapandığı. Flow tarzı, kutucuğu tam ekrana büyütür. Simgeyi göster: temiz bir yakınlaşma için kapatın; böylece uygulama simgesi ve arkasında renk görünmez. Apple TV, tvOS'ta olduğu gibi ana ekranı uzaklaştırır. Kapalı, uygulamaları hemen açar.",,
 "Surface Material controls how Flow draws glass, translucency and motion. Layout lets you mix and match Settings rows, Control Center, Menus and Dock corners independently of the material.","Yüzey malzemesi, Flow'un camı, saydamlığı ve hareketi nasıl çizdiğini denetler. Düzen ile ayar satırlarını, Kontrol Merkezi'ni, menüleri ve dock köşelerini malzemeden bağımsız olarak karıştırıp eşleştirebilirsiniz.",,
+Couldn't read %1$s's apps,%1$s uygulamaları okunamadı,,keep %1$s (filled in by Flow)
 "Flow turns light at the first time and dark at the second, every day. Press to move a time on by an hour.","Flow her gün ilk saatte açık, ikinci saatte koyu temaya geçer. Bir saati bir saat ilerletmek için basın.",,
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
 Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","Sıvı Cam arkasındakini kırar. Berrak Cam daha hafif ve akıcıdır. Buzlu Cam onu yumuşatır, hareketli görsellerin üzerinde sakin durur. Ultra Sıvı (Deneysel): tam çözünürlüklü optik ve canlı video; kendi ayarları altında görünür.
 Ton: camın ne kadar renkli olduğu. Klasörler: klasör kutucuklarının saydam olup olmadığı.",,keep the line breaks
-Couldn't read %1$s's apps,%1$s uygulamaları okunamadı,,keep %1$s (filled in by Flow)
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose, as on Apple TV. Icon Depth: how raised the app tiles look.","Koyu veya açık bir görünüm ve duvar kağıdı seçin. Otomatik, ayarladığınız saatlerde aralarında geçiş yapar. Efektler, malzemeyi ve Flow'un çizdiği derinliği belirler.
 Gezinme sesleri: hareket ederken yumuşak bir tık, seçerken bir klik, Apple TV'deki gibi. Simge derinliği: uygulama kutucuklarının ne kadar kabarık göründüğü.",,keep the line breaks
@@ -686,14 +687,17 @@ Categories taken off the pill row; their channels stay in All channels.,Kapsül 
 Auto refresh,Otomatik yenileme,,short: about 18 letters fit
 Checked when FlowTV opens and every 30 minutes while it's open.,FlowTV açıldığında ve açıkken her 30 dakikada bir denetlenir.,,
 Playlists,Oynatma listeleri,,short: about 15 letters fit
+Added playlists,Eklenen oynatma listeleri,,short: about 21 letters fit
+1 playlist,1 oynatma listesi,,short: about 16 letters fit
+%d playlists,%d oynatma listesi,,keep %d (filled in by Flow)
 Add playlist,Oynatma listesi ekle,,short: about 18 letters fit
 Add an M3U playlist by its link.,Bağlantısıyla bir M3U oynatma listesi ekleyin.,,
+Add Xtream Codes,Xtream Codes ekle,,short: about 22 letters fit
+"Sign in with your Xtream Codes server, username and password.","Xtream Codes sunucunuz, kullanıcı adınız ve şifrenizle giriş yapın.",,
 Refresh all playlists,Tüm listeleri yenile,,short: about 27 letters fit
 Showing %1$s,%1$s gösteriliyor,,keep %1$s (filled in by Flow)
 Off  ·  Tab hidden,Kapalı  ·  Sekme gizli,,short: about 24 letters fit
 No playlists,Oynatma listesi yok,,short: about 18 letters fit
-1 playlist,1 oynatma listesi,,short: about 16 letters fit
-%d playlists,%d oynatma listesi,,keep %d (filled in by Flow)
 No playlists yet,Henüz liste yok,,short: about 22 letters fit
 "1 playlist, %2$d channels","1 oynatma listesi, %2$d kanal",,keep %2$d (filled in by Flow)
 "%1$d playlists, %2$d channels","%1$d oynatma listesi, %2$d kanal",,keep %1$d %2$d (filled in by Flow)
@@ -710,12 +714,15 @@ Select a category to put its pill back on Live TV.,Kapsülünü Canlı TV'ye ger
 No hidden categories,Gizli kategori yok,,short: about 26 letters fit
 All categories are shown on Live TV.,Tüm kategoriler Canlı TV'de gösterilir.,,
 Select to put %1$s back on the category row.,%1$s kategorisini kategori satırına geri koymak için seçin.,,keep %1$s (filled in by Flow)
+Add an M3U or Xtream playlist.,Bir M3U veya Xtream oynatma listesi ekleyin.,,
 Show only this playlist on the Live TV tab.,Canlı TV sekmesinde yalnızca bu oynatma listesini gösterin.,,
 Refresh,Yenile,,short: about 13 letters fit
 Refreshing…,Yenileniyor…,,short: about 17 letters fit
 Playlist,Oynatma listesi,,short: about 14 letters fit
 Change how this playlist is named in FlowTV.,Bu oynatma listesinin FlowTV'de nasıl adlandırılacağını değiştirin.,,
 Rename playlist,Liste adını değiştir,,short: about 21 letters fit
+Xtream login,Xtream girişi,,short: about 18 letters fit
+Now %1$s. Credentials stay hidden.,Şu an %1$s. Kimlik bilgileri gizli kalır.,,keep %1$s (filled in by Flow)
 Change URL,URL'yi değiştir,,short: about 16 letters fit
 Now %1$s. The full link stays hidden.,Şimdi %1$s. Tam bağlantı gizli kalır.,,keep %1$s (filled in by Flow)
 Change playlist URL,Liste URL'sini değiştir,,short: about 25 letters fit
@@ -734,29 +741,31 @@ Paste the M3U link from your IPTV provider. Only its host is ever shown.,IPTV sa
 Name (optional),Ad (isteğe bağlı),,short: about 21 letters fit
 Living room,Oturma odası,,short: about 17 letters fit
 Use a link that starts with http:// or https://,http:// veya https:// ile başlayan bir bağlantı kullanın,,
+"Enter the server URL, username and password from your IPTV provider. Credentials stay hidden.","IPTV sağlayıcınızın verdiği sunucu URL'sini, kullanıcı adını ve şifreyi girin. Kimlik bilgileri gizli kalır.",,
+Server URL,Sunucu URL'si,,short: about 16 letters fit
+Username,Kullanıcı adı,,short: about 14 letters fit
+Use a server address that starts with http:// or https://,http:// veya https:// ile başlayan bir sunucu adresi kullanın,,
+Enter a username,Bir kullanıcı adı girin,,short: about 22 letters fit
+"Now %1$s. Enter updated server, username and password.","Şu an %1$s. Güncel sunucu, kullanıcı adı ve şifreyi girin.",,keep %1$s (filled in by Flow)
 Enter a name,Bir ad girin,,short: about 18 letters fit
-This channel isn't available right now,Bu kanal şu anda kullanılamıyor,,
-❚❚  Paused,❚❚  Duraklatıldı,,short: about 16 letters fit
-Reconnecting…,Yeniden bağlanılıyor…,,short: about 19 letters fit
-Track %d,%d. parça,,keep %d (filled in by Flow)
-Stereo,Stereo,,short: about 12 letters fit
-This channel has one audio track,Bu kanalda tek ses izi var,,
-No subtitles on this channel,Bu kanalda altyazı yok,,
-Subtitles,Altyazılar,,short: about 15 letters fit
 ◀ ▶  Guide,◀ ▶  Rehber,,short: about 16 letters fit
 Behind live,Canlının gerisinde,,short: about 17 letters fit
-Reload channel,Kanalı yeniden yükle,,short: about 20 letters fit
-Back to channels,Kanallara dön,,short: about 22 letters fit
-Favorites,Favoriler,,short: about 15 letters fit
-All channels,Tüm kanallar,,short: about 18 letters fit
+Search channels,Kanal ara,,short: about 21 letters fit
+Leave blank to clear search.,Aramayı temizlemek için boş bırakın.,,
+Channel name,Kanal adı,,short: about 18 letters fit
+Type a channel name…,Bir kanal adı yazın…,,short: about 26 letters fit
+Categories,Kategoriler,,short: about 16 letters fit
 Hide category,Kategoriyi gizle,,short: about 19 letters fit
 Its channels stay in All channels,Kanalları Tüm kanallar'da kalır,,
 "No playlists yet.
-Add an M3U playlist in Settings.","Henüz oynatma listesi yok.
-Ayarlar'dan bir M3U oynatma listesi ekleyin.",,keep the line breaks
+Add an M3U or Xtream playlist in Settings.","Henüz oynatma listesi yok.
+Ayarlar'dan bir M3U veya Xtream oynatma listesi ekleyin.",,keep the line breaks
 Loading playlist…,Liste yükleniyor…,,short: about 23 letters fit
 Couldn't load %1$s,%1$s yüklenemedi,,keep %1$s (filled in by Flow)
 No channels match “%1$s”.,“%1$s” ile eşleşen kanal yok.,,keep %1$s (filled in by Flow)
+"No favorite channels yet.
+Long-press a channel to add it to Favorites.","Henüz favori kanal yok.
+Favorilere eklemek için bir kanala uzun basın.",,keep the line breaks
 No channels here.,Burada kanal yok.,,short: about 23 letters fit
 Now: %1$s,Şimdi: %1$s,,keep %1$s (filled in by Flow)
 Remove from Favorites,Favorilerden çıkar,,short: about 27 letters fit
@@ -771,6 +780,16 @@ Show channel,Kanalı göster,,short: about 18 letters fit
 Hide channel,Kanalı gizle,,short: about 18 letters fit
 Loading…,Yükleniyor…,,short: about 14 letters fit
 Referer,Referer,,short: about 13 letters fit
+This channel isn't available right now,Bu kanal şu anda kullanılamıyor,,
+❚❚  Paused,❚❚  Duraklatıldı,,short: about 16 letters fit
+Reconnecting…,Yeniden bağlanılıyor…,,short: about 19 letters fit
+Track %d,%d. parça,,keep %d (filled in by Flow)
+Stereo,Stereo,,short: about 12 letters fit
+This channel has one audio track,Bu kanalda tek ses izi var,,
+No subtitles on this channel,Bu kanalda altyazı yok,,
+Subtitles,Altyazılar,,short: about 15 letters fit
+Reload channel,Kanalı yeniden yükle,,short: about 20 letters fit
+Back to channels,Kanallara dön,,short: about 22 letters fit
 Music and videos playing in your apps show here.,Uygulamalarınızda çalan müzik ve videolar burada görünür.,,
 No channels in this playlist,Bu oynatma listesinde kanal yok,,
 Not a web address,Web adresi değil,,short: about 23 letters fit
@@ -886,6 +905,8 @@ Left and Right to browse · OK to open,Sol ve sağ ile gezin · OK ile açın,,
 Title Only,Yalnızca Başlık,,short: about 16 letters fit
 With Details,Ayrıntılarla,,short: about 18 letters fit
 With Summary,Özetle,,short: about 18 letters fit
+Full Screen Only,Yalnızca Tam Ekran,,short: about 22 letters fit
+Above Dock,Dock Üzerinde,,short: about 16 letters fit
 Flow can't pair on this Android version. Start Shizuku from the Shizuku app.,Flow bu Android sürümünde eşleştirme yapamaz. Shizuku'yu Shizuku uygulamasından başlatın.,,
 Flow couldn't pair. Choose Pair device with pairing code again.,Flow eşleştirme yapamadı. “Eşleştirme koduyla cihaz eşleştir” seçeneğini tekrar seçin.,,
 Flow is paired. Starting Shizuku…,Flow eşleştirildi. Shizuku başlatılıyor…,,
@@ -989,9 +1010,9 @@ Show Paired Devices,Eşleşmiş cihazları göster,,short: about 25 letters fit
 PAIRED DEVICES,EŞLEŞMİŞ CİHAZLAR,,short: about 20 letters fit
 No paired devices,Eşleşmiş cihaz yok,,short: about 23 letters fit
 Pair a Remote or Device,Kumanda veya cihaz eşleştir,,short: about 29 letters fit
+"Rotation plays what's picked in Wallpaper › Rotate: photos and videos, or only one kind. Left and Right skip.","Döndürme, Duvar kağıdı › Döndür bölümünde seçilenleri oynatır: fotoğraflar ve videolar ya da yalnızca biri. Sol ve Sağ ile atlanır.",,
 Control TV (HDMI-CEC),TV'yi denetle (HDMI-CEC),,short: about 27 letters fit
 TV CONTROL,TV DENETİMİ,,short: about 16 letters fit
-"Rotation plays what's picked in Wallpaper › Rotate: photos and videos, or only one kind. Left and Right skip.","Döndürme, Duvar kağıdı › Döndür bölümünde seçilenleri oynatır: fotoğraflar ve videolar ya da yalnızca biri. Sol ve Sağ ile atlanır.",,
 Headphones,Kulaklık,,short: about 16 letters fit
 Speaker,Hoparlör,,short: about 13 letters fit
 "Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.","Klasörler, ana ekran düzeni ve her ayar bu TV'de tutulur. Flow her güncellemeden önce bunları kendiliğinden, ait oldukları sürümün altına kaydeder. TV depolaması, kopyaları İndirilenler › Flow yedekleri içinde tutar.",,
@@ -1007,23 +1028,23 @@ How long each photo stays before the next one fades in. Videos play to their end
 Available,Kullanılabilir,,short: about 15 letters fit
 %1$s of %2$s,%2$s içinden %1$s,,keep %1$s %2$s (filled in by Flow)
 How this TV connects to the internet. Wi‑Fi networks opens Android's page to join or forget one.,"Bu TV'nin internete nasıl bağlandığı. Wi-Fi ağları, bir ağa katılmak veya ağı unutmak için Android'in sayfasını açar.",,
+"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.","Bu TV ile eşleşmiş kumandalar, oyun kolları ve kulaklıklar; bir de kumanda tuşlarının ne yaptığı. Tuşlar için Erişilebilirlik'te Flow açık olmalı.",,
 Date and Time,Tarih ve saat,,short: about 19 letters fit
 REGION,BÖLGE,,short: about 12 letters fit
-"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.","Bu TV ile eşleşmiş kumandalar, oyun kolları ve kulaklıklar; bir de kumanda tuşlarının ne yaptığı. Tuşlar için Erişilebilirlik'te Flow açık olmalı.",,
 Back Up Now,Şimdi yedekle,,short: about 17 letters fit
 Your Backup,Yedeklemeniz,,short: about 17 letters fit
 Couldn't save a backup,Yedekleme kaydedilemedi,,short: about 28 letters fit
+"Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.","Bu TV'deki uygulamalar ve kullandıkları alan. Uygulamaları gizle özelliği onları ana ekrandan uzak tutar. İzinleri, depolaması ve bildirimleri için birini seçin.",,
 TV Storage,TV depolaması,,short: about 16 letters fit
 Copies On,Kopyalar açık,,short: about 15 letters fit
-"Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.","Bu TV'deki uygulamalar ve kullandıkları alan. Uygulamaları gizle özelliği onları ana ekrandan uzak tutar. İzinleri, depolaması ve bildirimleri için birini seçin.",,
 No backups yet,Henüz yedekleme yok,,short: about 20 letters fit
 RESTORE,GERİ YÜKLE,,short: about 13 letters fit
 Shown after the TV sits idle. Off goes straight to sleep instead.,"TV boşta kaldıktan sonra gösterilir. Kapalı, bunun yerine doğrudan uykuya geçer.",,
 Restore,Geri yükle,,short: about 13 letters fit
 "Flow's folders, Home's layout and settings go back to how they were then. Flow restarts.","Flow'un klasörleri, ana ekran düzeni ve ayarları o zamanki hallerine döner. Flow yeniden başlar.",,
 Couldn't restore this backup,Bu yedekleme geri yüklenemedi,,
-"This backup is removed from the TV, its copy on TV Storage too. It can't be brought back.",Bu yedekleme TV'den kaldırılır; TV depolamasındaki kopyası da silinir. Geri getirilemez.,,
 "How long the TV waits, idle, before the screen saver starts.",TV'nin ekran koruyucu başlamadan önce boşta ne kadar bekleyeceği.,,
+"This backup is removed from the TV, its copy on TV Storage too. It can't be brought back.",Bu yedekleme TV'den kaldırılır; TV depolamasındaki kopyası da silinir. Geri getirilemez.,,
 Couldn't delete this backup,Bu yedekleme silinemedi,,
 "How long the TV stays on, idle, before it goes to sleep.",TV'nin uykuya geçmeden önce boşta ne kadar açık kalacağı.,,
 Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,"TV'yi videonun kendi kare hızına geçirir. Kesintisiz, yalnızca TV'niz siyah bir parlama olmadan geçiş yapabiliyorsa geçer.",,
@@ -1072,6 +1093,7 @@ Start After,Başlama süresi,,short: about 17 letters fit
 Preview,Önizleme,,short: about 13 letters fit
 Mix,Karışım,,short: about 12 letters fit
 Shows,Diziler,,short: about 12 letters fit
+Pure Black (OLED),Tam Siyah (OLED),,short: about 23 letters fit
 Wallpaper (no photos picked),Duvar kağıdı (fotoğraf seçilmedi),,
 Wallpaper (no videos picked),Duvar kağıdı (video seçilmedi),,
 Wallpaper (no photos or videos picked),Duvar kağıdı (fotoğraf veya video seçilmedi),,
@@ -1178,7 +1200,8 @@ Nothing found. Search again,Hiçbir şey bulunamadı. Tekrar arayın,,
 Keyboard Languages,Klavye Dilleri,,short: about 24 letters fit
 Other network,Başka ağ,,short: about 19 letters fit
 Shizuku stopped. Start it again in the Shizuku app to join networks here.,Shizuku durdu. Buradan ağlara katılmak için Shizuku uygulamasında tekrar başlatın.,,
-Live TV,Canlı TV,,short: about 13 letters fit
+All channels,Tüm kanallar,,short: about 18 letters fit
+Favorites,Favoriler,,short: about 15 letters fit
 Icon and name,Simge ve ad,,short: about 19 letters fit
 Icon on dark,Koyu zeminde simge,,short: about 18 letters fit
 Name only,Yalnızca ad,,short: about 15 letters fit
@@ -1261,3 +1284,5 @@ See your recent apps,Son uygulamalarınızı görün,,short: about 26 letters fi
 Allow Usage access so Recents can show the apps you used lately.,Son uygulamalar bölümünün yakın zamanda kullandığınız uygulamaları gösterebilmesi için kullanım erişimine izin verin.,,
 Open settings,Ayarları aç,,short: about 19 letters fit
 Not now,Şimdi değil,,short: about 13 letters fit
+Invalid Xtream username or password,Geçersiz Xtream kullanıcı adı veya şifresi,,
+Account status: %1$s,Hesap durumu: %1$s,,keep %1$s (filled in by Flow)

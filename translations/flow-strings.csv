@@ -250,7 +250,6 @@ Control Center,,,short: about 20 letters fit
 Loading apps…,,,short: about 19 letters fit
 Starting services…,,,short: about 24 letters fit
 Loading %1$s's apps…,,,keep %1$s (filled in by Flow)
-Applying appearance…,,,short: about 26 letters fit
 Home Screen,,,short: about 17 letters fit
 Edit Home Screen,,,short: about 22 letters fit
 Category…,,,short: about 15 letters fit
@@ -316,10 +315,12 @@ Apps,,,short: about 12 letters fit
 Remove Profile,,,short: about 20 letters fit
 Looking for apps,,,short: about 22 letters fit
 No apps,,,short: about 13 letters fit
+Default for Apps,,,short: about 22 letters fit
 No apps with content yet,,,short: about 30 letters fit
 Content Access,,,short: about 20 letters fit
 Card Size,,,short: about 15 letters fit
 Full Screen Details,,,short: about 25 letters fit
+Title Placement,,,short: about 21 letters fit
 Trailers,,,short: about 14 letters fit
 Trailer Sound,,,short: about 19 letters fit
 Theme & Effects,,,short: about 21 letters fit
@@ -461,11 +462,11 @@ Automatic (%1$s),,,keep %1$s (filled in by Flow)
 Try again,,,short: about 15 letters fit
 Unavailable,,,short: about 17 letters fit
 Needs TMDB key,,,short: about 20 letters fit
+1 Page,,,short: about 12 letters fit
+%d Pages,,,keep %d (filled in by Flow)
 None installed,,,short: about 20 letters fit
 Shuffle,,,short: about 13 letters fit
 In turn,,,short: about 13 letters fit
-1 Page,,,short: about 12 letters fit
-%d Pages,,,keep %d (filled in by Flow)
 %1$d of %2$d,,,keep %1$d %2$d (filled in by Flow)
 Hidden,,,short: about 12 letters fit
 Ignored,,,short: about 13 letters fit
@@ -616,10 +617,10 @@ Select an app to exclude it from Now Playing. Useful for video apps that don't p
 "See each app's last screen in Recent apps. Turn on Flow in Accessibility. Greyed out? In Flow's App info, open the menu and allow restricted settings.",,,
 "How apps open and close. Flow Like grows the tile to full screen. Show App Icon: turn off for a clean zoom, no app icon and no colour behind it. Apple TV zooms Home away, as tvOS does. Off opens apps at once.",,,
 "Surface Material controls how Flow draws glass, translucency and motion. Layout lets you mix and match Settings rows, Control Center, Menus and Dock corners independently of the material.",,,
+Couldn't read %1$s's apps,,,keep %1$s (filled in by Flow)
 "Flow turns light at the first time and dark at the second, every day. Press to move a time on by an hour.",,,
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
 Tint: how tinted the glass is. Folders: whether folder tiles are see-through.",,,keep the line breaks
-Couldn't read %1$s's apps,,,keep %1$s (filled in by Flow)
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose, as on Apple TV. Icon Depth: how raised the app tiles look.",,,keep the line breaks
 How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,,,
@@ -675,14 +676,17 @@ Categories taken off the pill row; their channels stay in All channels.,,,
 Auto refresh,,,short: about 18 letters fit
 Checked when FlowTV opens and every 30 minutes while it's open.,,,
 Playlists,,,short: about 15 letters fit
+Added playlists,,,short: about 21 letters fit
+1 playlist,,,short: about 16 letters fit
+%d playlists,,,keep %d (filled in by Flow)
 Add playlist,,,short: about 18 letters fit
 Add an M3U playlist by its link.,,,
+Add Xtream Codes,,,short: about 22 letters fit
+"Sign in with your Xtream Codes server, username and password.",,,
 Refresh all playlists,,,short: about 27 letters fit
 Showing %1$s,,,keep %1$s (filled in by Flow)
 Off  ·  Tab hidden,,,short: about 24 letters fit
 No playlists,,,short: about 18 letters fit
-1 playlist,,,short: about 16 letters fit
-%d playlists,,,keep %d (filled in by Flow)
 No playlists yet,,,short: about 22 letters fit
 "1 playlist, %2$d channels",,,keep %2$d (filled in by Flow)
 "%1$d playlists, %2$d channels",,,keep %1$d %2$d (filled in by Flow)
@@ -699,12 +703,15 @@ Select a category to put its pill back on Live TV.,,,
 No hidden categories,,,short: about 26 letters fit
 All categories are shown on Live TV.,,,
 Select to put %1$s back on the category row.,,,keep %1$s (filled in by Flow)
+Add an M3U or Xtream playlist.,,,
 Show only this playlist on the Live TV tab.,,,
 Refresh,,,short: about 13 letters fit
 Refreshing…,,,short: about 17 letters fit
 Playlist,,,short: about 14 letters fit
 Change how this playlist is named in FlowTV.,,,
 Rename playlist,,,short: about 21 letters fit
+Xtream login,,,short: about 18 letters fit
+Now %1$s. Credentials stay hidden.,,,keep %1$s (filled in by Flow)
 Change URL,,,short: about 16 letters fit
 Now %1$s. The full link stays hidden.,,,keep %1$s (filled in by Flow)
 Change playlist URL,,,short: about 25 letters fit
@@ -723,28 +730,29 @@ Paste the M3U link from your IPTV provider. Only its host is ever shown.,,,
 Name (optional),,,short: about 21 letters fit
 Living room,,,short: about 17 letters fit
 Use a link that starts with http:// or https://,,,
+"Enter the server URL, username and password from your IPTV provider. Credentials stay hidden.",,,
+Server URL,,,short: about 16 letters fit
+Username,,,short: about 14 letters fit
+Use a server address that starts with http:// or https://,,,
+Enter a username,,,short: about 22 letters fit
+"Now %1$s. Enter updated server, username and password.",,,keep %1$s (filled in by Flow)
 Enter a name,,,short: about 18 letters fit
-This channel isn't available right now,,,
-❚❚  Paused,,,short: about 16 letters fit
-Reconnecting…,,,short: about 19 letters fit
-Track %d,,,keep %d (filled in by Flow)
-Stereo,,,short: about 12 letters fit
-This channel has one audio track,,,
-No subtitles on this channel,,,
-Subtitles,,,short: about 15 letters fit
 ◀ ▶  Guide,,,short: about 16 letters fit
 Behind live,,,short: about 17 letters fit
-Reload channel,,,short: about 20 letters fit
-Back to channels,,,short: about 22 letters fit
-Favorites,,,short: about 15 letters fit
-All channels,,,short: about 18 letters fit
+Search channels,,,short: about 21 letters fit
+Leave blank to clear search.,,,
+Channel name,,,short: about 18 letters fit
+Type a channel name…,,,short: about 26 letters fit
+Categories,,,short: about 16 letters fit
 Hide category,,,short: about 19 letters fit
 Its channels stay in All channels,,,
 "No playlists yet.
-Add an M3U playlist in Settings.",,,keep the line breaks
+Add an M3U or Xtream playlist in Settings.",,,keep the line breaks
 Loading playlist…,,,short: about 23 letters fit
 Couldn't load %1$s,,,keep %1$s (filled in by Flow)
 No channels match “%1$s”.,,,keep %1$s (filled in by Flow)
+"No favorite channels yet.
+Long-press a channel to add it to Favorites.",,,keep the line breaks
 No channels here.,,,short: about 23 letters fit
 Now: %1$s,,,keep %1$s (filled in by Flow)
 Remove from Favorites,,,short: about 27 letters fit
@@ -759,6 +767,16 @@ Show channel,,,short: about 18 letters fit
 Hide channel,,,short: about 18 letters fit
 Loading…,,,short: about 14 letters fit
 Referer,,,short: about 13 letters fit
+This channel isn't available right now,,,
+❚❚  Paused,,,short: about 16 letters fit
+Reconnecting…,,,short: about 19 letters fit
+Track %d,,,keep %d (filled in by Flow)
+Stereo,,,short: about 12 letters fit
+This channel has one audio track,,,
+No subtitles on this channel,,,
+Subtitles,,,short: about 15 letters fit
+Reload channel,,,short: about 20 letters fit
+Back to channels,,,short: about 22 letters fit
 Music and videos playing in your apps show here.,,,
 No channels in this playlist,,,
 Not a web address,,,short: about 23 letters fit
@@ -874,6 +892,8 @@ Left and Right to browse · OK to open,,,
 Title Only,,,short: about 16 letters fit
 With Details,,,short: about 18 letters fit
 With Summary,,,short: about 18 letters fit
+Full Screen Only,,,short: about 22 letters fit
+Above Dock,,,short: about 16 letters fit
 Flow can't pair on this Android version. Start Shizuku from the Shizuku app.,,,
 Flow couldn't pair. Choose Pair device with pairing code again.,,,
 Flow is paired. Starting Shizuku…,,,
@@ -977,9 +997,9 @@ Show Paired Devices,,,short: about 25 letters fit
 PAIRED DEVICES,,,short: about 20 letters fit
 No paired devices,,,short: about 23 letters fit
 Pair a Remote or Device,,,short: about 29 letters fit
+"Rotation plays what's picked in Wallpaper › Rotate: photos and videos, or only one kind. Left and Right skip.",,,
 Control TV (HDMI-CEC),,,short: about 27 letters fit
 TV CONTROL,,,short: about 16 letters fit
-"Rotation plays what's picked in Wallpaper › Rotate: photos and videos, or only one kind. Left and Right skip.",,,
 Headphones,,,short: about 16 letters fit
 Speaker,,,short: about 13 letters fit
 "Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.",,,
@@ -995,23 +1015,23 @@ How long each photo stays before the next one fades in. Videos play to their end
 Available,,,short: about 15 letters fit
 %1$s of %2$s,,,keep %1$s %2$s (filled in by Flow)
 How this TV connects to the internet. Wi‑Fi networks opens Android's page to join or forget one.,,,
+"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.",,,
 Date and Time,,,short: about 19 letters fit
 REGION,,,short: about 12 letters fit
-"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.",,,
 Back Up Now,,,short: about 17 letters fit
 Your Backup,,,short: about 17 letters fit
 Couldn't save a backup,,,short: about 28 letters fit
+"Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.",,,
 TV Storage,,,short: about 16 letters fit
 Copies On,,,short: about 15 letters fit
-"Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.",,,
 No backups yet,,,short: about 20 letters fit
 RESTORE,,,short: about 13 letters fit
 Shown after the TV sits idle. Off goes straight to sleep instead.,,,
 Restore,,,short: about 13 letters fit
 "Flow's folders, Home's layout and settings go back to how they were then. Flow restarts.",,,
 Couldn't restore this backup,,,
-"This backup is removed from the TV, its copy on TV Storage too. It can't be brought back.",,,
 "How long the TV waits, idle, before the screen saver starts.",,,
+"This backup is removed from the TV, its copy on TV Storage too. It can't be brought back.",,,
 Couldn't delete this backup,,,
 "How long the TV stays on, idle, before it goes to sleep.",,,
 Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,,,
@@ -1060,6 +1080,7 @@ Start After,,,short: about 17 letters fit
 Preview,,,short: about 13 letters fit
 Mix,,,short: about 12 letters fit
 Shows,,,short: about 12 letters fit
+Pure Black (OLED),,,short: about 23 letters fit
 Wallpaper (no photos picked),,,
 Wallpaper (no videos picked),,,
 Wallpaper (no photos or videos picked),,,
@@ -1166,7 +1187,8 @@ Nothing found. Search again,,,
 Keyboard Languages,,,short: about 24 letters fit
 Other network,,,short: about 19 letters fit
 Shizuku stopped. Start it again in the Shizuku app to join networks here.,,,
-Live TV,,,short: about 13 letters fit
+All channels,,,short: about 18 letters fit
+Favorites,,,short: about 15 letters fit
 Icon and name,,,short: about 19 letters fit
 Icon on dark,,,short: about 18 letters fit
 Name only,,,short: about 15 letters fit
@@ -1246,3 +1268,5 @@ See your recent apps,,,short: about 26 letters fit
 Allow Usage access so Recents can show the apps you used lately.,,,
 Open settings,,,short: about 19 letters fit
 Not now,,,short: about 13 letters fit
+Invalid Xtream username or password,,,
+Account status: %1$s,,,keep %1$s (filled in by Flow)

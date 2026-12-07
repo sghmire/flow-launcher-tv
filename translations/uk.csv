@@ -250,7 +250,6 @@ Control Center,Центр керування,,short: about 20 letters fit
 Loading apps…,Завантаження…,,short: about 19 letters fit
 Starting services…,Запуск служб…,,short: about 24 letters fit
 Loading %1$s's apps…,Завантаження застосунків %1$s…,,keep %1$s (filled in by Flow)
-Applying appearance…,Застосування теми…,,short: about 26 letters fit
 Home Screen,Головний екран,,short: about 17 letters fit
 Edit Home Screen,Змінити головний екран,,short: about 22 letters fit
 Category…,Категорія…,,short: about 15 letters fit
@@ -316,10 +315,12 @@ Apps,Застосунки,,short: about 12 letters fit
 Remove Profile,Видалити профіль,,short: about 20 letters fit
 Looking for apps,Пошук застосунків,,short: about 22 letters fit
 No apps,Немає застосунків,,short: about 13 letters fit
+Default for Apps,За замовчуванням для додатків,,short: about 22 letters fit
 No apps with content yet,Ще немає застосунків із контентом,,short: about 30 letters fit
 Content Access,Доступ до контенту,,short: about 20 letters fit
 Card Size,Розмір карток,,short: about 15 letters fit
 Full Screen Details,Деталі на весь екран,,short: about 25 letters fit
+Title Placement,Розташування назви,,short: about 21 letters fit
 Trailers,Трейлери,,short: about 14 letters fit
 Trailer Sound,Звук трейлера,,short: about 19 letters fit
 Theme & Effects,Тема й ефекти,,short: about 21 letters fit
@@ -461,11 +462,11 @@ Automatic (%1$s),Автоматично (%1$s),,keep %1$s (filled in by Flow)
 Try again,Спробувати ще,,short: about 15 letters fit
 Unavailable,Недоступно,,short: about 17 letters fit
 Needs TMDB key,Потрібен ключ TMDB,,short: about 20 letters fit
+1 Page,1 сторінка,,short: about 12 letters fit
+%d Pages,%d стор.,,keep %d (filled in by Flow)
 None installed,Не встановлено,,short: about 20 letters fit
 Shuffle,Випадково,,short: about 13 letters fit
 In turn,По черзі,,short: about 13 letters fit
-1 Page,1 сторінка,,short: about 12 letters fit
-%d Pages,%d стор.,,keep %d (filled in by Flow)
 %1$d of %2$d,%1$d із %2$d,,keep %1$d %2$d (filled in by Flow)
 Hidden,Сховано,,short: about 12 letters fit
 Ignored,Ігноровано,,short: about 13 letters fit
@@ -619,11 +620,11 @@ Select an app to exclude it from Now Playing. Useful for video apps that don't p
 "See each app's last screen in Recent apps. Turn on Flow in Accessibility. Greyed out? In Flow's App info, open the menu and allow restricted settings.",Переглядайте останній екран кожного застосунку в «Недавніх». Увімкніть Flow у Спеціальних можливостях. Пункт неактивний? У «Про застосунок Flow» відкрийте меню та дозвольте обмежені налаштування.,,
 "How apps open and close. Flow Like grows the tile to full screen. Show App Icon: turn off for a clean zoom, no app icon and no colour behind it. Apple TV zooms Home away, as tvOS does. Off opens apps at once.","Як відкриваються й закриваються застосунки. «У стилі Flow» розгортає плитку на весь екран. «Іконка застосунку»: вимкніть для чистого масштабування без іконки й кольору фону. «Apple TV» віддаляє головний екран, як у tvOS. «Вимк.» відкриває миттєво.",,
 "Surface Material controls how Flow draws glass, translucency and motion. Layout lets you mix and match Settings rows, Control Center, Menus and Dock corners independently of the material.","«Матеріал поверхні» керує склом, напівпрозорістю та рухом у Flow. «Макет» дозволяє окремо комбінувати рядки налаштувань, Центр керування, меню та кути доку.",,
+Couldn't read %1$s's apps,Не вдалося прочитати застосунки %1$s,,keep %1$s (filled in by Flow)
 "Flow turns light at the first time and dark at the second, every day. Press to move a time on by an hour.","Flow щодня переходить на світлу тему в перший час і на темну в другий. Натисніть, щоб пересунути час на годину вперед.",,
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
 Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","«Рідке скло» заломлює те, що за ним. «Прозоре скло» легше й плавніше. «Матове скло» пом’якшує строкатий фон. «Ультра рідке» (експериментальне): оптика повної роздільності та живе відео; його налаштування з’являться нижче.
 Відтінок: насиченість скла. Папки: чи прозорі плитки папок.",,keep the line breaks
-Couldn't read %1$s's apps,Не вдалося прочитати застосунки %1$s,,keep %1$s (filled in by Flow)
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose, as on Apple TV. Icon Depth: how raised the app tiles look.","Виберіть темний або світлий вигляд та шпалери. «Автоматично» перемикає їх за заданим часом. «Ефекти» налаштовують матеріал і глибину у Flow.
 Звуки навігації: м’який звук під час руху та клацання при виборі, як на Apple TV. Глибина іконок: наскільки об’ємними виглядають плитки.",,keep the line breaks
@@ -686,14 +687,17 @@ Categories taken off the pill row; their channels stay in All channels.,"Кат�
 Auto refresh,Автооновлення,,short: about 18 letters fit
 Checked when FlowTV opens and every 30 minutes while it's open.,Перевіряється під час відкриття FlowTV та кожні 30 хвилин роботи.,,
 Playlists,Плейлисти,,short: about 15 letters fit
+Added playlists,Додані плейлисти,,short: about 21 letters fit
+1 playlist,1 плейлист,,short: about 16 letters fit
+%d playlists,%d плейлистів,,keep %d (filled in by Flow)
 Add playlist,Додати плейлист,,short: about 18 letters fit
 Add an M3U playlist by its link.,Додайте плейлист M3U за посиланням.,,
+Add Xtream Codes,Додати Xtream Codes,,short: about 22 letters fit
+"Sign in with your Xtream Codes server, username and password.","Увійдіть за допомогою сервера, імені користувача та пароля Xtream Codes.",,
 Refresh all playlists,Оновити всі плейлисти,,short: about 27 letters fit
 Showing %1$s,Показано: %1$s,,keep %1$s (filled in by Flow)
 Off  ·  Tab hidden,Вимк. · Вкладку сховано,,short: about 24 letters fit
 No playlists,Немає плейлистів,,short: about 18 letters fit
-1 playlist,1 плейлист,,short: about 16 letters fit
-%d playlists,%d плейлистів,,keep %d (filled in by Flow)
 No playlists yet,Плейлистів ще немає,,short: about 22 letters fit
 "1 playlist, %2$d channels","1 плейлист, %2$d кан.",,keep %2$d (filled in by Flow)
 "%1$d playlists, %2$d channels","%1$d плейлистів, %2$d кан.",,keep %1$d %2$d (filled in by Flow)
@@ -710,12 +714,15 @@ Select a category to put its pill back on Live TV.,"Виберіть катег�
 No hidden categories,Немає схованих категорій,,short: about 26 letters fit
 All categories are shown on Live TV.,Усі категорії показано в Live TV.,,
 Select to put %1$s back on the category row.,"Виберіть, щоб повернути «%1$s» у рядок категорій.",,keep %1$s (filled in by Flow)
+Add an M3U or Xtream playlist.,Додайте плейлист M3U або Xtream.,,
 Show only this playlist on the Live TV tab.,Показувати лише цей плейлист на вкладці Live TV.,,
 Refresh,Оновити,,short: about 13 letters fit
 Refreshing…,Оновлення…,,short: about 17 letters fit
 Playlist,Плейлист,,short: about 14 letters fit
 Change how this playlist is named in FlowTV.,Змінити назву цього плейлиста у FlowTV.,,
 Rename playlist,Перейменувати плейлист,,short: about 21 letters fit
+Xtream login,Вхід Xtream,,short: about 18 letters fit
+Now %1$s. Credentials stay hidden.,Зараз %1$s. Облікові дані залишаються прихованими.,,keep %1$s (filled in by Flow)
 Change URL,Змінити URL,,short: about 16 letters fit
 Now %1$s. The full link stays hidden.,Зараз: %1$s. Повне посилання залишається прихованим.,,keep %1$s (filled in by Flow)
 Change playlist URL,Змінити URL плейлиста,,short: about 25 letters fit
@@ -734,29 +741,31 @@ Paste the M3U link from your IPTV provider. Only its host is ever shown.,Вст�
 Name (optional),Назва (необов’язково),,short: about 21 letters fit
 Living room,Вітальня,,short: about 17 letters fit
 Use a link that starts with http:// or https://,Використовуйте посилання з http:// або https://,,
+"Enter the server URL, username and password from your IPTV provider. Credentials stay hidden.","Введіть URL сервера, ім'я користувача та пароль від вашого IPTV-провайдера. Облікові дані залишаються прихованими.",,
+Server URL,URL сервера,,short: about 16 letters fit
+Username,Ім'я користувача,,short: about 14 letters fit
+Use a server address that starts with http:// or https://,"Використовуйте адресу сервера, що починається з http:// або https://",,
+Enter a username,Введіть ім'я користувача,,short: about 22 letters fit
+"Now %1$s. Enter updated server, username and password.","Зараз %1$s. Введіть оновлені сервер, ім'я користувача та пароль.",,keep %1$s (filled in by Flow)
 Enter a name,Введіть назву,,short: about 18 letters fit
-This channel isn't available right now,Цей канал зараз недоступний,,
-❚❚  Paused,❚❚  Пауза,,short: about 16 letters fit
-Reconnecting…,Перепідключення…,,short: about 19 letters fit
-Track %d,Доріжка %d,,keep %d (filled in by Flow)
-Stereo,Стерео,,short: about 12 letters fit
-This channel has one audio track,На цьому каналі одна аудіодоріжка,,
-No subtitles on this channel,На цьому каналі немає субтитрів,,
-Subtitles,Субтитри,,short: about 15 letters fit
 ◀ ▶  Guide,◀ ▶  Програма,,short: about 16 letters fit
 Behind live,Із затримкою,,short: about 17 letters fit
-Reload channel,Оновити канал,,short: about 20 letters fit
-Back to channels,До каналів,,short: about 22 letters fit
-Favorites,Вибране,,short: about 15 letters fit
-All channels,Усі канали,,short: about 18 letters fit
+Search channels,Пошук каналів,,short: about 21 letters fit
+Leave blank to clear search.,"Залиште порожнім, щоб очистити пошук.",,
+Channel name,Назва каналу,,short: about 18 letters fit
+Type a channel name…,Введіть назву каналу…,,short: about 26 letters fit
+Categories,Категорії,,short: about 16 letters fit
 Hide category,Сховати категорію,,short: about 19 letters fit
 Its channels stay in All channels,Її канали залишаться в «Усіх каналах»,,
 "No playlists yet.
-Add an M3U playlist in Settings.","Плейлистів ще немає.
-Додайте плейлист M3U в Налаштуваннях.",,keep the line breaks
+Add an M3U or Xtream playlist in Settings.","Плейлистів ще немає.
+Додайте плейлист M3U або Xtream у Налаштуваннях.",,keep the line breaks
 Loading playlist…,Завантаження плейлиста…,,short: about 23 letters fit
 Couldn't load %1$s,Не вдалося завантажити %1$s,,keep %1$s (filled in by Flow)
 No channels match “%1$s”.,Немає каналів за запитом «%1$s».,,keep %1$s (filled in by Flow)
+"No favorite channels yet.
+Long-press a channel to add it to Favorites.","Улюблених каналів ще немає.
+Утримуйте канал, щоб додати його до Улюблених.",,keep the line breaks
 No channels here.,Тут немає каналів.,,short: about 23 letters fit
 Now: %1$s,Зараз: %1$s,,keep %1$s (filled in by Flow)
 Remove from Favorites,Прибрати з вибраного,,short: about 27 letters fit
@@ -771,6 +780,16 @@ Show channel,Показати канал,,short: about 18 letters fit
 Hide channel,Сховати канал,,short: about 18 letters fit
 Loading…,Завантаження…,,short: about 14 letters fit
 Referer,Referer,,short: about 13 letters fit
+This channel isn't available right now,Цей канал зараз недоступний,,
+❚❚  Paused,❚❚  Пауза,,short: about 16 letters fit
+Reconnecting…,Перепідключення…,,short: about 19 letters fit
+Track %d,Доріжка %d,,keep %d (filled in by Flow)
+Stereo,Стерео,,short: about 12 letters fit
+This channel has one audio track,На цьому каналі одна аудіодоріжка,,
+No subtitles on this channel,На цьому каналі немає субтитрів,,
+Subtitles,Субтитри,,short: about 15 letters fit
+Reload channel,Оновити канал,,short: about 20 letters fit
+Back to channels,До каналів,,short: about 22 letters fit
 Music and videos playing in your apps show here.,"Музика та відео, що грають у ваших застосунках, показуються тут.",,
 No channels in this playlist,У цьому плейлисті немає каналів,,
 Not a web address,Не веб-адреса,,short: about 23 letters fit
@@ -886,6 +905,8 @@ Left and Right to browse · OK to open,Ліворуч і праворуч — п
 Title Only,Лише назва,,short: about 16 letters fit
 With Details,З подробицями,,short: about 18 letters fit
 With Summary,З описом,,short: about 18 letters fit
+Full Screen Only,Лише на весь екран,,short: about 22 letters fit
+Above Dock,Над доком,,short: about 16 letters fit
 Flow can't pair on this Android version. Start Shizuku from the Shizuku app.,Flow не може створити пару на цій версії Android. Запустіть Shizuku із застосунку Shizuku.,,
 Flow couldn't pair. Choose Pair device with pairing code again.,Flow не вдалося створити пару. Знову виберіть «Підключити пристрій за кодом».,,
 Flow is paired. Starting Shizuku…,Flow підключено в пару. Запуск Shizuku…,,
@@ -989,9 +1010,9 @@ Show Paired Devices,Показати підключені,,short: about 25 lette
 PAIRED DEVICES,ПІДКЛЮЧЕНІ ПРИСТРОЇ,,short: about 20 letters fit
 No paired devices,Немає підключених,,short: about 23 letters fit
 Pair a Remote or Device,Підключити пульт чи пристрій,,short: about 29 letters fit
+"Rotation plays what's picked in Wallpaper › Rotate: photos and videos, or only one kind. Left and Right skip.",Ротація відтворює вибране в Шпалери › Зміна: фото й відео або лише один тип. «Ліворуч» і «Праворуч» — пропуск.,,
 Control TV (HDMI-CEC),Керування ТВ (HDMI-CEC),,short: about 27 letters fit
 TV CONTROL,КЕРУВАННЯ ТВ,,short: about 16 letters fit
-"Rotation plays what's picked in Wallpaper › Rotate: photos and videos, or only one kind. Left and Right skip.",Ротація відтворює вибране в Шпалери › Зміна: фото й відео або лише один тип. «Ліворуч» і «Праворуч» — пропуск.,,
 Headphones,Навушники,,short: about 16 letters fit
 Speaker,Колонка,,short: about 13 letters fit
 "Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.","Папки, макет головного екрана та всі налаштування зберігаються на цьому ТВ. Перед кожним оновленням Flow зберігає їх автоматично за версією. Копії також зберігаються в Download › Flow Backups.",,
@@ -1007,23 +1028,23 @@ How long each photo stays before the next one fades in. Videos play to their end
 Available,Доступно,,short: about 15 letters fit
 %1$s of %2$s,%1$s із %2$s,,keep %1$s %2$s (filled in by Flow)
 How this TV connects to the internet. Wi‑Fi networks opens Android's page to join or forget one.,Як цей ТВ підключається до інтернету. «Мережі Wi‑Fi» відкриває сторінку Android для підключення або видалення мережі.,,
+"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.","Пульти, геймпади й навушники в парі з цим ТВ, а також дії кнопок пульта. Для кнопок потрібен увімкнений Flow у Спеціальних можливостях.",,
 Date and Time,Дата і час,,short: about 19 letters fit
 REGION,РЕГІОН,,short: about 12 letters fit
-"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.","Пульти, геймпади й навушники в парі з цим ТВ, а також дії кнопок пульта. Для кнопок потрібен увімкнений Flow у Спеціальних можливостях.",,
 Back Up Now,Створити копію,,short: about 17 letters fit
 Your Backup,Ваша копія,,short: about 17 letters fit
 Couldn't save a backup,Не вдалося зберегти копію,,short: about 28 letters fit
+"Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.","Застосунки на цьому ТВ і місце, яке вони займають. «Сховати застосунки» прибирає їх із головного екрана. Виберіть застосунок для дозволів, сховища та сповіщень.",,
 TV Storage,Пам’ять ТВ,,short: about 16 letters fit
 Copies On,Копії ввімк.,,short: about 15 letters fit
-"Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.","Застосунки на цьому ТВ і місце, яке вони займають. «Сховати застосунки» прибирає їх із головного екрана. Виберіть застосунок для дозволів, сховища та сповіщень.",,
 No backups yet,Резервних копій ще немає,,short: about 20 letters fit
 RESTORE,ВІДНОВИТИ,,short: about 13 letters fit
 Shown after the TV sits idle. Off goes straight to sleep instead.,Показується після простою ТВ. «Вимк.» одразу переводить ТВ у сон.,,
 Restore,Відновити,,short: about 13 letters fit
 "Flow's folders, Home's layout and settings go back to how they were then. Flow restarts.","Папки, макет головного екрана та налаштування Flow повернуться до того стану. Flow перезапуститься.",,
 Couldn't restore this backup,Не вдалося відновити цю копію,,
-"This backup is removed from the TV, its copy on TV Storage too. It can't be brought back.","Цю резервну копію буде видалено з ТВ, включно з копією в пам’яті ТВ. Її неможливо повернути.",,
 "How long the TV waits, idle, before the screen saver starts.",Скільки ТВ чекає без дій перед запуском заставки.,,
+"This backup is removed from the TV, its copy on TV Storage too. It can't be brought back.","Цю резервну копію буде видалено з ТВ, включно з копією в пам’яті ТВ. Її неможливо повернути.",,
 Couldn't delete this backup,Не вдалося видалити цю копію,,
 "How long the TV stays on, idle, before it goes to sleep.",Скільки ТВ залишається увімкненим без дій перед переходом у сон.,,
 Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,Перемикати ТВ на власну частоту кадрів відео. «Лише плавно» перемикає лише без чорного спалаху.,,
@@ -1072,6 +1093,7 @@ Start After,Запуск через,,short: about 17 letters fit
 Preview,Перегляд,,short: about 13 letters fit
 Mix,Мікс,,short: about 12 letters fit
 Shows,Показує,,short: about 12 letters fit
+Pure Black (OLED),Чистий чорний (OLED),,short: about 23 letters fit
 Wallpaper (no photos picked),Шпалери (фото не вибрано),,
 Wallpaper (no videos picked),Шпалери (відео не вибрано),,
 Wallpaper (no photos or videos picked),Шпалери (фото й відео не вибрано),,
@@ -1178,7 +1200,8 @@ Nothing found. Search again,Нічого не знайдено. Шукати щ�
 Keyboard Languages,Мови клавіатури,,short: about 24 letters fit
 Other network,Інша мережа,,short: about 19 letters fit
 Shizuku stopped. Start it again in the Shizuku app to join networks here.,"Shizuku зупинено. Запустіть його знову в застосунку Shizuku, щоб підключатися до мереж тут.",,
-Live TV,Live TV,,short: about 13 letters fit
+All channels,Усі канали,,short: about 18 letters fit
+Favorites,Вибране,,short: about 15 letters fit
 Icon and name,Іконка і назва,,short: about 19 letters fit
 Icon on dark,Іконка на темному,,short: about 18 letters fit
 Name only,Лише назва,,short: about 15 letters fit
@@ -1261,3 +1284,5 @@ See your recent apps,Перегляд недавніх,,short: about 26 letters 
 Allow Usage access so Recents can show the apps you used lately.,"Надайте доступ до даних про використання, щоб у «Недавніх» відображалися останні застосунки.",,
 Open settings,Відкрити налаштування,,short: about 19 letters fit
 Not now,Не зараз,,short: about 13 letters fit
+Invalid Xtream username or password,Невірне ім'я користувача або пароль Xtream,,
+Account status: %1$s,Статус облікового запису: %1$s,,keep %1$s (filled in by Flow)
