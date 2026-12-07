@@ -245,6 +245,55 @@ Photos,Photos,,short: about 12 letters fit
 Video,Vidéo,,short: about 12 letters fit
 Featured,À la une,,short: about 14 letters fit
 Automatic,Automatique,,short: about 15 letters fit
+"No local wallpapers yet. Select ""Send from Phone"" to upload photos or videos.",Aucun fond d'écran local. Choisissez « Depuis le téléphone » pour importer des photos ou des vidéos.,,
+No wallpapers found.,Aucun fond trouvé,,short: about 26 letters fit
+Load More,Charger plus,,short: about 15 letters fit
+In Rotate ✓,En rotation ✓,,short: about 17 letters fit
+Add to Rotate,Ajouter à Rotation,,short: about 19 letters fit
+Applying…,Application…,,short: about 15 letters fit
+Set as Wallpaper,Utiliser en fond,,short: about 22 letters fit
+Wallpaper updated,Fond d'écran modifié,,short: about 23 letters fit
+Saving…,Sauvegarde…,,short: about 13 letters fit
+Removed from Rotate,Retiré de Rotation,,short: about 25 letters fit
+Added to Rotate,Ajouté à Rotation,,short: about 21 letters fit
+Added to Rotate. Turn it on in Settings › Wallpaper › Rotate,Ajouté à Rotation. Activez-la dans Paramètres › Fond d'écran › Rotation,,
+Could not download wallpaper,Impossible de télécharger le fond d'écran,,
+Delete this wallpaper?,Supprimer ce fond d'écran ?,,short: about 28 letters fit
+It's removed from Flow Wall and from Rotate. This can't be undone.,Il sera retiré de Flow Wall et de Rotation. Action irréversible.,,
+Deleted from Flow Wall,Supprimé de Flow Wall,,short: about 28 letters fit
+Could not delete this wallpaper,Impossible de supprimer ce fond d'écran,,
+Received %1$s and set it as the wallpaper · %2$d sent,%1$s reçu et mis en fond d'écran · %2$d envoyés,,keep %1$s %2$d (filled in by Flow)
+Received %1$s · %2$d sent,%1$s reçu · %2$d envoyés,,keep %1$s %2$d (filled in by Flow)
+Wallpaper received & applied,Fond d'écran reçu et appliqué,,
+Saved %1$s,%1$s enregistré,,keep %1$s (filled in by Flow)
+Sources updated,Sources mises à jour,,short: about 21 letters fit
+Connect TV to Wi-Fi or Ethernet first,Connectez d'abord le téléviseur au Wi-Fi ou à l'Ethernet,,
+Sources,Sources,,short: about 13 letters fit
+Send from Phone,Depuis le téléphone,,short: about 21 letters fit
+1. Connect your phone to the same Wi-Fi.,1. Connectez votre téléphone au même Wi-Fi.,,
+2. Scan this QR code with your phone camera.,2. Scannez ce code QR avec l'appareil photo du téléphone.,,
+"3. Turn sources on or off, and paste API keys.",3. Activez ou désactivez des sources et collez des clés API.,,
+3. Pick photos or videos to send straight to Flow Wall.,3. Choisissez des photos ou vidéos à envoyer directement à Flow Wall.,,
+Waiting for changes…,Attente de changements…,,short: about 26 letters fit
+Waiting for uploads…,En attente d'envois…,,short: about 26 letters fit
+Daily & Curated,Du jour et sélection,,short: about 21 letters fit
+Explore,Explorer,,short: about 13 letters fit
+My Media,Mes médias,,short: about 14 letters fit
+Hide Home UI,Masquer l'accueil,,short: about 18 letters fit
+Preview Home,Aperçu accueil,,short: about 18 letters fit
+No sources are turned on here.,Aucune source activée ici.,,
+Search wallpapers…,Chercher des fonds…,,short: about 24 letters fit
+"Saved wallpapers, phone uploads, and photos or videos on this TV.","Fonds enregistrés, envois du téléphone, et photos ou vidéos de ce téléviseur.",,
+Loading wallpapers…,Chargement des fonds…,,short: about 25 letters fit
+Loading…,Chargement…,,short: about 14 letters fit
+Video · %1$s,Vidéo · %1$s,,keep %1$s (filled in by Flow)
+Photo · %1$s,Photo · %1$s,,keep %1$s (filled in by Flow)
+TV Video · %1$s,Vidéo TV · %1$s,,keep %1$s (filled in by Flow)
+TV Photo · %1$s,Photo TV · %1$s,,keep %1$s (filled in by Flow)
+TV Video,Vidéo TV,,short: about 14 letters fit
+TV Photo,Photo TV,,short: about 14 letters fit
+Could not decode wallpaper,Impossible de lire le fond d'écran,,
+Download failed,Téléchargement échoué,,short: about 21 letters fit
 No guide information,Aucune info du guide,,short: about 26 letters fit
 Control Center,Centre de contrôle,,short: about 20 letters fit
 Loading apps…,Chargement des apps…,,short: about 19 letters fit
@@ -750,11 +799,7 @@ Enter a username,Saisissez un nom d'utilisateur,,short: about 22 letters fit
 Enter a name,Saisissez un nom,,short: about 18 letters fit
 ◀ ▶  Guide,◀ ▶  Guide,,short: about 16 letters fit
 Behind live,En différé,,short: about 17 letters fit
-Search channels,Rechercher des chaînes,,short: about 21 letters fit
-Leave blank to clear search.,Laissez vide pour effacer la recherche.,,
-Channel name,Nom de la chaîne,,short: about 18 letters fit
-Type a channel name…,Saisissez un nom de chaîne…,,short: about 26 letters fit
-Categories,Catégories,,short: about 16 letters fit
+Search channels…,Chercher des chaînes…,,short: about 22 letters fit
 Hide category,Masquer catégorie,,short: about 19 letters fit
 Its channels stay in All channels,Ses chaînes restent dans Toutes les chaînes,,
 "No playlists yet.
@@ -778,7 +823,6 @@ Default user agent,Agent utilisateur défaut,,short: about 24 letters fit
 User agent: %1$s,Agent utilisateur : %1$s,,keep %1$s (filled in by Flow)
 Show channel,Afficher chaîne,,short: about 18 letters fit
 Hide channel,Masquer chaîne,,short: about 18 letters fit
-Loading…,Chargement…,,short: about 14 letters fit
 Referer,Référent,,short: about 13 letters fit
 This channel isn't available right now,Cette chaîne n'est pas disponible pour le moment,,
 ❚❚  Paused,❚❚  En pause,,short: about 16 letters fit
@@ -790,6 +834,12 @@ No subtitles on this channel,Aucun sous-titre sur cette chaîne,,
 Subtitles,Sous-titres,,short: about 15 letters fit
 Reload channel,Recharger chaîne,,short: about 20 letters fit
 Back to channels,Retour aux chaînes,,short: about 22 letters fit
+Flow Launcher Required,Flow Launcher requis,,short: about 28 letters fit
+Set Flow as Default Launcher,Définir Flow comme lanceur par défaut,,
+FlowTV is a companion app for Flow Launcher. Install Flow Launcher on your TV to use FlowTV.,FlowTV est une application compagnon pour Flow Launcher. Installez Flow Launcher sur votre TV pour utiliser FlowTV.,,
+FlowTV requires Flow Launcher to be set as your TV's default Home launcher.,FlowTV nécessite que Flow Launcher soit défini comme écran d'accueil par défaut de votre TV.,,
+Open Flow Launcher,Ouvrir Flow Launcher,,short: about 24 letters fit
+Close,Fermer,,short: about 12 letters fit
 Music and videos playing in your apps show here.,La musique et les vidéos en cours dans vos apps s'affichent ici.,,
 No channels in this playlist,Aucune chaîne dans cette playlist,,
 Not a web address,Adresse web invalide,,short: about 23 letters fit
@@ -798,9 +848,8 @@ Every 6 hours,Toutes les 6 heures,,short: about 19 letters fit
 Every 12 hours,Toutes les 12 heures,,short: about 20 letters fit
 Daily,Quotidien,,short: about 12 letters fit
 Every 3 days,Tous les 3 jours,,short: about 18 letters fit
-Checking…,Vérification…,,short: about 15 letters fit
-Close,Fermer,,short: about 12 letters fit
 Current,Actuel,,short: about 13 letters fit
+Checking…,Vérification…,,short: about 15 letters fit
 Panda,Panda,,short: about 12 letters fit
 Cat,Chat,,short: about 12 letters fit
 Dog,Chien,,short: about 12 letters fit
@@ -1223,6 +1272,33 @@ From %1$s,De %1$s,,keep %1$s (filled in by Flow)
 Nothing Up Next,Rien à suivre,,short: about 21 letters fit
 "Shows you start in your apps appear here, ready to resume.",Les programmes commencés dans vos apps apparaissent ici pour reprendre la lecture.,,
 Apps that share what you watch with the TV fill it in.,Les apps qui partagent votre historique avec le téléviseur alimentent cette section.,,
+Museum Art,Art des musées,,short: about 16 letters fit
+Could not load Museum Art,Impossible de charger Art des musées,,
+Bing Daily,Bing du jour,,short: about 16 letters fit
+Could not load Bing Daily,Impossible de charger Bing du jour,,
+Curated,Sélection,,short: about 13 letters fit
+NASA Space,NASA Espace,,short: about 16 letters fit
+%1$s · Space,%1$s · Espace,,keep %1$s (filled in by Flow)
+Could not load NASA Space,Impossible de charger NASA Espace,,
+Could not reach Openverse,Openverse injoignable,,
+Public Domain,Domaine public,,short: about 19 letters fit
+Photo by %1$s · Unsplash,Photo de %1$s · Unsplash,,keep %1$s (filled in by Flow)
+Wallpapers,Fonds d'écran,,short: about 16 letters fit
+Nature,Nature,,short: about 12 letters fit
+Travel,Voyage,,short: about 12 letters fit
+Architecture,Architecture,,short: about 18 letters fit
+Textures,Textures,,short: about 14 letters fit
+3D Renders,Rendus 3D,,short: about 16 letters fit
+Film,Cinéma,,short: about 12 letters fit
+Unsplash needs a key,Unsplash requiert une clé,,short: about 26 letters fit
+Could not reach Unsplash,Unsplash injoignable,,short: about 30 letters fit
+Top Picks,Coups de cœur,,short: about 15 letters fit
+Abstract,Abstrait,,short: about 14 letters fit
+Sci-Fi,Sci-fi,,short: about 12 letters fit
+Random,Aléatoire,,short: about 12 letters fit
+Could not reach Wallhaven,Wallhaven injoignable,,
+Picture of the Day,Image du jour,,short: about 24 letters fit
+Could not load Picture of the Day,Impossible de charger Image du jour,,
 Crossfade,Fondu enchaîné,,short: about 15 letters fit
 Slide,Glissement,,short: about 12 letters fit
 Parallax,Parallaxe,,short: about 14 letters fit

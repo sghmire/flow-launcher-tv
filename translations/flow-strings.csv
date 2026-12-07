@@ -245,6 +245,55 @@ Photos,,,short: about 12 letters fit
 Video,,,short: about 12 letters fit
 Featured,,,short: about 14 letters fit
 Automatic,,,short: about 15 letters fit
+"No local wallpapers yet. Select ""Send from Phone"" to upload photos or videos.",,,
+No wallpapers found.,,,short: about 26 letters fit
+Load More,,,short: about 15 letters fit
+In Rotate ✓,,,short: about 17 letters fit
+Add to Rotate,,,short: about 19 letters fit
+Applying…,,,short: about 15 letters fit
+Set as Wallpaper,,,short: about 22 letters fit
+Wallpaper updated,,,short: about 23 letters fit
+Saving…,,,short: about 13 letters fit
+Removed from Rotate,,,short: about 25 letters fit
+Added to Rotate,,,short: about 21 letters fit
+Added to Rotate. Turn it on in Settings › Wallpaper › Rotate,,,
+Could not download wallpaper,,,
+Delete this wallpaper?,,,short: about 28 letters fit
+It's removed from Flow Wall and from Rotate. This can't be undone.,,,
+Deleted from Flow Wall,,,short: about 28 letters fit
+Could not delete this wallpaper,,,
+Received %1$s and set it as the wallpaper · %2$d sent,,,keep %1$s %2$d (filled in by Flow)
+Received %1$s · %2$d sent,,,keep %1$s %2$d (filled in by Flow)
+Wallpaper received & applied,,,
+Saved %1$s,,,keep %1$s (filled in by Flow)
+Sources updated,,,short: about 21 letters fit
+Connect TV to Wi-Fi or Ethernet first,,,
+Sources,,,short: about 13 letters fit
+Send from Phone,,,short: about 21 letters fit
+1. Connect your phone to the same Wi-Fi.,,,
+2. Scan this QR code with your phone camera.,,,
+"3. Turn sources on or off, and paste API keys.",,,
+3. Pick photos or videos to send straight to Flow Wall.,,,
+Waiting for changes…,,,short: about 26 letters fit
+Waiting for uploads…,,,short: about 26 letters fit
+Daily & Curated,,,short: about 21 letters fit
+Explore,,,short: about 13 letters fit
+My Media,,,short: about 14 letters fit
+Hide Home UI,,,short: about 18 letters fit
+Preview Home,,,short: about 18 letters fit
+No sources are turned on here.,,,
+Search wallpapers…,,,short: about 24 letters fit
+"Saved wallpapers, phone uploads, and photos or videos on this TV.",,,
+Loading wallpapers…,,,short: about 25 letters fit
+Loading…,,,short: about 14 letters fit
+Video · %1$s,,,keep %1$s (filled in by Flow)
+Photo · %1$s,,,keep %1$s (filled in by Flow)
+TV Video · %1$s,,,keep %1$s (filled in by Flow)
+TV Photo · %1$s,,,keep %1$s (filled in by Flow)
+TV Video,,,short: about 14 letters fit
+TV Photo,,,short: about 14 letters fit
+Could not decode wallpaper,,,
+Download failed,,,short: about 21 letters fit
 No guide information,,,short: about 26 letters fit
 Control Center,,,short: about 20 letters fit
 Loading apps…,,,short: about 19 letters fit
@@ -739,11 +788,7 @@ Enter a username,,,short: about 22 letters fit
 Enter a name,,,short: about 18 letters fit
 ◀ ▶  Guide,,,short: about 16 letters fit
 Behind live,,,short: about 17 letters fit
-Search channels,,,short: about 21 letters fit
-Leave blank to clear search.,,,
-Channel name,,,short: about 18 letters fit
-Type a channel name…,,,short: about 26 letters fit
-Categories,,,short: about 16 letters fit
+Search channels…,,,short: about 22 letters fit
 Hide category,,,short: about 19 letters fit
 Its channels stay in All channels,,,
 "No playlists yet.
@@ -765,7 +810,6 @@ Default user agent,,,short: about 24 letters fit
 User agent: %1$s,,,keep %1$s (filled in by Flow)
 Show channel,,,short: about 18 letters fit
 Hide channel,,,short: about 18 letters fit
-Loading…,,,short: about 14 letters fit
 Referer,,,short: about 13 letters fit
 This channel isn't available right now,,,
 ❚❚  Paused,,,short: about 16 letters fit
@@ -777,6 +821,12 @@ No subtitles on this channel,,,
 Subtitles,,,short: about 15 letters fit
 Reload channel,,,short: about 20 letters fit
 Back to channels,,,short: about 22 letters fit
+Flow Launcher Required,,,short: about 28 letters fit
+Set Flow as Default Launcher,,,
+FlowTV is a companion app for Flow Launcher. Install Flow Launcher on your TV to use FlowTV.,,,
+FlowTV requires Flow Launcher to be set as your TV's default Home launcher.,,,
+Open Flow Launcher,,,short: about 24 letters fit
+Close,,,short: about 12 letters fit
 Music and videos playing in your apps show here.,,,
 No channels in this playlist,,,
 Not a web address,,,short: about 23 letters fit
@@ -785,9 +835,8 @@ Every 6 hours,,,short: about 19 letters fit
 Every 12 hours,,,short: about 20 letters fit
 Daily,,,short: about 12 letters fit
 Every 3 days,,,short: about 18 letters fit
-Checking…,,,short: about 15 letters fit
-Close,,,short: about 12 letters fit
 Current,,,short: about 13 letters fit
+Checking…,,,short: about 15 letters fit
 Panda,,,short: about 12 letters fit
 Cat,,,short: about 12 letters fit
 Dog,,,short: about 12 letters fit
@@ -1210,6 +1259,33 @@ From %1$s,,,keep %1$s (filled in by Flow)
 Nothing Up Next,,,short: about 21 letters fit
 "Shows you start in your apps appear here, ready to resume.",,,
 Apps that share what you watch with the TV fill it in.,,,
+Museum Art,,,short: about 16 letters fit
+Could not load Museum Art,,,
+Bing Daily,,,short: about 16 letters fit
+Could not load Bing Daily,,,
+Curated,,,short: about 13 letters fit
+NASA Space,,,short: about 16 letters fit
+%1$s · Space,,,keep %1$s (filled in by Flow)
+Could not load NASA Space,,,
+Could not reach Openverse,,,
+Public Domain,,,short: about 19 letters fit
+Photo by %1$s · Unsplash,,,keep %1$s (filled in by Flow)
+Wallpapers,,,short: about 16 letters fit
+Nature,,,short: about 12 letters fit
+Travel,,,short: about 12 letters fit
+Architecture,,,short: about 18 letters fit
+Textures,,,short: about 14 letters fit
+3D Renders,,,short: about 16 letters fit
+Film,,,short: about 12 letters fit
+Unsplash needs a key,,,short: about 26 letters fit
+Could not reach Unsplash,,,short: about 30 letters fit
+Top Picks,,,short: about 15 letters fit
+Abstract,,,short: about 14 letters fit
+Sci-Fi,,,short: about 12 letters fit
+Random,,,short: about 12 letters fit
+Could not reach Wallhaven,,,
+Picture of the Day,,,short: about 24 letters fit
+Could not load Picture of the Day,,,
 Crossfade,,,short: about 15 letters fit
 Slide,,,short: about 12 letters fit
 Parallax,,,short: about 14 letters fit

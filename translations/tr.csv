@@ -245,6 +245,55 @@ Photos,Fotoğraflar,,short: about 12 letters fit
 Video,Video,,short: about 12 letters fit
 Featured,Öne çıkan,,short: about 14 letters fit
 Automatic,Otomatik,,short: about 15 letters fit
+"No local wallpapers yet. Select ""Send from Phone"" to upload photos or videos.","Henüz yerel duvar kağıdı yok. Fotoğraf veya video yüklemek için ""Telefondan gönder""i seçin.",,
+No wallpapers found.,Duvar kağıdı bulunamadı,,short: about 26 letters fit
+Load More,Daha fazla,,short: about 15 letters fit
+In Rotate ✓,Döndürmede ✓,,short: about 17 letters fit
+Add to Rotate,Döndürmeye ekle,,short: about 19 letters fit
+Applying…,Uygulanıyor…,,short: about 15 letters fit
+Set as Wallpaper,Duvar kağıdı yap,,short: about 22 letters fit
+Wallpaper updated,Duvar kağıdı güncellendi,,short: about 23 letters fit
+Saving…,Kaydediliyor…,,short: about 13 letters fit
+Removed from Rotate,Döndürmeden çıkarıldı,,short: about 25 letters fit
+Added to Rotate,Döndürmeye eklendi,,short: about 21 letters fit
+Added to Rotate. Turn it on in Settings › Wallpaper › Rotate,Döndürmeye eklendi. Ayarlar › Duvar kağıdı › Döndür bölümünden açın,,
+Could not download wallpaper,Duvar kağıdı indirilemedi,,
+Delete this wallpaper?,Bu duvar kağıdı silinsin mi?,,short: about 28 letters fit
+It's removed from Flow Wall and from Rotate. This can't be undone.,Flow Wall'dan ve döndürmeden kaldırılacak. Bu işlem geri alınamaz.,,
+Deleted from Flow Wall,Flow Wall'dan silindi,,short: about 28 letters fit
+Could not delete this wallpaper,Bu duvar kağıdı silinemedi,,
+Received %1$s and set it as the wallpaper · %2$d sent,%1$s alındı ve duvar kağıdı yapıldı · %2$d gönderildi,,keep %1$s %2$d (filled in by Flow)
+Received %1$s · %2$d sent,%1$s alındı · %2$d gönderildi,,keep %1$s %2$d (filled in by Flow)
+Wallpaper received & applied,Duvar kağıdı alındı ve uygulandı,,
+Saved %1$s,%1$s kaydedildi,,keep %1$s (filled in by Flow)
+Sources updated,Kaynaklar güncellendi,,short: about 21 letters fit
+Connect TV to Wi-Fi or Ethernet first,Önce TV'yi Wi-Fi veya Ethernet'e bağlayın,,
+Sources,Kaynaklar,,short: about 13 letters fit
+Send from Phone,Telefondan gönder,,short: about 21 letters fit
+1. Connect your phone to the same Wi-Fi.,1. Telefonunuzu aynı Wi-Fi ağına bağlayın.,,
+2. Scan this QR code with your phone camera.,2. Bu QR kodunu telefon kamerasıyla tarayın.,,
+"3. Turn sources on or off, and paste API keys.",3. Kaynakları açıp kapatın ve API anahtarlarını yapıştırın.,,
+3. Pick photos or videos to send straight to Flow Wall.,3. Doğrudan Flow Wall'a göndermek için fotoğraf veya video seçin.,,
+Waiting for changes…,Değişiklikler bekleniyor…,,short: about 26 letters fit
+Waiting for uploads…,Yüklemeler bekleniyor…,,short: about 26 letters fit
+Daily & Curated,Günlük ve seçkin,,short: about 21 letters fit
+Explore,Keşfet,,short: about 13 letters fit
+My Media,Medyam,,short: about 14 letters fit
+Hide Home UI,Ana ekranı gizle,,short: about 18 letters fit
+Preview Home,Ana ekran önizleme,,short: about 18 letters fit
+No sources are turned on here.,Burada açık kaynak yok.,,
+Search wallpapers…,Duvar kağıdı ara…,,short: about 24 letters fit
+"Saved wallpapers, phone uploads, and photos or videos on this TV.","Kaydedilen duvar kağıtları, telefondan yüklenenler ve bu TV'deki fotoğraf veya videolar.",,
+Loading wallpapers…,Duvar kağıtları yükleniyor…,,short: about 25 letters fit
+Loading…,Yükleniyor…,,short: about 14 letters fit
+Video · %1$s,Video · %1$s,,keep %1$s (filled in by Flow)
+Photo · %1$s,Fotoğraf · %1$s,,keep %1$s (filled in by Flow)
+TV Video · %1$s,TV videosu · %1$s,,keep %1$s (filled in by Flow)
+TV Photo · %1$s,TV fotoğrafı · %1$s,,keep %1$s (filled in by Flow)
+TV Video,TV videosu,,short: about 14 letters fit
+TV Photo,TV fotoğrafı,,short: about 14 letters fit
+Could not decode wallpaper,Duvar kağıdı okunamadı,,
+Download failed,İndirme başarısız,,short: about 21 letters fit
 No guide information,Rehber bilgisi yok,,short: about 26 letters fit
 Control Center,Kontrol Merkezi,,short: about 20 letters fit
 Loading apps…,Yükleniyor…,,short: about 19 letters fit
@@ -750,11 +799,7 @@ Enter a username,Bir kullanıcı adı girin,,short: about 22 letters fit
 Enter a name,Bir ad girin,,short: about 18 letters fit
 ◀ ▶  Guide,◀ ▶  Rehber,,short: about 16 letters fit
 Behind live,Canlının gerisinde,,short: about 17 letters fit
-Search channels,Kanal ara,,short: about 21 letters fit
-Leave blank to clear search.,Aramayı temizlemek için boş bırakın.,,
-Channel name,Kanal adı,,short: about 18 letters fit
-Type a channel name…,Bir kanal adı yazın…,,short: about 26 letters fit
-Categories,Kategoriler,,short: about 16 letters fit
+Search channels…,Kanal ara…,,short: about 22 letters fit
 Hide category,Kategoriyi gizle,,short: about 19 letters fit
 Its channels stay in All channels,Kanalları Tüm kanallar'da kalır,,
 "No playlists yet.
@@ -778,7 +823,6 @@ Default user agent,Varsayılan User-Agent,,short: about 24 letters fit
 User agent: %1$s,User-Agent: %1$s,,keep %1$s (filled in by Flow)
 Show channel,Kanalı göster,,short: about 18 letters fit
 Hide channel,Kanalı gizle,,short: about 18 letters fit
-Loading…,Yükleniyor…,,short: about 14 letters fit
 Referer,Referer,,short: about 13 letters fit
 This channel isn't available right now,Bu kanal şu anda kullanılamıyor,,
 ❚❚  Paused,❚❚  Duraklatıldı,,short: about 16 letters fit
@@ -790,6 +834,12 @@ No subtitles on this channel,Bu kanalda altyazı yok,,
 Subtitles,Altyazılar,,short: about 15 letters fit
 Reload channel,Kanalı yeniden yükle,,short: about 20 letters fit
 Back to channels,Kanallara dön,,short: about 22 letters fit
+Flow Launcher Required,Flow Launcher gerekli,,short: about 28 letters fit
+Set Flow as Default Launcher,Flow'u varsayılan başlatıcı yapın,,
+FlowTV is a companion app for Flow Launcher. Install Flow Launcher on your TV to use FlowTV.,"FlowTV, Flow Launcher için yardımcı bir uygulamadır. FlowTV'yi kullanmak için TV'nize Flow Launcher'ı yükleyin.",,
+FlowTV requires Flow Launcher to be set as your TV's default Home launcher.,"FlowTV, Flow Launcher'ın TV'nizin varsayılan ana ekran başlatıcısı olarak ayarlanmasını gerektirir.",,
+Open Flow Launcher,Flow Launcher'ı aç,,short: about 24 letters fit
+Close,Kapat,,short: about 12 letters fit
 Music and videos playing in your apps show here.,Uygulamalarınızda çalan müzik ve videolar burada görünür.,,
 No channels in this playlist,Bu oynatma listesinde kanal yok,,
 Not a web address,Web adresi değil,,short: about 23 letters fit
@@ -798,9 +848,8 @@ Every 6 hours,6 saatte bir,,short: about 19 letters fit
 Every 12 hours,12 saatte bir,,short: about 20 letters fit
 Daily,Günlük,,short: about 12 letters fit
 Every 3 days,3 günde bir,,short: about 18 letters fit
-Checking…,Denetleniyor…,,short: about 15 letters fit
-Close,Kapat,,short: about 12 letters fit
 Current,Geçerli,,short: about 13 letters fit
+Checking…,Denetleniyor…,,short: about 15 letters fit
 Panda,Panda,,short: about 12 letters fit
 Cat,Kedi,,short: about 12 letters fit
 Dog,Köpek,,short: about 12 letters fit
@@ -1223,6 +1272,33 @@ From %1$s,%1$s kaynağından,,keep %1$s (filled in by Flow)
 Nothing Up Next,Sırada bir şey yok,,short: about 21 letters fit
 "Shows you start in your apps appear here, ready to resume.","Uygulamalarınızda başlattığınız diziler burada görünür, devam etmeye hazır.",,
 Apps that share what you watch with the TV fill it in.,İzlediklerinizi TV ile paylaşan uygulamalar burayı doldurur.,,
+Museum Art,Müze sanatı,,short: about 16 letters fit
+Could not load Museum Art,Müze sanatı yüklenemedi,,
+Bing Daily,Bing Günlük,,short: about 16 letters fit
+Could not load Bing Daily,Bing Günlük yüklenemedi,,
+Curated,Seçkin,,short: about 13 letters fit
+NASA Space,NASA Uzay,,short: about 16 letters fit
+%1$s · Space,%1$s · Uzay,,keep %1$s (filled in by Flow)
+Could not load NASA Space,NASA Uzay yüklenemedi,,
+Could not reach Openverse,Openverse'e ulaşılamadı,,
+Public Domain,Kamu malı,,short: about 19 letters fit
+Photo by %1$s · Unsplash,Fotoğraf: %1$s · Unsplash,,keep %1$s (filled in by Flow)
+Wallpapers,Duvar kağıtları,,short: about 16 letters fit
+Nature,Doğa,,short: about 12 letters fit
+Travel,Seyahat,,short: about 12 letters fit
+Architecture,Mimari,,short: about 18 letters fit
+Textures,Dokular,,short: about 14 letters fit
+3D Renders,3D çizimler,,short: about 16 letters fit
+Film,Film,,short: about 12 letters fit
+Unsplash needs a key,Unsplash anahtar istiyor,,short: about 26 letters fit
+Could not reach Unsplash,Unsplash'a ulaşılamadı,,short: about 30 letters fit
+Top Picks,En iyiler,,short: about 15 letters fit
+Abstract,Soyut,,short: about 14 letters fit
+Sci-Fi,Bilim kurgu,,short: about 12 letters fit
+Random,Rastgele,,short: about 12 letters fit
+Could not reach Wallhaven,Wallhaven'a ulaşılamadı,,
+Picture of the Day,Günün fotoğrafı,,short: about 24 letters fit
+Could not load Picture of the Day,Günün fotoğrafı yüklenemedi,,
 Crossfade,Çapraz geçiş,,short: about 15 letters fit
 Slide,Kaydırma,,short: about 12 letters fit
 Parallax,Paralaks,,short: about 14 letters fit

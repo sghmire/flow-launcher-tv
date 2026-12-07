@@ -245,6 +245,55 @@ Photos,Фото,,short: about 12 letters fit
 Video,Відео,,short: about 12 letters fit
 Featured,Рекомендовані,,short: about 14 letters fit
 Automatic,Автоматично,,short: about 15 letters fit
+"No local wallpapers yet. Select ""Send from Phone"" to upload photos or videos.","Власних шпалер ще немає. Виберіть «Надіслати з телефона», щоб завантажити фото чи відео.",,
+No wallpapers found.,Шпалер не знайдено,,short: about 26 letters fit
+Load More,Ще,,short: about 15 letters fit
+In Rotate ✓,У ротації ✓,,short: about 17 letters fit
+Add to Rotate,До ротації,,short: about 19 letters fit
+Applying…,Застосування…,,short: about 15 letters fit
+Set as Wallpaper,Зробити шпалерами,,short: about 22 letters fit
+Wallpaper updated,Шпалери оновлено,,short: about 23 letters fit
+Saving…,Збереження…,,short: about 13 letters fit
+Removed from Rotate,Прибрано з ротації,,short: about 25 letters fit
+Added to Rotate,Додано до ротації,,short: about 21 letters fit
+Added to Rotate. Turn it on in Settings › Wallpaper › Rotate,Додано до ротації. Увімкніть її в Налаштування › Шпалери › Зміна,,
+Could not download wallpaper,Не вдалося завантажити шпалери,,
+Delete this wallpaper?,Видалити ці шпалери?,,short: about 28 letters fit
+It's removed from Flow Wall and from Rotate. This can't be undone.,Їх буде прибрано з Flow Wall і з ротації. Скасувати не можна.,,
+Deleted from Flow Wall,Видалено з Flow Wall,,short: about 28 letters fit
+Could not delete this wallpaper,Не вдалося видалити ці шпалери,,
+Received %1$s and set it as the wallpaper · %2$d sent,"Отримано: %1$s, встановлено як шпалери · надіслано: %2$d",,keep %1$s %2$d (filled in by Flow)
+Received %1$s · %2$d sent,Отримано: %1$s · надіслано: %2$d,,keep %1$s %2$d (filled in by Flow)
+Wallpaper received & applied,Шпалери отримано й застосовано,,
+Saved %1$s,Збережено: %1$s,,keep %1$s (filled in by Flow)
+Sources updated,Джерела оновлено,,short: about 21 letters fit
+Connect TV to Wi-Fi or Ethernet first,Спершу під'єднайте телевізор до Wi-Fi або Ethernet,,
+Sources,Джерела,,short: about 13 letters fit
+Send from Phone,Надіслати з телефона,,short: about 21 letters fit
+1. Connect your phone to the same Wi-Fi.,1. Під'єднайте телефон до тієї ж мережі Wi-Fi.,,
+2. Scan this QR code with your phone camera.,2. Відскануйте цей QR-код камерою телефона.,,
+"3. Turn sources on or off, and paste API keys.",3. Вмикайте чи вимикайте джерела й вставляйте ключі API.,,
+3. Pick photos or videos to send straight to Flow Wall.,"3. Виберіть фото чи відео, щоб надіслати їх просто у Flow Wall.",,
+Waiting for changes…,Очікування змін…,,short: about 26 letters fit
+Waiting for uploads…,Очікування завантажень…,,short: about 26 letters fit
+Daily & Curated,Щодня й добірка,,short: about 21 letters fit
+Explore,Огляд,,short: about 13 letters fit
+My Media,Мої медіа,,short: about 14 letters fit
+Hide Home UI,Сховати інтерфейс,,short: about 18 letters fit
+Preview Home,Вигляд на головному,,short: about 18 letters fit
+No sources are turned on here.,Тут немає увімкнених джерел.,,
+Search wallpapers…,Пошук шпалер…,,short: about 24 letters fit
+"Saved wallpapers, phone uploads, and photos or videos on this TV.","Збережені шпалери, завантаження з телефона, а також фото й відео на цьому телевізорі.",,
+Loading wallpapers…,Завантаження шпалер…,,short: about 25 letters fit
+Loading…,Завантаження…,,short: about 14 letters fit
+Video · %1$s,Відео · %1$s,,keep %1$s (filled in by Flow)
+Photo · %1$s,Фото · %1$s,,keep %1$s (filled in by Flow)
+TV Video · %1$s,Відео ТБ · %1$s,,keep %1$s (filled in by Flow)
+TV Photo · %1$s,Фото ТБ · %1$s,,keep %1$s (filled in by Flow)
+TV Video,Відео ТБ,,short: about 14 letters fit
+TV Photo,Фото ТБ,,short: about 14 letters fit
+Could not decode wallpaper,Не вдалося прочитати шпалери,,
+Download failed,Помилка завантаження,,short: about 21 letters fit
 No guide information,Немає даних телепрограми,,short: about 26 letters fit
 Control Center,Центр керування,,short: about 20 letters fit
 Loading apps…,Завантаження…,,short: about 19 letters fit
@@ -750,11 +799,7 @@ Enter a username,Введіть ім'я користувача,,short: about 22 
 Enter a name,Введіть назву,,short: about 18 letters fit
 ◀ ▶  Guide,◀ ▶  Програма,,short: about 16 letters fit
 Behind live,Із затримкою,,short: about 17 letters fit
-Search channels,Пошук каналів,,short: about 21 letters fit
-Leave blank to clear search.,"Залиште порожнім, щоб очистити пошук.",,
-Channel name,Назва каналу,,short: about 18 letters fit
-Type a channel name…,Введіть назву каналу…,,short: about 26 letters fit
-Categories,Категорії,,short: about 16 letters fit
+Search channels…,Пошук каналів…,,short: about 22 letters fit
 Hide category,Сховати категорію,,short: about 19 letters fit
 Its channels stay in All channels,Її канали залишаться в «Усіх каналах»,,
 "No playlists yet.
@@ -778,7 +823,6 @@ Default user agent,Стандартний user agent,,short: about 24 letters fi
 User agent: %1$s,User agent: %1$s,,keep %1$s (filled in by Flow)
 Show channel,Показати канал,,short: about 18 letters fit
 Hide channel,Сховати канал,,short: about 18 letters fit
-Loading…,Завантаження…,,short: about 14 letters fit
 Referer,Referer,,short: about 13 letters fit
 This channel isn't available right now,Цей канал зараз недоступний,,
 ❚❚  Paused,❚❚  Пауза,,short: about 16 letters fit
@@ -790,6 +834,12 @@ No subtitles on this channel,На цьому каналі немає субти�
 Subtitles,Субтитри,,short: about 15 letters fit
 Reload channel,Оновити канал,,short: about 20 letters fit
 Back to channels,До каналів,,short: about 22 letters fit
+Flow Launcher Required,Потрібен Flow Launcher,,short: about 28 letters fit
+Set Flow as Default Launcher,Встановіть Flow лаунчером за замовчуванням,,
+FlowTV is a companion app for Flow Launcher. Install Flow Launcher on your TV to use FlowTV.,"FlowTV — застосунок-компаньйон для Flow Launcher. Встановіть Flow Launcher на ваш ТВ, щоб користуватися FlowTV.",,
+FlowTV requires Flow Launcher to be set as your TV's default Home launcher.,Для роботи FlowTV потрібно встановити Flow Launcher як головний екран за замовчуванням.,,
+Open Flow Launcher,Відкрити Flow Launcher,,short: about 24 letters fit
+Close,Закрити,,short: about 12 letters fit
 Music and videos playing in your apps show here.,"Музика та відео, що грають у ваших застосунках, показуються тут.",,
 No channels in this playlist,У цьому плейлисті немає каналів,,
 Not a web address,Не веб-адреса,,short: about 23 letters fit
@@ -798,9 +848,8 @@ Every 6 hours,Кожні 6 годин,,short: about 19 letters fit
 Every 12 hours,Кожні 12 годин,,short: about 20 letters fit
 Daily,Щодня,,short: about 12 letters fit
 Every 3 days,Кожні 3 дні,,short: about 18 letters fit
-Checking…,Перевірка…,,short: about 15 letters fit
-Close,Закрити,,short: about 12 letters fit
 Current,Поточний,,short: about 13 letters fit
+Checking…,Перевірка…,,short: about 15 letters fit
 Panda,Панда,,short: about 12 letters fit
 Cat,Кіт,,short: about 12 letters fit
 Dog,Пес,,short: about 12 letters fit
@@ -1223,6 +1272,33 @@ From %1$s,Із %1$s,,keep %1$s (filled in by Flow)
 Nothing Up Next,Далі нічого немає,,short: about 21 letters fit
 "Shows you start in your apps appear here, ready to resume.","Шоу, які ви почали в застосунках, з’являться тут для продовження.",,
 Apps that share what you watch with the TV fill it in.,"Застосунки, що діляться історією перегляду з ТВ, заповнюють цей розділ.",,
+Museum Art,Музейне мистецтво,,short: about 16 letters fit
+Could not load Museum Art,Не вдалося завантажити «Музейне мистецтво»,,
+Bing Daily,Bing: день,,short: about 16 letters fit
+Could not load Bing Daily,Не вдалося завантажити Bing,,
+Curated,Добірка,,short: about 13 letters fit
+NASA Space,NASA: космос,,short: about 16 letters fit
+%1$s · Space,%1$s · Космос,,keep %1$s (filled in by Flow)
+Could not load NASA Space,Не вдалося завантажити NASA: космос,,
+Could not reach Openverse,Openverse недоступний,,
+Public Domain,Суспільне надбання,,short: about 19 letters fit
+Photo by %1$s · Unsplash,Фото: %1$s · Unsplash,,keep %1$s (filled in by Flow)
+Wallpapers,Шпалери,,short: about 16 letters fit
+Nature,Природа,,short: about 12 letters fit
+Travel,Подорожі,,short: about 12 letters fit
+Architecture,Архітектура,,short: about 18 letters fit
+Textures,Текстури,,short: about 14 letters fit
+3D Renders,3D-рендери,,short: about 16 letters fit
+Film,Кіно,,short: about 12 letters fit
+Unsplash needs a key,Unsplash потрібен ключ,,short: about 26 letters fit
+Could not reach Unsplash,Unsplash недоступний,,short: about 30 letters fit
+Top Picks,Найкраще,,short: about 15 letters fit
+Abstract,Абстракція,,short: about 14 letters fit
+Sci-Fi,Фантастика,,short: about 12 letters fit
+Random,Випадкові,,short: about 12 letters fit
+Could not reach Wallhaven,Wallhaven недоступний,,
+Picture of the Day,Фото дня,,short: about 24 letters fit
+Could not load Picture of the Day,Не вдалося завантажити «Фото дня»,,
 Crossfade,Плавне згасання,,short: about 15 letters fit
 Slide,Зсув,,short: about 12 letters fit
 Parallax,Паралакс,,short: about 14 letters fit

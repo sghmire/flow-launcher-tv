@@ -245,6 +245,55 @@ Photos,Фото,,short: about 12 letters fit
 Video,Видео,,short: about 12 letters fit
 Featured,Подборка,,short: about 14 letters fit
 Automatic,Автоматически,,short: about 15 letters fit
+"No local wallpapers yet. Select ""Send from Phone"" to upload photos or videos.","Своих обоев пока нет. Выберите «Отправить с телефона», чтобы загрузить фото или видео.",,
+No wallpapers found.,Обои не найдены,,short: about 26 letters fit
+Load More,Ещё,,short: about 15 letters fit
+In Rotate ✓,В ротации ✓,,short: about 17 letters fit
+Add to Rotate,В ротацию,,short: about 19 letters fit
+Applying…,Применение…,,short: about 15 letters fit
+Set as Wallpaper,Сделать обоями,,short: about 22 letters fit
+Wallpaper updated,Обои обновлены,,short: about 23 letters fit
+Saving…,Сохранение…,,short: about 13 letters fit
+Removed from Rotate,Убрано из ротации,,short: about 25 letters fit
+Added to Rotate,Добавлено в ротацию,,short: about 21 letters fit
+Added to Rotate. Turn it on in Settings › Wallpaper › Rotate,Добавлено в ротацию. Включите её в разделе «Настройки › Обои › Ротация»,,
+Could not download wallpaper,Не удалось загрузить обои,,
+Delete this wallpaper?,Удалить эти обои?,,short: about 28 letters fit
+It's removed from Flow Wall and from Rotate. This can't be undone.,Они будут удалены из Flow Wall и из ротации. Отменить нельзя.,,
+Deleted from Flow Wall,Удалено из Flow Wall,,short: about 28 letters fit
+Could not delete this wallpaper,Не удалось удалить эти обои,,
+Received %1$s and set it as the wallpaper · %2$d sent,"Получено: %1$s, установлено как обои · отправлено: %2$d",,keep %1$s %2$d (filled in by Flow)
+Received %1$s · %2$d sent,Получено: %1$s · отправлено: %2$d,,keep %1$s %2$d (filled in by Flow)
+Wallpaper received & applied,Обои получены и установлены,,
+Saved %1$s,Сохранено: %1$s,,keep %1$s (filled in by Flow)
+Sources updated,Источники обновлены,,short: about 21 letters fit
+Connect TV to Wi-Fi or Ethernet first,Сначала подключите телевизор к Wi-Fi или Ethernet,,
+Sources,Источники,,short: about 13 letters fit
+Send from Phone,Отправить с телефона,,short: about 21 letters fit
+1. Connect your phone to the same Wi-Fi.,1. Подключите телефон к той же сети Wi-Fi.,,
+2. Scan this QR code with your phone camera.,2. Отсканируйте этот QR-код камерой телефона.,,
+"3. Turn sources on or off, and paste API keys.","3. Включайте и отключайте источники, вставляйте API-ключи.",,
+3. Pick photos or videos to send straight to Flow Wall.,"3. Выберите фото или видео, чтобы отправить их прямо во Flow Wall.",,
+Waiting for changes…,Ожидание изменений…,,short: about 26 letters fit
+Waiting for uploads…,Ожидание загрузок…,,short: about 26 letters fit
+Daily & Curated,Ежедневно и подборка,,short: about 21 letters fit
+Explore,Обзор,,short: about 13 letters fit
+My Media,Мои медиа,,short: about 14 letters fit
+Hide Home UI,Скрыть интерфейс,,short: about 18 letters fit
+Preview Home,Вид на главном,,short: about 18 letters fit
+No sources are turned on here.,Здесь нет включённых источников.,,
+Search wallpapers…,Поиск обоев…,,short: about 24 letters fit
+"Saved wallpapers, phone uploads, and photos or videos on this TV.","Сохранённые обои, загрузки с телефона, а также фото и видео на этом телевизоре.",,
+Loading wallpapers…,Загрузка обоев…,,short: about 25 letters fit
+Loading…,Загрузка…,,short: about 14 letters fit
+Video · %1$s,Видео · %1$s,,keep %1$s (filled in by Flow)
+Photo · %1$s,Фото · %1$s,,keep %1$s (filled in by Flow)
+TV Video · %1$s,Видео ТВ · %1$s,,keep %1$s (filled in by Flow)
+TV Photo · %1$s,Фото ТВ · %1$s,,keep %1$s (filled in by Flow)
+TV Video,Видео ТВ,,short: about 14 letters fit
+TV Photo,Фото ТВ,,short: about 14 letters fit
+Could not decode wallpaper,Не удалось прочитать обои,,
+Download failed,Ошибка загрузки,,short: about 21 letters fit
 No guide information,Нет информации о телепрограмме,,short: about 26 letters fit
 Control Center,Центр управления,,short: about 20 letters fit
 Loading apps…,Загрузка приложений…,,short: about 19 letters fit
@@ -750,11 +799,7 @@ Enter a username,Введите имя пользователя,,short: about 22
 Enter a name,Введите название,,short: about 18 letters fit
 ◀ ▶  Guide,◀ ▶  Программа,,short: about 16 letters fit
 Behind live,Отставание от эфира,,short: about 17 letters fit
-Search channels,Поиск каналов,,short: about 21 letters fit
-Leave blank to clear search.,"Оставьте пустым, чтобы сбросить поиск.",,
-Channel name,Название канала,,short: about 18 letters fit
-Type a channel name…,Введите название канала…,,short: about 26 letters fit
-Categories,Категории,,short: about 16 letters fit
+Search channels…,Поиск каналов…,,short: about 22 letters fit
 Hide category,Скрыть категорию,,short: about 19 letters fit
 Its channels stay in All channels,Её каналы останутся в разделе «Все каналы»,,
 "No playlists yet.
@@ -778,7 +823,6 @@ Default user agent,Агент пользователя по умолчанию,,
 User agent: %1$s,Агент пользователя: %1$s,,keep %1$s (filled in by Flow)
 Show channel,Показать канал,,short: about 18 letters fit
 Hide channel,Скрыть канал,,short: about 18 letters fit
-Loading…,Загрузка…,,short: about 14 letters fit
 Referer,Referer,,short: about 13 letters fit
 This channel isn't available right now,Этот канал сейчас недоступен,,
 ❚❚  Paused,❚❚  Пауза,,short: about 16 letters fit
@@ -790,6 +834,12 @@ No subtitles on this channel,У этого канала нет субтитро�
 Subtitles,Субтитры,,short: about 15 letters fit
 Reload channel,Перезагрузить канал,,short: about 20 letters fit
 Back to channels,Назад к каналам,,short: about 22 letters fit
+Flow Launcher Required,Требуется Flow Launcher,,short: about 28 letters fit
+Set Flow as Default Launcher,Установите Flow лаунчером по умолчанию,,
+FlowTV is a companion app for Flow Launcher. Install Flow Launcher on your TV to use FlowTV.,"FlowTV — приложение-компаньон для Flow Launcher. Установите Flow Launcher на ваш ТВ, чтобы пользоваться FlowTV.",,
+FlowTV requires Flow Launcher to be set as your TV's default Home launcher.,Для работы FlowTV необходимо установить Flow Launcher в качестве домашнего экрана по умолчанию.,,
+Open Flow Launcher,Открыть Flow Launcher,,short: about 24 letters fit
+Close,Закрыть,,short: about 12 letters fit
 Music and videos playing in your apps show here.,"Здесь отображаются музыка и видео, воспроизводимые в ваших приложениях.",,
 No channels in this playlist,В этом плейлисте нет каналов,,
 Not a web address,Неверный веб-адрес,,short: about 23 letters fit
@@ -798,9 +848,8 @@ Every 6 hours,Каждые 6 часов,,short: about 19 letters fit
 Every 12 hours,Каждые 12 часов,,short: about 20 letters fit
 Daily,Ежедневно,,short: about 12 letters fit
 Every 3 days,Каждые 3 дня,,short: about 18 letters fit
-Checking…,Проверка…,,short: about 15 letters fit
-Close,Закрыть,,short: about 12 letters fit
 Current,Текущий,,short: about 13 letters fit
+Checking…,Проверка…,,short: about 15 letters fit
 Panda,Панда,,short: about 12 letters fit
 Cat,Кот,,short: about 12 letters fit
 Dog,Собака,,short: about 12 letters fit
@@ -1223,6 +1272,33 @@ From %1$s,Из %1$s,,keep %1$s (filled in by Flow)
 Nothing Up Next,Далее ничего нет,,short: about 21 letters fit
 "Shows you start in your apps appear here, ready to resume.","Здесь отображаются передачи, которые вы начали смотреть в приложениях, чтобы можно было продолжить просмотр.",,
 Apps that share what you watch with the TV fill it in.,"Содержимое заполняется приложениями, которые передают телевизору информацию о том, что вы смотрите.",,
+Museum Art,Музейное искусство,,short: about 16 letters fit
+Could not load Museum Art,Не удалось загрузить «Музейное искусство»,,
+Bing Daily,Bing: день,,short: about 16 letters fit
+Could not load Bing Daily,Не удалось загрузить Bing,,
+Curated,Подборка,,short: about 13 letters fit
+NASA Space,NASA: космос,,short: about 16 letters fit
+%1$s · Space,%1$s · Космос,,keep %1$s (filled in by Flow)
+Could not load NASA Space,Не удалось загрузить NASA: космос,,
+Could not reach Openverse,Openverse недоступен,,
+Public Domain,Общественное достояние,,short: about 19 letters fit
+Photo by %1$s · Unsplash,Фото: %1$s · Unsplash,,keep %1$s (filled in by Flow)
+Wallpapers,Обои,,short: about 16 letters fit
+Nature,Природа,,short: about 12 letters fit
+Travel,Путешествия,,short: about 12 letters fit
+Architecture,Архитектура,,short: about 18 letters fit
+Textures,Текстуры,,short: about 14 letters fit
+3D Renders,3D-рендеры,,short: about 16 letters fit
+Film,Кино,,short: about 12 letters fit
+Unsplash needs a key,Unsplash нужен ключ,,short: about 26 letters fit
+Could not reach Unsplash,Unsplash недоступен,,short: about 30 letters fit
+Top Picks,Лучшее,,short: about 15 letters fit
+Abstract,Абстракция,,short: about 14 letters fit
+Sci-Fi,Фантастика,,short: about 12 letters fit
+Random,Случайные,,short: about 12 letters fit
+Could not reach Wallhaven,Wallhaven недоступен,,
+Picture of the Day,Фото дня,,short: about 24 letters fit
+Could not load Picture of the Day,Не удалось загрузить «Фото дня»,,
 Crossfade,Плавное растворение,,short: about 15 letters fit
 Slide,Скольжение,,short: about 12 letters fit
 Parallax,Параллакс,,short: about 14 letters fit
