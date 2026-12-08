@@ -19,7 +19,6 @@ Update couldn't be installed,Не вдалося встановити оновл
 Right Away,Одразу,,short: about 16 letters fit
 Weekly,Щотижня,,short: about 12 letters fit
 Monthly,Щомісяця,,short: about 13 letters fit
-Off,Вимк.,,short: about 12 letters fit
 Charcoal,Вугільний,,short: about 14 letters fit
 Espresso,Еспресо,,short: about 14 letters fit
 Top bar,Верхня панель,,short: about 13 letters fit
@@ -40,6 +39,7 @@ App switch button,Перемикач застосунків,,short: about 23 let
 Captions button,Кнопка субтитрів,,short: about 21 letters fit
 Info button,Кнопка інфо,,short: about 17 letters fit
 Button %d,Кнопка %d,,keep %d (filled in by Flow)
+Off,Вимк.,,short: about 12 letters fit
 Open an app,Відкрити застосунок,,short: about 17 letters fit
 App not installed,Застосунок не встановлено,,short: about 23 letters fit
 Send %1$s,Надіслати %1$s,,keep %1$s (filled in by Flow)
@@ -101,32 +101,25 @@ Can't show this photo,Не вдається показати фото,,short: ab
 Couldn't allow access to files,Не вдалося надати доступ до файлів,,
 Find Flow in the list and turn it on,Знайдіть Flow у списку та увімкніть його,,
 Choose a Picture,Виберіть зображення,,short: about 22 letters fit
-Files,Файли,,short: about 12 letters fit
-File,Файл,,short: about 12 letters fit
 Allow Access to Files,Дозволити доступ до файлів,,short: about 27 letters fit
 Internal Storage,Внутрішня пам’ять,,short: about 22 letters fit
-THIS TV,ЦЕЙ ТВ,,short: about 13 letters fit
 USB DRIVES,USB-НАКОПИЧУВАЧІ,,short: about 16 letters fit
 No USB drive connected,USB-накопичувач не підключено,,short: about 28 letters fit
-Delete,Видалити,,short: about 12 letters fit
 "%1$s, and everything in the folders, are deleted. This can't be undone.",%1$s і весь вміст папок буде видалено. Цю дію неможливо скасувати.,,keep %1$s (filled in by Flow)
 %1$s is deleted. This can't be undone.,%1$s буде видалено. Цю дію неможливо скасувати.,,keep %1$s (filled in by Flow)
 %1$s are deleted. This can't be undone.,%1$s буде видалено. Цю дію неможливо скасувати.,,keep %1$s (filled in by Flow)
 Delete %1$s,Видалити %1$s,,keep %1$s (filled in by Flow)
 SELECTING,ВИБІР,,short: about 15 letters fit
-Done,Готово,,short: about 12 letters fit
 Move %1$s Here,Перемістити %1$s сюди,,keep %1$s (filled in by Flow)
 Paste %1$s Here,Вставити %1$s сюди,,keep %1$s (filled in by Flow)
 MOVING,ПЕРЕМІЩЕННЯ,,short: about 12 letters fit
 COPYING,КОПІЮВАННЯ,,short: about 13 letters fit
-Cancel,Скасувати,,short: about 12 letters fit
 Can't open this folder,Не вдається відкрити папку,,short: about 28 letters fit
 IN THIS FOLDER,У ЦІЙ ПАПЦІ,,short: about 20 letters fit
 And %1$d more,І ще %1$d,,keep %1$d (filled in by Flow)
 This folder is empty,Ця папка порожня,,short: about 26 letters fit
 Select Items,Вибрати елементи,,short: about 18 letters fit
 FOLDER,ПАПКА,,short: about 12 letters fit
-New Folder,Нова папка,,short: about 16 letters fit
 %1$s uses %2$s,%1$s займає %2$s,,keep %1$s %2$s (filled in by Flow)
 This picture couldn't be opened,Не вдалося відкрити це зображення,,
 No pictures here,Тут немає зображень,,short: about 22 letters fit
@@ -135,8 +128,6 @@ No longer here,Більше не існує,,short: about 20 letters fit
 %d Items,%d елементів,,keep %d (filled in by Flow)
 Select a file or folder first,Спочатку виберіть файл або папку,,
 Select None,Зняти вибір,,short: about 17 letters fit
-Select All,Вибрати все,,short: about 16 letters fit
-Use as App Picture,Як іконку застосунку,,short: about 24 letters fit
 Rename,Перейменувати,,short: about 12 letters fit
 ORGANIZE,УПОРЯДКУВАТИ,,short: about 14 letters fit
 Copy,Копіювати,,short: about 12 letters fit
@@ -146,8 +137,6 @@ The file is deleted. This can't be undone.,Файл буде видалено. �
 Delete “%1$s”,Видалити «%1$s»,,keep %1$s (filled in by Flow)
 Select,Вибрати,,short: about 12 letters fit
 Items,Елементи,,short: about 12 letters fit
-Size,Розмір,,short: about 12 letters fit
-INFO,ІНФО,,short: about 12 letters fit
 Modified,Змінено,,short: about 14 letters fit
 In,У,,short: about 12 letters fit
 Flow needs access to files on this TV and USB drives. With Shizuku it allows itself; otherwise on Android's page.,Flow потрібен доступ до файлів на цьому ТВ і USB-накопичувачах. Із Shizuku він надається автоматично; інакше — на сторінці Android.,,
@@ -160,13 +149,11 @@ Flow needs access to files on this TV and USB drives. With Shizuku it allows its
 A picture for %1$s's tile. A photo fills the tile; a logo with a clear background sits on a dark plate.,Зображення для плитки %1$s. Фото заповнює плитку; логотип із прозорим фоном розміщується на темній підкладці.,,keep %1$s (filled in by Flow)
 "Files on this TV and on USB drives. Hold Select on a file or folder to rename, copy, move or delete it.","Файли на цьому ТВ та USB-накопичувачах. Утримуйте «Вибрати» на файлі чи папці, щоб перейменувати, скопіювати, перемістити або видалити.",,
 "Hold Select on a file or folder to rename, copy, move or delete it.","Утримуйте «Вибрати» на файлі чи папці, щоб перейменувати, скопіювати, перемістити або видалити.",,
-%1$s free of %2$s,Вільно %1$s із %2$s,,keep %1$s %2$s (filled in by Flow)
 No app on this TV opens this file,На цьому ТВ немає застосунку для відкриття цього файлу,,
 No app on this TV opens %1$s files,На цьому ТВ немає застосунку для відкриття файлів %1$s,,keep %1$s (filled in by Flow)
 "Allow Flow to install apps, then select Install again.","Дозвольте Flow встановлювати застосунки, потім знову виберіть «Встановити».",,
 Allow 'Install unknown apps' for Flow in Android Settings.,Дозвольте «Встановлення невідомих застосунків» для Flow у налаштуваннях Android.,,
 Installing %1$s…,Встановлення %1$s…,,keep %1$s (filled in by Flow)
-Name,Назва,,short: about 12 letters fit
 A name can't have a /,Назва не може містити /,,short: about 27 letters fit
 Something here is already called that,Тут уже є елемент із такою назвою,,
 Couldn't rename it,Не вдалося перейменувати,,short: about 24 letters fit
@@ -181,10 +168,7 @@ Couldn't move all of %1$s,Не вдалося перемістити все з %
 Couldn't copy all of %1$s,Не вдалося скопіювати все з %1$s,,keep %1$s (filled in by Flow)
 Deleted %1$s,Видалено %1$s,,keep %1$s (filled in by Flow)
 Couldn't delete all of %1$s,Не вдалося видалити все з %1$s,,keep %1$s (filled in by Flow)
-Get,Отримати,,short: about 12 letters fit
-Not available,Недоступно,,short: about 19 letters fit
 Update to %1$s,Оновити до %1$s,,keep %1$s (filled in by Flow)
-Open,Відкрити,,short: about 12 letters fit
 %1$s isn't available to download yet,%1$s ще недоступно для завантаження,,keep %1$s (filled in by Flow)
 "Allow Flow to install apps, then select %1$s again.","Дозвольте Flow встановлювати застосунки, потім знову виберіть %1$s.",,keep %1$s (filled in by Flow)
 Turn on 'Install unknown apps' for Flow in Android Settings.,Увімкніть «Встановлення невідомих застосунків» для Flow у налаштуваннях Android.,,
@@ -224,6 +208,7 @@ Go,Перейти,,short: about 12 letters fit
 Send,Надіслати,,short: about 12 letters fit
 Next,Далі,,short: about 12 letters fit
 Previous,Назад,,short: about 14 letters fit
+Done,Готово,,short: about 12 letters fit
 SPACE,ПРОБІЛ,,short: about 12 letters fit
 CLEAR,ОЧИСТИТИ,,short: about 12 letters fit
 That PIN isn't right,Неправильний PIN-код,,short: about 26 letters fit
@@ -239,12 +224,15 @@ PIN saved,PIN збережено,,short: about 15 letters fit
 Current PIN,Поточний PIN,,short: about 17 letters fit
 Enter the PIN you have now.,Введіть ваш поточний PIN-код.,,
 PIN,PIN,,short: about 12 letters fit
+Cancel,Скасувати,,short: about 12 letters fit
 Light,Світла,,short: about 12 letters fit
 Dark,Темна,,short: about 12 letters fit
 Photos,Фото,,short: about 12 letters fit
 Video,Відео,,short: about 12 letters fit
 Featured,Рекомендовані,,short: about 14 letters fit
 Automatic,Автоматично,,short: about 15 letters fit
+Loading wallpapers…,Завантаження шпалер…,,short: about 25 letters fit
+Loading…,Завантаження…,,short: about 14 letters fit
 "No local wallpapers yet. Select ""Send from Phone"" to upload photos or videos.","Власних шпалер ще немає. Виберіть «Надіслати з телефона», щоб завантажити фото чи відео.",,
 No wallpapers found.,Шпалер не знайдено,,short: about 26 letters fit
 Load More,Ще,,short: about 15 letters fit
@@ -260,6 +248,7 @@ Added to Rotate. Turn it on in Settings › Wallpaper › Rotate,Додано д
 Could not download wallpaper,Не вдалося завантажити шпалери,,
 Delete this wallpaper?,Видалити ці шпалери?,,short: about 28 letters fit
 It's removed from Flow Wall and from Rotate. This can't be undone.,Їх буде прибрано з Flow Wall і з ротації. Скасувати не можна.,,
+Delete,Видалити,,short: about 12 letters fit
 Deleted from Flow Wall,Видалено з Flow Wall,,short: about 28 letters fit
 Could not delete this wallpaper,Не вдалося видалити ці шпалери,,
 Received %1$s and set it as the wallpaper · %2$d sent,"Отримано: %1$s, встановлено як шпалери · надіслано: %2$d",,keep %1$s %2$d (filled in by Flow)
@@ -268,8 +257,6 @@ Wallpaper received & applied,Шпалери отримано й застосов
 Saved %1$s,Збережено: %1$s,,keep %1$s (filled in by Flow)
 Sources updated,Джерела оновлено,,short: about 21 letters fit
 Connect TV to Wi-Fi or Ethernet first,Спершу під'єднайте телевізор до Wi-Fi або Ethernet,,
-Sources,Джерела,,short: about 13 letters fit
-Send from Phone,Надіслати з телефона,,short: about 21 letters fit
 1. Connect your phone to the same Wi-Fi.,1. Під'єднайте телефон до тієї ж мережі Wi-Fi.,,
 2. Scan this QR code with your phone camera.,2. Відскануйте цей QR-код камерою телефона.,,
 "3. Turn sources on or off, and paste API keys.",3. Вмикайте чи вимикайте джерела й вставляйте ключі API.,,
@@ -279,13 +266,14 @@ Waiting for uploads…,Очікування завантажень…,,short: ab
 Daily & Curated,Щодня й добірка,,short: about 21 letters fit
 Explore,Огляд,,short: about 13 letters fit
 My Media,Мої медіа,,short: about 14 letters fit
+Shuffle,Випадково,,short: about 13 letters fit
+Sources,Джерела,,short: about 13 letters fit
+Send from Phone,Надіслати з телефона,,short: about 21 letters fit
 Hide Home UI,Сховати інтерфейс,,short: about 18 letters fit
 Preview Home,Вигляд на головному,,short: about 18 letters fit
 No sources are turned on here.,Тут немає увімкнених джерел.,,
 Search wallpapers…,Пошук шпалер…,,short: about 24 letters fit
 "Saved wallpapers, phone uploads, and photos or videos on this TV.","Збережені шпалери, завантаження з телефона, а також фото й відео на цьому телевізорі.",,
-Loading wallpapers…,Завантаження шпалер…,,short: about 25 letters fit
-Loading…,Завантаження…,,short: about 14 letters fit
 Video · %1$s,Відео · %1$s,,keep %1$s (filled in by Flow)
 Photo · %1$s,Фото · %1$s,,keep %1$s (filled in by Flow)
 TV Video · %1$s,Відео ТБ · %1$s,,keep %1$s (filled in by Flow)
@@ -300,6 +288,7 @@ Loading apps…,Завантаження…,,short: about 19 letters fit
 Starting services…,Запуск служб…,,short: about 24 letters fit
 Loading %1$s's apps…,Завантаження застосунків %1$s…,,keep %1$s (filled in by Flow)
 Home Screen,Головний екран,,short: about 17 letters fit
+New Folder,Нова папка,,short: about 16 letters fit
 Edit Home Screen,Змінити головний екран,,short: about 22 letters fit
 Category…,Категорія…,,short: about 15 letters fit
 Move to…,Перемістити…,,short: about 14 letters fit
@@ -310,6 +299,7 @@ App name,Назва застосунку,,short: about 14 letters fit
 Hide %1$s,Сховати %1$s,,keep %1$s (filled in by Flow)
 Delete App,Видалити,,short: about 16 letters fit
 This app cannot be deleted,Цей застосунок неможливо видалити,,
+Your Photo,Ваше фото,,short: about 16 letters fit
 Rename Folder,Перейменувати папку,,short: about 19 letters fit
 Folder name,Назва папки,,short: about 17 letters fit
 Turn on Flow in Accessibility to use the sleep timer,Увімкніть Flow у Спеціальних можливостях для таймера сну,,
@@ -337,7 +327,7 @@ Update now,Оновити зараз,,short: about 16 letters fit
 Later,Пізніше,,short: about 12 letters fit
 Skip this version,Пропустити цю версію,,short: about 23 letters fit
 Flow Like,У стилі Flow,,short: about 15 letters fit
-Apple TV,Apple TV,,short: about 14 letters fit
+Zoom,Масштаб,,short: about 12 letters fit
 Couldn't open that,Не вдалося відкрити,,short: about 24 letters fit
 Home Button,Кнопка «Додому»,,short: about 17 letters fit
 Active,Активно,,short: about 12 letters fit
@@ -410,11 +400,14 @@ Refraction,Заломлення,,short: about 16 letters fit
 Colour Split,Розщеплення кольору,,short: about 18 letters fit
 Motion Effects,Ефекти руху,,short: about 20 letters fit
 Show App Icon,Іконка застосунку,,short: about 19 letters fit
-Update Reminders,Нагадування про оновл.,,short: about 22 letters fit
-Get More Flow Apps,Інші застосунки Flow,,short: about 24 letters fit
+Make Flow Default,Зробити Flow основним,,short: about 23 letters fit
 About Flow,Про Flow,,short: about 16 letters fit
 Language,Мова,,short: about 14 letters fit
 TMDB,TMDB,,short: about 12 letters fit
+Manage from Phone,Керувати з телефона,,short: about 23 letters fit
+Update Reminders,Нагадування про оновл.,,short: about 22 letters fit
+Get More Flow Apps,Інші застосунки Flow,,short: about 24 letters fit
+Play Store Beta,Бета в Play Store,,short: about 21 letters fit
 API Key,Ключ API,,short: about 13 letters fit
 Region,Регіон,,short: about 12 letters fit
 Use for Top Shelf,Для Top Shelf,,short: about 23 letters fit
@@ -431,12 +424,13 @@ Website,Вебсайт,,short: about 13 letters fit
 App info,Про застосунок,,short: about 14 letters fit
 Flow Photo,Фото Flow,,short: about 16 letters fit
 Flow Video,Відео Flow,,short: about 16 letters fit
-Your Photo,Ваше фото,,short: about 16 letters fit
 Your Video,Ваше відео,,short: about 16 letters fit
+Flow Wall Shuffle,Flow Wall Shuffle,,short: about 23 letters fit
 Rotate,Зміна,,short: about 12 letters fit
+Use Flow Wall Shuffle,Увімкнути Flow Wall Shuffle,,short: about 27 letters fit
+Change,Інтервал,,short: about 12 letters fit
 Use Rotation,Змінювати шпалери,,short: about 18 letters fit
 Order,Порядок,,short: about 12 letters fit
-Change,Інтервал,,short: about 12 letters fit
 Videos,Відео,,short: about 12 letters fit
 Use Featured,Рекомендовані,,short: about 18 letters fit
 Your Apps,Ваші застосунки,,short: about 15 letters fit
@@ -446,6 +440,7 @@ Allow photo and video access,Дозволити доступ до фото й в
 No videos on this TV,На цьому ТВ немає відео,,short: about 26 letters fit
 No photos on this TV,На цьому ТВ немає фото,,short: about 26 letters fit
 Clear All,Очистити все,,short: about 15 letters fit
+Select All,Вибрати все,,short: about 16 letters fit
 Allow video access,Дозволити доступ до відео,,short: about 24 letters fit
 Allow photo access,Дозволити доступ до фото,,short: about 24 letters fit
 Hidden Apps,Сховані застосунки,,short: about 17 letters fit
@@ -453,6 +448,7 @@ No hidden apps,Немає схованих,,short: about 20 letters fit
 No apps to hide,Немає що сховати,,short: about 21 letters fit
 General,Загальні,,short: about 13 letters fit
 Appearance,Оформлення,,short: about 16 letters fit
+THIS TV,ЦЕЙ ТВ,,short: about 13 letters fit
 APPEARANCE,ОФОРМЛЕННЯ,,short: about 16 letters fit
 STYLE,СТИЛЬ,,short: about 12 letters fit
 MOTION & SOUND,РУХ І ЗВУК,,short: about 20 letters fit
@@ -466,6 +462,8 @@ NOW PLAYING,ЗАРАЗ ГРАЄ,,short: about 17 letters fit
 YOURS,ВАШІ,,short: about 12 letters fit
 ROTATION,РОТАЦІЯ,,short: about 14 letters fit
 FROM YOUR APPS,ІЗ ВАШИХ ЗАСТОСУНКІВ,,short: about 20 letters fit
+FROM FLOW WALL,З FLOW WALL,,short: about 20 letters fit
+SOURCES,ДЖЕРЕЛА,,short: about 13 letters fit
 OPENING,ВІДКРИТТЯ,,short: about 13 letters fit
 INCLUDED,У РОТАЦІЇ,,short: about 14 letters fit
 APPS WITH CONTENT,ЗАСТОСУНКИ З КОНТЕНТОМ,,short: about 23 letters fit
@@ -509,34 +507,35 @@ Softer behind,М’якший фон,,short: about 19 letters fit
 Experimental · Live,Експерим. · Наживо,,short: about 25 letters fit
 Automatic (%1$s),Автоматично (%1$s),,keep %1$s (filled in by Flow)
 Try again,Спробувати ще,,short: about 15 letters fit
-Unavailable,Недоступно,,short: about 17 letters fit
-Needs TMDB key,Потрібен ключ TMDB,,short: about 20 letters fit
 1 Page,1 сторінка,,short: about 12 letters fit
 %d Pages,%d стор.,,keep %d (filled in by Flow)
+Unavailable,Недоступно,,short: about 17 letters fit
+Needs TMDB key,Потрібен ключ TMDB,,short: about 20 letters fit
 None installed,Не встановлено,,short: about 20 letters fit
-Shuffle,Випадково,,short: about 13 letters fit
 In turn,По черзі,,short: about 13 letters fit
 %1$d of %2$d,%1$d із %2$d,,keep %1$d %2$d (filled in by Flow)
 Hidden,Сховано,,short: about 12 letters fit
 Ignored,Ігноровано,,short: about 13 letters fit
 Unhide,Показати,,short: about 12 letters fit
+12-hour with AM/PM,12-год з AM/PM,,short: about 24 letters fit
 "The country TMDB's lists are for, as two letters (US, GB, DE, IN). Leave blank to follow this TV.","Країна для списків TMDB, двома літерами (US, GB, DE, IN). Залиште порожнім, щоб стежити за цим телевізором.",,
 "Use two letters, like US or GB","Введіть дві літери, наприклад US або GB",,
-12-hour with AM/PM,12-год з AM/PM,,short: about 24 letters fit
 Country code,Код країни,,short: about 18 letters fit
 Save,Зберегти,,short: about 12 letters fit
+"Scan the code with a phone on the same Wi-Fi to send pictures, add API keys and keep backups. It works while this shows.","Відскануйте код телефоном у тій самій мережі Wi-Fi, щоб надсилати зображення, додавати API-ключі та зберігати резервні копії. Працює, поки це вікно відкрите.",,
 TMDB API Key,API-ключ TMDB,,short: about 18 letters fit
 "Upgrades Top Shelf artwork, ratings, descriptions and trailers. Uses the TMDB API (not endorsed by TMDB). Leave blank to turn off.","Покращує обкладинки, рейтинги, описи та трейлери в Top Shelf. Використовує API TMDB (не схвалено TMDB). Залиште порожнім, щоб вимкнути.",,
 API key or token,API-ключ або токен,,short: about 22 letters fit
 Open Permissions and allow TV listings access,Відкрийте «Дозволи» та надайте доступ до телепрограм,,
 Content access settings are unavailable on this TV,Налаштування доступу до контенту недоступні на цьому ТВ,,
 Content access is off. Select Content access to try again.,"Доступ до контенту вимкнено. Виберіть «Доступ до контенту», щоб спробувати ще раз.",,
-Glass (tvOS 27 Like),Скло (як у tvOS 27),,short: about 26 letters fit
-Translucent (tvOS 18 Like),Напівпрозоре (як у tvOS 18),,
+Glass,Скло,,short: about 12 letters fit
+Translucent,Напівпрозорий,,short: about 17 letters fit
 Opaque,Непрозорий,,short: about 12 letters fit
 Reduced Transparency,Менше прозорості,,short: about 26 letters fit
 Reduced Motion,Менше руху,,short: about 20 letters fit
 Matte,Матовий,,short: about 12 letters fit
+Frosted panels,Матові панелі,,short: about 20 letters fit
 "Flat, no animations","Плаский, без анімацій",,short: about 25 letters fit
 "Flat, lighter","Плаский, легший",,short: about 19 letters fit
 1 button,1 кнопка,,short: about 14 letters fit
@@ -558,10 +557,12 @@ Pick videos to rotate first,Спочатку виберіть відео для 
 Pick photos or videos first,Спочатку виберіть фото або відео,,
 Rotation is on,Ротацію увімкнено,,short: about 20 letters fit
 Your rotation has videos,У ротації є відео,,short: about 30 letters fit
+Getting photos from Flow Wall…,Завантаження фото з Flow Wall…,,
+Couldn't get photos right now. Flow Wall Shuffle tries again later,Не вдалося отримати фото. Flow Wall Shuffle спробує пізніше,,
 Your video is set,Ваше відео вибрано,,short: about 23 letters fit
 Video wallpapers play,Відеошпалери відтворюються,,short: about 27 letters fit
-"%1$s needs Android 12 or newer, and this TV runs Android %2$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent (tvOS 18 Like).","%1$s потребує Android 12 або новішої версії, а на цьому ТВ — Android %2$s. Тут скло відображається як «Прозоре скло»: прозоре, без розмиття. Для матового ефекту виберіть «Напівпрозоре (як у tvOS 18)».",,keep %1$s %2$s (filled in by Flow)
-"Liquid, Frosted and Ultra Liquid Glass need Android 12 or newer, and this TV runs Android %1$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent (tvOS 18 Like).","«Рідке», «Матове» та «Ультра рідке скло» потребують Android 12 або новішої версії, а на цьому ТВ — Android %1$s. Тут скло відображається як «Прозоре скло»: прозоре, без розмиття. Для матового ефекту виберіть «Напівпрозоре (як у tvOS 18)».",,keep %1$s (filled in by Flow)
+"%1$s needs Android 12 or newer, and this TV runs Android %2$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","Для «%1$s» потрібен Android 12 або новіший, а на цьому ТБ — Android %2$s. Тут Скло показується як Прозоре скло: без розмиття. Для матового вигляду оберіть Напівпрозорий.",,keep %1$s %2$s (filled in by Flow)
+"Liquid, Frosted and Ultra Liquid Glass need Android 12 or newer, and this TV runs Android %1$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","Рідке, матове та ультрарідке скло потребують Android 12 або новіший, а на цьому ТБ — Android %1$s. Тут Скло показується як Прозоре скло: без розмиття. Для матового вигляду оберіть Напівпрозорий.",,keep %1$s (filled in by Flow)
 Clear Glass on this TV,Прозоре скло на цьому ТВ,,short: about 28 letters fit
 Use Clear Glass,Прозоре скло,,short: about 21 letters fit
 Use Translucent,Напівпрозоре,,short: about 21 letters fit
@@ -582,7 +583,7 @@ Accessibility settings are unavailable,Налаштування спеціаль
 Couldn't give %1$s,Не вдалося надати %1$s,,keep %1$s (filled in by Flow)
 Couldn't take away %1$s,Не вдалося прибрати %1$s,,keep %1$s (filled in by Flow)
 No web browser on this TV. Visit %1$s on your phone.,На цьому ТВ немає браузера. Відкрийте %1$s на телефоні.,,keep %1$s (filled in by Flow)
-Apple TV like,Як Apple TV,,short: about 19 letters fit
+Classic Stage,Класична сцена,,short: about 19 letters fit
 Flow like,У стилі Flow,,short: about 15 letters fit
 Wallpaper,Шпалери,,short: about 15 letters fit
 Layout reset to defaults,Макет скинуто за замовч.,,short: about 30 letters fit
@@ -609,6 +610,7 @@ Choose Icon,Вибрати іконку,,short: about 17 letters fit
 From Photos,Із фото,,short: about 17 letters fit
 %1$s needs the PIN to leave,Для виходу з %1$s потрібен PIN-код,,keep %1$s (filled in by Flow)
 %1$s is no longer a kids profile,%1$s більше не є дитячим профілем,,keep %1$s (filled in by Flow)
+Photos from Flow Wall,Фото з Flow Wall,,short: about 27 letters fit
 Art from your apps,Обкладинки застосунків,,short: about 24 letters fit
 Content access needed,Потрібен доступ до контенту,,short: about 27 letters fit
 Pick photos and videos,Виберіть фото та відео,,short: about 28 letters fit
@@ -630,8 +632,9 @@ Settings,Налаштування,,short: about 14 letters fit
 Choose what Home and the app grid sit on. The grid shows it softly blurred. Featured: art from your apps' picks.,Виберіть фон для головного екрана та сітки застосунків. Сітка м’яко розмиває його. «Рекомендовані»: обкладинки з добірок ваших застосунків.,,
 "Tick what Featured shows; tick Your Apps too to mix in your apps' picks. TMDB's lists refresh once a day. Browse with Up: Up from the dock pages through them, Up again for a trailer.","Позначте, що показує Featured; позначте й Ваші застосунки, щоб додати їхні добірки. Списки TMDB оновлюються раз на день. Гортати вгору: кнопка Вгору з дока гортає їх, ще раз Вгору — трейлер.",,
 "TMDB adds artwork, title logos, details and trailers to the Top Shelf and Featured. Your apps' show titles are looked up; Featured's lists are read once a day. Uses the TMDB API but isn't endorsed or certified by TMDB.","TMDB додає обкладинки, логотипи назв, подробиці й трейлери до Top Shelf і Featured. Назви передач ваших застосунків шукаються в TMDB; списки Featured читаються раз на день. Використовує API TMDB, але не схвалено й не сертифіковано TMDB.",,
+"Random photos from Flow Wall's sources, saved ahead so a change never waits. Each source is asked only now and then. Unsplash shows here once its key is in.","Випадкові фото з джерел Flow Wall, збережені заздалегідь, щоб зміна ніколи не чекала. До кожного джерела звертаємося лише зрідка. Unsplash з'явиться тут, щойно буде додано його ключ.",,
 "Art from your apps' picks: a new one as Home opens and, with Change, on a timer. Order: in turn or shuffled. Press OK on Transition to change its style.","Обкладинки з добірок ваших застосунків: нова під час відкриття головного екрана та за таймером («Інтервал»). «Порядок»: по черзі або випадково. Натисніть OK на «Перехід», щоб змінити стиль.",,
-"How the picture behind Home changes as focus moves: onto an app's art or Apple TV like stage, from app to app, and off it back to the wallpaper. Press OK to change a style.","Як змінюється фон головного екрана під час руху фокуса: на обкладинку застосунку чи сцену в стилі Apple TV, між застосунками та назад до шпалер. Натисніть OK, щоб змінити стиль.",,
+"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, and off it back to the wallpaper. Press OK to change a style.","Як змінюється фон під час переміщення фокусу: до оформлення застосунку чи Класичної сцени, між застосунками та назад до шпалер. Натисніть OK, щоб змінити стиль.",,
 "Choose where Now Playing shows: on Home, in Control Center, in both, or off. Immersive: after a while, the dock slides away and the music takes the screen. Press OK on the progress bar to minimize the widget to Control Center.","Виберіть, де показувати «Зараз грає»: на головному екрані, у Центрі керування, в обох місцях або вимкнути. «Імерсивний»: через деякий час док ховається, і музика займає весь екран. Натисніть OK на шкалі, щоб згорнути віджет у Центр керування.",,
 Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,"Виберіть, що показувати на головному екрані. Top Shelf: область над доком для вибраного застосунку. «Упорядкувати»: сортування або групування сітки застосунків.",,
 "Photos and videos on this TV, in turn or shuffled (Order). Select Change for how often. Videos play with High Quality effects.","Фото та відео на цьому ТВ, по черзі або випадково («Порядок»). Виберіть «Інтервал» для частоти зміни. Відео відтворюються з ефектами високої якості.",,
@@ -666,17 +669,17 @@ Select an app to hide it from Home. Restore apps from Hidden Apps at the top.,"�
 Select a hidden app to restore it to Home. Your app order and appearance are preserved.,"Виберіть схований застосунок, щоб повернути його на головний екран. Порядок і вигляд застосунків збережуться.",,
 "Select an app to keep it out of Recents, even when it opens by itself. It stays on Home. Select it again to show it.","Виберіть застосунок, щоб не показувати його в «Недавніх», навіть якщо він відкривається сам. Він залишиться на головному екрані. Виберіть ще раз, щоб знову показувати.",,
 Select an app to exclude it from Now Playing. Useful for video apps that don't play in the background. Select it again to show it.,"Виберіть застосунок, щоб виключити його із «Зараз грає». Корисно для відеозастосунків, що не грають у фоні. Виберіть ще раз, щоб знову показувати.",,
-"See each app's last screen in Recent apps. Turn on Flow in Accessibility. Greyed out? In Flow's App info, open the menu and allow restricted settings.",Переглядайте останній екран кожного застосунку в «Недавніх». Увімкніть Flow у Спеціальних можливостях. Пункт неактивний? У «Про застосунок Flow» відкрийте меню та дозвольте обмежені налаштування.,,
-"How apps open and close. Flow Like grows the tile to full screen. Show App Icon: turn off for a clean zoom, no app icon and no colour behind it. Apple TV zooms Home away, as tvOS does. Off opens apps at once.","Як відкриваються й закриваються застосунки. «У стилі Flow» розгортає плитку на весь екран. «Іконка застосунку»: вимкніть для чистого масштабування без іконки й кольору фону. «Apple TV» віддаляє головний екран, як у tvOS. «Вимк.» відкриває миттєво.",,
-"Surface Material controls how Flow draws glass, translucency and motion. Layout lets you mix and match Settings rows, Control Center, Menus and Dock corners independently of the material.","«Матеріал поверхні» керує склом, напівпрозорістю та рухом у Flow. «Макет» дозволяє окремо комбінувати рядки налаштувань, Центр керування, меню та кути доку.",,
 Couldn't read %1$s's apps,Не вдалося прочитати застосунки %1$s,,keep %1$s (filled in by Flow)
+"See each app's last screen in Recent apps. Turn on Flow in Accessibility. Greyed out? In Flow's App info, open the menu and allow restricted settings.",Переглядайте останній екран кожного застосунку в «Недавніх». Увімкніть Flow у Спеціальних можливостях. Пункт неактивний? У «Про застосунок Flow» відкрийте меню та дозвольте обмежені налаштування.,,
+"How apps open and close. Flow Like grows the tile to full screen. Show App Icon: turn off for a clean zoom, no app icon and no colour behind it. Zoom pulls Home away before opening. Off opens apps at once.",Як відкриваються й закриваються застосунки. Стиль Flow розгортає плитку на весь екран. Показувати значок: вимкніть для чистого масштабування без значка й фону. Масштаб віддаляє головний екран перед відкриттям. Вимк. відкриває одразу.,,
+"Surface Material controls how Flow draws glass, translucency and motion. Layout lets you mix and match Settings rows, Control Center, Menus and Dock corners independently of the material.","«Матеріал поверхні» керує склом, напівпрозорістю та рухом у Flow. «Макет» дозволяє окремо комбінувати рядки налаштувань, Центр керування, меню та кути доку.",,
 "Flow turns light at the first time and dark at the second, every day. Press to move a time on by an hour.","Flow щодня переходить на світлу тему в перший час і на темну в другий. Натисніть, щоб пересунути час на годину вперед.",,
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
 Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","«Рідке скло» заломлює те, що за ним. «Прозоре скло» легше й плавніше. «Матове скло» пом’якшує строкатий фон. «Ультра рідке» (експериментальне): оптика повної роздільності та живе відео; його налаштування з’являться нижче.
 Відтінок: насиченість скла. Папки: чи прозорі плитки папок.",,keep the line breaks
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
-Navigation Sounds: a soft tick as you move, a click as you choose, as on Apple TV. Icon Depth: how raised the app tiles look.","Виберіть темний або світлий вигляд та шпалери. «Автоматично» перемикає їх за заданим часом. «Ефекти» налаштовують матеріал і глибину у Flow.
-Звуки навігації: м’який звук під час руху та клацання при виборі, як на Apple TV. Глибина іконок: наскільки об’ємними виглядають плитки.",,keep the line breaks
+Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Оберіть темне або світле оформлення та шпалери. Автоматично перемикає їх у заданий час. Ефекти задають матеріал і глибину.
+Звуки навігації: м'яке клацання під час переміщення й вибору. Глибина значків: об'єм плиток застосунків.",,keep the line breaks
 How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,Формат часу біля іконки дому. «Автоматично» відповідає 24-годинному налаштуванню ТВ. Капсула підлаштовується під час.,,
 How apps below the dock are arranged. The apps in the dock stay pinned. Manual restores your own order and folders.,Як упорядковано застосунки під доком. Застосунки в доці залишаються закріпленими. «Вручну» відновлює ваш власний порядок і папки.,,
 How many pages of six the dock holds. Press Left or Right twice at its end to turn to the next page.,"Скільки сторінок по шість застосунків вміщує док. Натисніть «Вліво» або «Вправо» двічі на краю, щоб перегорнути сторінку.",,
@@ -688,16 +691,17 @@ Couldn't add %1$s,Не вдалося додати %1$s,,keep %1$s (filled in by
 Added %1$s. Choose its apps.,Додано %1$s. Виберіть застосунки.,,keep %1$s (filled in by Flow)
 New Profile,Новий профіль,,short: about 17 letters fit
 A name for the person it's for.,"Ім’я людини, для якої цей профіль.",,
-Add,Додати,,short: about 12 letters fit
-Its apps' data and sign-ins in this profile are deleted. The apps stay on the TV for everyone else. This can't be undone.,Дані застосунків і входи в цьому профілі буде видалено. Застосунки залишаться на ТВ для всіх інших. Цю дію неможливо скасувати.,,
-Remove %1$s?,Видалити %1$s?,,keep %1$s (filled in by Flow)
-Remove,Видалити,,short: about 12 letters fit
+Name,Назва,,short: about 12 letters fit
 Your Privacy,Конфіденційність,,short: about 18 letters fit
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only to check GitHub for its own updates, to download Shizuku when you ask, to fetch app logos from Simple Icons, and to load artwork your apps publish. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow не відстежує вас. Тут немає аналітики, реклами чи облікових записів, і жодні дані про вас або ваші перегляди нікуди не надсилаються. Усі налаштування залишаються на цьому ТВ.
 
 Flow виходить у мережу лише щоб перевірити оновлення на GitHub, завантажити Shizuku за вашим запитом, отримати логотипи застосунків із Simple Icons та завантажити обкладинки від ваших застосунків. Ці сервери бачать звичайний запит із вашого ТВ, як будь-який вебсайт, і нічого більше.",,keep the line breaks
+Add,Додати,,short: about 12 letters fit
+Its apps' data and sign-ins in this profile are deleted. The apps stay on the TV for everyone else. This can't be undone.,Дані застосунків і входи в цьому профілі буде видалено. Застосунки залишаться на ТВ для всіх інших. Цю дію неможливо скасувати.,,
+Remove %1$s?,Видалити %1$s?,,keep %1$s (filled in by Flow)
+Remove,Видалити,,short: about 12 letters fit
 Removed %1$s,Видалено %1$s,,keep %1$s (filled in by Flow)
 Couldn't remove %1$s,Не вдалося видалити %1$s,,keep %1$s (filled in by Flow)
 Using Shizuku,Використання Shizuku,,short: about 19 letters fit
@@ -710,17 +714,13 @@ Show,Показувати,,short: about 12 letters fit
 Auto-hide,Автоприховування,,short: about 15 letters fit
 Hide,Сховати,,short: about 12 letters fit
 A Fun Project,Особистий проєкт,,short: about 19 letters fit
-"Flow is a personal project, made for fun and offered as it is, without warranty.
-
-It borrows the feel of tvOS because we like it, but it isn't made by, affiliated with or endorsed by Apple, and isn't trying to copy it. Apple and tvOS are trademarks of Apple Inc.","Flow — це особистий проєкт, створений для задоволення та наданий «як є», без гарантій.
-
-Він надихається атмосферою tvOS, бо вона нам подобається, але не створений, не пов’язаний і не схвалений Apple, і не намагається її копіювати. Apple і tvOS є торговими марками Apple Inc.",,keep the line breaks
-Settings in %1$s needs the PIN.,Для налаштувань у %1$s потрібен PIN-код.,,keep %1$s (filled in by Flow)
+"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow — особистий проєкт, створений для задоволення й надається як є, без гарантій.",,
 Manual,Вручну,,short: about 12 letters fit
 Name (A–Z),За назвою (А–Я),,short: about 16 letters fit
 Most Used,Найчастіші,,short: about 15 letters fit
 Category Folders,Папки категорій,,short: about 22 letters fit
 Categorized Grid,Сітка за категоріями,,short: about 22 letters fit
+Settings in %1$s needs the PIN.,Для налаштувань у %1$s потрібен PIN-код.,,keep %1$s (filled in by Flow)
 Install Date,За датою встановл.,,short: about 18 letters fit
 Show in Live TV,Показ у Live TV,,short: about 21 letters fit
 "Which playlist the Live TV tab shows, or all of them.","Який плейлист показує вкладка Live TV, або всі одразу.",,
@@ -797,6 +797,8 @@ Use a server address that starts with http:// or https://,"Використов�
 Enter a username,Введіть ім'я користувача,,short: about 22 letters fit
 "Now %1$s. Enter updated server, username and password.","Зараз %1$s. Введіть оновлені сервер, ім'я користувача та пароль.",,keep %1$s (filled in by Flow)
 Enter a name,Введіть назву,,short: about 18 letters fit
+Reload channel,Оновити канал,,short: about 20 letters fit
+Back to channels,До каналів,,short: about 22 letters fit
 ◀ ▶  Guide,◀ ▶  Програма,,short: about 16 letters fit
 Behind live,Із затримкою,,short: about 17 letters fit
 Search channels…,Пошук каналів…,,short: about 22 letters fit
@@ -832,19 +834,26 @@ Stereo,Стерео,,short: about 12 letters fit
 This channel has one audio track,На цьому каналі одна аудіодоріжка,,
 No subtitles on this channel,На цьому каналі немає субтитрів,,
 Subtitles,Субтитри,,short: about 15 letters fit
-Reload channel,Оновити канал,,short: about 20 letters fit
-Back to channels,До каналів,,short: about 22 letters fit
 Flow Launcher Required,Потрібен Flow Launcher,,short: about 28 letters fit
 Set Flow as Default Launcher,Встановіть Flow лаунчером за замовчуванням,,
 FlowTV is a companion app for Flow Launcher. Install Flow Launcher on your TV to use FlowTV.,"FlowTV — застосунок-компаньйон для Flow Launcher. Встановіть Flow Launcher на ваш ТВ, щоб користуватися FlowTV.",,
 FlowTV requires Flow Launcher to be set as your TV's default Home launcher.,Для роботи FlowTV потрібно встановити Flow Launcher як головний екран за замовчуванням.,,
 Open Flow Launcher,Відкрити Flow Launcher,,short: about 24 letters fit
-Close,Закрити,,short: about 12 letters fit
 Music and videos playing in your apps show here.,"Музика та відео, що грають у ваших застосунках, показуються тут.",,
+"This TV doesn't have Google Play, so the Play Store version can't be installed here.","На цьому телевізорі немає Google Play, тому версію з Play Store тут установити не можна.",,
+Testing on Google Play hasn't opened yet. Flow will let you know when it does.,"Тестування в Google Play ще не почалося. Flow повідомить, коли воно відкриється.",,
+You're testing the Play Store version. Scan the code with your phone to manage your test membership.,"Ви тестуєте версію з Play Store. Відскануйте код телефоном, щоб керувати участю в тесті.",,
+"Scan the code with your phone to join the test (you can leave anytime), then choose Open in Play Store to install it alongside your GitHub version.","Відскануйте код телефоном, щоб приєднатися до тесту (вийти можна будь-коли), а потім виберіть «Відкрити в Play Store», щоб установити її поруч із версією з GitHub.",,
+Open Play Version,Відкрити версію Play,,short: about 23 letters fit
+Open in Play Store,Відкрити в Play Store,,short: about 24 letters fit
+Close,Закрити,,short: about 12 letters fit
+Play Store is unavailable on this TV,Play Store недоступний на цьому ТБ,,
+Help Test on Google Play,Допомогти з тестом у Google Play,,short: about 30 letters fit
+Flow is coming to Google Play! The Play Store version installs alongside your full GitHub build without changing your current setup. Want to help test it?,Flow виходить у Google Play! Версія з Play Store встановлюється поруч із повною версією з GitHub і не змінює ваші налаштування. Хочете допомогти з тестуванням?,,
+Learn More,Докладніше,,short: about 16 letters fit
 No channels in this playlist,У цьому плейлисті немає каналів,,
 Not a web address,Не веб-адреса,,short: about 23 letters fit
 Couldn't save the playlist,Не вдалося зберегти плейлист,,
-Every 6 hours,Кожні 6 годин,,short: about 19 letters fit
 Every 12 hours,Кожні 12 годин,,short: about 20 letters fit
 Daily,Щодня,,short: about 12 letters fit
 Every 3 days,Кожні 3 дні,,short: about 18 letters fit
@@ -909,7 +918,7 @@ The sidebar stays folded while browsing; Left at the edge or Back opens it.,Бі
 The top bar stays in view while browsing.,Верхня панель залишається видимою під час перегляду.,,
 The sidebar's corner pill shows while browsing.,Кутова кнопка бічної панелі показується під час перегляду.,,
 A glass bar along the top with the tabs' icons and names.,Скляна панель угорі з іконками та назвами вкладок.,,
-"A sidebar on the left, as Apple TV's; it folds away while browsing.","Бічна панель ліворуч, як у Apple TV; згортається під час перегляду.",,
+A sidebar on the left that folds away while browsing.,"Бічна панель ліворуч, яка ховається під час перегляду.",,
 SYSTEM,СИСТЕМА,,short: about 12 letters fit
 Clear cache,Очистити кеш,,short: about 17 letters fit
 "Channel logos downloaded for speed. Your playlists, favourites and settings stay.","Завантажені логотипи каналів для швидкості. Ваші плейлисти, вибране й налаштування збережуться.",,
@@ -917,7 +926,7 @@ About FlowTV,Про FlowTV,,short: about 18 letters fit
 Version %1$s,Версія %1$s,,keep %1$s (filled in by Flow)
 Debug build. Licences and this TV.,Налагоджувальна збірка. Ліцензії та цей ТВ.,,
 Release build. Licences and this TV.,Релізна збірка. Ліцензії та цей ТВ.,,
-Apple TV's neutral dark grey.,Нейтральний темно-сірий Apple TV.,,
+Neutral dark grey.,Нейтральний темно-сірий.,,short: about 24 letters fit
 A subtle %1$s tint for backgrounds and pop-ups.,Легкий відтінок (%1$s) для фону та спливаючих вікон.,,keep %1$s (filled in by Flow)
 Where the Live TV and Settings tabs sit.,Де розташовуються вкладки Live TV та Налаштування.,,
 "Live TV from your IPTV playlists, made for Flow.","Live TV із ваших IPTV-плейлистів, створено для Flow.",,
@@ -992,6 +1001,7 @@ Keep This Resolution,Зберегти роздільність,,short: about 26 
 Go Back,Назад,,short: about 13 letters fit
 %1$d s,%1$d с,,keep %1$d (filled in by Flow)
 Not installed,Не встановлено,,short: about 19 letters fit
+Open,Відкрити,,short: about 12 letters fit
 Clear Cache,Очистити кеш,,short: about 17 letters fit
 Couldn't clear the cache,Не вдалося очистити кеш,,short: about 30 letters fit
 Cleared %1$s's cache,Кеш %1$s очищено,,keep %1$s (filled in by Flow)
@@ -1007,6 +1017,8 @@ Couldn't stop %1$s,Не вдалося зупинити %1$s,,keep %1$s (filled 
 APP,ЗАСТОСУНОК,,short: about 12 letters fit
 Permissions and Notifications,Дозволи та сповіщення,,
 Uninstall,Видалити,,short: about 15 letters fit
+Size,Розмір,,short: about 12 letters fit
+INFO,ІНФО,,short: about 12 letters fit
 %1$s and its data are removed from this TV. Apps that came with the TV can't be.,%1$s і його дані буде видалено з цього ТВ. Вбудовані застосунки ТВ видалити неможливо.,,keep %1$s (filled in by Flow)
 Uninstall %1$s,Видалити %1$s,,keep %1$s (filled in by Flow)
 Uninstalled %1$s,Видалено %1$s,,keep %1$s (filled in by Flow)
@@ -1025,6 +1037,7 @@ Kernel,Ядро,,short: about 12 letters fit
 Memory,Пам’ять,,short: about 12 letters fit
 HARDWARE,ОБЛАДНАННЯ,,short: about 14 letters fit
 Storage,Сховище,,short: about 13 letters fit
+%1$s free of %2$s,Вільно %1$s із %2$s,,keep %1$s %2$s (filled in by Flow)
 Up For,Час роботи,,short: about 12 letters fit
 1 day,1 день,,short: about 12 letters fit
 %d days,%d дн.,,keep %d (filled in by Flow)
@@ -1053,53 +1066,53 @@ Subnet Mask,Маска підмережі,,short: about 17 letters fit
 Router,Маршрутизатор,,short: about 12 letters fit
 DNS,DNS,,short: about 12 letters fit
 How this TV sends picture and sound. Resolution and formats come from your TV or receiver over HDMI.,Як цей ТВ передає зображення і звук. Роздільність та формати надходять із ТВ або ресивера через HDMI.,,
-Bluetooth,Bluetooth,,short: about 15 letters fit
-"What the TV shows when it's idle, and when it goes to sleep. In Flow Clock, Left and Right skip through a slideshow.",Що ТВ показує в режимі очікування і коли переходить у сон. У Flow Clock кнопки «Ліворуч» і «Праворуч» перемикають слайд-шоу.,,
-Show Paired Devices,Показати підключені,,short: about 25 letters fit
-PAIRED DEVICES,ПІДКЛЮЧЕНІ ПРИСТРОЇ,,short: about 20 letters fit
-No paired devices,Немає підключених,,short: about 23 letters fit
 Pair a Remote or Device,Підключити пульт чи пристрій,,short: about 29 letters fit
+PAIRED DEVICES,ПІДКЛЮЧЕНІ ПРИСТРОЇ,,short: about 20 letters fit
+"What the TV shows when it's idle, and when it goes to sleep. In Flow Clock, Left and Right skip through a slideshow.",Що ТВ показує в режимі очікування і коли переходить у сон. У Flow Clock кнопки «Ліворуч» і «Праворуч» перемикають слайд-шоу.,,
+Bluetooth,Bluetooth,,short: about 15 letters fit
+Show Paired Devices,Показати підключені,,short: about 25 letters fit
+No paired devices,Немає підключених,,short: about 23 letters fit
 "Rotation plays what's picked in Wallpaper › Rotate: photos and videos, or only one kind. Left and Right skip.",Ротація відтворює вибране в Шпалери › Зміна: фото й відео або лише один тип. «Ліворуч» і «Праворуч» — пропуск.,,
 Control TV (HDMI-CEC),Керування ТВ (HDMI-CEC),,short: about 27 letters fit
 TV CONTROL,КЕРУВАННЯ ТВ,,short: about 16 letters fit
+"Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.","Папки, макет головного екрана та всі налаштування зберігаються на цьому ТВ. Перед кожним оновленням Flow зберігає їх автоматично за версією. Копії також зберігаються в Download › Flow Backups.",,
 Headphones,Навушники,,short: about 16 letters fit
 Speaker,Колонка,,short: about 13 letters fit
-"Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.","Папки, макет головного екрана та всі налаштування зберігаються на цьому ТВ. Перед кожним оновленням Flow зберігає їх автоматично за версією. Копії також зберігаються в Download › Flow Backups.",,
 Controller,Геймпад,,short: about 16 letters fit
 Remote,Пульт,,short: about 12 letters fit
 Phone,Телефон,,short: about 12 letters fit
 Computer,Комп’ютер,,short: about 14 letters fit
 "Restore puts these settings back, and Flow restarts. Delete removes this backup from the TV for good.",«Відновити» повертає ці налаштування та перезапускає Flow. «Видалити» назавжди прибирає цю резервну копію з ТВ.,,
 Android forgets a pairing left unused for a week; Flow checks in daily. Always keeps every computer paired with this TV trusted for good: choose it only if you trust each of them.,"Android забуває пару, що не використовувалася тиждень; Flow перевіряє її щодня. «Завжди» постійно довіряє всім комп’ютерам у парі з цим ТВ: вибирайте лише якщо довіряєте кожному.",,
+How long each photo stays before the next one fades in. Videos play to their end.,Скільки показується кожне фото перед зміною. Відео відтворюються до кінця.,,
 INSTALLED APPS,ВСТАНОВЛЕНІ ЗАСТОСУНКИ,,short: about 20 letters fit
 All Apps in Android,Усі застосунки в Android,,short: about 25 letters fit
-How long each photo stays before the next one fades in. Videos play to their end.,Скільки показується кожне фото перед зміною. Відео відтворюються до кінця.,,
 Available,Доступно,,short: about 15 letters fit
 %1$s of %2$s,%1$s із %2$s,,keep %1$s %2$s (filled in by Flow)
 How this TV connects to the internet. Wi‑Fi networks opens Android's page to join or forget one.,Як цей ТВ підключається до інтернету. «Мережі Wi‑Fi» відкриває сторінку Android для підключення або видалення мережі.,,
 "Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.","Пульти, геймпади й навушники в парі з цим ТВ, а також дії кнопок пульта. Для кнопок потрібен увімкнений Flow у Спеціальних можливостях.",,
 Date and Time,Дата і час,,short: about 19 letters fit
 REGION,РЕГІОН,,short: about 12 letters fit
+"Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.","Застосунки на цьому ТВ і місце, яке вони займають. «Сховати застосунки» прибирає їх із головного екрана. Виберіть застосунок для дозволів, сховища та сповіщень.",,
 Back Up Now,Створити копію,,short: about 17 letters fit
 Your Backup,Ваша копія,,short: about 17 letters fit
 Couldn't save a backup,Не вдалося зберегти копію,,short: about 28 letters fit
-"Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.","Застосунки на цьому ТВ і місце, яке вони займають. «Сховати застосунки» прибирає їх із головного екрана. Виберіть застосунок для дозволів, сховища та сповіщень.",,
 TV Storage,Пам’ять ТВ,,short: about 16 letters fit
 Copies On,Копії ввімк.,,short: about 15 letters fit
 No backups yet,Резервних копій ще немає,,short: about 20 letters fit
 RESTORE,ВІДНОВИТИ,,short: about 13 letters fit
 Shown after the TV sits idle. Off goes straight to sleep instead.,Показується після простою ТВ. «Вимк.» одразу переводить ТВ у сон.,,
+"How long the TV waits, idle, before the screen saver starts.",Скільки ТВ чекає без дій перед запуском заставки.,,
 Restore,Відновити,,short: about 13 letters fit
 "Flow's folders, Home's layout and settings go back to how they were then. Flow restarts.","Папки, макет головного екрана та налаштування Flow повернуться до того стану. Flow перезапуститься.",,
+"How long the TV stays on, idle, before it goes to sleep.",Скільки ТВ залишається увімкненим без дій перед переходом у сон.,,
 Couldn't restore this backup,Не вдалося відновити цю копію,,
-"How long the TV waits, idle, before the screen saver starts.",Скільки ТВ чекає без дій перед запуском заставки.,,
 "This backup is removed from the TV, its copy on TV Storage too. It can't be brought back.","Цю резервну копію буде видалено з ТВ, включно з копією в пам’яті ТВ. Її неможливо повернути.",,
 Couldn't delete this backup,Не вдалося видалити цю копію,,
-"How long the TV stays on, idle, before it goes to sleep.",Скільки ТВ залишається увімкненим без дій перед переходом у сон.,,
 Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,Перемикати ТВ на власну частоту кадрів відео. «Лише плавно» перемикає лише без чорного спалаху.,,
 Auto sends Dolby and DTS sound when your TV or receiver says it plays them. Always sends them anyway.,"«Авто» передає Dolby і DTS, коли ТВ або ресивер підтримує їх. «Завжди» передає в будь-якому разі.",,
-FLOW KEYBOARD,FLOW KEYBOARD,,short: about 19 letters fit
 Wi‑Fi networks near this TV. Choose one to join it. Changing networks stops Shizuku: start it again after.,Мережі Wi‑Fi поруч із цим ТВ. Виберіть для підключення. Зміна мережі зупиняє Shizuku: запустіть його знову після цього.,,
+FLOW KEYBOARD,FLOW KEYBOARD,,short: about 19 letters fit
 "Automatic lets the TV and this box agree on the best mode. A chosen one asks to be kept, and goes back if it isn't.","«Автоматично» дозволяє ТВ і приставці обрати найкращий режим. Вибраний вручну потребує підтвердження, інакше повертається назад.",,
 "Stop it, free its space, or remove it. Permissions and notifications open Android's page.","Зупиніть його, звільніть місце або видаліть. Дозволи та сповіщення відкривають сторінку Android.",,
 %1$s is unavailable on this TV,%1$s недоступно на цьому ТВ,,keep %1$s (filled in by Flow)
@@ -1129,6 +1142,7 @@ Never,Ніколи,,short: about 12 letters fit
 Always,Завжди,,short: about 12 letters fit
 AUDIO,АУДІО,,short: about 12 letters fit
 HDR,HDR,,short: about 12 letters fit
+Not available,Недоступно,,short: about 19 letters fit
 Volume,Гучність,,short: about 12 letters fit
 Set on your TV,Налаштуйте на ТВ,,short: about 20 letters fit
 Output,Вихід,,short: about 12 letters fit
@@ -1177,6 +1191,7 @@ Allow,Дозволити,,short: about 12 letters fit
 Start,Запустити,,short: about 12 letters fit
 Set up,Налаштувати,,short: about 12 letters fit
 1. Get Shizuku,1. Отримати Shizuku,,short: about 20 letters fit
+Get,Отримати,,short: about 12 letters fit
 Connected,Підключено,,short: about 15 letters fit
 2. Wi‑Fi,2. Wi‑Fi,,short: about 14 letters fit
 Connect to Wi‑Fi,Підключіться до Wi‑Fi,,short: about 22 letters fit
@@ -1241,6 +1256,9 @@ Set Up Shizuku,Налаштувати Shizuku,,short: about 20 letters fit
 Saved · %1$s,Збережено · %1$s,,keep %1$s (filled in by Flow)
 Open · %1$s,Відкрита · %1$s,,keep %1$s (filled in by Flow)
 Keyboard,Клавіатура,,short: about 14 letters fit
+Files,Файли,,short: about 12 letters fit
+File,Файл,,short: about 12 letters fit
+Use as App Picture,Як іконку застосунку,,short: about 24 letters fit
 Keep Pairing,Зберігати пару,,short: about 18 letters fit
 Backup and Restore,Резервне копіювання,,short: about 24 letters fit
 Backup,Копія,,short: about 12 letters fit
@@ -1282,6 +1300,11 @@ NASA Space,NASA: космос,,short: about 16 letters fit
 Could not load NASA Space,Не вдалося завантажити NASA: космос,,
 Could not reach Openverse,Openverse недоступний,,
 Public Domain,Суспільне надбання,,short: about 19 letters fit
+Every 30 minutes,Кожні 30 хвилин,,short: about 22 letters fit
+Every hour,Щогодини,,short: about 16 letters fit
+Every 3 hours,Кожні 3 години,,short: about 19 letters fit
+Every 6 hours,Кожні 6 годин,,short: about 19 letters fit
+Every day,Щодня,,short: about 15 letters fit
 Photo by %1$s · Unsplash,Фото: %1$s · Unsplash,,keep %1$s (filled in by Flow)
 Wallpapers,Шпалери,,short: about 16 letters fit
 Nature,Природа,,short: about 12 letters fit
@@ -1324,9 +1347,6 @@ When Home opens,При відкритті дому,,short: about 21 letters fit
 Every 20 seconds,Кожні 20 секунд,,short: about 22 letters fit
 Every minute,Щохвилини,,short: about 18 letters fit
 Every 10 minutes,Кожні 10 хвилин,,short: about 22 letters fit
-Every hour,Щогодини,,short: about 16 letters fit
-Every day,Щодня,,short: about 15 letters fit
-Every 30 minutes,Кожні 30 хвилин,,short: about 22 letters fit
 After each video,Після кожного відео,,short: about 22 letters fit
 Every 10 seconds,Кожні 10 секунд,,short: about 22 letters fit
 Every 30 seconds,Кожні 30 секунд,,short: about 22 letters fit
