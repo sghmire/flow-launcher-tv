@@ -1,37 +1,52 @@
+<div align="center">
+
 # Flow Launcher
 
-> ## 🧪 Join Beta Testing
->
-> Flow is heading to the Google Play Store and needs testers for Closed Testing. It takes 30 seconds and you don't have to install anything. Just please stay opted in for 14 days.
->
-> 1. **Join the group:** https://groups.google.com/g/flowlauncher-testers
-> 2. **Opt in to the program:** https://play.google.com/apps/testing/com.gfs.flowlauncher
->
-> Thank you! 🙏
+**An Apple TV-style home screen for Android TV and Google TV.**
 
-**An Apple TV-style home screen for Android TV and Google TV.** Flow brings the tvOS look and feel to your TV: Liquid Glass, spring animations, a Top Shelf, Control Center, and an app switcher. It's a small native APK with no third-party libraries.
+Liquid Glass, spring animations, a Top Shelf, Control Center and an app switcher, in a small native APK with no third-party libraries.
 
-[![Download APK](https://img.shields.io/badge/Download-Latest%20APK-007AFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sghmire/flow-launcher-tv/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/sghmire/flow-launcher-tv?style=flat-square&label=latest&color=007AFF)](https://github.com/sghmire/flow-launcher-tv/releases/latest) [![Downloads](https://img.shields.io/github/downloads/sghmire/flow-launcher-tv/total?style=flat-square&color=34C759)](https://github.com/sghmire/flow-launcher-tv/releases) [![Free forever](https://img.shields.io/badge/price-free%20forever-34C759?style=flat-square)](#free-forever) [![Android TV 9+](https://img.shields.io/badge/Android%20TV%20%2F%20Google%20TV-9%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#installation)
+
+[![Download APK](https://img.shields.io/badge/Download-Latest%20APK-007AFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sghmire/flow-launcher-tv/releases/latest) [![Join the Beta](https://img.shields.io/badge/Join-the%20Beta-34C759?style=for-the-badge&logo=googleplay&logoColor=white)](#join-beta-testing)
 
 ![Flow home screen with Liquid Glass](docs/images/home-v011.webp)
 
+[Features](#key-features) · [Screenshots](#screenshots) · [Install](#installation) · [Advanced mode](#advanced-mode-shizuku) · [Controls](#controls) · [Translate](#help-translate-flow) · [Feedback](#feature-requests)
+
+</div>
+
+> ## Free, forever
+>
+> **Flow is free to use, and it always will be.** If the day comes when I can't maintain Flow properly anymore, I'll release its source code as open source, so it can live on in the community's hands.
+
+> ## Join Beta Testing
+>
+> Flow is coming to the Google Play Store, so anyone can install it from the store on their TV, with no APK to sideload, and get updates automatically.
+>
+> Before a new app can go public, Google asks for a Closed Test: at least 12 testers who stay opted in for 14 days. That's where you can help. It takes 30 seconds and you don't have to install anything. Just please stay opted in for 14 days.
+>
+> The GitHub version isn't going anywhere. It stays here, free, with everything it has today, including [Advanced mode](#advanced-mode-shizuku).
+>
+> [![Join the testers group](https://img.shields.io/badge/1.%20Join-the%20testers%20group-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://groups.google.com/g/flowlauncher-testers) [![Opt in on Google Play](https://img.shields.io/badge/2.%20Opt%20in-on%20Google%20Play-34C759?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/apps/testing/com.gfs.flowlauncher)
+
+## Thank You
+
+Thank you to everyone who tests the betas, translates Flow into their language, reports bugs and shares ideas. Every issue and every message helps make Flow better.
+
 ## Key Features
 
-- **tvOS-like Home.** The tile size and spacing, focus glow, and how the grid scrolls and slides all follow tvOS. Your top row sits in a glass dock, with the Top Shelf above it.
-- **Liquid Glass, Clear Glass or Matte.** Each comes in Dark and Light. Liquid Glass is clear and bends what's behind it; Clear Glass is lighter and lets a video wallpaper play straight through; Matte is softly frosted.
-- **Top Shelf and content rows.** Continue Watching and picks from your apps, shown above the dock as cards in four sizes: Large, Medium, Compact or Posters. With App Art on, a streaming app's own art fills the background while you're on it. Apps without content fill the screen with their own art when you focus them.
-- **Featured wallpaper.** Movie and show art from your apps' picks becomes your wallpaper, a new one every minute. Press Up to see what it's from.
-- **Up Next.** A full-screen view of everything you're watching, with rows of cards from each app, like Apple's TV app.
-- **Video wallpapers.** Play Flow Video, Flow Photo, or your own photos and videos behind Home. Rotate can mix photos and videos and change them every 10 or 30 minutes, every hour, or every day.
-- **Flow Keyboard.** A full-screen tvOS-style keyboard, used for search and in your apps, so you don't have to type with Gboard.
-- **Recent apps.** Double-press Home to see your recent apps as large cards, then jump back in or swipe one away.
-- **Control Center.** Hold Home in any app for quick controls while it keeps playing. Includes Power Off and Restart.
-- **Search.** Find apps, shows from your apps, and hand anything else to Google TV's search.
-- **Folders and Arrange Apps.** Create named folders, or sort Home by hand, by name, by most used, or by install date.
-- **App animations.** Opening an app makes its tile grow to fill the screen. Pressing Home shrinks it back into its tile.
-- **Navigation sounds.** A soft tick as focus moves and a click as you choose, in the spirit of Apple TV's. Turn them off in Settings › Appearance.
-- **Screen saver, profile, and button mapping.** A Flow Clock screen saver with photos or videos, animal or monogram profile pictures, and remote buttons you can remap.
-- **TV settings in Flow's style.** Wi‑Fi, resolution, Bluetooth, language, and more, laid out like tvOS Settings. Some of these need the optional [Advanced mode](#advanced-mode-shizuku).
+- **tvOS-like Home** with a glass dock and a Top Shelf above it
+- **Liquid Glass, Clear Glass or Matte**, each in Dark and Light
+- **Top Shelf rows** of Continue Watching and picks from your apps
+- **Featured and video wallpapers**, from your apps' art or your own photos and videos
+- **Up Next**, everything you're watching in one full-screen view
+- **Flow Keyboard**, a full-screen tvOS-style keyboard
+- **Recents** (double-press Home) and **Control Center** (hold Home)
+- **Search** across apps, shows, and Google TV
+- **Folders**, custom sorting, and app open and close animations
+- **Screen saver, profiles, button mapping** and navigation sounds
+- **TV settings in Flow's style**, with more in [Advanced mode](#advanced-mode-shizuku)
 
 ## Screenshots
 
@@ -157,7 +172,7 @@ Wi‑Fi, resolution, language, and Send a key still need Shizuku.
 
 ## Source Code & Collaboration
 
-Flow is closed source. Signed APKs are published on [GitHub Releases](https://github.com/sghmire/flow-launcher-tv/releases).
+Flow's source is private for now, and signed APKs are published on [GitHub Releases](https://github.com/sghmire/flow-launcher-tv/releases). As promised [above](#free-forever), Flow stays free, and if it can no longer be maintained properly its source will be released as open source.
 
 Want to collaborate? Android developers and designers are welcome, and access to the private source repository is available on request. Open a [GitHub Issue](https://github.com/sghmire/flow-launcher-tv/issues) or email **[contact@glideformstudio.com](mailto:contact@glideformstudio.com)**.
 

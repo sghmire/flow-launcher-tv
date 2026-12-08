@@ -507,21 +507,21 @@ Softer behind,М’якший фон,,short: about 19 letters fit
 Experimental · Live,Експерим. · Наживо,,short: about 25 letters fit
 Automatic (%1$s),Автоматично (%1$s),,keep %1$s (filled in by Flow)
 Try again,Спробувати ще,,short: about 15 letters fit
-1 Page,1 сторінка,,short: about 12 letters fit
-%d Pages,%d стор.,,keep %d (filled in by Flow)
 Unavailable,Недоступно,,short: about 17 letters fit
 Needs TMDB key,Потрібен ключ TMDB,,short: about 20 letters fit
 None installed,Не встановлено,,short: about 20 letters fit
 In turn,По черзі,,short: about 13 letters fit
 %1$d of %2$d,%1$d із %2$d,,keep %1$d %2$d (filled in by Flow)
+1 Page,1 сторінка,,short: about 12 letters fit
+%d Pages,%d стор.,,keep %d (filled in by Flow)
 Hidden,Сховано,,short: about 12 letters fit
 Ignored,Ігноровано,,short: about 13 letters fit
 Unhide,Показати,,short: about 12 letters fit
-12-hour with AM/PM,12-год з AM/PM,,short: about 24 letters fit
 "The country TMDB's lists are for, as two letters (US, GB, DE, IN). Leave blank to follow this TV.","Країна для списків TMDB, двома літерами (US, GB, DE, IN). Залиште порожнім, щоб стежити за цим телевізором.",,
 "Use two letters, like US or GB","Введіть дві літери, наприклад US або GB",,
 Country code,Код країни,,short: about 18 letters fit
 Save,Зберегти,,short: about 12 letters fit
+12-hour with AM/PM,12-год з AM/PM,,short: about 24 letters fit
 "Scan the code with a phone on the same Wi-Fi to send pictures, add API keys and keep backups. It works while this shows.","Відскануйте код телефоном у тій самій мережі Wi-Fi, щоб надсилати зображення, додавати API-ключі та зберігати резервні копії. Працює, поки це вікно відкрите.",,
 TMDB API Key,API-ключ TMDB,,short: about 18 letters fit
 "Upgrades Top Shelf artwork, ratings, descriptions and trailers. Uses the TMDB API (not endorsed by TMDB). Leave blank to turn off.","Покращує обкладинки, рейтинги, описи та трейлери в Top Shelf. Використовує API TMDB (не схвалено TMDB). Залиште порожнім, щоб вимкнути.",,
@@ -583,10 +583,10 @@ Accessibility settings are unavailable,Налаштування спеціаль
 Couldn't give %1$s,Не вдалося надати %1$s,,keep %1$s (filled in by Flow)
 Couldn't take away %1$s,Не вдалося прибрати %1$s,,keep %1$s (filled in by Flow)
 No web browser on this TV. Visit %1$s on your phone.,На цьому ТВ немає браузера. Відкрийте %1$s на телефоні.,,keep %1$s (filled in by Flow)
+Layout reset to defaults,Макет скинуто за замовч.,,short: about 30 letters fit
 Classic Stage,Класична сцена,,short: about 19 letters fit
 Flow like,У стилі Flow,,short: about 15 letters fit
 Wallpaper,Шпалери,,short: about 15 letters fit
-Layout reset to defaults,Макет скинуто за замовч.,,short: about 30 letters fit
 %1$s won't show in Now Playing,%1$s не показуватиметься в «Зараз грає»,,keep %1$s (filled in by Flow)
 %1$s shows in Now Playing again,%1$s знову показується в «Зараз грає»,,keep %1$s (filled in by Flow)
 %1$s won't show in Recents,%1$s не показуватиметься в «Недавніх»,,keep %1$s (filled in by Flow)
@@ -661,6 +661,7 @@ Flow Launcher A home for your Android TV apps.,Flow Launcher — дім для �
 %1$s translation by %2$s.","Мова власних екранів Flow. «Системна» відповідає мові ТВ. Власні сторінки Android залишаються мовою ТВ.
 Переклад (%1$s): %2$s.",,keep %1$s %2$s (filled in by Flow); keep the line breaks
 The language Flow's own screens use. System Default follows the TV's language. Android's own pages keep the TV's.,Мова власних екранів Flow. «Системна» відповідає мові ТВ. Власні сторінки Android залишаються мовою ТВ.,,
+"About Flow, language, TMDB, and managing Flow from your phone.",,,
 "Flow's advanced settings and updates, more apps made for Flow, and About Flow.
 Update Reminders: how often Home offers a new version. Important fixes come anyway.","Розширені налаштування та оновлення Flow, інші застосунки для Flow та розділ «Про Flow».
 Нагадування про оновлення: як часто головний екран пропонує нову версію. Важливі виправлення надходять у будь-якому разі.",,keep the line breaks
@@ -669,7 +670,6 @@ Select an app to hide it from Home. Restore apps from Hidden Apps at the top.,"�
 Select a hidden app to restore it to Home. Your app order and appearance are preserved.,"Виберіть схований застосунок, щоб повернути його на головний екран. Порядок і вигляд застосунків збережуться.",,
 "Select an app to keep it out of Recents, even when it opens by itself. It stays on Home. Select it again to show it.","Виберіть застосунок, щоб не показувати його в «Недавніх», навіть якщо він відкривається сам. Він залишиться на головному екрані. Виберіть ще раз, щоб знову показувати.",,
 Select an app to exclude it from Now Playing. Useful for video apps that don't play in the background. Select it again to show it.,"Виберіть застосунок, щоб виключити його із «Зараз грає». Корисно для відеозастосунків, що не грають у фоні. Виберіть ще раз, щоб знову показувати.",,
-Couldn't read %1$s's apps,Не вдалося прочитати застосунки %1$s,,keep %1$s (filled in by Flow)
 "See each app's last screen in Recent apps. Turn on Flow in Accessibility. Greyed out? In Flow's App info, open the menu and allow restricted settings.",Переглядайте останній екран кожного застосунку в «Недавніх». Увімкніть Flow у Спеціальних можливостях. Пункт неактивний? У «Про застосунок Flow» відкрийте меню та дозвольте обмежені налаштування.,,
 "How apps open and close. Flow Like grows the tile to full screen. Show App Icon: turn off for a clean zoom, no app icon and no colour behind it. Zoom pulls Home away before opening. Off opens apps at once.",Як відкриваються й закриваються застосунки. Стиль Flow розгортає плитку на весь екран. Показувати значок: вимкніть для чистого масштабування без значка й фону. Масштаб віддаляє головний екран перед відкриттям. Вимк. відкриває одразу.,,
 "Surface Material controls how Flow draws glass, translucency and motion. Layout lets you mix and match Settings rows, Control Center, Menus and Dock corners independently of the material.","«Матеріал поверхні» керує склом, напівпрозорістю та рухом у Flow. «Макет» дозволяє окремо комбінувати рядки налаштувань, Центр керування, меню та кути доку.",,
@@ -685,6 +685,7 @@ How apps below the dock are arranged. The apps in the dock stay pinned. Manual r
 How many pages of six the dock holds. Press Left or Right twice at its end to turn to the next page.,"Скільки сторінок по шість застосунків вміщує док. Натисніть «Вліво» або «Вправо» двічі на краю, щоб перегорнути сторінку.",,
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,Коли показувати годинник та іконку дому. «Автоприховування» показує їх при натисканні «Вгору». «Сховати» ховає годинник; натисніть «Вгору» для налаштувань.,,
 Make yourself at home. Manage your launcher and Android settings. Press Menu on the launcher to return here.,"Почувайтеся як удома. Керуйте лаунчером і налаштуваннями Android. Натисніть «Меню» на головному екрані, щоб повернутися сюди.",,
+Couldn't read %1$s's apps,Не вдалося прочитати застосунки %1$s,,keep %1$s (filled in by Flow)
 Give the profile a name,Введіть назву профілю,,short: about 29 letters fit
 Adding %1$s…,Додавання %1$s…,,keep %1$s (filled in by Flow)
 Couldn't add %1$s,Не вдалося додати %1$s,,keep %1$s (filled in by Flow)
@@ -695,32 +696,35 @@ Name,Назва,,short: about 12 letters fit
 Your Privacy,Конфіденційність,,short: about 18 letters fit
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
-Flow goes online only to check GitHub for its own updates, to download Shizuku when you ask, to fetch app logos from Simple Icons, and to load artwork your apps publish. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow не відстежує вас. Тут немає аналітики, реклами чи облікових записів, і жодні дані про вас або ваші перегляди нікуди не надсилаються. Усі налаштування залишаються на цьому ТВ.
-
-Flow виходить у мережу лише щоб перевірити оновлення на GitHub, завантажити Shizuku за вашим запитом, отримати логотипи застосунків із Simple Icons та завантажити обкладинки від ваших застосунків. Ці сервери бачать звичайний запит із вашого ТВ, як будь-який вебсайт, і нічого більше.",,keep the line breaks
+Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.",,,keep the line breaks
 Add,Додати,,short: about 12 letters fit
 Its apps' data and sign-ins in this profile are deleted. The apps stay on the TV for everyone else. This can't be undone.,Дані застосунків і входи в цьому профілі буде видалено. Застосунки залишаться на ТВ для всіх інших. Цю дію неможливо скасувати.,,
 Remove %1$s?,Видалити %1$s?,,keep %1$s (filled in by Flow)
 Remove,Видалити,,short: about 12 letters fit
 Removed %1$s,Видалено %1$s,,keep %1$s (filled in by Flow)
 Couldn't remove %1$s,Не вдалося видалити %1$s,,keep %1$s (filled in by Flow)
+A Fun Project,Особистий проєкт,,short: about 19 letters fit
+"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow — особистий проєкт, створений для задоволення й надається як є, без гарантій.",,
+"Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
+
+Flow goes online only to check GitHub for its own updates, to download Shizuku when you ask, to fetch app logos from Simple Icons, and to load artwork your apps publish. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow не відстежує вас. Тут немає аналітики, реклами чи облікових записів, і жодні дані про вас або ваші перегляди нікуди не надсилаються. Усі налаштування залишаються на цьому ТВ.
+
+Flow виходить у мережу лише щоб перевірити оновлення на GitHub, завантажити Shizuku за вашим запитом, отримати логотипи застосунків із Simple Icons та завантажити обкладинки від ваших застосунків. Ці сервери бачать звичайний запит із вашого ТВ, як будь-який вебсайт, і нічого більше.",,keep the line breaks
+Show,Показувати,,short: about 12 letters fit
+Auto-hide,Автоприховування,,short: about 15 letters fit
+Hide,Сховати,,short: about 12 letters fit
 Using Shizuku,Використання Shizuku,,short: about 19 letters fit
 "Shizuku lets Flow do what a computer connected over adb could: change system settings, add and remove profiles, choose a profile's apps and more. Flow only does what you choose in it, but it's powerful access, so use it at your own risk.
 
 Everything Flow does without it keeps working, and you can take it back any time: stop Shizuku, or turn Flow off in Shizuku's list of allowed apps.","Shizuku дозволяє Flow робити те, що може комп’ютер через adb: змінювати системні налаштування, додавати й видаляти профілі, вибирати застосунки профілю тощо. Flow виконує лише те, що ви виберете, але це широкий доступ, тож використовуйте його на власний розсуд.
 
 Усе, що Flow робить без нього, продовжить працювати, і ви можете будь-коли відкликати доступ: зупиніть Shizuku або вимкніть Flow у списку дозволених застосунків Shizuku.",,keep the line breaks
-Show,Показувати,,short: about 12 letters fit
-Auto-hide,Автоприховування,,short: about 15 letters fit
-Hide,Сховати,,short: about 12 letters fit
-A Fun Project,Особистий проєкт,,short: about 19 letters fit
-"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow — особистий проєкт, створений для задоволення й надається як є, без гарантій.",,
+Settings in %1$s needs the PIN.,Для налаштувань у %1$s потрібен PIN-код.,,keep %1$s (filled in by Flow)
 Manual,Вручну,,short: about 12 letters fit
 Name (A–Z),За назвою (А–Я),,short: about 16 letters fit
 Most Used,Найчастіші,,short: about 15 letters fit
 Category Folders,Папки категорій,,short: about 22 letters fit
 Categorized Grid,Сітка за категоріями,,short: about 22 letters fit
-Settings in %1$s needs the PIN.,Для налаштувань у %1$s потрібен PIN-код.,,keep %1$s (filled in by Flow)
 Install Date,За датою встановл.,,short: about 18 letters fit
 Show in Live TV,Показ у Live TV,,short: about 21 letters fit
 "Which playlist the Live TV tab shows, or all of them.","Який плейлист показує вкладка Live TV, або всі одразу.",,
@@ -1063,16 +1067,16 @@ Network Name,Назва мережі,,short: about 18 letters fit
 Signal,Сигнал,,short: about 12 letters fit
 IP Address,IP-адреса,,short: about 16 letters fit
 Subnet Mask,Маска підмережі,,short: about 17 letters fit
+How this TV sends picture and sound. Resolution and formats come from your TV or receiver over HDMI.,Як цей ТВ передає зображення і звук. Роздільність та формати надходять із ТВ або ресивера через HDMI.,,
 Router,Маршрутизатор,,short: about 12 letters fit
 DNS,DNS,,short: about 12 letters fit
-How this TV sends picture and sound. Resolution and formats come from your TV or receiver over HDMI.,Як цей ТВ передає зображення і звук. Роздільність та формати надходять із ТВ або ресивера через HDMI.,,
+"What the TV shows when it's idle, and when it goes to sleep. In Flow Clock, Left and Right skip through a slideshow.",Що ТВ показує в режимі очікування і коли переходить у сон. У Flow Clock кнопки «Ліворуч» і «Праворуч» перемикають слайд-шоу.,,
 Pair a Remote or Device,Підключити пульт чи пристрій,,short: about 29 letters fit
 PAIRED DEVICES,ПІДКЛЮЧЕНІ ПРИСТРОЇ,,short: about 20 letters fit
-"What the TV shows when it's idle, and when it goes to sleep. In Flow Clock, Left and Right skip through a slideshow.",Що ТВ показує в режимі очікування і коли переходить у сон. У Flow Clock кнопки «Ліворуч» і «Праворуч» перемикають слайд-шоу.,,
 Bluetooth,Bluetooth,,short: about 15 letters fit
 Show Paired Devices,Показати підключені,,short: about 25 letters fit
-No paired devices,Немає підключених,,short: about 23 letters fit
 "Rotation plays what's picked in Wallpaper › Rotate: photos and videos, or only one kind. Left and Right skip.",Ротація відтворює вибране в Шпалери › Зміна: фото й відео або лише один тип. «Ліворуч» і «Праворуч» — пропуск.,,
+No paired devices,Немає підключених,,short: about 23 letters fit
 Control TV (HDMI-CEC),Керування ТВ (HDMI-CEC),,short: about 27 letters fit
 TV CONTROL,КЕРУВАННЯ ТВ,,short: about 16 letters fit
 "Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.","Папки, макет головного екрана та всі налаштування зберігаються на цьому ТВ. Перед кожним оновленням Flow зберігає їх автоматично за версією. Копії також зберігаються в Download › Flow Backups.",,
@@ -1097,26 +1101,26 @@ REGION,РЕГІОН,,short: about 12 letters fit
 Back Up Now,Створити копію,,short: about 17 letters fit
 Your Backup,Ваша копія,,short: about 17 letters fit
 Couldn't save a backup,Не вдалося зберегти копію,,short: about 28 letters fit
+Shown after the TV sits idle. Off goes straight to sleep instead.,Показується після простою ТВ. «Вимк.» одразу переводить ТВ у сон.,,
 TV Storage,Пам’ять ТВ,,short: about 16 letters fit
 Copies On,Копії ввімк.,,short: about 15 letters fit
 No backups yet,Резервних копій ще немає,,short: about 20 letters fit
 RESTORE,ВІДНОВИТИ,,short: about 13 letters fit
-Shown after the TV sits idle. Off goes straight to sleep instead.,Показується після простою ТВ. «Вимк.» одразу переводить ТВ у сон.,,
 "How long the TV waits, idle, before the screen saver starts.",Скільки ТВ чекає без дій перед запуском заставки.,,
+"How long the TV stays on, idle, before it goes to sleep.",Скільки ТВ залишається увімкненим без дій перед переходом у сон.,,
 Restore,Відновити,,short: about 13 letters fit
 "Flow's folders, Home's layout and settings go back to how they were then. Flow restarts.","Папки, макет головного екрана та налаштування Flow повернуться до того стану. Flow перезапуститься.",,
-"How long the TV stays on, idle, before it goes to sleep.",Скільки ТВ залишається увімкненим без дій перед переходом у сон.,,
+Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,Перемикати ТВ на власну частоту кадрів відео. «Лише плавно» перемикає лише без чорного спалаху.,,
 Couldn't restore this backup,Не вдалося відновити цю копію,,
 "This backup is removed from the TV, its copy on TV Storage too. It can't be brought back.","Цю резервну копію буде видалено з ТВ, включно з копією в пам’яті ТВ. Її неможливо повернути.",,
 Couldn't delete this backup,Не вдалося видалити цю копію,,
-Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,Перемикати ТВ на власну частоту кадрів відео. «Лише плавно» перемикає лише без чорного спалаху.,,
 Auto sends Dolby and DTS sound when your TV or receiver says it plays them. Always sends them anyway.,"«Авто» передає Dolby і DTS, коли ТВ або ресивер підтримує їх. «Завжди» передає в будь-якому разі.",,
 Wi‑Fi networks near this TV. Choose one to join it. Changing networks stops Shizuku: start it again after.,Мережі Wi‑Fi поруч із цим ТВ. Виберіть для підключення. Зміна мережі зупиняє Shizuku: запустіть його знову після цього.,,
 FLOW KEYBOARD,FLOW KEYBOARD,,short: about 19 letters fit
 "Automatic lets the TV and this box agree on the best mode. A chosen one asks to be kept, and goes back if it isn't.","«Автоматично» дозволяє ТВ і приставці обрати найкращий режим. Вибраний вручну потребує підтвердження, інакше повертається назад.",,
 "Stop it, free its space, or remove it. Permissions and notifications open Android's page.","Зупиніть його, звільніть місце або видаліть. Дозволи та сповіщення відкривають сторінку Android.",,
-%1$s is unavailable on this TV,%1$s недоступно на цьому ТВ,,keep %1$s (filled in by Flow)
 "Lets this box turn your TV on and off, switch its input, and lets the TV remote work here.","Дозволяє цій приставці вмикати й вимикати ТВ, перемикати вхід і керувати нею з пульта ТВ.",,
+%1$s is unavailable on this TV,%1$s недоступно на цьому ТВ,,keep %1$s (filled in by Flow)
 A saved network. Forget it to stop joining it.,"Збережена мережа. Забудьте її, щоб не підключатися автоматично.",,
 The TV sets its clock from the internet. Turn that off to set it by hand on Android's page.,"ТВ встановлює час з інтернету. Вимкніть, щоб задати його вручну на сторінці Android.",,
 "Where this TV keeps its clock. Where it can find its own zone, choosing one turns that off.","Часовий пояс цього ТВ. Якщо ТВ визначає пояс сам, вибір вручну вимикає автовизначення.",,
@@ -1173,6 +1177,7 @@ Ambient mode,Режим очікування,,short: about 18 letters fit
 1 hour,1 година,,short: about 12 letters fit
 %d hours,%d годин,,keep %d (filled in by Flow)
 Seamless only,Лише плавно,,short: about 19 letters fit
+Change this in Android Settings,,,
 This TV didn't accept that,Цей ТВ не прийняв зміну,,
 Unlock with Shizuku,Розблокувати через Shizuku,,short: about 25 letters fit
 Check Again,Перевірити знову,,short: about 17 letters fit
@@ -1227,13 +1232,13 @@ Remotes and Devices,Пульти та пристрої,,short: about 25 letters 
 System,Система,,short: about 12 letters fit
 Show nearby networks,Показати мережі поруч,,short: about 26 letters fit
 Open Android's Wi‑Fi page,Відкрити сторінку Wi‑Fi в Android,,
-Wi‑Fi is off,Wi‑Fi вимкнено,,short: about 18 letters fit
 Screen saver,Заставка,,short: about 18 letters fit
 Start after,Запуск через,,short: about 17 letters fit
 Sleep after,Сон через,,short: about 17 letters fit
 Match frame rate,Частота кадрів,,short: about 22 letters fit
 Surround sound,Об’ємний звук,,short: about 20 letters fit
 Advanced Settings,Додаткові налаштування,,short: about 23 letters fit
+Wi‑Fi is off,Wi‑Fi вимкнено,,short: about 18 letters fit
 Wi‑Fi,Wi‑Fi,,short: about 12 letters fit
 Pair a Device,Підключити пристрій,,short: about 19 letters fit
 Device,Пристрій,,short: about 12 letters fit
@@ -1262,9 +1267,9 @@ Use as App Picture,Як іконку застосунку,,short: about 24 lette
 Keep Pairing,Зберігати пару,,short: about 18 letters fit
 Backup and Restore,Резервне копіювання,,short: about 24 letters fit
 Backup,Копія,,short: about 12 letters fit
+Keyboard Languages,Мови клавіатури,,short: about 24 letters fit
 Searching,Пошук,,short: about 15 letters fit
 Nothing found. Search again,Нічого не знайдено. Шукати ще раз,,
-Keyboard Languages,Мови клавіатури,,short: about 24 letters fit
 Other network,Інша мережа,,short: about 19 letters fit
 Shizuku stopped. Start it again in the Shizuku app to join networks here.,"Shizuku зупинено. Запустіть його знову в застосунку Shizuku, щоб підключатися до мереж тут.",,
 All channels,Усі канали,,short: about 18 letters fit

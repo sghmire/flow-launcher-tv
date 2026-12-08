@@ -507,21 +507,21 @@ Softer behind,Arkasını yumuşatır,,short: about 19 letters fit
 Experimental · Live,Deneysel · Canlı,,short: about 25 letters fit
 Automatic (%1$s),Otomatik (%1$s),,keep %1$s (filled in by Flow)
 Try again,Tekrar dene,,short: about 15 letters fit
-1 Page,1 sayfa,,short: about 12 letters fit
-%d Pages,%d sayfa,,keep %d (filled in by Flow)
 Unavailable,Kullanılamıyor,,short: about 17 letters fit
 Needs TMDB key,TMDB anahtarı gerek,,short: about 20 letters fit
 None installed,Yüklü değil,,short: about 20 letters fit
 In turn,Sırayla,,short: about 13 letters fit
 %1$d of %2$d,%1$d / %2$d,,keep %1$d %2$d (filled in by Flow)
+1 Page,1 sayfa,,short: about 12 letters fit
+%d Pages,%d sayfa,,keep %d (filled in by Flow)
 Hidden,Gizli,,short: about 12 letters fit
 Ignored,Yoksayıldı,,short: about 13 letters fit
 Unhide,Geri göster,,short: about 12 letters fit
-12-hour with AM/PM,12 saat (AM/PM),,short: about 24 letters fit
 "The country TMDB's lists are for, as two letters (US, GB, DE, IN). Leave blank to follow this TV.","TMDB listelerinin ülkesi, iki harfle (US, GB, DE, IN). Bu TV'yi izlemek için boş bırakın.",,
 "Use two letters, like US or GB","İki harf kullanın, örneğin US veya GB",,
 Country code,Ülke kodu,,short: about 18 letters fit
 Save,Kaydet,,short: about 12 letters fit
+12-hour with AM/PM,12 saat (AM/PM),,short: about 24 letters fit
 "Scan the code with a phone on the same Wi-Fi to send pictures, add API keys and keep backups. It works while this shows.","Resim göndermek, API anahtarı eklemek ve yedek tutmak için kodu aynı Wi-Fi'daki bir telefonla tarayın. Bu ekran açıkken çalışır.",,
 TMDB API Key,TMDB API Anahtarı,,short: about 18 letters fit
 "Upgrades Top Shelf artwork, ratings, descriptions and trailers. Uses the TMDB API (not endorsed by TMDB). Leave blank to turn off.","Top Shelf görsellerini, puanları, açıklamaları ve fragmanları iyileştirir. TMDB API kullanır (TMDB tarafından onaylı değildir). Kapatmak için boş bırakın.",,
@@ -583,10 +583,10 @@ Accessibility settings are unavailable,Erişilebilirlik ayarları kullanılamıy
 Couldn't give %1$s,%1$s verilemedi,,keep %1$s (filled in by Flow)
 Couldn't take away %1$s,%1$s geri alınamadı,,keep %1$s (filled in by Flow)
 No web browser on this TV. Visit %1$s on your phone.,Bu TV'de web tarayıcı yok. Telefonunuzdan %1$s adresini ziyaret edin.,,keep %1$s (filled in by Flow)
+Layout reset to defaults,Düzen varsayılana sıfırlandı,,short: about 30 letters fit
 Classic Stage,Klasik Sahne,,short: about 19 letters fit
 Flow like,Flow tarzı,,short: about 15 letters fit
 Wallpaper,Duvar kağıdı,,short: about 15 letters fit
-Layout reset to defaults,Düzen varsayılana sıfırlandı,,short: about 30 letters fit
 %1$s won't show in Now Playing,%1$s artık Şimdi Çalıyor'da görünmeyecek,,keep %1$s (filled in by Flow)
 %1$s shows in Now Playing again,%1$s artık Şimdi Çalıyor'da tekrar görünecek,,keep %1$s (filled in by Flow)
 %1$s won't show in Recents,%1$s son uygulamalarda görünmez,,keep %1$s (filled in by Flow)
@@ -661,6 +661,7 @@ Flow Launcher A home for your Android TV apps.,Flow Launcher: Android TV uygulam
 %1$s translation by %2$s.","Flow'un kendi ekranlarının kullandığı dil. Sistem varsayılanı TV'nin dilini izler. Android'in kendi sayfaları TV'nin dilini korur.
 %1$s çevirisi: %2$s.",,keep %1$s %2$s (filled in by Flow); keep the line breaks
 The language Flow's own screens use. System Default follows the TV's language. Android's own pages keep the TV's.,Flow'un kendi ekranlarının kullandığı dil. Sistem varsayılanı TV'nin dilini izler. Android'in kendi sayfaları TV'nin dilini korur.,,
+"About Flow, language, TMDB, and managing Flow from your phone.",,,
 "Flow's advanced settings and updates, more apps made for Flow, and About Flow.
 Update Reminders: how often Home offers a new version. Important fixes come anyway.","Flow'un gelişmiş ayarları ve güncellemeleri, Flow için yapılmış daha fazla uygulama ve Flow hakkında bilgiler.
 Güncelleme hatırlatma: ana ekranın yeni sürümü ne sıklıkla önereceği. Önemli düzeltmeler her durumda gelir.",,keep the line breaks
@@ -669,7 +670,6 @@ Select an app to hide it from Home. Restore apps from Hidden Apps at the top.,An
 Select a hidden app to restore it to Home. Your app order and appearance are preserved.,Ana ekrana geri getirmek için gizli bir uygulama seçin. Uygulama sıranız ve görünümünüz korunur.,,
 "Select an app to keep it out of Recents, even when it opens by itself. It stays on Home. Select it again to show it.",Kendiliğinden açılsa bile son uygulamalarda görünmemesi için bir uygulama seçin. Ana ekranda kalır. Tekrar göstermek için yeniden seçin.,,
 Select an app to exclude it from Now Playing. Useful for video apps that don't play in the background. Select it again to show it.,Şimdi Çalıyor'dan hariç tutmak için bir uygulama seçin. Arka planda oynatmayan video uygulamaları için yararlıdır. Tekrar göstermek için yeniden seçin.,,
-Couldn't read %1$s's apps,%1$s uygulamaları okunamadı,,keep %1$s (filled in by Flow)
 "See each app's last screen in Recent apps. Turn on Flow in Accessibility. Greyed out? In Flow's App info, open the menu and allow restricted settings.",Son uygulamalarda her uygulamanın son ekranını görebilirsiniz. Erişilebilirlik'te Flow'u açın. Soluk mu görünüyor? Flow'un Uygulama bilgisi'nde menüyü açıp kısıtlı ayarlara izin verin.,,
 "How apps open and close. Flow Like grows the tile to full screen. Show App Icon: turn off for a clean zoom, no app icon and no colour behind it. Zoom pulls Home away before opening. Off opens apps at once.","Uygulamaların nasıl açılıp kapanacağı. Flow Gibi, kutuyu tam ekrana büyütür. Uygulama Simgesini Göster: simge ve arka plan rengi olmadan sade yakınlaştırma için kapatın. Yakınlaştır, açmadan önce Ana Ekranı uzaklaştırır. Kapalı anında açar.",,
 "Surface Material controls how Flow draws glass, translucency and motion. Layout lets you mix and match Settings rows, Control Center, Menus and Dock corners independently of the material.","Yüzey malzemesi, Flow'un camı, saydamlığı ve hareketi nasıl çizdiğini denetler. Düzen ile ayar satırlarını, Kontrol Merkezi'ni, menüleri ve dock köşelerini malzemeden bağımsız olarak karıştırıp eşleştirebilirsiniz.",,
@@ -685,6 +685,7 @@ How apps below the dock are arranged. The apps in the dock stay pinned. Manual r
 How many pages of six the dock holds. Press Left or Right twice at its end to turn to the next page.,Dock'ta altı uygulamalık kaç sayfa olacağı. Sonundayken sonraki sayfaya geçmek için Sol veya Sağ'a iki kez basın.,,
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,Saatin ve ana ekran simgesinin ne zaman görüneceğini seçin. Otomatik gizle: Yukarı'ya bastığınızda gösterir. Gizle: saati gizli tutar; Ayarlar için Yukarı'ya basın.,,
 Make yourself at home. Manage your launcher and Android settings. Press Menu on the launcher to return here.,Kendinizi evinizde hissedin. Başlatıcınızı ve Android ayarlarınızı yönetin. Buraya dönmek için başlatıcıda Menü'ye basın.,,
+Couldn't read %1$s's apps,%1$s uygulamaları okunamadı,,keep %1$s (filled in by Flow)
 Give the profile a name,Profile bir ad verin,,short: about 29 letters fit
 Adding %1$s…,%1$s ekleniyor…,,keep %1$s (filled in by Flow)
 Couldn't add %1$s,%1$s eklenemedi,,keep %1$s (filled in by Flow)
@@ -695,32 +696,35 @@ Name,Ad,,short: about 12 letters fit
 Your Privacy,Gizliliğiniz,,short: about 18 letters fit
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
-Flow goes online only to check GitHub for its own updates, to download Shizuku when you ask, to fetch app logos from Simple Icons, and to load artwork your apps publish. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow sizi izlemez. Analiz, reklam veya hesap yoktur ve sizinle ya da izlediklerinizle ilgili hiçbir şey hiçbir yere gönderilmez. Ayarlarınız bu TV'de kalır.
-
-Flow yalnızca şu durumlarda çevrimiçi olur: kendi güncellemeleri için GitHub'ı denetlemek, istediğinizde Shizuku'yu indirmek, uygulama logolarını Simple Icons'tan almak ve uygulamalarınızın yayımladığı görselleri yüklemek. Bu sunucular TV'nizden yalnızca sıradan bir istek görür, herhangi bir web sitesinin göreceği gibi; fazlasını değil.",,keep the line breaks
+Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.",,,keep the line breaks
 Add,Ekle,,short: about 12 letters fit
 Its apps' data and sign-ins in this profile are deleted. The apps stay on the TV for everyone else. This can't be undone.,Bu profildeki uygulama verileri ve oturumları silinir. Uygulamalar TV'de diğer herkes için kalır. Bu geri alınamaz.,,
 Remove %1$s?,%1$s kaldırılsın mı?,,keep %1$s (filled in by Flow)
 Remove,Kaldır,,short: about 12 letters fit
 Removed %1$s,%1$s kaldırıldı,,keep %1$s (filled in by Flow)
 Couldn't remove %1$s,%1$s kaldırılamadı,,keep %1$s (filled in by Flow)
+A Fun Project,Eğlence amaçlı proje,,short: about 19 letters fit
+"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow, keyif için yapılmış kişisel bir projedir ve olduğu gibi, garantisiz sunulur.",,
+"Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
+
+Flow goes online only to check GitHub for its own updates, to download Shizuku when you ask, to fetch app logos from Simple Icons, and to load artwork your apps publish. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow sizi izlemez. Analiz, reklam veya hesap yoktur ve sizinle ya da izlediklerinizle ilgili hiçbir şey hiçbir yere gönderilmez. Ayarlarınız bu TV'de kalır.
+
+Flow yalnızca şu durumlarda çevrimiçi olur: kendi güncellemeleri için GitHub'ı denetlemek, istediğinizde Shizuku'yu indirmek, uygulama logolarını Simple Icons'tan almak ve uygulamalarınızın yayımladığı görselleri yüklemek. Bu sunucular TV'nizden yalnızca sıradan bir istek görür, herhangi bir web sitesinin göreceği gibi; fazlasını değil.",,keep the line breaks
+Show,Göster,,short: about 12 letters fit
+Auto-hide,Otomatik gizle,,short: about 15 letters fit
+Hide,Gizle,,short: about 12 letters fit
 Using Shizuku,Shizuku kullanımı,,short: about 19 letters fit
 "Shizuku lets Flow do what a computer connected over adb could: change system settings, add and remove profiles, choose a profile's apps and more. Flow only does what you choose in it, but it's powerful access, so use it at your own risk.
 
 Everything Flow does without it keeps working, and you can take it back any time: stop Shizuku, or turn Flow off in Shizuku's list of allowed apps.","Shizuku, Flow'un adb ile bağlanmış bir bilgisayarın yapabileceklerini yapmasını sağlar: sistem ayarlarını değiştirmek, profil eklemek ve kaldırmak, bir profilin uygulamalarını seçmek ve daha fazlası. Flow yalnızca sizin seçtiğiniz işlemleri yapar; ancak bu güçlü bir erişimdir, bu yüzden riski size ait olmak üzere kullanın.
 
 Flow'un onsuz yaptığı her şey çalışmaya devam eder ve istediğiniz zaman geri alabilirsiniz: Shizuku'yu durdurun veya Shizuku'nun izin verilen uygulamalar listesinde Flow'u kapatın.",,keep the line breaks
-Show,Göster,,short: about 12 letters fit
-Auto-hide,Otomatik gizle,,short: about 15 letters fit
-Hide,Gizle,,short: about 12 letters fit
-A Fun Project,Eğlence amaçlı proje,,short: about 19 letters fit
-"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow, keyif için yapılmış kişisel bir projedir ve olduğu gibi, garantisiz sunulur.",,
+Settings in %1$s needs the PIN.,%1$s içindeki ayarlar için PIN gerekir.,,keep %1$s (filled in by Flow)
 Manual,Manuel,,short: about 12 letters fit
 Name (A–Z),Ad (A–Z),,short: about 16 letters fit
 Most Used,Sık kullanılan,,short: about 15 letters fit
 Category Folders,Kategori klasörleri,,short: about 22 letters fit
 Categorized Grid,Kategorili ızgara,,short: about 22 letters fit
-Settings in %1$s needs the PIN.,%1$s içindeki ayarlar için PIN gerekir.,,keep %1$s (filled in by Flow)
 Install Date,Yükleme tarihi,,short: about 18 letters fit
 Show in Live TV,Canlı TV'de göster,,short: about 21 letters fit
 "Which playlist the Live TV tab shows, or all of them.",Canlı TV sekmesinde gösterilecek oynatma listesi veya tümü.,,
@@ -1063,16 +1067,16 @@ Network Name,Ağ adı,,short: about 18 letters fit
 Signal,Sinyal,,short: about 12 letters fit
 IP Address,IP adresi,,short: about 16 letters fit
 Subnet Mask,Alt ağ maskesi,,short: about 17 letters fit
+How this TV sends picture and sound. Resolution and formats come from your TV or receiver over HDMI.,Bu TV'nin görüntü ve sesi nasıl gönderdiği. Çözünürlük ve biçimler HDMI üzerinden TV'nizden veya alıcınızdan gelir.,,
 Router,Yönlendirici,,short: about 12 letters fit
 DNS,DNS,,short: about 12 letters fit
-How this TV sends picture and sound. Resolution and formats come from your TV or receiver over HDMI.,Bu TV'nin görüntü ve sesi nasıl gönderdiği. Çözünürlük ve biçimler HDMI üzerinden TV'nizden veya alıcınızdan gelir.,,
+"What the TV shows when it's idle, and when it goes to sleep. In Flow Clock, Left and Right skip through a slideshow.",TV boştayken ve uykuya geçerken ne gösterdiği. Flow Saat'te Sol ve Sağ slayt gösterisinde ileri geri atlar.,,
 Pair a Remote or Device,Kumanda veya cihaz eşleştir,,short: about 29 letters fit
 PAIRED DEVICES,EŞLEŞMİŞ CİHAZLAR,,short: about 20 letters fit
-"What the TV shows when it's idle, and when it goes to sleep. In Flow Clock, Left and Right skip through a slideshow.",TV boştayken ve uykuya geçerken ne gösterdiği. Flow Saat'te Sol ve Sağ slayt gösterisinde ileri geri atlar.,,
 Bluetooth,Bluetooth,,short: about 15 letters fit
 Show Paired Devices,Eşleşmiş cihazları göster,,short: about 25 letters fit
-No paired devices,Eşleşmiş cihaz yok,,short: about 23 letters fit
 "Rotation plays what's picked in Wallpaper › Rotate: photos and videos, or only one kind. Left and Right skip.","Döndürme, Duvar kağıdı › Döndür bölümünde seçilenleri oynatır: fotoğraflar ve videolar ya da yalnızca biri. Sol ve Sağ ile atlanır.",,
+No paired devices,Eşleşmiş cihaz yok,,short: about 23 letters fit
 Control TV (HDMI-CEC),TV'yi denetle (HDMI-CEC),,short: about 27 letters fit
 TV CONTROL,TV DENETİMİ,,short: about 16 letters fit
 "Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.","Klasörler, ana ekran düzeni ve her ayar bu TV'de tutulur. Flow her güncellemeden önce bunları kendiliğinden, ait oldukları sürümün altına kaydeder. TV depolaması, kopyaları İndirilenler › Flow yedekleri içinde tutar.",,
@@ -1097,26 +1101,26 @@ REGION,BÖLGE,,short: about 12 letters fit
 Back Up Now,Şimdi yedekle,,short: about 17 letters fit
 Your Backup,Yedeklemeniz,,short: about 17 letters fit
 Couldn't save a backup,Yedekleme kaydedilemedi,,short: about 28 letters fit
+Shown after the TV sits idle. Off goes straight to sleep instead.,"TV boşta kaldıktan sonra gösterilir. Kapalı, bunun yerine doğrudan uykuya geçer.",,
 TV Storage,TV depolaması,,short: about 16 letters fit
 Copies On,Kopyalar açık,,short: about 15 letters fit
 No backups yet,Henüz yedekleme yok,,short: about 20 letters fit
 RESTORE,GERİ YÜKLE,,short: about 13 letters fit
-Shown after the TV sits idle. Off goes straight to sleep instead.,"TV boşta kaldıktan sonra gösterilir. Kapalı, bunun yerine doğrudan uykuya geçer.",,
 "How long the TV waits, idle, before the screen saver starts.",TV'nin ekran koruyucu başlamadan önce boşta ne kadar bekleyeceği.,,
+"How long the TV stays on, idle, before it goes to sleep.",TV'nin uykuya geçmeden önce boşta ne kadar açık kalacağı.,,
 Restore,Geri yükle,,short: about 13 letters fit
 "Flow's folders, Home's layout and settings go back to how they were then. Flow restarts.","Flow'un klasörleri, ana ekran düzeni ve ayarları o zamanki hallerine döner. Flow yeniden başlar.",,
-"How long the TV stays on, idle, before it goes to sleep.",TV'nin uykuya geçmeden önce boşta ne kadar açık kalacağı.,,
+Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,"TV'yi videonun kendi kare hızına geçirir. Kesintisiz, yalnızca TV'niz siyah bir parlama olmadan geçiş yapabiliyorsa geçer.",,
 Couldn't restore this backup,Bu yedekleme geri yüklenemedi,,
 "This backup is removed from the TV, its copy on TV Storage too. It can't be brought back.",Bu yedekleme TV'den kaldırılır; TV depolamasındaki kopyası da silinir. Geri getirilemez.,,
 Couldn't delete this backup,Bu yedekleme silinemedi,,
-Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,"TV'yi videonun kendi kare hızına geçirir. Kesintisiz, yalnızca TV'niz siyah bir parlama olmadan geçiş yapabiliyorsa geçer.",,
 Auto sends Dolby and DTS sound when your TV or receiver says it plays them. Always sends them anyway.,"Otomatik, TV'niz veya alıcınız oynatabildiğini söylediğinde Dolby ve DTS sesi gönderir. Her zaman seçeneği bunları yine de gönderir.",,
 Wi‑Fi networks near this TV. Choose one to join it. Changing networks stops Shizuku: start it again after.,Bu TV'nin yakınındaki Wi-Fi ağları. Katılmak için birini seçin. Ağ değiştirmek Shizuku'yu durdurur: sonra tekrar başlatın.,,
 FLOW KEYBOARD,FLOW KLAVYE,,short: about 19 letters fit
 "Automatic lets the TV and this box agree on the best mode. A chosen one asks to be kept, and goes back if it isn't.","Otomatik, TV ile bu kutunun en iyi modda anlaşmasını sağlar. Seçilen mod için onay istenir; onaylanmazsa önceki moda dönülür.",,
 "Stop it, free its space, or remove it. Permissions and notifications open Android's page.","Durdurun, alanını boşaltın veya kaldırın. İzinler ve bildirimler Android'in sayfasını açar.",,
-%1$s is unavailable on this TV,%1$s bu TV'de kullanılamıyor,,keep %1$s (filled in by Flow)
 "Lets this box turn your TV on and off, switch its input, and lets the TV remote work here.","Bu kutunun TV'nizi açıp kapatmasına, girişini değiştirmesine ve TV kumandasının burada çalışmasına izin verir.",,
+%1$s is unavailable on this TV,%1$s bu TV'de kullanılamıyor,,keep %1$s (filled in by Flow)
 A saved network. Forget it to stop joining it.,Kaydedilmiş bir ağ. Katılmayı bırakmak için unutun.,,
 The TV sets its clock from the internet. Turn that off to set it by hand on Android's page.,TV saatini internetten ayarlar. Elle ayarlamak için bunu kapatıp Android'in sayfasından ayarlayın.,,
 "Where this TV keeps its clock. Where it can find its own zone, choosing one turns that off.",Bu TV'nin saatini hangi saat diliminde tuttuğu. TV kendi dilimini bulabildiğinde bir dilim seçmek otomatik ayarı kapatır.,,
@@ -1173,6 +1177,7 @@ Ambient mode,Ortam modu,,short: about 18 letters fit
 1 hour,1 saat,,short: about 12 letters fit
 %d hours,%d saat,,keep %d (filled in by Flow)
 Seamless only,Yalnızca kesintisiz,,short: about 19 letters fit
+Change this in Android Settings,,,
 This TV didn't accept that,Bu TV bunu kabul etmedi,,
 Unlock with Shizuku,Shizuku ile kilidi aç,,short: about 25 letters fit
 Check Again,Tekrar denetle,,short: about 17 letters fit
@@ -1227,13 +1232,13 @@ Remotes and Devices,Kumandalar ve cihazlar,,short: about 25 letters fit
 System,Sistem,,short: about 12 letters fit
 Show nearby networks,Yakındaki ağları göster,,short: about 26 letters fit
 Open Android's Wi‑Fi page,Android'in Wi-Fi sayfasını aç,,
-Wi‑Fi is off,Wi‑Fi kapalı,,short: about 18 letters fit
 Screen saver,Ekran koruyucu,,short: about 18 letters fit
 Start after,Başlama süresi,,short: about 17 letters fit
 Sleep after,Uyku süresi,,short: about 17 letters fit
 Match frame rate,Kare hızını eşle,,short: about 22 letters fit
 Surround sound,Surround ses,,short: about 20 letters fit
 Advanced Settings,Gelişmiş ayarlar,,short: about 23 letters fit
+Wi‑Fi is off,Wi‑Fi kapalı,,short: about 18 letters fit
 Wi‑Fi,Wi-Fi,,short: about 12 letters fit
 Pair a Device,Cihaz eşleştir,,short: about 19 letters fit
 Device,Cihaz,,short: about 12 letters fit
@@ -1262,9 +1267,9 @@ Use as App Picture,Uygulama görseli yap,,short: about 24 letters fit
 Keep Pairing,Eşleştirmeyi koru,,short: about 18 letters fit
 Backup and Restore,Yedekle ve geri yükle,,short: about 24 letters fit
 Backup,Yedekleme,,short: about 12 letters fit
+Keyboard Languages,Klavye Dilleri,,short: about 24 letters fit
 Searching,Aranıyor,,short: about 15 letters fit
 Nothing found. Search again,Hiçbir şey bulunamadı. Tekrar arayın,,
-Keyboard Languages,Klavye Dilleri,,short: about 24 letters fit
 Other network,Başka ağ,,short: about 19 letters fit
 Shizuku stopped. Start it again in the Shizuku app to join networks here.,Shizuku durdu. Buradan ağlara katılmak için Shizuku uygulamasında tekrar başlatın.,,
 All channels,Tüm kanallar,,short: about 18 letters fit
