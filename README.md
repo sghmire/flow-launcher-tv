@@ -24,7 +24,7 @@ Liquid Glass, spring animations, a Top Shelf, Control Center and an app switcher
 >
 > Flow is coming to the Google Play Store, so anyone can install it from the store on their TV, with no APK to sideload, and get updates automatically.
 >
-> Before a new app can go public, Google asks for a Closed Test: at least 12 testers who stay opted in for 14 days. That's where you can help. It takes 30 seconds and you don't have to install anything. Just please stay opted in for 14 days.
+> Before a new app can go public, Google asks for a Closed Test: at least 12 testers who stay opted in for 14 days. That's where you can help: join the group, opt in, then install Flow from Google Play on your TV and keep it installed for 14 days. You don't need to use it every day.
 >
 > The GitHub version isn't going anywhere. It stays here, free, with everything it has today, including [Advanced mode](#advanced-mode-shizuku).
 >
