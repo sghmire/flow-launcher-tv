@@ -1,5 +1,14 @@
 # Flow Launcher
 
+> ## 🧪 Join Beta Testing
+>
+> Flow is heading to the Google Play Store and needs testers for Closed Testing. It takes 30 seconds and you don't have to install anything. Just please stay opted in for 14 days.
+>
+> 1. **Join the group:** https://groups.google.com/g/flowlauncher-testers
+> 2. **Opt in to the program:** https://play.google.com/apps/testing/com.gfs.flowlauncher
+>
+> Thank you! 🙏
+
 **An Apple TV-style home screen for Android TV and Google TV.** Flow brings the tvOS look and feel to your TV: Liquid Glass, spring animations, a Top Shelf, Control Center, and an app switcher. It's a small native APK with no third-party libraries.
 
 [![Download APK](https://img.shields.io/badge/Download-Latest%20APK-007AFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sghmire/flow-launcher-tv/releases/latest)
