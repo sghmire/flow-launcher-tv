@@ -67,6 +67,7 @@ Now,Şimdi,,short: about 12 letters fit
 Playback timeline. Left and right to seek. Down for controls.,Oynatma zaman çizelgesi. İleri geri sarmak için Sol/Sağ. Kontroller için Aşağı.,,
 Not Playing,Oynatılmıyor,,short: about 17 letters fit
 Up Next,Sırada,,short: about 13 letters fit
+Next Wallpaper,Sonraki duvar kağıdı,,short: about 20 letters fit
 Home,Ana ekran,,short: about 12 letters fit
 Controls,Kontroller,,short: about 14 letters fit
 Profile,Profil,,short: about 13 letters fit
@@ -175,6 +176,9 @@ Turn on 'Install unknown apps' for Flow in Android Settings.,Android Ayarları'n
 Downloading,İndiriliyor,,short: about 17 letters fit
 "That download wasn't %1$s from Flow's maker, so it wasn't installed","Bu indirme, Flow'un yapımcısından gelen %1$s değildi, bu yüzden yüklenmedi",,keep %1$s (filled in by Flow)
 Couldn't get %1$s. Check the network and try again.,%1$s alınamadı. Ağı denetleyip tekrar deneyin.,,keep %1$s (filled in by Flow)
+"On Google TV the Home button always opens Google TV's Home, so Flow can't take it over from here. Open Flow from your apps.",Google TV'de Ana ekran düğmesi her zaman Google TV'nin Ana ekranını açar; bu yüzden Flow buradan devralamaz. Flow'u uygulamalarınızdan açın.,,
+Advanced: there's a way to change this with a computer. See Flow's help page:,Gelişmiş: Bunu bir bilgisayarla değiştirmenin bir yolu var. Flow'un yardım sayfasına bakın:,,
+Google TV keeps its own Home,Google TV kendi Ana ekranını korur,,
 "%1$s belongs to Android, and Flow isn't allowed to change it.",%1$s Android'e aittir ve Flow'un onu değiştirmesine izin verilmez.,,keep %1$s (filled in by Flow)
 Only Android can change this,Bunu yalnızca Android değiştirebilir,,
 OK,Tamam,,short: about 12 letters fit
@@ -293,17 +297,20 @@ Edit Home Screen,Ana ekranı düzenle,,short: about 22 letters fit
 Category…,Kategori…,,short: about 15 letters fit
 Move to…,Şuraya taşı…,,short: about 14 letters fit
 Change Icon,Simgeyi değiştir,,short: about 17 letters fit
+Top Shelf,Üst raf,,short: about 15 letters fit
 Rename App,Adı değiştir,,short: about 16 letters fit
 App name,Uygulama adı,,short: about 14 letters fit
 "Leave it empty for its own name, %1$s.","Kendi adı için boş bırakın, %1$s.",,keep %1$s (filled in by Flow)
 Hide %1$s,%1$s gizle,,keep %1$s (filled in by Flow)
 Delete App,Uygulamayı sil,,short: about 16 letters fit
 This app cannot be deleted,Bu uygulama silinemez,,
+Choose Photo…,Fotoğraf Seç…,,short: about 19 letters fit
 Your Photo,Fotoğrafınız,,short: about 16 letters fit
 Rename Folder,Klasör adı değiştir,,short: about 19 letters fit
 Folder name,Klasör adı,,short: about 17 letters fit
 Turn on Flow in Accessibility to use the sleep timer,Uyku zamanlayıcısını kullanmak için Erişilebilirlik'te Flow'u açın,,
 Featured needs TV listings access. Turn it on in Settings › Wallpaper › Featured.,Öne çıkan için TV yayın bilgilerine erişim gerekir. Ayarlar › Duvar kağıdı › Öne çıkan bölümünde açın.,,
+Couldn't get photos right now. Flow Wall Shuffle tries again later,Şu anda fotoğraf alınamadı. Flow Wall Shuffle daha sonra yeniden deneyecek,,
 Turn on Flow in Accessibility to power off from here,Buradan kapatmak için Erişilebilirlik'te Flow'u açın,,
 Switch to %1$s?,%1$s kullanıcısına geçilsin mi?,,keep %1$s (filled in by Flow)
 "%1$s is a separate Android user. Android takes a few seconds to change users, then Home comes back as %1$s's.","%1$s ayrı bir Android kullanıcısıdır. Kullanıcı değiştirmek Android'de birkaç saniye sürer, sonra ana ekran yeniden %1$s kullanıcısına ait olur.",,keep %1$s (filled in by Flow)
@@ -318,6 +325,9 @@ Switching profiles needs Shizuku: set it up in Settings,Profil değiştirmek iç
 Shizuku is starting: try again in a moment,Shizuku başlıyor: birazdan tekrar deneyin,,
 App info is unavailable,Uygulama bilgisi yok,,short: about 29 letters fit
 This TV has no Usage access screen; Recents will show app icons instead,Bu TV'de kullanım erişimi ekranı yok; son uygulamalar bunun yerine uygulama simgelerini gösterir,,
+This TV has no file access screen,Bu TV'de dosya erişimi ekranı yok,,
+Choose Flow as the Home app. Some TVs don't allow changing the launcher.,Ana ekran uygulaması olarak Flow'u seçin. Bazı TV'ler başlatıcıyı değiştirmeye izin vermez.,,
+Getting photos from Flow Wall…,Flow Wall'dan fotoğraflar alınıyor…,,
 Starting Shizuku…,Shizuku başlatılıyor…,,short: about 23 letters fit
 Flow %1$s fixes a serious problem. Please install it now.,Flow %1$s ciddi bir sorunu düzeltiyor. Lütfen şimdi yükleyin.,,keep %1$s (filled in by Flow)
 Flow %1$s is an important fix and is ready to install.,Flow %1$s önemli bir düzeltme içeriyor ve yüklenmeye hazır.,,keep %1$s (filled in by Flow)
@@ -346,6 +356,7 @@ Open Accessibility Settings,Erişilebilirlik ayarlarını aç,,
 Status,Durum,,short: about 12 letters fit
 Welcome Screen,Karşılama ekranı,,short: about 20 letters fit
 Icon,Simge,,short: about 12 letters fit
+Animated Icon,Hareketli simge,,short: about 19 letters fit
 Profiles,Profiller,,short: about 14 letters fit
 Looking for profiles,Profiller aranıyor,,short: about 26 letters fit
 Add Profile,Profil ekle,,short: about 17 letters fit
@@ -354,10 +365,12 @@ Apps,Uygulamalar,,short: about 12 letters fit
 Remove Profile,Profili kaldır,,short: about 20 letters fit
 Looking for apps,Uygulamalar aranıyor,,short: about 22 letters fit
 No apps,Uygulama yok,,short: about 13 letters fit
-Default for Apps,Uygulamalar için varsayılan,,short: about 22 letters fit
+Default Style,Varsayılan stil,,short: about 19 letters fit
+Reset All to Default,Tümünü sıfırla,,short: about 26 letters fit
 No apps with content yet,Henüz içeriği olan uygulama yok,,short: about 30 letters fit
 Content Access,İçerik erişimi,,short: about 20 letters fit
 Card Size,Kart boyutu,,short: about 15 letters fit
+Automatic Transition,Otomatik geçiş,,short: about 26 letters fit
 Full Screen Details,Tam Ekran Ayrıntıları,,short: about 25 letters fit
 Title Placement,Başlık Konumu,,short: about 21 letters fit
 Trailers,Fragmanlar,,short: about 14 letters fit
@@ -373,7 +386,6 @@ Light from,Açık tema saati,,short: about 16 letters fit
 Dark from,Koyu tema saati,,short: about 15 letters fit
 Time and Home Icon,Saat ve ana ekran simgesi,,short: about 24 letters fit
 Clock,Saat,,short: about 12 letters fit
-Top Shelf,Üst raf,,short: about 15 letters fit
 Arrange Apps,Uygulama düzeni,,short: about 18 letters fit
 Dock Pages,Dock sayfaları,,short: about 16 letters fit
 Settings Tile,Ayarlar kutucuğu,,short: about 19 letters fit
@@ -383,6 +395,7 @@ Show In,Gösterim yeri,,short: about 13 letters fit
 Immersive,Sürükleyici,,short: about 15 letters fit
 Background,Arka plan,,short: about 16 letters fit
 Transition,Geçiş,,short: about 16 letters fit
+Pause Video Wallpaper,Video duvar kağıdını duraklat,,short: about 27 letters fit
 Clear with Recents,Son uygulamalarla temizle,,short: about 24 letters fit
 Ignored Apps,Yoksayılan Uygulamalar,,short: about 18 letters fit
 Add a button,Tuş ekle,,short: about 18 letters fit
@@ -405,6 +418,7 @@ About Flow,Flow hakkında,,short: about 16 letters fit
 Language,Dil,,short: about 14 letters fit
 TMDB,TMDB,,short: about 12 letters fit
 Manage from Phone,Telefondan Yönet,,short: about 23 letters fit
+Set Up Flow Again,Flow'u Yeniden Kur,,short: about 23 letters fit
 Update Reminders,Güncelleme hatırlatma,,short: about 22 letters fit
 Get More Flow Apps,Flow uygulamaları edin,,short: about 24 letters fit
 Play Store Beta,Play Store Beta,,short: about 21 letters fit
@@ -429,6 +443,7 @@ Flow Wall Shuffle,Flow Wall Shuffle,,short: about 23 letters fit
 Rotate,Döndür,,short: about 12 letters fit
 Use Flow Wall Shuffle,Flow Wall Shuffle'ı kullan,,short: about 27 letters fit
 Change,Değiştir,,short: about 12 letters fit
+Use %1$s,%1$s kullan,,keep %1$s (filled in by Flow)
 Use Rotation,Döndürmeyi kullan,,short: about 18 letters fit
 Order,Sıra,,short: about 12 letters fit
 Videos,Videolar,,short: about 12 letters fit
@@ -464,11 +479,12 @@ ROTATION,DÖNDÜRME,,short: about 14 letters fit
 FROM YOUR APPS,UYGULAMALARINIZDAN,,short: about 20 letters fit
 FROM FLOW WALL,FLOW WALL'DAN,,short: about 20 letters fit
 SOURCES,KAYNAKLAR,,short: about 13 letters fit
+CATEGORIES,KATEGORİLER,,short: about 16 letters fit
 OPENING,AÇILIŞ,,short: about 13 letters fit
 INCLUDED,DAHİL,,short: about 14 letters fit
+PER-APP STYLE,UYGULAMA STİLİ,,short: about 19 letters fit
 APPS WITH CONTENT,İÇERİĞİ OLAN UYGULAMALAR,,short: about 23 letters fit
 APPS WITHOUT CONTENT,İÇERİKSİZ UYGULAMALAR,,short: about 26 letters fit
-TRANSITION,GEÇİŞ,,short: about 16 letters fit
 FULL SCREEN,TAM EKRAN,,short: about 17 letters fit
 FAMILY,AİLE,,short: about 12 letters fit
 VERSION,SÜRÜM,,short: about 13 letters fit
@@ -495,8 +511,6 @@ Cover Art,Kapak görseli,,short: about 15 letters fit
 Blurred Cover,Bulanık kapak,,short: about 19 letters fit
 Blurred Wallpaper,Bulanık Duvar Kağıdı,,short: about 23 letters fit
 Cover Colours,Kapak renkleri,,short: about 19 letters fit
-Content + %1$s,İçerik + %1$s,,keep %1$s (filled in by Flow)
-Content (needs access) + %1$s,İçerik (erişim gerekir) + %1$s,,keep %1$s (filled in by Flow)
 Android Settings,Android Ayarları,,short: about 22 letters fit
 Needs Shizuku,Shizuku gerekir,,short: about 19 letters fit
 Custom,Özel,,short: about 12 letters fit
@@ -508,20 +522,20 @@ Experimental · Live,Deneysel · Canlı,,short: about 25 letters fit
 Automatic (%1$s),Otomatik (%1$s),,keep %1$s (filled in by Flow)
 Try again,Tekrar dene,,short: about 15 letters fit
 Unavailable,Kullanılamıyor,,short: about 17 letters fit
+1 Page,1 sayfa,,short: about 12 letters fit
+%d Pages,%d sayfa,,keep %d (filled in by Flow)
 Needs TMDB key,TMDB anahtarı gerek,,short: about 20 letters fit
 None installed,Yüklü değil,,short: about 20 letters fit
 In turn,Sırayla,,short: about 13 letters fit
 %1$d of %2$d,%1$d / %2$d,,keep %1$d %2$d (filled in by Flow)
-1 Page,1 sayfa,,short: about 12 letters fit
-%d Pages,%d sayfa,,keep %d (filled in by Flow)
 Hidden,Gizli,,short: about 12 letters fit
 Ignored,Yoksayıldı,,short: about 13 letters fit
 Unhide,Geri göster,,short: about 12 letters fit
+12-hour with AM/PM,12 saat (AM/PM),,short: about 24 letters fit
 "The country TMDB's lists are for, as two letters (US, GB, DE, IN). Leave blank to follow this TV.","TMDB listelerinin ülkesi, iki harfle (US, GB, DE, IN). Bu TV'yi izlemek için boş bırakın.",,
 "Use two letters, like US or GB","İki harf kullanın, örneğin US veya GB",,
 Country code,Ülke kodu,,short: about 18 letters fit
 Save,Kaydet,,short: about 12 letters fit
-12-hour with AM/PM,12 saat (AM/PM),,short: about 24 letters fit
 "Scan the code with a phone on the same Wi-Fi to send pictures, add API keys and keep backups. It works while this shows.","Resim göndermek, API anahtarı eklemek ve yedek tutmak için kodu aynı Wi-Fi'daki bir telefonla tarayın. Bu ekran açıkken çalışır.",,
 TMDB API Key,TMDB API Anahtarı,,short: about 18 letters fit
 "Upgrades Top Shelf artwork, ratings, descriptions and trailers. Uses the TMDB API (not endorsed by TMDB). Leave blank to turn off.","Top Shelf görsellerini, puanları, açıklamaları ve fragmanları iyileştirir. TMDB API kullanır (TMDB tarafından onaylı değildir). Kapatmak için boş bırakın.",,
@@ -557,8 +571,6 @@ Pick videos to rotate first,Önce döndürülecek videoları seçin,,
 Pick photos or videos first,Önce fotoğraf veya video seçin,,
 Rotation is on,Döndürme açık,,short: about 20 letters fit
 Your rotation has videos,Döndürmenizde video var,,short: about 30 letters fit
-Getting photos from Flow Wall…,Flow Wall'dan fotoğraflar alınıyor…,,
-Couldn't get photos right now. Flow Wall Shuffle tries again later,Şu anda fotoğraf alınamadı. Flow Wall Shuffle daha sonra yeniden deneyecek,,
 Your video is set,Videonuz ayarlandı,,short: about 23 letters fit
 Video wallpapers play,Video duvar kağıtları oynar,,short: about 27 letters fit
 "%1$s needs Android 12 or newer, and this TV runs Android %2$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","%1$s için Android 12 veya üzeri gerekir; bu TV'de Android %2$s var. Burada Cam, bulanıklık olmadan Şeffaf Cam olarak görünür. Buzlu görünüm için Yarı Saydam'ı kullanın.",,keep %1$s %2$s (filled in by Flow)
@@ -576,7 +588,6 @@ Open Permissions and allow Videos,İzinler'i açın ve Videolar'a izin verin,,
 Open Permissions and allow Photos,İzinler'i açın ve Fotoğraflar'a izin verin,,
 Both,İkisi de,,short: about 12 letters fit
 Flow is already your default launcher,Flow zaten varsayılan başlatıcınız,,
-Choose Flow as the Home app. Some TVs don't allow changing the launcher.,Ana ekran uygulaması olarak Flow'u seçin. Bazı TV'ler başlatıcıyı değiştirmeye izin vermez.,,
 This TV doesn't provide default launcher settings,Bu TV varsayılan başlatıcı ayarları sunmuyor,,
 Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Varsayılan başlatıcı değiştirilmedi. Android Ayarları → Uygulamalar → Varsayılan uygulamalar yolunu deneyin.,,
 Accessibility settings are unavailable,Erişilebilirlik ayarları kullanılamıyor,,
@@ -593,7 +604,9 @@ Wallpaper,Duvar kağıdı,,short: about 15 letters fit
 %1$s shows in Recents again,%1$s yeniden son uygulamalarda görünür,,keep %1$s (filled in by Flow)
 %1$s hidden,%1$s gizlendi,,keep %1$s (filled in by Flow)
 %1$s restored to Home,%1$s ana ekrana geri kondu,,keep %1$s (filled in by Flow)
+Setting Top Shelf photo…,Üst raf fotoğrafı ayarlanıyor…,,short: about 30 letters fit
 This photo couldn't be opened,Bu fotoğraf açılamadı,,
+Top Shelf photo is set,Üst raf fotoğrafı ayarlandı,,short: about 28 letters fit
 Copying your video…,Videonuz kopyalanıyor…,,short: about 25 letters fit
 Setting your wallpaper…,Duvar kağıdınız ayarlanıyor…,,short: about 29 letters fit
 Your wallpaper is set,Duvar kağıdınız ayarlandı,,short: about 27 letters fit
@@ -623,6 +636,7 @@ Choose photos and videos,Fotoğraf ve video seçin,,short: about 30 letters fit
 Choose a video,Bir video seçin,,short: about 20 letters fit
 Choose a photo,Bir fotoğraf seçin,,short: about 20 letters fit
 Button mapping,Tuş eşleme,,short: about 20 letters fit
+Top Shelf Photo,Üst raf fotoğrafı,,short: about 21 letters fit
 Profile Photo,Profil fotoğrafı,,short: about 19 letters fit
 Recents button,Son uygulamalar tuşu,,short: about 20 letters fit
 Home button,Ana ekran tuşu,,short: about 17 letters fit
@@ -633,8 +647,9 @@ Choose what Home and the app grid sit on. The grid shows it softly blurred. Feat
 "Tick what Featured shows; tick Your Apps too to mix in your apps' picks. TMDB's lists refresh once a day. Browse with Up: Up from the dock pages through them, Up again for a trailer.","Featured'ın göstereceklerini işaretleyin; uygulamalarınızın önerilerini karıştırmak için Uygulamaların'ı da işaretleyin. TMDB listeleri günde bir kez yenilenir. Yukarı ile Gez: Dock'tan Yukarı ile aralarında gezinin, tekrar Yukarı ile fragman.",,
 "TMDB adds artwork, title logos, details and trailers to the Top Shelf and Featured. Your apps' show titles are looked up; Featured's lists are read once a day. Uses the TMDB API but isn't endorsed or certified by TMDB.","TMDB, Top Shelf'e ve Featured'a görseller, başlık logoları, ayrıntılar ve fragmanlar ekler. Uygulamalarınızdaki dizi adları aranır; Featured listeleri günde bir kez okunur. TMDB API'sini kullanır ancak TMDB tarafından onaylanmamış veya sertifikalandırılmamıştır.",,
 "Random photos from Flow Wall's sources, saved ahead so a change never waits. Each source is asked only now and then. Unsplash shows here once its key is in.","Flow Wall kaynaklarından rastgele fotoğraflar, değişim hiç beklemesin diye önceden kaydedilir. Her kaynağa yalnızca arada bir sorulur. Unsplash, anahtarı girildiğinde burada görünür.",,
-"Art from your apps' picks: a new one as Home opens and, with Change, on a timer. Order: in turn or shuffled. Press OK on Transition to change its style.",Uygulamalarınızın seçtiği görseller: ana ekran her açıldığında ve Değiştir ile bir zamanlayıcıyla yenisi gelir. Sıra: sırayla veya karışık. Stilini değiştirmek için Geçiş üzerinde OK'a basın.,,
-"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, and off it back to the wallpaper. Press OK to change a style.","Odak hareket ettikçe Ana Ekran arkasındaki görselin nasıl değişeceği: uygulama görseline veya Klasik Sahne'ye, uygulamadan uygulamaya ve duvar kağıdına dönüş. Stili değiştirmek için OK'a basın.",,
+Choose which categories Shuffle draws from for this source. Leave all ticked to mix across everything it offers.,Shuffle'ın bu kaynak için hangi kategorilerden seçim yapacağını belirleyin. Hepsini karıştırmak için tümünü işaretli bırakın.,,
+"Art from your apps' picks: a new one as Home opens and, with Change, on a timer. Order: in turn or shuffled. Press OK on Automatic Transition to change its style.",Uygulamalarınızın seçtiği görseller: Home açılınca yenisi ve Değiştir ile belirli aralıklarla. Sıra: sırayla veya karışık. Stilini değiştirmek için Otomatik geçiş üzerinde OK'e basın.,,
+"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Odak hareket ettikçe Home'un arkasındaki görselin nasıl değiştiği: bir uygulamanın görseline veya Klasik Sahnesine, uygulamadan uygulamaya, sahneden sahneye ve duvar kağıdına geri. Bir stili değiştirmek için OK'e basın.",,
 "Choose where Now Playing shows: on Home, in Control Center, in both, or off. Immersive: after a while, the dock slides away and the music takes the screen. Press OK on the progress bar to minimize the widget to Control Center.","Şimdi oynatılıyor bileşeninin nerede görüneceğini seçin: ana ekranda, Kontrol Merkezi'nde, ikisinde de veya kapalı. Sürükleyici: bir süre sonra dock kayar ve müzik tüm ekranı kaplar. İlerleme çubuğunda OK'a basarak bileşeni Kontrol Merkezi'ne küçültün.",,
 Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,Ana ekranın ne göstereceğini seçin. Üst raf: odaktaki uygulama için dock'un üstünde görünenler. Uygulama düzeni: uygulama ızgarasını sıralayın veya gruplayın.,,
 "Photos and videos on this TV, in turn or shuffled (Order). Select Change for how often. Videos play with High Quality effects.","Bu TV'deki fotoğraf ve videolar, sırayla veya karışık (Sıra ayarı). Sıklığı değiştirmek için Değiştir'i seçin. Videolar Yüksek kalite efektleriyle oynar.",,
@@ -654,14 +669,16 @@ Double Home always opens Recent apps. Pick another button to open them too; it s
 "Each person on this TV can have a profile: their own apps, sign-ins and Home. Switch between them in Control Center. Kids profiles need the PIN to leave.","Bu TV'deki herkesin bir profili olabilir: kendi uygulamaları, oturumları ve ana ekranı. Kontrol Merkezi'nde aralarında geçiş yapın. Çocuk profillerinden çıkmak için PIN gerekir.",,
 Name: how it's shown everywhere on the TV. Kids Profile: leaving it asks for the PIN. Apps: what this profile can open. Remove deletes its data and sign-ins.,"Ad: TV'de her yerde nasıl gösterileceği. Çocuk profili: çıkarken PIN sorulur. Uygulamalar: bu profilin açabilecekleri. Kaldır, verilerini ve oturumlarını siler.",,
 Select an app to give it to this profile or take it away. Apps stay on the TV for everyone else. Sign in inside them in the profile.,Bir uygulamayı bu profile eklemek veya profilden çıkarmak için seçin. Uygulamalar TV'de diğer herkes için kalır. Profildeyken uygulamaların içinde oturum açın.,,
-"What shows above the dock for the app in focus. Apps: each app's own Top Shelf, its cards, its art, both, or your wallpaper. As focus moves: Appearance › Focus Transitions.","Odaktaki uygulama için dock'un üstünde görünenler. Uygulamalar: her uygulamanın kendi üst rafı; kartları, görseli, ikisi birden ya da duvar kağıdınız. Odak hareket ederken: Görünüm › Odak geçişleri.",,
-"Each app's Top Shelf: its Content Cards, its art, both, or just your wallpaper. Showcase: Up browses its shows full screen; OK opens one. Press OK to change an app. Apps without content use the style on Top Shelf.","Her uygulamanın üst rafı: içerik kartları, görseli, ikisi birden ya da yalnızca duvar kağıdınız. Vitrin: Yukarı tuşu içeriklerini tam ekranda gezdirir, OK seçileni açar. Bir uygulamayı değiştirmek için OK'a basın. İçeriği olmayan uygulamalar Üst raf'taki stili kullanır.",,
+"What shows above the dock for the app in focus. Apps: each app's own Top Shelf, its cards, its art, both, or your wallpaper. As focus moves: Appearance › Focus Transitions.","Odaktaki uygulama için dock'un üstünde görünenler. Uygulamalar: her uygulamanın kendi üst rafı, kartları, görseli, ikisi birden ya da duvar kağıdınız. Odak hareket ettikçe: Görünüm › Odak geçişleri.",,
+"Each app's Top Shelf: its Content Cards, its art, both, or just your wallpaper. Showcase: Up browses its shows full screen; OK opens one. Press OK to change an app. Apps on Default Style follow it.","Her uygulamanın üst rafı: içerik kartları, görseli, ikisi birden ya da yalnızca duvar kağıdınız. Showcase: Yukarı, programlarını tam ekranda gezer; OK birini açar. Bir uygulamayı değiştirmek için OK'e basın. Varsayılan stildeki uygulamalar onu izler.",,
+"Override the Top Shelf for apps without content: choose Classic Stage, Flow like, Wallpaper, or a Custom Photo per app. Default follows Default Style.","İçeriği olmayan uygulamaların üst rafını değiştirin: her uygulama için Klasik Sahne, Flow tarzı, Duvar kağıdı ya da özel fotoğraf seçin. Varsayılan, varsayılan stili izler.",,
+Choose what shows behind the dock when this app is focused. Custom Photo picks an image from your TV or Flow Wall photos.,"Bu uygulama odaktayken dock'un arkasında ne görüneceğini seçin. Özel fotoğraf, TV'nizden veya Flow Wall fotoğraflarından bir görsel seçer.",,
 Flow Launcher A home for your Android TV apps.,Flow Launcher: Android TV uygulamalarınız için bir yuva.,,
 "The language Flow's own screens use. System Default follows the TV's language. Android's own pages keep the TV's.
 %1$s translation by %2$s.","Flow'un kendi ekranlarının kullandığı dil. Sistem varsayılanı TV'nin dilini izler. Android'in kendi sayfaları TV'nin dilini korur.
 %1$s çevirisi: %2$s.",,keep %1$s %2$s (filled in by Flow); keep the line breaks
 The language Flow's own screens use. System Default follows the TV's language. Android's own pages keep the TV's.,Flow'un kendi ekranlarının kullandığı dil. Sistem varsayılanı TV'nin dilini izler. Android'in kendi sayfaları TV'nin dilini korur.,,
-"About Flow, language, TMDB, and managing Flow from your phone.",,,
+"About Flow, language, TMDB, and managing Flow from your phone.","Flow hakkında, dil, TMDB ve Flow'u telefonunuzdan yönetme.",,
 "Flow's advanced settings and updates, more apps made for Flow, and About Flow.
 Update Reminders: how often Home offers a new version. Important fixes come anyway.","Flow'un gelişmiş ayarları ve güncellemeleri, Flow için yapılmış daha fazla uygulama ve Flow hakkında bilgiler.
 Güncelleme hatırlatma: ana ekranın yeni sürümü ne sıklıkla önereceği. Önemli düzeltmeler her durumda gelir.",,keep the line breaks
@@ -677,6 +694,7 @@ Select an app to exclude it from Now Playing. Useful for video apps that don't p
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
 Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","Sıvı Cam arkasındakini kırar. Berrak Cam daha hafif ve akıcıdır. Buzlu Cam onu yumuşatır, hareketli görsellerin üzerinde sakin durur. Ultra Sıvı (Deneysel): tam çözünürlüklü optik ve canlı video; kendi ayarları altında görünür.
 Ton: camın ne kadar renkli olduğu. Klasörler: klasör kutucuklarının saydam olup olmadığı.",,keep the line breaks
+Couldn't read %1$s's apps,%1$s uygulamaları okunamadı,,keep %1$s (filled in by Flow)
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Koyu veya açık görünüm ve duvar kağıdı seçin. Otomatik, belirlediğiniz saatlerde geçiş yapar. Efektler, malzemeyi ve derinliği ayarlar.
 Gezinme Sesleri: hareket ederken yumuşak tık, seçerken tıklama sesi. Simge Derinliği: uygulama kutularının kabartma düzeyi.",,keep the line breaks
@@ -685,45 +703,49 @@ How apps below the dock are arranged. The apps in the dock stay pinned. Manual r
 How many pages of six the dock holds. Press Left or Right twice at its end to turn to the next page.,Dock'ta altı uygulamalık kaç sayfa olacağı. Sonundayken sonraki sayfaya geçmek için Sol veya Sağ'a iki kez basın.,,
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,Saatin ve ana ekran simgesinin ne zaman görüneceğini seçin. Otomatik gizle: Yukarı'ya bastığınızda gösterir. Gizle: saati gizli tutar; Ayarlar için Yukarı'ya basın.,,
 Make yourself at home. Manage your launcher and Android settings. Press Menu on the launcher to return here.,Kendinizi evinizde hissedin. Başlatıcınızı ve Android ayarlarınızı yönetin. Buraya dönmek için başlatıcıda Menü'ye basın.,,
-Couldn't read %1$s's apps,%1$s uygulamaları okunamadı,,keep %1$s (filled in by Flow)
 Give the profile a name,Profile bir ad verin,,short: about 29 letters fit
 Adding %1$s…,%1$s ekleniyor…,,keep %1$s (filled in by Flow)
+Your Privacy,Gizliliğiniz,,short: about 18 letters fit
+"Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
+
+Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow sizi izlemez. Analiz, reklam veya hesap yoktur ve sizinle ya da izlediklerinizle ilgili hiçbir şey hiçbir yere gönderilmez. Ayarlarınız bu TV'de kalır.
+
+Flow yalnızca kullandığınız özellikler için çevrimiçi olur: Flow Wall'dan duvar kağıtları, Simple Icons'tan uygulama logoları, uygulamalarınızın yayımladığı görselleri ve (kendi anahtarınızı eklerseniz) TMDB meta verilerini almak için. Bu sunucular TV'nizden yalnızca sıradan bir istek görür, herhangi bir web sitesinin göreceği gibi; fazlasını değil.",,keep the line breaks
 Couldn't add %1$s,%1$s eklenemedi,,keep %1$s (filled in by Flow)
 Added %1$s. Choose its apps.,%1$s eklendi. Uygulamalarını seçin.,,keep %1$s (filled in by Flow)
 New Profile,Yeni profil,,short: about 17 letters fit
 A name for the person it's for.,Bu profilin sahibi olacak kişinin adı.,,
 Name,Ad,,short: about 12 letters fit
-Your Privacy,Gizliliğiniz,,short: about 18 letters fit
-"Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
-
-Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.",,,keep the line breaks
 Add,Ekle,,short: about 12 letters fit
+Reset all apps?,Tümü sıfırlansın mı?,,short: about 21 letters fit
+Every app goes back to Default Style. Your Default Style stays.,Her uygulama varsayılan stile döner. Varsayılan stiliniz kalır.,,
+Reset,Sıfırla,,short: about 12 letters fit
+A Fun Project,Eğlence amaçlı proje,,short: about 19 letters fit
+"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow, keyif için yapılmış kişisel bir projedir ve olduğu gibi, garantisiz sunulur.",,
 Its apps' data and sign-ins in this profile are deleted. The apps stay on the TV for everyone else. This can't be undone.,Bu profildeki uygulama verileri ve oturumları silinir. Uygulamalar TV'de diğer herkes için kalır. Bu geri alınamaz.,,
 Remove %1$s?,%1$s kaldırılsın mı?,,keep %1$s (filled in by Flow)
 Remove,Kaldır,,short: about 12 letters fit
 Removed %1$s,%1$s kaldırıldı,,keep %1$s (filled in by Flow)
 Couldn't remove %1$s,%1$s kaldırılamadı,,keep %1$s (filled in by Flow)
-A Fun Project,Eğlence amaçlı proje,,short: about 19 letters fit
-"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow, keyif için yapılmış kişisel bir projedir ve olduğu gibi, garantisiz sunulur.",,
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only to check GitHub for its own updates, to download Shizuku when you ask, to fetch app logos from Simple Icons, and to load artwork your apps publish. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow sizi izlemez. Analiz, reklam veya hesap yoktur ve sizinle ya da izlediklerinizle ilgili hiçbir şey hiçbir yere gönderilmez. Ayarlarınız bu TV'de kalır.
 
 Flow yalnızca şu durumlarda çevrimiçi olur: kendi güncellemeleri için GitHub'ı denetlemek, istediğinizde Shizuku'yu indirmek, uygulama logolarını Simple Icons'tan almak ve uygulamalarınızın yayımladığı görselleri yüklemek. Bu sunucular TV'nizden yalnızca sıradan bir istek görür, herhangi bir web sitesinin göreceği gibi; fazlasını değil.",,keep the line breaks
-Show,Göster,,short: about 12 letters fit
-Auto-hide,Otomatik gizle,,short: about 15 letters fit
-Hide,Gizle,,short: about 12 letters fit
 Using Shizuku,Shizuku kullanımı,,short: about 19 letters fit
 "Shizuku lets Flow do what a computer connected over adb could: change system settings, add and remove profiles, choose a profile's apps and more. Flow only does what you choose in it, but it's powerful access, so use it at your own risk.
 
 Everything Flow does without it keeps working, and you can take it back any time: stop Shizuku, or turn Flow off in Shizuku's list of allowed apps.","Shizuku, Flow'un adb ile bağlanmış bir bilgisayarın yapabileceklerini yapmasını sağlar: sistem ayarlarını değiştirmek, profil eklemek ve kaldırmak, bir profilin uygulamalarını seçmek ve daha fazlası. Flow yalnızca sizin seçtiğiniz işlemleri yapar; ancak bu güçlü bir erişimdir, bu yüzden riski size ait olmak üzere kullanın.
 
 Flow'un onsuz yaptığı her şey çalışmaya devam eder ve istediğiniz zaman geri alabilirsiniz: Shizuku'yu durdurun veya Shizuku'nun izin verilen uygulamalar listesinde Flow'u kapatın.",,keep the line breaks
-Settings in %1$s needs the PIN.,%1$s içindeki ayarlar için PIN gerekir.,,keep %1$s (filled in by Flow)
+Show,Göster,,short: about 12 letters fit
+Auto-hide,Otomatik gizle,,short: about 15 letters fit
+Hide,Gizle,,short: about 12 letters fit
 Manual,Manuel,,short: about 12 letters fit
 Name (A–Z),Ad (A–Z),,short: about 16 letters fit
 Most Used,Sık kullanılan,,short: about 15 letters fit
 Category Folders,Kategori klasörleri,,short: about 22 letters fit
+Settings in %1$s needs the PIN.,%1$s içindeki ayarlar için PIN gerekir.,,keep %1$s (filled in by Flow)
 Categorized Grid,Kategorili ızgara,,short: about 22 letters fit
 Install Date,Yükleme tarihi,,short: about 18 letters fit
 Show in Live TV,Canlı TV'de göster,,short: about 21 letters fit
@@ -1177,7 +1199,7 @@ Ambient mode,Ortam modu,,short: about 18 letters fit
 1 hour,1 saat,,short: about 12 letters fit
 %d hours,%d saat,,keep %d (filled in by Flow)
 Seamless only,Yalnızca kesintisiz,,short: about 19 letters fit
-Change this in Android Settings,,,
+Change this in Android Settings,Bunu Android Ayarları'nda değiştirin,,
 This TV didn't accept that,Bu TV bunu kabul etmedi,,
 Unlock with Shizuku,Shizuku ile kilidi aç,,short: about 25 letters fit
 Check Again,Tekrar denetle,,short: about 17 letters fit
@@ -1207,6 +1229,7 @@ Developer options,Geliştirici seçenekleri,,short: about 23 letters fit
 5. Pair Flow,5. Flow'u eşleştir,,short: about 18 letters fit
 Paired,Eşleştirildi,,short: about 12 letters fit
 Turn on Flow in Accessibility,Erişilebilirlik'te Flow'u açın,,
+"Choose Pair device with pairing code, then wait a few seconds while Flow pairs.",“Eşleştirme koduyla cihaz eşleştir” seçeneğini seçin ve Flow eşleşirken birkaç saniye bekleyin.,,
 6. Start Shizuku,6. Shizuku'yu başlat,,short: about 22 letters fit
 7. Unlock Flow's settings,7. Flow'un ayarlarının kilidini aç,,
 Unlock,Kilidi aç,,short: about 12 letters fit
@@ -1216,7 +1239,7 @@ A week unused,Bir hafta boşta,,short: about 19 letters fit
 "Turn on Developer options: in About, select Android TV OS build 7 times, until it says you're a developer. Then come back here.","Geliştirici seçeneklerini açın: Hakkında bölümünde, geliştirici olduğunuzu söyleyene kadar Android TV OS derlemesine 7 kez basın. Sonra buraya dönün.",,
 "In Developer options, find Debugging and turn on Wireless debugging. Then come back here.",Geliştirici seçeneklerinde Hata ayıklama bölümünü bulun ve Kablosuz hata ayıklamayı açın. Sonra buraya dönün.,,
 "Flow pairs by reading the TV's pairing code, so turn Flow on in Accessibility first, then come back here.","Flow, TV'nin eşleştirme kodunu okuyarak eşleşir; bu yüzden önce Erişilebilirlik'te Flow'u açın, sonra buraya dönün.",,
-"In Developer options › Wireless debugging, choose Pair device with pairing code. Flow reads the code, pairs, and starts Shizuku by itself.","Geliştirici seçenekleri › Kablosuz hata ayıklama bölümünde “Eşleştirme koduyla cihaz eşleştir” seçeneğini seçin. Flow kodu okur, eşleşir ve Shizuku'yu kendiliğinden başlatır.",,
+"In Developer options › Wireless debugging, choose Pair device with pairing code and stay on it a few seconds. Flow pairs and brings you back here.",Geliştirici seçenekleri › Kablosuz hata ayıklama bölümünde “Eşleştirme koduyla cihaz eşleştir” seçeneğini seçin ve birkaç saniye o ekranda kalın. Flow eşleşir ve sizi buraya geri getirir.,,
 Select Start Shizuku.,Shizuku'yu başlat'ı seçin.,,short: about 27 letters fit
 "Select Allow, then choose Allow when Shizuku asks.",İzin ver'i seçin; Shizuku sorduğunda yeniden İzin ver'i seçin.,,
 "Select Unlock, and Flow can change every setting here.",Kilidi aç seçeneğini seçin; Flow artık buradaki her ayarı değiştirebilir.,,
@@ -1230,14 +1253,14 @@ Screen Saver,Ekran koruyucu,,short: about 18 letters fit
 Network,Ağ,,short: about 13 letters fit
 Remotes and Devices,Kumandalar ve cihazlar,,short: about 25 letters fit
 System,Sistem,,short: about 12 letters fit
-Show nearby networks,Yakındaki ağları göster,,short: about 26 letters fit
-Open Android's Wi‑Fi page,Android'in Wi-Fi sayfasını aç,,
 Screen saver,Ekran koruyucu,,short: about 18 letters fit
 Start after,Başlama süresi,,short: about 17 letters fit
 Sleep after,Uyku süresi,,short: about 17 letters fit
 Match frame rate,Kare hızını eşle,,short: about 22 letters fit
 Surround sound,Surround ses,,short: about 20 letters fit
 Advanced Settings,Gelişmiş ayarlar,,short: about 23 letters fit
+Show nearby networks,Yakındaki ağları göster,,short: about 26 letters fit
+Open Android's Wi‑Fi page,Android'in Wi-Fi sayfasını aç,,
 Wi‑Fi is off,Wi‑Fi kapalı,,short: about 18 letters fit
 Wi‑Fi,Wi-Fi,,short: about 12 letters fit
 Pair a Device,Cihaz eşleştir,,short: about 19 letters fit
@@ -1258,8 +1281,6 @@ Time Zone Automatically,Saat dilimini otomatik ayarla,,short: about 29 letters f
 Flow Clock Shows,Flow Saat gösterimi,,short: about 22 letters fit
 Photos Stay,Fotoğraf süresi,,short: about 17 letters fit
 Set Up Shizuku,Shizuku'yu kur,,short: about 20 letters fit
-Saved · %1$s,Kaydedildi · %1$s,,keep %1$s (filled in by Flow)
-Open · %1$s,Açık · %1$s,,keep %1$s (filled in by Flow)
 Keyboard,Klavye,,short: about 14 letters fit
 Files,Dosyalar,,short: about 12 letters fit
 File,Dosya,,short: about 12 letters fit
@@ -1267,6 +1288,8 @@ Use as App Picture,Uygulama görseli yap,,short: about 24 letters fit
 Keep Pairing,Eşleştirmeyi koru,,short: about 18 letters fit
 Backup and Restore,Yedekle ve geri yükle,,short: about 24 letters fit
 Backup,Yedekleme,,short: about 12 letters fit
+Saved · %1$s,Kaydedildi · %1$s,,keep %1$s (filled in by Flow)
+Open · %1$s,Açık · %1$s,,keep %1$s (filled in by Flow)
 Keyboard Languages,Klavye Dilleri,,short: about 24 letters fit
 Searching,Aranıyor,,short: about 15 letters fit
 Nothing found. Search again,Hiçbir şey bulunamadı. Tekrar arayın,,
@@ -1282,6 +1305,8 @@ Name only,Yalnızca ad,,short: about 15 letters fit
 %1$dh %2$dm,%1$d sa %2$d dk,,keep %1$d %2$d (filled in by Flow)
 %1$dm,%1$d dk,,keep %1$d (filled in by Flow)
 TMDB %1$s,TMDB %1$s,,keep %1$s (filled in by Flow)
+Default,Varsayılan,,short: about 13 letters fit
+Custom Photo,Özel fotoğraf,,short: about 18 letters fit
 Content Cards,İçerik kartları,,short: about 19 letters fit
 App Art,Uygulama görseli,,short: about 13 letters fit
 Cards & Art,Kartlar ve görsel,,short: about 17 letters fit
@@ -1305,6 +1330,9 @@ NASA Space,NASA Uzay,,short: about 16 letters fit
 Could not load NASA Space,NASA Uzay yüklenemedi,,
 Could not reach Openverse,Openverse'e ulaşılamadı,,
 Public Domain,Kamu malı,,short: about 19 letters fit
+All,Tümü,,short: about 12 letters fit
+Every 5 minutes,5 dakikada bir,,short: about 21 letters fit
+Every 15 minutes,15 dakikada bir,,short: about 22 letters fit
 Every 30 minutes,30 dakikada bir,,short: about 22 letters fit
 Every hour,Saatte bir,,short: about 16 letters fit
 Every 3 hours,3 saatte bir,,short: about 19 letters fit
@@ -1331,6 +1359,7 @@ Crossfade,Çapraz geçiş,,short: about 15 letters fit
 Slide,Kaydırma,,short: about 12 letters fit
 Parallax,Paralaks,,short: about 14 letters fit
 Zoom Fade,Yakınlaşma,,short: about 15 letters fit
+Glide,Süzülme,,short: about 12 letters fit
 There isn't enough room on this TV for this video,Bu TV'de bu video için yeterli yer yok,,
 This video couldn't be opened,Bu video açılamadı,,
 This video can't be played on this TV,Bu video bu TV'de oynatılamıyor,,
@@ -1339,6 +1368,7 @@ App Art Cycling,Görsel döngüsü,,short: about 21 letters fit
 Onto an App,Bir uygulamaya,,short: about 17 letters fit
 Between Apps,Uygulamalar arası,,short: about 18 letters fit
 Back to Wallpaper,Duvar kağıdına dönüş,,short: about 23 letters fit
+Between Stages,Sahneler arası,,short: about 20 letters fit
 Matte Black,Mat siyah,,short: about 17 letters fit
 Graphite,Grafit,,short: about 14 letters fit
 Slate,Kaya grisi,,short: about 12 letters fit
@@ -1347,25 +1377,28 @@ Forest,Orman,,short: about 12 letters fit
 Plum,Erik,,short: about 12 letters fit
 Oxblood,Koyu bordo,,short: about 13 letters fit
 Mocha,Moka,,short: about 12 letters fit
-Photo,Fotoğraf,,short: about 12 letters fit
 When Home opens,Ana ekran açıldığında,,short: about 21 letters fit
 Every 20 seconds,20 saniyede bir,,short: about 22 letters fit
 Every minute,Dakikada bir,,short: about 18 letters fit
 Every 10 minutes,10 dakikada bir,,short: about 22 letters fit
+Photo,Fotoğraf,,short: about 12 letters fit
 After each video,Her videodan sonra,,short: about 22 letters fit
 Every 10 seconds,Her 10 saniyede bir,,short: about 22 letters fit
 Every 30 seconds,30 saniyede bir,,short: about 22 letters fit
-Welcome to Flow,Flow'a hoş geldiniz,,short: about 21 letters fit
-Welcome back,Tekrar hoş geldiniz,,short: about 18 letters fit
-Who's watching?,Kim izliyor?,,short: about 21 letters fit
+Featured needs TV listings,Öne çıkan TV rehberi ister,,
+Featured shows artwork from your apps. Flow needs permission to read your TV listings and will ask Android for it now.,"Öne çıkan, uygulamalarınızdaki görselleri gösterir. Flow'un TV rehberinizi okuma iznine ihtiyacı var ve şimdi Android'den bunu isteyecek.",,
+Choose a Backup,Yedek seçin,,short: about 21 letters fit
+"Flow restarts with the folders, Home's layout and settings it kept.","Flow, kaydettiği klasörler, Ana ekran düzeni ve ayarlarla yeniden başlar.",,
+Set Up Flow,Flow'u Kur,,short: about 17 letters fit
+"Start fresh, or bring back your folders, Home's layout and settings from a backup.","Sıfırdan başlayın ya da klasörlerinizi, Ana ekran düzeninizi ve ayarlarınızı bir yedekten geri getirin.",,
+Set Up as New,Yeni olarak kur,,short: about 19 letters fit
+Restore from a Backup,Yedekten geri yükle,,short: about 27 letters fit
+Look on TV Storage,TV depolamasında ara,,short: about 24 letters fit
 Optional: Shizuku,İsteğe bağlı: Shizuku,,short: about 23 letters fit
 "Shizuku is a free helper app. While it runs, Flow can change Wi‑Fi, resolution, apps and language itself.","Shizuku ücretsiz bir yardımcı uygulamadır. Çalışırken Flow Wi-Fi'yi, çözünürlüğü, uygulamaları ve dili kendisi değiştirebilir.",,
 Flow is set up to start Shizuku. The TV needs to be on Wi‑Fi.,"Flow, Shizuku'yu başlatacak şekilde kuruldu. TV'nin Wi-Fi'ye bağlı olması gerekir.",,
-Start Shizuku,Shizuku'yu başlat,,short: about 19 letters fit
 "Set it up once, in a few steps, and Flow starts it for you, after every restart too. It needs the TV on Wi‑Fi. Not now skips it: Flow works fine without it.",Birkaç adımda bir kez kurun; Flow her yeniden başlatmanın ardından da onu sizin için başlatır. TV'nin Wi-Fi'ye bağlı olması gerekir. Şimdi değil'i seçerseniz bu adım atlanır: Flow onsuz da sorunsuz çalışır.,,
-Set up Shizuku,Shizuku'yu kur,,short: about 20 letters fit
 "Shizuku is running. Choose Allow, then Allow again when Shizuku asks.","Shizuku çalışıyor. İzin ver'i seçin, sonra Shizuku sorduğunda tekrar İzin ver'i seçin.",,
-Unlock Flow's settings,Flow ayarlarının kilidini aç,,short: about 28 letters fit
 "Flow can set itself up now: screen saver, timers and Home button included.","Flow artık kendini kurabilir: ekran koruyucu, zamanlayıcılar ve Ana ekran tuşu dahil.",,
 "A few settings, like the screen saver and sleep timer, need a permission that only a computer (or Shizuku) can give, once.","Ekran koruyucu ve uyku zamanlayıcısı gibi birkaç ayar, yalnızca bir bilgisayarın (veya Shizuku'nun) bir kez verebileceği bir izin gerektirir.",,
 "No computer? Choose Not now. Everything else in Flow works.
@@ -1375,15 +1408,49 @@ adb shell appops set com.gfs.flow WRITE_SETTINGS allow","Bilgisayar yok mu? Şim
 Bilgisayar ve adb ile:
 adb shell pm grant com.gfs.flow android.permission.WRITE_SECURE_SETTINGS
 adb shell appops set com.gfs.flow WRITE_SETTINGS allow",,keep the line breaks
-Show what's on,Yayındakini göster,,short: about 20 letters fit
 Let Flow read TV listings to show Continue Watching and picks from your apps above the dock.,Dock'un üstünde İzlemeye devam et ve uygulamalarınızdan seçkiler göstermek için Flow'un TV yayın bilgilerini okumasına izin verin.,,
-Make Home open Flow,Ana ekran Flow'u açsın,,short: about 25 letters fit
 Google TV keeps its own Home screen. Turn on Flow in Accessibility so the Home button opens Flow instead.,Google TV kendi ana ekranını korur. Ana ekran tuşunun bunun yerine Flow'u açması için Erişilebilirlik'te Flow'u açın.,,
 "If Flow is greyed out there, open Flow's App info and allow restricted settings first.","Flow orada soluk görünüyorsa, önce Flow'un Uygulama bilgisi'ni açıp kısıtlı ayarlara izin verin.",,
 Open Accessibility,Erişilebilirlik'i aç,,short: about 24 letters fit
-See your recent apps,Son uygulamalarınızı görün,,short: about 26 letters fit
 Allow Usage access so Recents can show the apps you used lately.,Son uygulamalar bölümünün yakın zamanda kullandığınız uygulamaları gösterebilmesi için kullanım erişimine izin verin.,,
 Open settings,Ayarları aç,,short: about 19 letters fit
 Not now,Şimdi değil,,short: about 13 letters fit
+Welcome to Flow,Flow'a hoş geldiniz,,short: about 21 letters fit
+Welcome back,Tekrar hoş geldiniz,,short: about 18 letters fit
+Who's watching?,Kim izliyor?,,short: about 21 letters fit
+Press OK to get started,Başlamak için OK'a basın,,short: about 29 letters fit
+Automatic is Light from %1$s and Dark from %2$s.,"Otomatik, %1$s itibarıyla Açık, %2$s itibarıyla Koyu olur.",,keep %1$s %2$s (filled in by Flow)
+You're All Set,Her Şey Hazır,,short: about 20 letters fit
+"Hold OK on an app to move it, hide it or put it in a folder.","Bir uygulamayı taşımak, gizlemek veya klasöre koymak için üzerinde OK'a basılı tutun.",,
+Choose your picture at the top right for Control Center.,Kontrol Merkezi için sağ üstteki resminizi seçin.,,
+"Everything you set up here is in Settings, any time.",Burada kurduğunuz her şey her zaman Ayarlar'da.,,
+Get Started,Başlayın,,short: about 17 letters fit
+a Panda,Panda,,short: about 13 letters fit
+a Cat,Kedi,,short: about 12 letters fit
+a Dog,Köpek,,short: about 12 letters fit
+a Fox,Tilki,,short: about 12 letters fit
+a Bear,Ayı,,short: about 12 letters fit
+a Bunny,Tavşan,,short: about 13 letters fit
+an Owl,Baykuş,,short: about 12 letters fit
+a Frog,Kurbağa,,short: about 12 letters fit
+Your Profile,Profiliniz,,short: about 18 letters fit
+Pick a picture for Home. You can add your name or a photo in Settings › Profile.,Ana ekran için bir resim seçin. Adınızı veya bir fotoğrafı Ayarlar › Profil'den ekleyebilirsiniz.,,
+Permissions,İzinler,,short: about 17 letters fit
+"Each one turns on a feature. Choose one to allow it, or Continue and allow it later in Settings.",Her biri bir özelliği açar. İzin vermek için birini seçin ya da Devam'a basıp sonra Ayarlar'dan izin verin.,,
+Allow restricted settings,Kısıtlanmış ayarlara izin ver,,
+Continue,Devam,,short: about 14 letters fit
+Show what's on,Yayındakini göster,,short: about 20 letters fit
+Make Home open Flow,Ana ekran Flow'u açsın,,short: about 25 letters fit
+See your recent apps,Son uygulamalarınızı görün,,short: about 26 letters fit
+Unlock Flow's settings,Flow ayarlarının kilidini aç,,short: about 28 letters fit
+Start Shizuku,Shizuku'yu başlat,,short: about 19 letters fit
+Set up Shizuku,Shizuku'yu kur,,short: about 20 letters fit
+"Your own photos and videos, and Rotate, are in Settings › Wallpaper.","Kendi fotoğraf ve videolarınız ile Döndür, Ayarlar › Duvar kağıdı'nda.",,
+"Flow's own photo, made for Home.","Flow'un kendi fotoğrafı, Ana ekran için yapıldı.",,
+"Flow's own video, moving gently behind Home.","Flow'un kendi videosu, Ana ekranın arkasında yavaşça hareket eder.",,
+Flow's own video. This TV shows its still; it plays with High Quality effects.,Flow'un kendi videosu. Bu TV hareketsiz karesini gösterir; Yüksek kalite efektleriyle oynar.,,
+Flow Wall,Flow Wall,,short: about 15 letters fit
+"A new photo every few hours from Flow Wall: nature, cities, art and space.","Flow Wall'dan birkaç saatte bir yeni fotoğraf: doğa, şehirler, sanat ve uzay.",,
+Art from your apps: the shows and movies they suggest.,Uygulamalarınızdan görseller: önerdikleri diziler ve filmler.,,
 Invalid Xtream username or password,Geçersiz Xtream kullanıcı adı veya şifresi,,
 Account status: %1$s,Hesap durumu: %1$s,,keep %1$s (filled in by Flow)

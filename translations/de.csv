@@ -67,6 +67,7 @@ Now,Jetzt,,short: about 12 letters fit
 Playback timeline. Left and right to seek. Down for controls.,Wiedergabeleiste. Links/Rechts zum Spulen. Unten für Steuerung.,,
 Not Playing,Keine Wiedergabe,,short: about 17 letters fit
 Up Next,Als Nächstes,,short: about 13 letters fit
+Next Wallpaper,Nächstes Bild,,short: about 20 letters fit
 Home,Start,,short: about 12 letters fit
 Controls,Steuerung,,short: about 14 letters fit
 Profile,Profil,,short: about 13 letters fit
@@ -175,6 +176,9 @@ Turn on 'Install unknown apps' for Flow in Android Settings.,Aktiviere „Unbeka
 Downloading,Wird geladen,,short: about 17 letters fit
 "That download wasn't %1$s from Flow's maker, so it wasn't installed",Dieser Download war nicht %1$s vom Flow-Entwickler und wurde daher nicht installiert,,keep %1$s (filled in by Flow)
 Couldn't get %1$s. Check the network and try again.,%1$s konnte nicht geladen werden. Prüfe das Netzwerk und versuche es erneut.,,keep %1$s (filled in by Flow)
+"On Google TV the Home button always opens Google TV's Home, so Flow can't take it over from here. Open Flow from your apps.","Bei Google TV öffnet die Home-Taste immer die Startseite von Google TV, daher kann Flow sie von hier aus nicht übernehmen. Öffne Flow über deine Apps.",,
+Advanced: there's a way to change this with a computer. See Flow's help page:,Für Fortgeschrittene: Mit einem Computer lässt sich das ändern. Siehe Flows Hilfeseite:,,
+Google TV keeps its own Home,Google TV behält seine eigene Startseite,,
 "%1$s belongs to Android, and Flow isn't allowed to change it.",%1$s gehört zu Android und darf von Flow nicht geändert werden.,,keep %1$s (filled in by Flow)
 Only Android can change this,Nur Android kann dies ändern,,
 OK,OK,,short: about 12 letters fit
@@ -293,17 +297,20 @@ Edit Home Screen,Start bearbeiten,,short: about 22 letters fit
 Category…,Kategorie…,,short: about 15 letters fit
 Move to…,Verschieben…,,short: about 14 letters fit
 Change Icon,Symbol ändern,,short: about 17 letters fit
+Top Shelf,Oberes Regal,,short: about 15 letters fit
 Rename App,App umbenennen,,short: about 16 letters fit
 App name,App-Name,,short: about 14 letters fit
 "Leave it empty for its own name, %1$s.",Leer lassen für den eigenen Namen: %1$s.,,keep %1$s (filled in by Flow)
 Hide %1$s,%1$s ausblenden,,keep %1$s (filled in by Flow)
 Delete App,App löschen,,short: about 16 letters fit
 This app cannot be deleted,Diese App kann nicht gelöscht werden,,
+Choose Photo…,Foto wählen…,,short: about 19 letters fit
 Your Photo,Dein Foto,,short: about 16 letters fit
 Rename Folder,Ordner umbenennen,,short: about 19 letters fit
 Folder name,Ordnername,,short: about 17 letters fit
 Turn on Flow in Accessibility to use the sleep timer,Aktiviere Flow in den Bedienungshilfen für den Sleep-Timer,,
 Featured needs TV listings access. Turn it on in Settings › Wallpaper › Featured.,„Empfohlen“ benötigt Zugriff auf TV-Inhalte. Aktiviere dies unter Einstellungen › Hintergrund › Empfohlen.,,
+Couldn't get photos right now. Flow Wall Shuffle tries again later,Gerade keine Fotos verfügbar. Flow Wall Shuffle versucht es später erneut,,
 Turn on Flow in Accessibility to power off from here,"Aktiviere Flow in den Bedienungshilfen, um von hier auszuschalten",,
 Switch to %1$s?,Zu %1$s wechseln?,,keep %1$s (filled in by Flow)
 "%1$s is a separate Android user. Android takes a few seconds to change users, then Home comes back as %1$s's.","%1$s ist ein eigener Android-Nutzer. Android braucht ein paar Sekunden zum Wechseln, dann erscheint der Startbildschirm von %1$s.",,keep %1$s (filled in by Flow)
@@ -318,6 +325,9 @@ Switching profiles needs Shizuku: set it up in Settings,Profilwechsel benötigt 
 Shizuku is starting: try again in a moment,Shizuku startet: versuche es gleich erneut,,
 App info is unavailable,App-Info nicht verfügbar,,short: about 29 letters fit
 This TV has no Usage access screen; Recents will show app icons instead,Dieser TV hat keine Nutzungszugriffsseite; „Letzte Apps“ zeigt stattdessen App-Symbole,,
+This TV has no file access screen,Dieser Fernseher hat keine Seite für Dateizugriff,,
+Choose Flow as the Home app. Some TVs don't allow changing the launcher.,Wähle Flow als Start-App. Manche TVs erlauben keinen Wechsel des Launchers.,,
+Getting photos from Flow Wall…,Fotos werden von Flow Wall geholt…,,
 Starting Shizuku…,Shizuku startet…,,short: about 23 letters fit
 Flow %1$s fixes a serious problem. Please install it now.,Flow %1$s behebt ein schwerwiegendes Problem. Bitte jetzt installieren.,,keep %1$s (filled in by Flow)
 Flow %1$s is an important fix and is ready to install.,Flow %1$s ist ein wichtiges Update und bereit zur Installation.,,keep %1$s (filled in by Flow)
@@ -346,6 +356,7 @@ Open Accessibility Settings,Bedienungshilfen öffnen,,
 Status,Status,,short: about 12 letters fit
 Welcome Screen,Begrüßung,,short: about 20 letters fit
 Icon,Symbol,,short: about 12 letters fit
+Animated Icon,Animiertes Symbol,,short: about 19 letters fit
 Profiles,Profile,,short: about 14 letters fit
 Looking for profiles,Suche Profile…,,short: about 26 letters fit
 Add Profile,Profil hinzufügen,,short: about 17 letters fit
@@ -354,10 +365,12 @@ Apps,Apps,,short: about 12 letters fit
 Remove Profile,Profil entfernen,,short: about 20 letters fit
 Looking for apps,Suche Apps…,,short: about 22 letters fit
 No apps,Keine Apps,,short: about 13 letters fit
-Default for Apps,Standard für Apps,,short: about 22 letters fit
+Default Style,Standardstil,,short: about 19 letters fit
+Reset All to Default,Alle auf Standard,,short: about 26 letters fit
 No apps with content yet,Noch keine Apps mit Inhalten,,short: about 30 letters fit
 Content Access,Inhaltszugriff,,short: about 20 letters fit
 Card Size,Kartengröße,,short: about 15 letters fit
+Automatic Transition,Automatischer Übergang,,short: about 26 letters fit
 Full Screen Details,Vollbild-Details,,short: about 25 letters fit
 Title Placement,Titelposition,,short: about 21 letters fit
 Trailers,Trailer,,short: about 14 letters fit
@@ -373,7 +386,6 @@ Light from,Hell ab,,short: about 16 letters fit
 Dark from,Dunkel ab,,short: about 15 letters fit
 Time and Home Icon,Uhrzeit & Startsymbol,,short: about 24 letters fit
 Clock,Uhr,,short: about 12 letters fit
-Top Shelf,Oberes Regal,,short: about 15 letters fit
 Arrange Apps,Apps anordnen,,short: about 18 letters fit
 Dock Pages,Dock-Seiten,,short: about 16 letters fit
 Settings Tile,Einstellungen-Kachel,,short: about 19 letters fit
@@ -383,6 +395,7 @@ Show In,Zeigen in,,short: about 13 letters fit
 Immersive,Immersiv,,short: about 15 letters fit
 Background,Hintergrund,,short: about 16 letters fit
 Transition,Übergang,,short: about 16 letters fit
+Pause Video Wallpaper,Video-Hintergrund pausieren,,short: about 27 letters fit
 Clear with Recents,Mit Letzten leeren,,short: about 24 letters fit
 Ignored Apps,Ignorierte Apps,,short: about 18 letters fit
 Add a button,Taste hinzufügen,,short: about 18 letters fit
@@ -405,6 +418,7 @@ About Flow,Über Flow,,short: about 16 letters fit
 Language,Sprache,,short: about 14 letters fit
 TMDB,TMDB,,short: about 12 letters fit
 Manage from Phone,Vom Handy verwalten,,short: about 23 letters fit
+Set Up Flow Again,Flow erneut einrichten,,short: about 23 letters fit
 Update Reminders,Update-Hinweise,,short: about 22 letters fit
 Get More Flow Apps,Mehr Flow-Apps laden,,short: about 24 letters fit
 Play Store Beta,Play Store-Beta,,short: about 21 letters fit
@@ -429,6 +443,7 @@ Flow Wall Shuffle,Flow Wall Shuffle,,short: about 23 letters fit
 Rotate,Wechseln,,short: about 12 letters fit
 Use Flow Wall Shuffle,Flow Wall Shuffle nutzen,,short: about 27 letters fit
 Change,Wechsel,,short: about 12 letters fit
+Use %1$s,%1$s nutzen,,keep %1$s (filled in by Flow)
 Use Rotation,Wechsel nutzen,,short: about 18 letters fit
 Order,Reihenfolge,,short: about 12 letters fit
 Videos,Videos,,short: about 12 letters fit
@@ -464,11 +479,12 @@ ROTATION,WECHSEL,,short: about 14 letters fit
 FROM YOUR APPS,AUS DEINEN APPS,,short: about 20 letters fit
 FROM FLOW WALL,AUS FLOW WALL,,short: about 20 letters fit
 SOURCES,QUELLEN,,short: about 13 letters fit
+CATEGORIES,KATEGORIEN,,short: about 16 letters fit
 OPENING,ÖFFNEN,,short: about 13 letters fit
 INCLUDED,ENTHALTEN,,short: about 14 letters fit
+PER-APP STYLE,STIL PRO APP,,short: about 19 letters fit
 APPS WITH CONTENT,APPS MIT INHALTEN,,short: about 23 letters fit
 APPS WITHOUT CONTENT,APPS OHNE INHALTE,,short: about 26 letters fit
-TRANSITION,ÜBERGANG,,short: about 16 letters fit
 FULL SCREEN,VOLLBILD,,short: about 17 letters fit
 FAMILY,FAMILIE,,short: about 12 letters fit
 VERSION,VERSION,,short: about 13 letters fit
@@ -495,8 +511,6 @@ Cover Art,Coverbild,,short: about 15 letters fit
 Blurred Cover,Unscharfes Cover,,short: about 19 letters fit
 Blurred Wallpaper,Unscharfer Hintergrund,,short: about 23 letters fit
 Cover Colours,Cover-Farben,,short: about 19 letters fit
-Content + %1$s,Inhalte + %1$s,,keep %1$s (filled in by Flow)
-Content (needs access) + %1$s,Inhalte (Zugriff nötig) + %1$s,,keep %1$s (filled in by Flow)
 Android Settings,Android-Einstellungen,,short: about 22 letters fit
 Needs Shizuku,Benötigt Shizuku,,short: about 19 letters fit
 Custom,Eigene,,short: about 12 letters fit
@@ -508,20 +522,20 @@ Experimental · Live,Experimentell · Live,,short: about 25 letters fit
 Automatic (%1$s),Automatisch (%1$s),,keep %1$s (filled in by Flow)
 Try again,Erneut prüfen,,short: about 15 letters fit
 Unavailable,Nicht verfügbar,,short: about 17 letters fit
+1 Page,1 Seite,,short: about 12 letters fit
+%d Pages,%d Seiten,,keep %d (filled in by Flow)
 Needs TMDB key,TMDB-Schlüssel nötig,,short: about 20 letters fit
 None installed,Keine installiert,,short: about 20 letters fit
 In turn,Der Reihe nach,,short: about 13 letters fit
 %1$d of %2$d,%1$d von %2$d,,keep %1$d %2$d (filled in by Flow)
-1 Page,1 Seite,,short: about 12 letters fit
-%d Pages,%d Seiten,,keep %d (filled in by Flow)
 Hidden,Versteckt,,short: about 12 letters fit
 Ignored,Ignoriert,,short: about 13 letters fit
 Unhide,Einblenden,,short: about 12 letters fit
+12-hour with AM/PM,12-Std. mit AM/PM,,short: about 24 letters fit
 "The country TMDB's lists are for, as two letters (US, GB, DE, IN). Leave blank to follow this TV.","Das Land für die TMDB-Listen, als zwei Buchstaben (US, GB, DE, IN). Leer lassen, um diesem Fernseher zu folgen.",,
 "Use two letters, like US or GB","Verwende zwei Buchstaben, z. B. US oder GB",,
 Country code,Ländercode,,short: about 18 letters fit
 Save,Speichern,,short: about 12 letters fit
-12-hour with AM/PM,12-Std. mit AM/PM,,short: about 24 letters fit
 "Scan the code with a phone on the same Wi-Fi to send pictures, add API keys and keep backups. It works while this shows.","Scanne den Code mit einem Handy im selben WLAN, um Bilder zu senden, API-Schlüssel hinzuzufügen und Backups zu sichern. Das funktioniert, solange dies angezeigt wird.",,
 TMDB API Key,TMDB-API-Schlüssel,,short: about 18 letters fit
 "Upgrades Top Shelf artwork, ratings, descriptions and trailers. Uses the TMDB API (not endorsed by TMDB). Leave blank to turn off.","Verbessert Top-Shelf-Bilder, Bewertungen, Beschreibungen und Trailer. Nutzt die TMDB-API (nicht von TMDB unterstützt). Leer lassen zum Deaktivieren.",,
@@ -557,8 +571,6 @@ Pick videos to rotate first,Wähle zuerst Videos für den Wechsel aus,,
 Pick photos or videos first,Wähle zuerst Fotos oder Videos aus,,
 Rotation is on,Wechsel ist aktiv,,short: about 20 letters fit
 Your rotation has videos,Dein Wechsel enthält Videos,,short: about 30 letters fit
-Getting photos from Flow Wall…,Fotos werden von Flow Wall geholt…,,
-Couldn't get photos right now. Flow Wall Shuffle tries again later,Gerade keine Fotos verfügbar. Flow Wall Shuffle versucht es später erneut,,
 Your video is set,Dein Video ist gesetzt,,short: about 23 letters fit
 Video wallpapers play,Video-Hintergründe laufen,,short: about 27 letters fit
 "%1$s needs Android 12 or newer, and this TV runs Android %2$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.",%1$s benötigt Android 12 oder neuer; dieser TV nutzt Android %2$s. Hier wird Glas als Klarglas gezeigt: durchsichtig ohne Weichzeichnung. Für einen matten Look nutze Durchscheinend.,,keep %1$s %2$s (filled in by Flow)
@@ -576,7 +588,6 @@ Open Permissions and allow Videos,Öffne Berechtigungen und erlaube Videos,,
 Open Permissions and allow Photos,Öffne Berechtigungen und erlaube Fotos,,
 Both,Beide,,short: about 12 letters fit
 Flow is already your default launcher,Flow ist bereits dein Standard-Launcher,,
-Choose Flow as the Home app. Some TVs don't allow changing the launcher.,Wähle Flow als Start-App. Manche TVs erlauben keinen Wechsel des Launchers.,,
 This TV doesn't provide default launcher settings,Dieser TV bietet keine Einstellungen für den Standard-Launcher,,
 Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Standard-Launcher wurde nicht geändert. Versuche Android-Einstellungen → Apps → Standard-Apps.,,
 Accessibility settings are unavailable,Bedienungshilfen sind nicht verfügbar,,
@@ -593,7 +604,9 @@ Wallpaper,Hintergrundbild,,short: about 15 letters fit
 %1$s shows in Recents again,%1$s wird wieder in „Letzte Apps“ angezeigt,,keep %1$s (filled in by Flow)
 %1$s hidden,%1$s ausgeblendet,,keep %1$s (filled in by Flow)
 %1$s restored to Home,%1$s wieder auf Start,,keep %1$s (filled in by Flow)
+Setting Top Shelf photo…,Foto fürs Obere Regal wird gesetzt…,,short: about 30 letters fit
 This photo couldn't be opened,Dieses Foto konnte nicht geöffnet werden,,
+Top Shelf photo is set,Foto fürs Obere Regal gesetzt,,short: about 28 letters fit
 Copying your video…,Video wird kopiert…,,short: about 25 letters fit
 Setting your wallpaper…,Hintergrund wird gesetzt…,,short: about 29 letters fit
 Your wallpaper is set,Hintergrundbild gesetzt,,short: about 27 letters fit
@@ -623,6 +636,7 @@ Choose photos and videos,Fotos und Videos wählen,,short: about 30 letters fit
 Choose a video,Video wählen,,short: about 20 letters fit
 Choose a photo,Foto wählen,,short: about 20 letters fit
 Button mapping,Tastenbelegung,,short: about 20 letters fit
+Top Shelf Photo,Foto Oberes Regal,,short: about 21 letters fit
 Profile Photo,Profilfoto,,short: about 19 letters fit
 Recents button,Letzte-Apps-Taste,,short: about 20 letters fit
 Home button,Home-Taste,,short: about 17 letters fit
@@ -633,8 +647,9 @@ Choose what Home and the app grid sit on. The grid shows it softly blurred. Feat
 "Tick what Featured shows; tick Your Apps too to mix in your apps' picks. TMDB's lists refresh once a day. Browse with Up: Up from the dock pages through them, Up again for a trailer.","Wähle, was Featured zeigt; wähle auch Deine Apps, um die Vorschläge deiner Apps einzumischen. Die TMDB-Listen werden einmal am Tag aktualisiert. Mit Hoch blättern: Hoch vom Dock blättert durch sie, erneut Hoch für einen Trailer.",,
 "TMDB adds artwork, title logos, details and trailers to the Top Shelf and Featured. Your apps' show titles are looked up; Featured's lists are read once a day. Uses the TMDB API but isn't endorsed or certified by TMDB.","TMDB ergänzt Bilder, Titellogos, Details und Trailer im Top Shelf und in Featured. Die Titel der Sendungen deiner Apps werden nachgeschlagen; die Featured-Listen werden einmal am Tag gelesen. Nutzt die TMDB-API, ist aber nicht von TMDB unterstützt oder zertifiziert.",,
 "Random photos from Flow Wall's sources, saved ahead so a change never waits. Each source is asked only now and then. Unsplash shows here once its key is in.","Zufällige Fotos aus den Quellen von Flow Wall, vorab gespeichert, damit ein Wechsel nie wartet. Jede Quelle wird nur ab und zu gefragt. Unsplash erscheint hier, sobald sein Schlüssel eingetragen ist.",,
-"Art from your apps' picks: a new one as Home opens and, with Change, on a timer. Order: in turn or shuffled. Press OK on Transition to change its style.",Bilder aus deinen Apps: ein neues beim Öffnen von Start und mit „Wechsel“ zeitgesteuert. Reihenfolge: der Reihe nach oder zufällig. Drücke OK auf „Übergang“ für den Stil.,,
-"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, and off it back to the wallpaper. Press OK to change a style.","Wie sich das Bild hinter dem Startbildschirm ändert, wenn sich der Fokus bewegt: zu App-Bildern oder Klassischer Bühne, von App zu App und zurück zum Hintergrundbild. Drücke OK zum Ändern.",,
+Choose which categories Shuffle draws from for this source. Leave all ticked to mix across everything it offers.,"Wähle, aus welchen Kategorien Shuffle für diese Quelle schöpft. Lass alle markiert, um alles zu mischen.",,
+"Art from your apps' picks: a new one as Home opens and, with Change, on a timer. Order: in turn or shuffled. Press OK on Automatic Transition to change its style.","Bilder aus den Empfehlungen deiner Apps: ein neues, wenn Home öffnet, und mit Wechsel nach Zeit. Reihenfolge: der Reihe nach oder gemischt. Drücke OK auf Automatischer Übergang, um seinen Stil zu ändern.",,
+"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Wie sich das Bild hinter Home ändert, wenn der Fokus wechselt: auf das Bild oder die Klassische Bühne einer App, von App zu App, von Bühne zu Bühne und zurück zum Hintergrundbild. Drücke OK, um einen Stil zu ändern.",,
 "Choose where Now Playing shows: on Home, in Control Center, in both, or off. Immersive: after a while, the dock slides away and the music takes the screen. Press OK on the progress bar to minimize the widget to Control Center.","Wähle, wo „Aktuelle Wiedergabe“ erscheint: auf Start, im Kontrollzentrum, an beiden Orten oder aus. Immersiv: Nach kurzer Zeit blendet das Dock aus und die Musik füllt den Bildschirm. Drücke OK auf dem Fortschrittsbalken, um das Widget ins Kontrollzentrum zu minimieren.",,
 Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,"Wähle, was auf dem Startbildschirm erscheint. Oberes Regal: Inhalte über dem Dock für die fokussierte App. Apps anordnen: App-Raster sortieren oder gruppieren.",,
 "Photos and videos on this TV, in turn or shuffled (Order). Select Change for how often. Videos play with High Quality effects.","Fotos und Videos auf diesem TV, der Reihe nach oder zufällig (Reihenfolge). Wähle „Wechsel“ für das Intervall. Videos laufen mit Effekten auf „Hohe Qualität“.",,
@@ -654,14 +669,16 @@ Double Home always opens Recent apps. Pick another button to open them too; it s
 "Each person on this TV can have a profile: their own apps, sign-ins and Home. Switch between them in Control Center. Kids profiles need the PIN to leave.","Jede Person an diesem TV kann ein eigenes Profil haben: eigene Apps, Anmeldungen und Startbildschirm. Wechsel im Kontrollzentrum. Kinderprofile brauchen die PIN zum Verlassen.",,
 Name: how it's shown everywhere on the TV. Kids Profile: leaving it asks for the PIN. Apps: what this profile can open. Remove deletes its data and sign-ins.,Name: wird überall auf dem TV gezeigt. Kinderprofil: fragt beim Verlassen nach der PIN. Apps: was dieses Profil öffnen darf. Entfernen löscht seine Daten und Anmeldungen.,,
 Select an app to give it to this profile or take it away. Apps stay on the TV for everyone else. Sign in inside them in the profile.,"Wähle eine App, um sie diesem Profil freizugeben oder zu entziehen. Für alle anderen bleiben Apps auf dem TV. Melde dich im Profil direkt in den Apps an.",,
-"What shows above the dock for the app in focus. Apps: each app's own Top Shelf, its cards, its art, both, or your wallpaper. As focus moves: Appearance › Focus Transitions.","Was über dem Dock für die fokussierte App erscheint. Apps: eigenes Oberes Regal je App (Karten, Bilder, beides oder Hintergrundbild). Bei Fokuswechsel: Erscheinungsbild › Fokus-Übergänge.",,
-"Each app's Top Shelf: its Content Cards, its art, both, or just your wallpaper. Showcase: Up browses its shows full screen; OK opens one. Press OK to change an app. Apps without content use the style on Top Shelf.","Oberes Regal je App: Inhalts-Karten, Bilder, beides oder nur Hintergrundbild. Showcase: Nach oben blättert Vollbild durch Sendungen, OK öffnet eine. Drücke OK zum Ändern. Apps ohne Inhalte nutzen den Stil unter Oberes Regal.",,
+"What shows above the dock for the app in focus. Apps: each app's own Top Shelf, its cards, its art, both, or your wallpaper. As focus moves: Appearance › Focus Transitions.","Was über dem Dock für die fokussierte App erscheint. Apps: das eigene Obere Regal jeder App, ihre Karten, ihr Bild, beides oder dein Hintergrundbild. Beim Fokuswechsel: Erscheinungsbild › Fokus-Übergänge.",,
+"Each app's Top Shelf: its Content Cards, its art, both, or just your wallpaper. Showcase: Up browses its shows full screen; OK opens one. Press OK to change an app. Apps on Default Style follow it.","Das Obere Regal jeder App: ihre Inhaltskarten, ihr Bild, beides oder nur dein Hintergrundbild. Showcase: Nach oben blättert durch ihre Sendungen im Vollbild; OK öffnet eine. Drücke OK, um eine App zu ändern. Apps auf Standardstil folgen ihm.",,
+"Override the Top Shelf for apps without content: choose Classic Stage, Flow like, Wallpaper, or a Custom Photo per app. Default follows Default Style.","Lege das Obere Regal für Apps ohne Inhalte fest: Klassische Bühne, Wie Flow, Hintergrundbild oder ein eigenes Foto pro App. Standard folgt dem Standardstil.",,
+Choose what shows behind the dock when this app is focused. Custom Photo picks an image from your TV or Flow Wall photos.,"Wähle, was hinter dem Dock erscheint, wenn diese App fokussiert ist. Eigenes Foto wählt ein Bild von deinem Fernseher oder aus den Fotos der Flow Wall.",,
 Flow Launcher A home for your Android TV apps.,Flow Launcher – Ein Zuhause für deine Android TV-Apps.,,
 "The language Flow's own screens use. System Default follows the TV's language. Android's own pages keep the TV's.
 %1$s translation by %2$s.","Die Sprache für Flows eigene Bildschirme. Systemstandard folgt der TV-Sprache. Android-Seiten behalten die TV-Sprache.
 %1$s-Übersetzung von %2$s.",,keep %1$s %2$s (filled in by Flow); keep the line breaks
 The language Flow's own screens use. System Default follows the TV's language. Android's own pages keep the TV's.,Die Sprache für Flows eigene Bildschirme. Systemstandard folgt der TV-Sprache. Android-Seiten behalten die TV-Sprache.,,
-"About Flow, language, TMDB, and managing Flow from your phone.",,,
+"About Flow, language, TMDB, and managing Flow from your phone.","Über Flow, Sprache, TMDB und Flow vom Handy aus verwalten.",,
 "Flow's advanced settings and updates, more apps made for Flow, and About Flow.
 Update Reminders: how often Home offers a new version. Important fixes come anyway.","Erweiterte Flow-Einstellungen, Updates, weitere Flow-Apps und Über Flow.
 Update-Hinweise: wie oft der Startbildschirm eine neue Version anbietet. Wichtige Korrekturen erscheinen trotzdem.",,keep the line breaks
@@ -677,6 +694,7 @@ Select an app to exclude it from Now Playing. Useful for video apps that don't p
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
 Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","Liquid Glass bricht den Hintergrund. Klarglas ist leichter und flüssiger. Milchglas wirkt weich und ruhig über unruhigen Bildern. Ultra Liquid (Experimentell): volle Optik und Live-Video; eigene Optionen erscheinen darunter.
 Tönung: Stärke der Glastönung. Ordner: ob Ordnerkacheln durchscheinend sind.",,keep the line breaks
+Couldn't read %1$s's apps,Apps von %1$s nicht lesbar,,keep %1$s (filled in by Flow)
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Wähle ein helles oder dunkles Design und ein Hintergrundbild. Automatisch wechselt zu deinen Zeiten. Effekte steuert Material und Tiefe.
 Navigationstöne: sanftes Ticken beim Bewegen und Klicken beim Auswählen. Symboltiefe: wie erhaben App-Kacheln wirken.",,keep the line breaks
@@ -685,45 +703,49 @@ How apps below the dock are arranged. The apps in the dock stay pinned. Manual r
 How many pages of six the dock holds. Press Left or Right twice at its end to turn to the next page.,Wie viele Seiten mit je sechs Apps das Dock hat. Drücke am Rand zweimal Links oder Rechts für die nächste Seite.,,
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,"Wähle, wann Uhr und Startsymbol erscheinen. Autom. ausblenden zeigt sie bei Druck nach oben. Ausblenden versteckt die Uhr; Nach oben öffnet Einstellungen.",,
 Make yourself at home. Manage your launcher and Android settings. Press Menu on the launcher to return here.,"Mach es dir gemütlich. Verwalte deinen Launcher und die Android-Einstellungen. Drücke Menü im Launcher, um hierher zurückzukehren.",,
-Couldn't read %1$s's apps,Apps von %1$s nicht lesbar,,keep %1$s (filled in by Flow)
 Give the profile a name,Gib dem Profil einen Namen,,short: about 29 letters fit
 Adding %1$s…,%1$s wird hinzugefügt…,,keep %1$s (filled in by Flow)
+Your Privacy,Datenschutz,,short: about 18 letters fit
+"Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
+
+Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow verfolgt dich nicht. Es gibt keine Analysen, Werbung oder Konten, und nichts über dich oder deine Inhalte wird gesendet. Deine Einstellungen bleiben auf diesem TV.
+
+Flow geht nur für Funktionen online, die du nutzt: um Hintergrundbilder in Flow Wall abzurufen, App-Logos von Simple Icons, Bilder deiner Apps und (wenn du deinen eigenen Schlüssel hinzufügst) TMDB-Metadaten. Diese Server sehen nur eine normale Anfrage deines TVs, wie jede Website, und nichts weiter.",,keep the line breaks
 Couldn't add %1$s,%1$s nicht hinzugefügt,,keep %1$s (filled in by Flow)
 Added %1$s. Choose its apps.,%1$s hinzugefügt. Wähle seine Apps.,,keep %1$s (filled in by Flow)
 New Profile,Neues Profil,,short: about 17 letters fit
 A name for the person it's for.,Ein Name für die Person.,,
 Name,Name,,short: about 12 letters fit
-Your Privacy,Datenschutz,,short: about 18 letters fit
-"Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
-
-Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.",,,keep the line breaks
 Add,Hinzufügen,,short: about 12 letters fit
+Reset all apps?,Alle Apps zurücksetzen?,,short: about 21 letters fit
+Every app goes back to Default Style. Your Default Style stays.,Jede App kehrt zum Standardstil zurück. Dein Standardstil bleibt.,,
+Reset,Zurücksetzen,,short: about 12 letters fit
+A Fun Project,Ein Hobbyprojekt,,short: about 19 letters fit
+"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow ist ein persönliches Projekt, aus Spaß entstanden und ohne Gewährleistung bereitgestellt.",,
 Its apps' data and sign-ins in this profile are deleted. The apps stay on the TV for everyone else. This can't be undone.,App-Daten und Anmeldungen dieses Profils werden gelöscht. Die Apps bleiben für alle anderen auf dem TV. Dies kann nicht rückgängig gemacht werden.,,
 Remove %1$s?,%1$s entfernen?,,keep %1$s (filled in by Flow)
 Remove,Entfernen,,short: about 12 letters fit
 Removed %1$s,%1$s entfernt,,keep %1$s (filled in by Flow)
 Couldn't remove %1$s,%1$s konnte nicht entfernt werden,,keep %1$s (filled in by Flow)
-A Fun Project,Ein Hobbyprojekt,,short: about 19 letters fit
-"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow ist ein persönliches Projekt, aus Spaß entstanden und ohne Gewährleistung bereitgestellt.",,
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only to check GitHub for its own updates, to download Shizuku when you ask, to fetch app logos from Simple Icons, and to load artwork your apps publish. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow verfolgt dich nicht. Es gibt keine Analysen, Werbung oder Konten, und nichts über dich oder deine Inhalte wird gesendet. Deine Einstellungen bleiben auf diesem TV.
 
 Flow geht nur online, um auf GitHub nach Updates zu suchen, Shizuku auf Wunsch zu laden, App-Logos von Simple Icons abzurufen und Bilder deiner Apps zu laden. Diese Server sehen nur eine normale Anfrage deines TVs und nichts weiter.",,keep the line breaks
-Show,Anzeigen,,short: about 12 letters fit
-Auto-hide,Auto-Ausbl.,,short: about 15 letters fit
-Hide,Ausblenden,,short: about 12 letters fit
 Using Shizuku,Shizuku nutzen,,short: about 19 letters fit
 "Shizuku lets Flow do what a computer connected over adb could: change system settings, add and remove profiles, choose a profile's apps and more. Flow only does what you choose in it, but it's powerful access, so use it at your own risk.
 
 Everything Flow does without it keeps working, and you can take it back any time: stop Shizuku, or turn Flow off in Shizuku's list of allowed apps.","Mit Shizuku kann Flow das tun, was sonst ein Computer über ADB kann: Systemeinstellungen ändern, Profile verwalten, Profil-Apps wählen und mehr. Flow tut nur, was du wählst – da der Zugriff weitreichend ist, geschieht die Nutzung auf eigenes Risiko.
 
 Alles ohne Shizuku funktioniert weiterhin, und du kannst den Zugriff jederzeit entziehen: Stoppe Shizuku oder deaktiviere Flow in Shizukus Liste erlaubter Apps.",,keep the line breaks
-Settings in %1$s needs the PIN.,Einstellungen in %1$s erfordern die PIN.,,keep %1$s (filled in by Flow)
+Show,Anzeigen,,short: about 12 letters fit
+Auto-hide,Auto-Ausbl.,,short: about 15 letters fit
+Hide,Ausblenden,,short: about 12 letters fit
 Manual,Manuell,,short: about 12 letters fit
 Name (A–Z),Name (A–Z),,short: about 16 letters fit
 Most Used,Meistgenutzt,,short: about 15 letters fit
 Category Folders,Kategorie-Ordner,,short: about 22 letters fit
+Settings in %1$s needs the PIN.,Einstellungen in %1$s erfordern die PIN.,,keep %1$s (filled in by Flow)
 Categorized Grid,Kategorien-Raster,,short: about 22 letters fit
 Install Date,Installationsdatum,,short: about 18 letters fit
 Show in Live TV,In Live TV zeigen,,short: about 21 letters fit
@@ -1177,7 +1199,7 @@ Ambient mode,Ambient-Modus,,short: about 18 letters fit
 1 hour,1 Stunde,,short: about 12 letters fit
 %d hours,%d Stunden,,keep %d (filled in by Flow)
 Seamless only,Nur nahtlos,,short: about 19 letters fit
-Change this in Android Settings,,,
+Change this in Android Settings,In den Android-Einstellungen ändern,,
 This TV didn't accept that,Dieser TV hat das nicht akzeptiert,,
 Unlock with Shizuku,Mit Shizuku entsperren,,short: about 25 letters fit
 Check Again,Erneut prüfen,,short: about 17 letters fit
@@ -1207,6 +1229,7 @@ Developer options,Entwickleroptionen,,short: about 23 letters fit
 5. Pair Flow,5. Flow koppeln,,short: about 18 letters fit
 Paired,Gekoppelt,,short: about 12 letters fit
 Turn on Flow in Accessibility,Flow in Bedienungshilfen aktivieren,,
+"Choose Pair device with pairing code, then wait a few seconds while Flow pairs.","Wähle „Gerät über Kopplungscode koppeln“ und warte ein paar Sekunden, während Flow koppelt.",,
 6. Start Shizuku,6. Shizuku starten,,short: about 22 letters fit
 7. Unlock Flow's settings,7. Flow-Einstellungen entsperren,,
 Unlock,Entsperren,,short: about 12 letters fit
@@ -1216,7 +1239,7 @@ A week unused,1 Woche ungenutzt,,short: about 19 letters fit
 "Turn on Developer options: in About, select Android TV OS build 7 times, until it says you're a developer. Then come back here.","Aktiviere Entwickleroptionen: Wähle unter „Über“ 7-mal „Android TV OS-Build“, bis du Entwickler bist. Komm dann hierher zurück.",,
 "In Developer options, find Debugging and turn on Wireless debugging. Then come back here.",Suche in den Entwickleroptionen nach Debugging und aktiviere Kabelloses Debugging. Komm dann hierher zurück.,,
 "Flow pairs by reading the TV's pairing code, so turn Flow on in Accessibility first, then come back here.",Flow koppelt durch Auslesen des Kopplungscodes. Aktiviere Flow daher zuerst in den Bedienungshilfen und komm dann zurück.,,
-"In Developer options › Wireless debugging, choose Pair device with pairing code. Flow reads the code, pairs, and starts Shizuku by itself.","Wähle unter Entwickleroptionen › Kabelloses Debugging „Gerät über Kopplungscode koppeln“. Flow liest den Code, koppelt und startet Shizuku selbst.",,
+"In Developer options › Wireless debugging, choose Pair device with pairing code and stay on it a few seconds. Flow pairs and brings you back here.",Wähle unter Entwickleroptionen › Kabelloses Debugging „Gerät über Kopplungscode koppeln“ und bleib ein paar Sekunden dort. Flow koppelt und bringt dich hierher zurück.,,
 Select Start Shizuku.,Wähle „Shizuku starten“.,,short: about 27 letters fit
 "Select Allow, then choose Allow when Shizuku asks.","Wähle „Erlauben“ und bestätige erneut, wenn Shizuku fragt.",,
 "Select Unlock, and Flow can change every setting here.","Wähle „Entsperren“, damit Flow hier jede Einstellung ändern kann.",,
@@ -1230,14 +1253,14 @@ Screen Saver,Bildschirmschoner,,short: about 18 letters fit
 Network,Netzwerk,,short: about 13 letters fit
 Remotes and Devices,Fernbedienung & Geräte,,short: about 25 letters fit
 System,System,,short: about 12 letters fit
-Show nearby networks,Netzwerke in Nähe zeigen,,short: about 26 letters fit
-Open Android's Wi‑Fi page,Android-WLAN-Seite öffnen,,
 Screen saver,Bildschirmschoner,,short: about 18 letters fit
 Start after,Starten nach,,short: about 17 letters fit
 Sleep after,Ruhezustand nach,,short: about 17 letters fit
 Match frame rate,Bildrate anpassen,,short: about 22 letters fit
 Surround sound,Surround-Sound,,short: about 20 letters fit
 Advanced Settings,Erweiterte Optionen,,short: about 23 letters fit
+Show nearby networks,Netzwerke in Nähe zeigen,,short: about 26 letters fit
+Open Android's Wi‑Fi page,Android-WLAN-Seite öffnen,,
 Wi‑Fi is off,WLAN ist aus,,short: about 18 letters fit
 Wi‑Fi,WLAN,,short: about 12 letters fit
 Pair a Device,Gerät koppeln,,short: about 19 letters fit
@@ -1258,8 +1281,6 @@ Time Zone Automatically,Zeitzone automatisch,,short: about 29 letters fit
 Flow Clock Shows,Flow Clock zeigt,,short: about 22 letters fit
 Photos Stay,Foto-Anzeigedauer,,short: about 17 letters fit
 Set Up Shizuku,Shizuku einrichten,,short: about 20 letters fit
-Saved · %1$s,Gespeichert · %1$s,,keep %1$s (filled in by Flow)
-Open · %1$s,Offen · %1$s,,keep %1$s (filled in by Flow)
 Keyboard,Tastatur,,short: about 14 letters fit
 Files,Dateien,,short: about 12 letters fit
 File,Datei,,short: about 12 letters fit
@@ -1267,6 +1288,8 @@ Use as App Picture,Als App-Bild nutzen,,short: about 24 letters fit
 Keep Pairing,Kopplung behalten,,short: about 18 letters fit
 Backup and Restore,Sichern & Wiederherst.,,short: about 24 letters fit
 Backup,Backup,,short: about 12 letters fit
+Saved · %1$s,Gespeichert · %1$s,,keep %1$s (filled in by Flow)
+Open · %1$s,Offen · %1$s,,keep %1$s (filled in by Flow)
 Keyboard Languages,Tastatursprachen,,short: about 24 letters fit
 Searching,Suche…,,short: about 15 letters fit
 Nothing found. Search again,Nichts gefunden. Erneut suchen,,
@@ -1282,6 +1305,8 @@ Name only,Nur Name,,short: about 15 letters fit
 %1$dh %2$dm,%1$d Std. %2$d Min.,,keep %1$d %2$d (filled in by Flow)
 %1$dm,%1$d Min.,,keep %1$d (filled in by Flow)
 TMDB %1$s,TMDB %1$s,,keep %1$s (filled in by Flow)
+Default,Standard,,short: about 13 letters fit
+Custom Photo,Eigenes Foto,,short: about 18 letters fit
 Content Cards,Inhalts-Karten,,short: about 19 letters fit
 App Art,App-Bilder,,short: about 13 letters fit
 Cards & Art,Karten & Bilder,,short: about 17 letters fit
@@ -1305,6 +1330,9 @@ NASA Space,NASA Weltall,,short: about 16 letters fit
 Could not load NASA Space,NASA Weltall konnte nicht geladen werden,,
 Could not reach Openverse,Openverse ist nicht erreichbar,,
 Public Domain,Gemeinfrei,,short: about 19 letters fit
+All,Alle,,short: about 12 letters fit
+Every 5 minutes,Alle 5 Minuten,,short: about 21 letters fit
+Every 15 minutes,Alle 15 Minuten,,short: about 22 letters fit
 Every 30 minutes,Alle 30 Minuten,,short: about 22 letters fit
 Every hour,Jede Stunde,,short: about 16 letters fit
 Every 3 hours,Alle 3 Stunden,,short: about 19 letters fit
@@ -1331,6 +1359,7 @@ Crossfade,Überblenden,,short: about 15 letters fit
 Slide,Gleiten,,short: about 12 letters fit
 Parallax,Parallaxe,,short: about 14 letters fit
 Zoom Fade,Zoom-Blende,,short: about 15 letters fit
+Glide,Schweben,,short: about 12 letters fit
 There isn't enough room on this TV for this video,Auf diesem TV ist nicht genug Speicherplatz für dieses Video,,
 This video couldn't be opened,Dieses Video konnte nicht geöffnet werden,,
 This video can't be played on this TV,Dieses Video kann auf diesem TV nicht abgespielt werden,,
@@ -1339,6 +1368,7 @@ App Art Cycling,App-Bildwechsel,,short: about 21 letters fit
 Onto an App,Auf eine App,,short: about 17 letters fit
 Between Apps,Zwischen Apps,,short: about 18 letters fit
 Back to Wallpaper,Zurück zu Hintergrund,,short: about 23 letters fit
+Between Stages,Zwischen Bühnen,,short: about 20 letters fit
 Matte Black,Mattschwarz,,short: about 17 letters fit
 Graphite,Graphit,,short: about 14 letters fit
 Slate,Schiefer,,short: about 12 letters fit
@@ -1347,25 +1377,28 @@ Forest,Wald,,short: about 12 letters fit
 Plum,Pflaume,,short: about 12 letters fit
 Oxblood,Bordeaux,,short: about 13 letters fit
 Mocha,Mokka,,short: about 12 letters fit
-Photo,Foto,,short: about 12 letters fit
 When Home opens,Beim Start-Öffnen,,short: about 21 letters fit
 Every 20 seconds,Alle 20 Sekunden,,short: about 22 letters fit
 Every minute,Jede Minute,,short: about 18 letters fit
 Every 10 minutes,Alle 10 Minuten,,short: about 22 letters fit
+Photo,Foto,,short: about 12 letters fit
 After each video,Nach jedem Video,,short: about 22 letters fit
 Every 10 seconds,Alle 10 Sekunden,,short: about 22 letters fit
 Every 30 seconds,Alle 30 Sekunden,,short: about 22 letters fit
-Welcome to Flow,Willkommen bei Flow,,short: about 21 letters fit
-Welcome back,Willkommen zurück,,short: about 18 letters fit
-Who's watching?,Wer schaut zu?,,short: about 21 letters fit
+Featured needs TV listings,Empfohlen braucht TV-Programm,,
+Featured shows artwork from your apps. Flow needs permission to read your TV listings and will ask Android for it now.,"Empfohlen zeigt Bilder aus deinen Apps. Flow braucht die Erlaubnis, dein TV-Programm zu lesen, und fragt Android jetzt danach.",,
+Choose a Backup,Backup auswählen,,short: about 21 letters fit
+"Flow restarts with the folders, Home's layout and settings it kept.","Flow startet neu mit den Ordnern, dem Home-Layout und den Einstellungen, die es gesichert hat.",,
+Set Up Flow,Flow einrichten,,short: about 17 letters fit
+"Start fresh, or bring back your folders, Home's layout and settings from a backup.","Starte neu oder hole deine Ordner, das Home-Layout und die Einstellungen aus einem Backup zurück.",,
+Set Up as New,Als neu einrichten,,short: about 19 letters fit
+Restore from a Backup,Aus Backup wiederherstellen,,short: about 27 letters fit
+Look on TV Storage,Im TV-Speicher suchen,,short: about 24 letters fit
 Optional: Shizuku,Optional: Shizuku,,short: about 23 letters fit
 "Shizuku is a free helper app. While it runs, Flow can change Wi‑Fi, resolution, apps and language itself.","Shizuku ist eine kostenlose Hilfs-App. Solange sie läuft, kann Flow WLAN, Auflösung, Apps und Sprache selbst ändern.",,
 Flow is set up to start Shizuku. The TV needs to be on Wi‑Fi.,"Flow ist bereit, Shizuku zu starten. Der TV muss im WLAN sein.",,
-Start Shizuku,Shizuku starten,,short: about 19 letters fit
 "Set it up once, in a few steps, and Flow starts it for you, after every restart too. It needs the TV on Wi‑Fi. Not now skips it: Flow works fine without it.","Einmal in wenigen Schritten einrichten, dann startet Flow es auch nach jedem Neustart. Benötigt WLAN. „Nicht jetzt“ überspringt dies – Flow funktioniert auch ohne.",,
-Set up Shizuku,Shizuku einrichten,,short: about 20 letters fit
 "Shizuku is running. Choose Allow, then Allow again when Shizuku asks.","Shizuku läuft. Wähle „Erlauben“ und bestätige erneut, wenn Shizuku fragt.",,
-Unlock Flow's settings,Flow-Einstellungen entsperren,,short: about 28 letters fit
 "Flow can set itself up now: screen saver, timers and Home button included.","Flow kann sich jetzt selbst einrichten: inklusive Bildschirmschoner, Timer und Home-Taste.",,
 "A few settings, like the screen saver and sleep timer, need a permission that only a computer (or Shizuku) can give, once.","Einige Einstellungen wie Bildschirmschoner und Sleep-Timer benötigen eine Berechtigung, die einmalig nur ein Computer (oder Shizuku) erteilen kann.",,
 "No computer? Choose Not now. Everything else in Flow works.
@@ -1375,15 +1408,49 @@ adb shell appops set com.gfs.flow WRITE_SETTINGS allow","Kein Computer? Wähle �
 Mit Computer und ADB:
 adb shell pm grant com.gfs.flow android.permission.WRITE_SECURE_SETTINGS
 adb shell appops set com.gfs.flow WRITE_SETTINGS allow",,keep the line breaks
-Show what's on,"Zeige, was läuft",,short: about 20 letters fit
 Let Flow read TV listings to show Continue Watching and picks from your apps above the dock.,"Erlaube Flow den Zugriff auf TV-Inhalte, um „Weiterschauen“ und Empfehlungen über dem Dock zu zeigen.",,
-Make Home open Flow,Home öffnet Flow,,short: about 25 letters fit
 Google TV keeps its own Home screen. Turn on Flow in Accessibility so the Home button opens Flow instead.,"Google TV behält seinen eigenen Startbildschirm. Aktiviere Flow in den Bedienungshilfen, damit die Home-Taste Flow öffnet.",,
 "If Flow is greyed out there, open Flow's App info and allow restricted settings first.","Ist Flow dort ausgegraut, öffne zuerst Flows App-Info und erlaube eingeschränkte Einstellungen.",,
 Open Accessibility,Bedienungshilfen öffnen,,short: about 24 letters fit
-See your recent apps,Letzte Apps anzeigen,,short: about 26 letters fit
 Allow Usage access so Recents can show the apps you used lately.,"Erlaube Nutzungszugriff, damit „Letzte Apps“ kürzlich genutzte Apps zeigt.",,
 Open settings,Einstellungen öffnen,,short: about 19 letters fit
 Not now,Nicht jetzt,,short: about 13 letters fit
+Welcome to Flow,Willkommen bei Flow,,short: about 21 letters fit
+Welcome back,Willkommen zurück,,short: about 18 letters fit
+Who's watching?,Wer schaut zu?,,short: about 21 letters fit
+Press OK to get started,"Drücke OK, um zu beginnen",,short: about 29 letters fit
+Automatic is Light from %1$s and Dark from %2$s.,Automatisch ist ab %1$s hell und ab %2$s dunkel.,,keep %1$s %2$s (filled in by Flow)
+You're All Set,Alles bereit,,short: about 20 letters fit
+"Hold OK on an app to move it, hide it or put it in a folder.","Halte OK auf einer App gedrückt, um sie zu verschieben, auszublenden oder in einen Ordner zu legen.",,
+Choose your picture at the top right for Control Center.,Wähle dein Bild oben rechts für das Kontrollzentrum.,,
+"Everything you set up here is in Settings, any time.","Alles, was du hier eingerichtet hast, findest du jederzeit in den Einstellungen.",,
+Get Started,Los geht's,,short: about 17 letters fit
+a Panda,ein Panda,,short: about 13 letters fit
+a Cat,eine Katze,,short: about 12 letters fit
+a Dog,ein Hund,,short: about 12 letters fit
+a Fox,ein Fuchs,,short: about 12 letters fit
+a Bear,ein Bär,,short: about 12 letters fit
+a Bunny,ein Hase,,short: about 13 letters fit
+an Owl,eine Eule,,short: about 12 letters fit
+a Frog,ein Frosch,,short: about 12 letters fit
+Your Profile,Dein Profil,,short: about 18 letters fit
+Pick a picture for Home. You can add your name or a photo in Settings › Profile.,Wähle ein Bild für Home. Deinen Namen oder ein Foto kannst du unter Einstellungen › Profil hinzufügen.,,
+Permissions,Berechtigungen,,short: about 17 letters fit
+"Each one turns on a feature. Choose one to allow it, or Continue and allow it later in Settings.","Jede schaltet eine Funktion ein. Wähle eine aus, um sie zu erlauben, oder tippe auf Weiter und erlaube sie später in den Einstellungen.",,
+Allow restricted settings,Eingeschränkte Einstellungen erlauben,,
+Continue,Weiter,,short: about 14 letters fit
+Show what's on,"Zeige, was läuft",,short: about 20 letters fit
+Make Home open Flow,Home öffnet Flow,,short: about 25 letters fit
+See your recent apps,Letzte Apps anzeigen,,short: about 26 letters fit
+Unlock Flow's settings,Flow-Einstellungen entsperren,,short: about 28 letters fit
+Start Shizuku,Shizuku starten,,short: about 19 letters fit
+Set up Shizuku,Shizuku einrichten,,short: about 20 letters fit
+"Your own photos and videos, and Rotate, are in Settings › Wallpaper.",Eigene Fotos und Videos sowie Wechseln findest du unter Einstellungen › Hintergrundbild.,,
+"Flow's own photo, made for Home.","Flows eigenes Foto, gemacht für Home.",,
+"Flow's own video, moving gently behind Home.","Flows eigenes Video, das sich sanft hinter Home bewegt.",,
+Flow's own video. This TV shows its still; it plays with High Quality effects.,Flows eigenes Video. Dieser Fernseher zeigt ein Standbild; es läuft mit Effekten in Hoher Qualität.,,
+Flow Wall,Flow Wall,,short: about 15 letters fit
+"A new photo every few hours from Flow Wall: nature, cities, art and space.","Alle paar Stunden ein neues Foto aus Flow Wall: Natur, Städte, Kunst und Weltraum.",,
+Art from your apps: the shows and movies they suggest.,"Bilder aus deinen Apps: die Serien und Filme, die sie empfehlen.",,
 Invalid Xtream username or password,Ungültiger Xtream-Benutzername oder falsches Passwort,,
 Account status: %1$s,Kontostatus: %1$s,,keep %1$s (filled in by Flow)
