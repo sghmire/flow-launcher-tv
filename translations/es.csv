@@ -684,6 +684,7 @@ Update Reminders: how often Home offers a new version. Important fixes come anyw
 Avisos actualización: frecuencia con la que Inicio ofrece una nueva versión. Las correcciones importantes llegan siempre.",,keep the line breaks
 "Apps made for Flow, by Flow's maker. Each is checked to come from Flow's maker before it's installed.",Apps creadas para Flow por el creador de Flow. Cada una se verifica antes de instalarse.,,
 Select an app to hide it from Home. Restore apps from Hidden Apps at the top.,Selecciona una app para ocultarla de Inicio. Restáuralas desde Apps ocultas arriba.,,
+Couldn't read %1$s's apps,No se pudieron leer las apps de %1$s,,keep %1$s (filled in by Flow)
 Select a hidden app to restore it to Home. Your app order and appearance are preserved.,Selecciona una app oculta para restaurarla a Inicio. Se conservan tu orden y apariencia.,,
 "Select an app to keep it out of Recents, even when it opens by itself. It stays on Home. Select it again to show it.","Selecciona una app para excluirla de Recientes, incluso cuando se abra sola. Sigue en Inicio. Vuelve a seleccionarla para mostrarla.",,
 Select an app to exclude it from Now Playing. Useful for video apps that don't play in the background. Select it again to show it.,Selecciona una app para excluirla de Reproduciendo. Útil para apps de vídeo que no se reproducen en segundo plano. Vuelve a seleccionarla para mostrarla.,,
@@ -694,7 +695,6 @@ Select an app to exclude it from Now Playing. Useful for video apps that don't p
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
 Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","Cristal líquido refracta lo que hay detrás. Cristal claro es más ligero y fluido. Cristal esmerilado suaviza el fondo, ideal sobre imágenes recargadas. Ultra líquido (Experimental): óptica a resolución completa y vídeo en vivo; sus ajustes aparecen debajo.
 Tinte: intensidad del tinte del cristal. Carpetas: si los mosaicos de carpetas son transparentes.",,keep the line breaks
-Couldn't read %1$s's apps,No se pudieron leer las apps de %1$s,,keep %1$s (filled in by Flow)
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Elige un aspecto oscuro o claro y un fondo de pantalla. Automático cambia a las horas que fijes. Efectos ajusta el material y la profundidad.
 Sonidos de navegación: un toque suave al moverte y un clic al elegir. Profundidad de iconos: relieve de los mosaicos.",,keep the line breaks

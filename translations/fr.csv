@@ -684,6 +684,7 @@ Update Reminders: how often Home offers a new version. Important fixes come anyw
 Rappels de mise à jour : fréquence des notifications de nouvelle version. Les correctifs importants s'affichent dans tous les cas.",,keep the line breaks
 "Apps made for Flow, by Flow's maker. Each is checked to come from Flow's maker before it's installed.",Apps conçues pour Flow par son créateur. L'authenticité de chacune est vérifiée avant l'installation.,,
 Select an app to hide it from Home. Restore apps from Hidden Apps at the top.,Sélectionnez une app pour la masquer de l'accueil. Restaurez-la depuis Apps masquées en haut.,,
+Couldn't read %1$s's apps,Impossible de lire les apps de %1$s,,keep %1$s (filled in by Flow)
 Select a hidden app to restore it to Home. Your app order and appearance are preserved.,Sélectionnez une app masquée pour la restaurer sur l'accueil. Votre ordre et votre apparence sont conservés.,,
 "Select an app to keep it out of Recents, even when it opens by itself. It stays on Home. Select it again to show it.","Sélectionnez une app pour l'exclure de Récents, même si elle s'ouvre d'elle-même. Elle reste sur l'accueil. Sélectionnez-la à nouveau pour la réafficher.",,
 Select an app to exclude it from Now Playing. Useful for video apps that don't play in the background. Select it again to show it.,Sélectionnez une app pour l'exclure de Lecture en cours. Utile pour les apps vidéo qui ne jouent pas en arrière-plan. Sélectionnez-la à nouveau pour la réafficher.,,
@@ -694,7 +695,6 @@ Select an app to exclude it from Now Playing. Useful for video apps that don't p
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
 Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","Verre liquide déforme l'arrière-plan. Verre clair est plus léger et fluide. Verre dépoli adoucit les images chargées. Ultra liquide (Expérimental) : optique pleine résolution et vidéo en direct ; ses réglages apparaissent dessous.
 Teinte : intensité de la teinte du verre. Dossiers : transparence des vignettes de dossiers.",,keep the line breaks
-Couldn't read %1$s's apps,Impossible de lire les apps de %1$s,,keep %1$s (filled in by Flow)
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Choisissez un thème sombre ou clair et un fond d'écran. Automatique bascule aux heures définies. Effets règle la matière et la profondeur.
 Sons de navigation : un léger clic au déplacement et à la sélection. Profondeur des icônes : relief des tuiles.",,keep the line breaks

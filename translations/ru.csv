@@ -684,6 +684,7 @@ Update Reminders: how often Home offers a new version. Important fixes come anyw
 «Напоминать обновить»: как часто главный экран предлагает новую версию. Важные исправления предлагаются всегда.",,keep the line breaks
 "Apps made for Flow, by Flow's maker. Each is checked to come from Flow's maker before it's installed.",Приложения для Flow от его разработчика. Перед установкой каждое приложение проверяется на подлинность источника.,,
 Select an app to hide it from Home. Restore apps from Hidden Apps at the top.,"Выберите приложение, чтобы скрыть его с главного экрана. Восстановить приложения можно в разделе «Скрытые приложения» вверху.",,
+Couldn't read %1$s's apps,Не удалось прочитать список приложений профиля %1$s,,keep %1$s (filled in by Flow)
 Select a hidden app to restore it to Home. Your app order and appearance are preserved.,"Выберите скрытое приложение, чтобы вернуть его на главный экран. Порядок приложений и оформление сохранятся.",,
 "Select an app to keep it out of Recents, even when it opens by itself. It stays on Home. Select it again to show it.","Выберите приложение, чтобы скрыть его из списка недавних, даже если оно запускается автоматически. На главном экране оно останется. Выберите его ещё раз, чтобы вернуть в список.",,
 Select an app to exclude it from Now Playing. Useful for video apps that don't play in the background. Select it again to show it.,"Выберите приложение, чтобы исключить его из «Сейчас играет». Полезно для видеоприложений без фонового воспроизведения. Выберите снова, чтобы вернуть.",,
@@ -694,7 +695,6 @@ Select an app to exclude it from Now Playing. Useful for video apps that don't p
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
 Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","Liquid Glass преломляет изображение за стеклом. Clear Glass выглядит светлее и плавнее. Frosted Glass смягчает фон и подходит для насыщенных изображений. Ultra Liquid (экспериментально): оптика в полном разрешении и видео в реальном времени; отдельные настройки отображаются ниже.
 Оттенок: степень тонирования стекла. Папки: прозрачность плиток папок.",,keep the line breaks
-Couldn't read %1$s's apps,Не удалось прочитать список приложений профиля %1$s,,keep %1$s (filled in by Flow)
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Выберите тёмное или светлое оформление и обои. Автоматически переключает их по расписанию. Эффекты задают материал и глубину.
 Звуки навигации: мягкий щелчок при перемещении и выборе. Глубина значков: объём плиток приложений.",,keep the line breaks

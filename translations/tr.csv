@@ -684,6 +684,7 @@ Update Reminders: how often Home offers a new version. Important fixes come anyw
 Güncelleme hatırlatma: ana ekranın yeni sürümü ne sıklıkla önereceği. Önemli düzeltmeler her durumda gelir.",,keep the line breaks
 "Apps made for Flow, by Flow's maker. Each is checked to come from Flow's maker before it's installed.",Flow'un yapımcısı tarafından Flow için yapılmış uygulamalar. Her biri yüklenmeden önce Flow'un yapımcısından geldiği doğrulanır.,,
 Select an app to hide it from Home. Restore apps from Hidden Apps at the top.,Ana ekrandan gizlemek için bir uygulama seçin. Uygulamaları üstteki Gizli uygulamalar bölümünden geri getirin.,,
+Couldn't read %1$s's apps,%1$s uygulamaları okunamadı,,keep %1$s (filled in by Flow)
 Select a hidden app to restore it to Home. Your app order and appearance are preserved.,Ana ekrana geri getirmek için gizli bir uygulama seçin. Uygulama sıranız ve görünümünüz korunur.,,
 "Select an app to keep it out of Recents, even when it opens by itself. It stays on Home. Select it again to show it.",Kendiliğinden açılsa bile son uygulamalarda görünmemesi için bir uygulama seçin. Ana ekranda kalır. Tekrar göstermek için yeniden seçin.,,
 Select an app to exclude it from Now Playing. Useful for video apps that don't play in the background. Select it again to show it.,Şimdi Çalıyor'dan hariç tutmak için bir uygulama seçin. Arka planda oynatmayan video uygulamaları için yararlıdır. Tekrar göstermek için yeniden seçin.,,
@@ -694,7 +695,6 @@ Select an app to exclude it from Now Playing. Useful for video apps that don't p
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
 Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","Sıvı Cam arkasındakini kırar. Berrak Cam daha hafif ve akıcıdır. Buzlu Cam onu yumuşatır, hareketli görsellerin üzerinde sakin durur. Ultra Sıvı (Deneysel): tam çözünürlüklü optik ve canlı video; kendi ayarları altında görünür.
 Ton: camın ne kadar renkli olduğu. Klasörler: klasör kutucuklarının saydam olup olmadığı.",,keep the line breaks
-Couldn't read %1$s's apps,%1$s uygulamaları okunamadı,,keep %1$s (filled in by Flow)
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Koyu veya açık görünüm ve duvar kağıdı seçin. Otomatik, belirlediğiniz saatlerde geçiş yapar. Efektler, malzemeyi ve derinliği ayarlar.
 Gezinme Sesleri: hareket ederken yumuşak tık, seçerken tıklama sesi. Simge Derinliği: uygulama kutularının kabartma düzeyi.",,keep the line breaks

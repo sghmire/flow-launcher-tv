@@ -684,6 +684,7 @@ Update Reminders: how often Home offers a new version. Important fixes come anyw
 Update-Hinweise: wie oft der Startbildschirm eine neue Version anbietet. Wichtige Korrekturen erscheinen trotzdem.",,keep the line breaks
 "Apps made for Flow, by Flow's maker. Each is checked to come from Flow's maker before it's installed.",Apps für Flow vom Flow-Entwickler. Jede App wird vor der Installation auf ihre Echtheit geprüft.,,
 Select an app to hide it from Home. Restore apps from Hidden Apps at the top.,"Wähle eine App, um sie vom Startbildschirm auszublenden. Über „Ausgeblendete Apps“ oben stellst du sie wieder her.",,
+Couldn't read %1$s's apps,Apps von %1$s nicht lesbar,,keep %1$s (filled in by Flow)
 Select a hidden app to restore it to Home. Your app order and appearance are preserved.,"Wähle eine ausgeblendete App, um sie wieder auf dem Startbildschirm anzuzeigen. Reihenfolge und Aussehen bleiben erhalten.",,
 "Select an app to keep it out of Recents, even when it opens by itself. It stays on Home. Select it again to show it.","Wähle eine App, um sie aus „Letzte Apps“ fernzuhalten, auch wenn sie selbst startet. Auf Start bleibt sie. Erneut wählen zum Anzeigen.",,
 Select an app to exclude it from Now Playing. Useful for video apps that don't play in the background. Select it again to show it.,"Wähle eine App, um sie aus „Aktuelle Wiedergabe“ auszuschließen. Nützlich für Video-Apps ohne Hintergrundwiedergabe. Erneut wählen zum Anzeigen.",,
@@ -694,7 +695,6 @@ Select an app to exclude it from Now Playing. Useful for video apps that don't p
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
 Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","Liquid Glass bricht den Hintergrund. Klarglas ist leichter und flüssiger. Milchglas wirkt weich und ruhig über unruhigen Bildern. Ultra Liquid (Experimentell): volle Optik und Live-Video; eigene Optionen erscheinen darunter.
 Tönung: Stärke der Glastönung. Ordner: ob Ordnerkacheln durchscheinend sind.",,keep the line breaks
-Couldn't read %1$s's apps,Apps von %1$s nicht lesbar,,keep %1$s (filled in by Flow)
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Wähle ein helles oder dunkles Design und ein Hintergrundbild. Automatisch wechselt zu deinen Zeiten. Effekte steuert Material und Tiefe.
 Navigationstöne: sanftes Ticken beim Bewegen und Klicken beim Auswählen. Symboltiefe: wie erhaben App-Kacheln wirken.",,keep the line breaks

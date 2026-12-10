@@ -684,6 +684,7 @@ Update Reminders: how often Home offers a new version. Important fixes come anyw
 Нагадування про оновлення: як часто головний екран пропонує нову версію. Важливі виправлення надходять у будь-якому разі.",,keep the line breaks
 "Apps made for Flow, by Flow's maker. Each is checked to come from Flow's maker before it's installed.","Застосунки, створені розробником Flow спеціально для Flow. Кожен перевіряється на справжність перед встановленням.",,
 Select an app to hide it from Home. Restore apps from Hidden Apps at the top.,"Виберіть застосунок, щоб сховати його з головного екрана. Відновіть застосунки в розділі «Сховані застосунки» вгорі.",,
+Couldn't read %1$s's apps,Не вдалося прочитати застосунки %1$s,,keep %1$s (filled in by Flow)
 Select a hidden app to restore it to Home. Your app order and appearance are preserved.,"Виберіть схований застосунок, щоб повернути його на головний екран. Порядок і вигляд застосунків збережуться.",,
 "Select an app to keep it out of Recents, even when it opens by itself. It stays on Home. Select it again to show it.","Виберіть застосунок, щоб не показувати його в «Недавніх», навіть якщо він відкривається сам. Він залишиться на головному екрані. Виберіть ще раз, щоб знову показувати.",,
 Select an app to exclude it from Now Playing. Useful for video apps that don't play in the background. Select it again to show it.,"Виберіть застосунок, щоб виключити його із «Зараз грає». Корисно для відеозастосунків, що не грають у фоні. Виберіть ще раз, щоб знову показувати.",,
@@ -694,7 +695,6 @@ Select an app to exclude it from Now Playing. Useful for video apps that don't p
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
 Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","«Рідке скло» заломлює те, що за ним. «Прозоре скло» легше й плавніше. «Матове скло» пом’якшує строкатий фон. «Ультра рідке» (експериментальне): оптика повної роздільності та живе відео; його налаштування з’являться нижче.
 Відтінок: насиченість скла. Папки: чи прозорі плитки папок.",,keep the line breaks
-Couldn't read %1$s's apps,Не вдалося прочитати застосунки %1$s,,keep %1$s (filled in by Flow)
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Оберіть темне або світле оформлення та шпалери. Автоматично перемикає їх у заданий час. Ефекти задають матеріал і глибину.
 Звуки навігації: м'яке клацання під час переміщення й вибору. Глибина значків: об'єм плиток застосунків.",,keep the line breaks
