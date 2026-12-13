@@ -370,6 +370,8 @@ Reset All to Default,Tümünü sıfırla,,short: about 26 letters fit
 No apps with content yet,Henüz içeriği olan uygulama yok,,short: about 30 letters fit
 Content Access,İçerik erişimi,,short: about 20 letters fit
 Card Size,Kart boyutu,,short: about 15 letters fit
+Titles,Başlıklar,,short: about 12 letters fit
+Categories,Kategoriler,,short: about 16 letters fit
 Automatic Transition,Otomatik geçiş,,short: about 26 letters fit
 Full Screen Details,Tam Ekran Ayrıntıları,,short: about 25 letters fit
 Title Placement,Başlık Konumu,,short: about 21 letters fit
@@ -392,6 +394,7 @@ Settings Tile,Ayarlar kutucuğu,,short: about 19 letters fit
 Dock Chevron,Dock oku,,short: about 18 letters fit
 Now Playing,Şimdi oynatılıyor,,short: about 17 letters fit
 Show In,Gösterim yeri,,short: about 13 letters fit
+Layout,Düzen,,short: about 12 letters fit
 Immersive,Sürükleyici,,short: about 15 letters fit
 Background,Arka plan,,short: about 16 letters fit
 Transition,Geçiş,,short: about 16 letters fit
@@ -505,7 +508,6 @@ Not set,Ayarlı değil,,short: about 13 letters fit
 Kids,Çocuk,,short: about 12 letters fit
 Allowed,İzin verildi,,short: about 13 letters fit
 Allow access,Erişime izin ver,,short: about 18 letters fit
-None,Yok,,short: about 12 letters fit
 %d ignored,%d yoksayıldı,,keep %d (filled in by Flow)
 Cover Art,Kapak görseli,,short: about 15 letters fit
 Blurred Cover,Bulanık kapak,,short: about 19 letters fit
@@ -519,19 +521,18 @@ Needs Android 12,Android 12 gerekir,,short: about 22 letters fit
 Bends light,Işığı kırar,,short: about 17 letters fit
 Softer behind,Arkasını yumuşatır,,short: about 19 letters fit
 Experimental · Live,Deneysel · Canlı,,short: about 25 letters fit
+1 Page,1 sayfa,,short: about 12 letters fit
+%d Pages,%d sayfa,,keep %d (filled in by Flow)
 Automatic (%1$s),Otomatik (%1$s),,keep %1$s (filled in by Flow)
 Try again,Tekrar dene,,short: about 15 letters fit
 Unavailable,Kullanılamıyor,,short: about 17 letters fit
-1 Page,1 sayfa,,short: about 12 letters fit
-%d Pages,%d sayfa,,keep %d (filled in by Flow)
 Needs TMDB key,TMDB anahtarı gerek,,short: about 20 letters fit
 None installed,Yüklü değil,,short: about 20 letters fit
 In turn,Sırayla,,short: about 13 letters fit
-%1$d of %2$d,%1$d / %2$d,,keep %1$d %2$d (filled in by Flow)
+12-hour with AM/PM,12 saat (AM/PM),,short: about 24 letters fit
 Hidden,Gizli,,short: about 12 letters fit
 Ignored,Yoksayıldı,,short: about 13 letters fit
 Unhide,Geri göster,,short: about 12 letters fit
-12-hour with AM/PM,12 saat (AM/PM),,short: about 24 letters fit
 "The country TMDB's lists are for, as two letters (US, GB, DE, IN). Leave blank to follow this TV.","TMDB listelerinin ülkesi, iki harfle (US, GB, DE, IN). Bu TV'yi izlemek için boş bırakın.",,
 "Use two letters, like US or GB","İki harf kullanın, örneğin US veya GB",,
 Country code,Ülke kodu,,short: about 18 letters fit
@@ -595,15 +596,18 @@ Couldn't give %1$s,%1$s verilemedi,,keep %1$s (filled in by Flow)
 Couldn't take away %1$s,%1$s geri alınamadı,,keep %1$s (filled in by Flow)
 No web browser on this TV. Visit %1$s on your phone.,Bu TV'de web tarayıcı yok. Telefonunuzdan %1$s adresini ziyaret edin.,,keep %1$s (filled in by Flow)
 Layout reset to defaults,Düzen varsayılana sıfırlandı,,short: about 30 letters fit
-Classic Stage,Klasik Sahne,,short: about 19 letters fit
-Flow like,Flow tarzı,,short: about 15 letters fit
-Wallpaper,Duvar kağıdı,,short: about 15 letters fit
+All,Tümü,,short: about 12 letters fit
+None,Yok,,short: about 12 letters fit
+%1$d of %2$d,%1$d / %2$d,,keep %1$d %2$d (filled in by Flow)
 %1$s won't show in Now Playing,%1$s artık Şimdi Çalıyor'da görünmeyecek,,keep %1$s (filled in by Flow)
 %1$s shows in Now Playing again,%1$s artık Şimdi Çalıyor'da tekrar görünecek,,keep %1$s (filled in by Flow)
 %1$s won't show in Recents,%1$s son uygulamalarda görünmez,,keep %1$s (filled in by Flow)
 %1$s shows in Recents again,%1$s yeniden son uygulamalarda görünür,,keep %1$s (filled in by Flow)
 %1$s hidden,%1$s gizlendi,,keep %1$s (filled in by Flow)
 %1$s restored to Home,%1$s ana ekrana geri kondu,,keep %1$s (filled in by Flow)
+Classic Stage,Klasik Sahne,,short: about 19 letters fit
+Flow like,Flow tarzı,,short: about 15 letters fit
+Wallpaper,Duvar kağıdı,,short: about 15 letters fit
 Setting Top Shelf photo…,Üst raf fotoğrafı ayarlanıyor…,,short: about 30 letters fit
 This photo couldn't be opened,Bu fotoğraf açılamadı,,
 Top Shelf photo is set,Üst raf fotoğrafı ayarlandı,,short: about 28 letters fit
@@ -650,7 +654,7 @@ Choose what Home and the app grid sit on. The grid shows it softly blurred. Feat
 Choose which categories Shuffle draws from for this source. Leave all ticked to mix across everything it offers.,Shuffle'ın bu kaynak için hangi kategorilerden seçim yapacağını belirleyin. Hepsini karıştırmak için tümünü işaretli bırakın.,,
 "Art from your apps' picks: a new one as Home opens and, with Change, on a timer. Order: in turn or shuffled. Press OK on Automatic Transition to change its style.",Uygulamalarınızın seçtiği görseller: Home açılınca yenisi ve Değiştir ile belirli aralıklarla. Sıra: sırayla veya karışık. Stilini değiştirmek için Otomatik geçiş üzerinde OK'e basın.,,
 "How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Odak hareket ettikçe Home'un arkasındaki görselin nasıl değiştiği: bir uygulamanın görseline veya Klasik Sahnesine, uygulamadan uygulamaya, sahneden sahneye ve duvar kağıdına geri. Bir stili değiştirmek için OK'e basın.",,
-"Choose where Now Playing shows: on Home, in Control Center, in both, or off. Immersive: after a while, the dock slides away and the music takes the screen. Press OK on the progress bar to minimize the widget to Control Center.","Şimdi oynatılıyor bileşeninin nerede görüneceğini seçin: ana ekranda, Kontrol Merkezi'nde, ikisinde de veya kapalı. Sürükleyici: bir süre sonra dock kayar ve müzik tüm ekranı kaplar. İlerleme çubuğunda OK'a basarak bileşeni Kontrol Merkezi'ne küçültün.",,
+"Choose where Now Playing shows: on Home, in Control Center, in both, or off. Layout: a card, a compact bar, or Stage, large on the backdrop. Immersive: after a while, the dock slides away and the music takes the screen. Press OK on the progress bar to minimize the widget to Control Center.","Şimdi oynatılıyor bileşeninin nerede görüneceğini seçin: ana ekranda, Kontrol Merkezi'nde, ikisinde de veya kapalı. Düzen: bir kart, kompakt bir çubuk veya arka plan üzerinde büyük Sahne. Sürükleyici: bir süre sonra dock kayar ve müzik tüm ekranı kaplar. İlerleme çubuğunda OK'a basarak bileşeni Kontrol Merkezi'ne küçültün.",,
 Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,Ana ekranın ne göstereceğini seçin. Üst raf: odaktaki uygulama için dock'un üstünde görünenler. Uygulama düzeni: uygulama ızgarasını sıralayın veya gruplayın.,,
 "Photos and videos on this TV, in turn or shuffled (Order). Select Change for how often. Videos play with High Quality effects.","Bu TV'deki fotoğraf ve videolar, sırayla veya karışık (Sıra ayarı). Sıklığı değiştirmek için Değiştir'i seçin. Videolar Yüksek kalite efektleriyle oynar.",,
 Tick the videos to show. The number is each one's place in the rotation. Videos play with High Quality effects.,"Gösterilecek videoları işaretleyin. Sayı, her birinin döndürmedeki sırasıdır. Videolar Yüksek kalite efektleriyle oynar.",,
@@ -669,8 +673,9 @@ Double Home always opens Recent apps. Pick another button to open them too; it s
 "Each person on this TV can have a profile: their own apps, sign-ins and Home. Switch between them in Control Center. Kids profiles need the PIN to leave.","Bu TV'deki herkesin bir profili olabilir: kendi uygulamaları, oturumları ve ana ekranı. Kontrol Merkezi'nde aralarında geçiş yapın. Çocuk profillerinden çıkmak için PIN gerekir.",,
 Name: how it's shown everywhere on the TV. Kids Profile: leaving it asks for the PIN. Apps: what this profile can open. Remove deletes its data and sign-ins.,"Ad: TV'de her yerde nasıl gösterileceği. Çocuk profili: çıkarken PIN sorulur. Uygulamalar: bu profilin açabilecekleri. Kaldır, verilerini ve oturumlarını siler.",,
 Select an app to give it to this profile or take it away. Apps stay on the TV for everyone else. Sign in inside them in the profile.,Bir uygulamayı bu profile eklemek veya profilden çıkarmak için seçin. Uygulamalar TV'de diğer herkes için kalır. Profildeyken uygulamaların içinde oturum açın.,,
-"What shows above the dock for the app in focus. Apps: each app's own Top Shelf, its cards, its art, both, or your wallpaper. As focus moves: Appearance › Focus Transitions.","Odaktaki uygulama için dock'un üstünde görünenler. Uygulamalar: her uygulamanın kendi üst rafı, kartları, görseli, ikisi birden ya da duvar kağıdınız. Odak hareket ettikçe: Görünüm › Odak geçişleri.",,
+"What shows above the dock for the app in focus. Apps: each app's own Top Shelf, its cards, its art, both, or your wallpaper. Titles: under the cards, or the focused one's. Categories: which kinds of programs show. As focus moves: Appearance › Focus Transitions.","Odaktaki uygulama için dock'un üstünde görünenler. Uygulamalar: her uygulamanın kendi üst rafı, kartları, görseli, ikisi birden ya da duvar kağıdınız. Başlıklar: kartların altında ya da yalnızca odaktakinin. Kategoriler: hangi tür içeriklerin gösterileceği. Odak hareket ettikçe: Görünüm › Odak geçişleri.",,
 "Each app's Top Shelf: its Content Cards, its art, both, or just your wallpaper. Showcase: Up browses its shows full screen; OK opens one. Press OK to change an app. Apps on Default Style follow it.","Her uygulamanın üst rafı: içerik kartları, görseli, ikisi birden ya da yalnızca duvar kağıdınız. Showcase: Yukarı, programlarını tam ekranda gezer; OK birini açar. Bir uygulamayı değiştirmek için OK'e basın. Varsayılan stildeki uygulamalar onu izler.",,
+"Which kinds of programs your apps' Top Shelf cards show, as each app tells Android what they are. Press OK to turn one on or off.",Uygulamalarınızın Top Shelf kartlarının hangi tür içerikleri gösterdiği; her uygulamanın Android'e bildirdiği şekliyle. Birini açmak veya kapatmak için OK'a basın.,,
 "Override the Top Shelf for apps without content: choose Classic Stage, Flow like, Wallpaper, or a Custom Photo per app. Default follows Default Style.","İçeriği olmayan uygulamaların üst rafını değiştirin: her uygulama için Klasik Sahne, Flow tarzı, Duvar kağıdı ya da özel fotoğraf seçin. Varsayılan, varsayılan stili izler.",,
 Choose what shows behind the dock when this app is focused. Custom Photo picks an image from your TV or Flow Wall photos.,"Bu uygulama odaktayken dock'un arkasında ne görüneceğini seçin. Özel fotoğraf, TV'nizden veya Flow Wall fotoğraflarından bir görsel seçer.",,
 Flow Launcher A home for your Android TV apps.,Flow Launcher: Android TV uygulamalarınız için bir yuva.,,
@@ -684,7 +689,6 @@ Update Reminders: how often Home offers a new version. Important fixes come anyw
 Güncelleme hatırlatma: ana ekranın yeni sürümü ne sıklıkla önereceği. Önemli düzeltmeler her durumda gelir.",,keep the line breaks
 "Apps made for Flow, by Flow's maker. Each is checked to come from Flow's maker before it's installed.",Flow'un yapımcısı tarafından Flow için yapılmış uygulamalar. Her biri yüklenmeden önce Flow'un yapımcısından geldiği doğrulanır.,,
 Select an app to hide it from Home. Restore apps from Hidden Apps at the top.,Ana ekrandan gizlemek için bir uygulama seçin. Uygulamaları üstteki Gizli uygulamalar bölümünden geri getirin.,,
-Couldn't read %1$s's apps,%1$s uygulamaları okunamadı,,keep %1$s (filled in by Flow)
 Select a hidden app to restore it to Home. Your app order and appearance are preserved.,Ana ekrana geri getirmek için gizli bir uygulama seçin. Uygulama sıranız ve görünümünüz korunur.,,
 "Select an app to keep it out of Recents, even when it opens by itself. It stays on Home. Select it again to show it.",Kendiliğinden açılsa bile son uygulamalarda görünmemesi için bir uygulama seçin. Ana ekranda kalır. Tekrar göstermek için yeniden seçin.,,
 Select an app to exclude it from Now Playing. Useful for video apps that don't play in the background. Select it again to show it.,Şimdi Çalıyor'dan hariç tutmak için bir uygulama seçin. Arka planda oynatmayan video uygulamaları için yararlıdır. Tekrar göstermek için yeniden seçin.,,
@@ -703,35 +707,36 @@ How apps below the dock are arranged. The apps in the dock stay pinned. Manual r
 How many pages of six the dock holds. Press Left or Right twice at its end to turn to the next page.,Dock'ta altı uygulamalık kaç sayfa olacağı. Sonundayken sonraki sayfaya geçmek için Sol veya Sağ'a iki kez basın.,,
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,Saatin ve ana ekran simgesinin ne zaman görüneceğini seçin. Otomatik gizle: Yukarı'ya bastığınızda gösterir. Gizle: saati gizli tutar; Ayarlar için Yukarı'ya basın.,,
 Make yourself at home. Manage your launcher and Android settings. Press Menu on the launcher to return here.,Kendinizi evinizde hissedin. Başlatıcınızı ve Android ayarlarınızı yönetin. Buraya dönmek için başlatıcıda Menü'ye basın.,,
-Give the profile a name,Profile bir ad verin,,short: about 29 letters fit
-Adding %1$s…,%1$s ekleniyor…,,keep %1$s (filled in by Flow)
+Couldn't read %1$s's apps,%1$s uygulamaları okunamadı,,keep %1$s (filled in by Flow)
 Your Privacy,Gizliliğiniz,,short: about 18 letters fit
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow sizi izlemez. Analiz, reklam veya hesap yoktur ve sizinle ya da izlediklerinizle ilgili hiçbir şey hiçbir yere gönderilmez. Ayarlarınız bu TV'de kalır.
 
 Flow yalnızca kullandığınız özellikler için çevrimiçi olur: Flow Wall'dan duvar kağıtları, Simple Icons'tan uygulama logoları, uygulamalarınızın yayımladığı görselleri ve (kendi anahtarınızı eklerseniz) TMDB meta verilerini almak için. Bu sunucular TV'nizden yalnızca sıradan bir istek görür, herhangi bir web sitesinin göreceği gibi; fazlasını değil.",,keep the line breaks
+Give the profile a name,Profile bir ad verin,,short: about 29 letters fit
+Adding %1$s…,%1$s ekleniyor…,,keep %1$s (filled in by Flow)
 Couldn't add %1$s,%1$s eklenemedi,,keep %1$s (filled in by Flow)
 Added %1$s. Choose its apps.,%1$s eklendi. Uygulamalarını seçin.,,keep %1$s (filled in by Flow)
 New Profile,Yeni profil,,short: about 17 letters fit
 A name for the person it's for.,Bu profilin sahibi olacak kişinin adı.,,
 Name,Ad,,short: about 12 letters fit
 Add,Ekle,,short: about 12 letters fit
+A Fun Project,Eğlence amaçlı proje,,short: about 19 letters fit
+"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow, keyif için yapılmış kişisel bir projedir ve olduğu gibi, garantisiz sunulur.",,
 Reset all apps?,Tümü sıfırlansın mı?,,short: about 21 letters fit
 Every app goes back to Default Style. Your Default Style stays.,Her uygulama varsayılan stile döner. Varsayılan stiliniz kalır.,,
 Reset,Sıfırla,,short: about 12 letters fit
-A Fun Project,Eğlence amaçlı proje,,short: about 19 letters fit
-"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow, keyif için yapılmış kişisel bir projedir ve olduğu gibi, garantisiz sunulur.",,
 Its apps' data and sign-ins in this profile are deleted. The apps stay on the TV for everyone else. This can't be undone.,Bu profildeki uygulama verileri ve oturumları silinir. Uygulamalar TV'de diğer herkes için kalır. Bu geri alınamaz.,,
 Remove %1$s?,%1$s kaldırılsın mı?,,keep %1$s (filled in by Flow)
 Remove,Kaldır,,short: about 12 letters fit
-Removed %1$s,%1$s kaldırıldı,,keep %1$s (filled in by Flow)
-Couldn't remove %1$s,%1$s kaldırılamadı,,keep %1$s (filled in by Flow)
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only to check GitHub for its own updates, to download Shizuku when you ask, to fetch app logos from Simple Icons, and to load artwork your apps publish. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow sizi izlemez. Analiz, reklam veya hesap yoktur ve sizinle ya da izlediklerinizle ilgili hiçbir şey hiçbir yere gönderilmez. Ayarlarınız bu TV'de kalır.
 
 Flow yalnızca şu durumlarda çevrimiçi olur: kendi güncellemeleri için GitHub'ı denetlemek, istediğinizde Shizuku'yu indirmek, uygulama logolarını Simple Icons'tan almak ve uygulamalarınızın yayımladığı görselleri yüklemek. Bu sunucular TV'nizden yalnızca sıradan bir istek görür, herhangi bir web sitesinin göreceği gibi; fazlasını değil.",,keep the line breaks
+Removed %1$s,%1$s kaldırıldı,,keep %1$s (filled in by Flow)
+Couldn't remove %1$s,%1$s kaldırılamadı,,keep %1$s (filled in by Flow)
 Using Shizuku,Shizuku kullanımı,,short: about 19 letters fit
 "Shizuku lets Flow do what a computer connected over adb could: change system settings, add and remove profiles, choose a profile's apps and more. Flow only does what you choose in it, but it's powerful access, so use it at your own risk.
 
@@ -745,8 +750,8 @@ Manual,Manuel,,short: about 12 letters fit
 Name (A–Z),Ad (A–Z),,short: about 16 letters fit
 Most Used,Sık kullanılan,,short: about 15 letters fit
 Category Folders,Kategori klasörleri,,short: about 22 letters fit
-Settings in %1$s needs the PIN.,%1$s içindeki ayarlar için PIN gerekir.,,keep %1$s (filled in by Flow)
 Categorized Grid,Kategorili ızgara,,short: about 22 letters fit
+Settings in %1$s needs the PIN.,%1$s içindeki ayarlar için PIN gerekir.,,keep %1$s (filled in by Flow)
 Install Date,Yükleme tarihi,,short: about 18 letters fit
 Show in Live TV,Canlı TV'de göster,,short: about 21 letters fit
 "Which playlist the Live TV tab shows, or all of them.",Canlı TV sekmesinde gösterilecek oynatma listesi veya tümü.,,
@@ -971,7 +976,17 @@ Running Android %1$s (API %2$d).,Android %1$s (API %2$d) çalıştırıyor.,,kee
 Cleared %.1f MB,%.1f MB temizlendi,,keep %.1f (filled in by Flow)
 Large,Büyük,,short: about 12 letters fit
 Posters,Afişler,,short: about 13 letters fit
-Minimize,Küçült,,short: about 14 letters fit
+Focused,Odaktaki,,short: about 13 letters fit
+Always,Her zaman,,short: about 12 letters fit
+Continue Watching,İzlemeye devam et,,short: about 23 letters fit
+Next Episode,Sonraki bölüm,,short: about 18 letters fit
+New,Yeni,,short: about 12 letters fit
+Watchlist,İzleme listesi,,short: about 15 letters fit
+Movies,Filmler,,short: about 12 letters fit
+TV Shows,Diziler,,short: about 14 letters fit
+Other,Diğer,,short: about 12 letters fit
+Card,Kart,,short: about 12 letters fit
+Stage,Sahne,,short: about 12 letters fit
 "Allow Flow to install apps, then select Get again.","Flow'un uygulama yüklemesine izin verin, sonra tekrar Edin'i seçin.",,
 Downloading Shizuku…,Shizuku indiriliyor…,,short: about 26 letters fit
 "That download wasn't Shizuku, so it wasn't installed","Bu indirme Shizuku değildi, bu yüzden yüklenmedi",,
@@ -1165,7 +1180,6 @@ VIDEO,VİDEO,,short: about 12 letters fit
 Match Frame Rate,Kare hızını eşle,,short: about 22 letters fit
 Surround Sound,Surround ses,,short: about 20 letters fit
 Never,Asla,,short: about 12 letters fit
-Always,Her zaman,,short: about 12 letters fit
 AUDIO,SES,,short: about 12 letters fit
 HDR,HDR,,short: about 12 letters fit
 Not available,Kullanılamıyor,,short: about 19 letters fit
@@ -1330,7 +1344,6 @@ NASA Space,NASA Uzay,,short: about 16 letters fit
 Could not load NASA Space,NASA Uzay yüklenemedi,,
 Could not reach Openverse,Openverse'e ulaşılamadı,,
 Public Domain,Kamu malı,,short: about 19 letters fit
-All,Tümü,,short: about 12 letters fit
 Every 5 minutes,5 dakikada bir,,short: about 21 letters fit
 Every 15 minutes,15 dakikada bir,,short: about 22 letters fit
 Every 30 minutes,30 dakikada bir,,short: about 22 letters fit

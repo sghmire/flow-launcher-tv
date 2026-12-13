@@ -370,6 +370,8 @@ Reset All to Default,Alle auf Standard,,short: about 26 letters fit
 No apps with content yet,Noch keine Apps mit Inhalten,,short: about 30 letters fit
 Content Access,Inhaltszugriff,,short: about 20 letters fit
 Card Size,Kartengröße,,short: about 15 letters fit
+Titles,Titel,,short: about 12 letters fit
+Categories,Kategorien,,short: about 16 letters fit
 Automatic Transition,Automatischer Übergang,,short: about 26 letters fit
 Full Screen Details,Vollbild-Details,,short: about 25 letters fit
 Title Placement,Titelposition,,short: about 21 letters fit
@@ -392,6 +394,7 @@ Settings Tile,Einstellungen-Kachel,,short: about 19 letters fit
 Dock Chevron,Dock-Pfeil,,short: about 18 letters fit
 Now Playing,Aktuelle Wiedergabe,,short: about 17 letters fit
 Show In,Zeigen in,,short: about 13 letters fit
+Layout,Layout,,short: about 12 letters fit
 Immersive,Immersiv,,short: about 15 letters fit
 Background,Hintergrund,,short: about 16 letters fit
 Transition,Übergang,,short: about 16 letters fit
@@ -505,7 +508,6 @@ Not set,Nicht gesetzt,,short: about 13 letters fit
 Kids,Kinder,,short: about 12 letters fit
 Allowed,Erlaubt,,short: about 13 letters fit
 Allow access,Zugriff erlauben,,short: about 18 letters fit
-None,Keine,,short: about 12 letters fit
 %d ignored,%d ignoriert,,keep %d (filled in by Flow)
 Cover Art,Coverbild,,short: about 15 letters fit
 Blurred Cover,Unscharfes Cover,,short: about 19 letters fit
@@ -519,19 +521,18 @@ Needs Android 12,Ab Android 12,,short: about 22 letters fit
 Bends light,Bricht Licht,,short: about 17 letters fit
 Softer behind,Weicher dahinter,,short: about 19 letters fit
 Experimental · Live,Experimentell · Live,,short: about 25 letters fit
+1 Page,1 Seite,,short: about 12 letters fit
+%d Pages,%d Seiten,,keep %d (filled in by Flow)
 Automatic (%1$s),Automatisch (%1$s),,keep %1$s (filled in by Flow)
 Try again,Erneut prüfen,,short: about 15 letters fit
 Unavailable,Nicht verfügbar,,short: about 17 letters fit
-1 Page,1 Seite,,short: about 12 letters fit
-%d Pages,%d Seiten,,keep %d (filled in by Flow)
 Needs TMDB key,TMDB-Schlüssel nötig,,short: about 20 letters fit
 None installed,Keine installiert,,short: about 20 letters fit
 In turn,Der Reihe nach,,short: about 13 letters fit
-%1$d of %2$d,%1$d von %2$d,,keep %1$d %2$d (filled in by Flow)
+12-hour with AM/PM,12-Std. mit AM/PM,,short: about 24 letters fit
 Hidden,Versteckt,,short: about 12 letters fit
 Ignored,Ignoriert,,short: about 13 letters fit
 Unhide,Einblenden,,short: about 12 letters fit
-12-hour with AM/PM,12-Std. mit AM/PM,,short: about 24 letters fit
 "The country TMDB's lists are for, as two letters (US, GB, DE, IN). Leave blank to follow this TV.","Das Land für die TMDB-Listen, als zwei Buchstaben (US, GB, DE, IN). Leer lassen, um diesem Fernseher zu folgen.",,
 "Use two letters, like US or GB","Verwende zwei Buchstaben, z. B. US oder GB",,
 Country code,Ländercode,,short: about 18 letters fit
@@ -595,15 +596,18 @@ Couldn't give %1$s,%1$s nicht freigegeben,,keep %1$s (filled in by Flow)
 Couldn't take away %1$s,%1$s konnte nicht entzogen werden,,keep %1$s (filled in by Flow)
 No web browser on this TV. Visit %1$s on your phone.,Kein Webbrowser auf diesem TV. Öffne %1$s auf deinem Smartphone.,,keep %1$s (filled in by Flow)
 Layout reset to defaults,Layout zurückgesetzt,,short: about 30 letters fit
-Classic Stage,Klassische Bühne,,short: about 19 letters fit
-Flow like,Wie Flow,,short: about 15 letters fit
-Wallpaper,Hintergrundbild,,short: about 15 letters fit
+All,Alle,,short: about 12 letters fit
+None,Keine,,short: about 12 letters fit
+%1$d of %2$d,%1$d von %2$d,,keep %1$d %2$d (filled in by Flow)
 %1$s won't show in Now Playing,%1$s wird in „Aktuelle Wiedergabe“ nicht angezeigt,,keep %1$s (filled in by Flow)
 %1$s shows in Now Playing again,%1$s wird wieder in „Aktuelle Wiedergabe“ angezeigt,,keep %1$s (filled in by Flow)
 %1$s won't show in Recents,%1$s wird in „Letzte Apps“ nicht angezeigt,,keep %1$s (filled in by Flow)
 %1$s shows in Recents again,%1$s wird wieder in „Letzte Apps“ angezeigt,,keep %1$s (filled in by Flow)
 %1$s hidden,%1$s ausgeblendet,,keep %1$s (filled in by Flow)
 %1$s restored to Home,%1$s wieder auf Start,,keep %1$s (filled in by Flow)
+Classic Stage,Klassische Bühne,,short: about 19 letters fit
+Flow like,Wie Flow,,short: about 15 letters fit
+Wallpaper,Hintergrundbild,,short: about 15 letters fit
 Setting Top Shelf photo…,Foto fürs Obere Regal wird gesetzt…,,short: about 30 letters fit
 This photo couldn't be opened,Dieses Foto konnte nicht geöffnet werden,,
 Top Shelf photo is set,Foto fürs Obere Regal gesetzt,,short: about 28 letters fit
@@ -650,7 +654,7 @@ Choose what Home and the app grid sit on. The grid shows it softly blurred. Feat
 Choose which categories Shuffle draws from for this source. Leave all ticked to mix across everything it offers.,"Wähle, aus welchen Kategorien Shuffle für diese Quelle schöpft. Lass alle markiert, um alles zu mischen.",,
 "Art from your apps' picks: a new one as Home opens and, with Change, on a timer. Order: in turn or shuffled. Press OK on Automatic Transition to change its style.","Bilder aus den Empfehlungen deiner Apps: ein neues, wenn Home öffnet, und mit Wechsel nach Zeit. Reihenfolge: der Reihe nach oder gemischt. Drücke OK auf Automatischer Übergang, um seinen Stil zu ändern.",,
 "How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Wie sich das Bild hinter Home ändert, wenn der Fokus wechselt: auf das Bild oder die Klassische Bühne einer App, von App zu App, von Bühne zu Bühne und zurück zum Hintergrundbild. Drücke OK, um einen Stil zu ändern.",,
-"Choose where Now Playing shows: on Home, in Control Center, in both, or off. Immersive: after a while, the dock slides away and the music takes the screen. Press OK on the progress bar to minimize the widget to Control Center.","Wähle, wo „Aktuelle Wiedergabe“ erscheint: auf Start, im Kontrollzentrum, an beiden Orten oder aus. Immersiv: Nach kurzer Zeit blendet das Dock aus und die Musik füllt den Bildschirm. Drücke OK auf dem Fortschrittsbalken, um das Widget ins Kontrollzentrum zu minimieren.",,
+"Choose where Now Playing shows: on Home, in Control Center, in both, or off. Layout: a card, a compact bar, or Stage, large on the backdrop. Immersive: after a while, the dock slides away and the music takes the screen. Press OK on the progress bar to minimize the widget to Control Center.","Wähle, wo „Aktuelle Wiedergabe“ erscheint: auf Start, im Kontrollzentrum, an beiden Orten oder aus. Layout: eine Karte, eine kompakte Leiste oder Bühne, groß auf dem Hintergrund. Immersiv: Nach kurzer Zeit blendet das Dock aus und die Musik füllt den Bildschirm. Drücke OK auf dem Fortschrittsbalken, um das Widget ins Kontrollzentrum zu minimieren.",,
 Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,"Wähle, was auf dem Startbildschirm erscheint. Oberes Regal: Inhalte über dem Dock für die fokussierte App. Apps anordnen: App-Raster sortieren oder gruppieren.",,
 "Photos and videos on this TV, in turn or shuffled (Order). Select Change for how often. Videos play with High Quality effects.","Fotos und Videos auf diesem TV, der Reihe nach oder zufällig (Reihenfolge). Wähle „Wechsel“ für das Intervall. Videos laufen mit Effekten auf „Hohe Qualität“.",,
 Tick the videos to show. The number is each one's place in the rotation. Videos play with High Quality effects.,"Markiere die Videos, die gezeigt werden sollen. Die Zahl zeigt den Platz im Wechsel. Videos laufen mit Effekten auf „Hohe Qualität“.",,
@@ -669,8 +673,9 @@ Double Home always opens Recent apps. Pick another button to open them too; it s
 "Each person on this TV can have a profile: their own apps, sign-ins and Home. Switch between them in Control Center. Kids profiles need the PIN to leave.","Jede Person an diesem TV kann ein eigenes Profil haben: eigene Apps, Anmeldungen und Startbildschirm. Wechsel im Kontrollzentrum. Kinderprofile brauchen die PIN zum Verlassen.",,
 Name: how it's shown everywhere on the TV. Kids Profile: leaving it asks for the PIN. Apps: what this profile can open. Remove deletes its data and sign-ins.,Name: wird überall auf dem TV gezeigt. Kinderprofil: fragt beim Verlassen nach der PIN. Apps: was dieses Profil öffnen darf. Entfernen löscht seine Daten und Anmeldungen.,,
 Select an app to give it to this profile or take it away. Apps stay on the TV for everyone else. Sign in inside them in the profile.,"Wähle eine App, um sie diesem Profil freizugeben oder zu entziehen. Für alle anderen bleiben Apps auf dem TV. Melde dich im Profil direkt in den Apps an.",,
-"What shows above the dock for the app in focus. Apps: each app's own Top Shelf, its cards, its art, both, or your wallpaper. As focus moves: Appearance › Focus Transitions.","Was über dem Dock für die fokussierte App erscheint. Apps: das eigene Obere Regal jeder App, ihre Karten, ihr Bild, beides oder dein Hintergrundbild. Beim Fokuswechsel: Erscheinungsbild › Fokus-Übergänge.",,
+"What shows above the dock for the app in focus. Apps: each app's own Top Shelf, its cards, its art, both, or your wallpaper. Titles: under the cards, or the focused one's. Categories: which kinds of programs show. As focus moves: Appearance › Focus Transitions.","Was über dem Dock für die fokussierte App erscheint. Apps: das eigene Obere Regal jeder App, ihre Karten, ihr Bild, beides oder dein Hintergrundbild. Titel: unter den Karten oder nur bei der fokussierten. Kategorien: welche Arten von Sendungen erscheinen. Beim Fokuswechsel: Erscheinungsbild › Fokus-Übergänge.",,
 "Each app's Top Shelf: its Content Cards, its art, both, or just your wallpaper. Showcase: Up browses its shows full screen; OK opens one. Press OK to change an app. Apps on Default Style follow it.","Das Obere Regal jeder App: ihre Inhaltskarten, ihr Bild, beides oder nur dein Hintergrundbild. Showcase: Nach oben blättert durch ihre Sendungen im Vollbild; OK öffnet eine. Drücke OK, um eine App zu ändern. Apps auf Standardstil folgen ihm.",,
+"Which kinds of programs your apps' Top Shelf cards show, as each app tells Android what they are. Press OK to turn one on or off.","Welche Arten von Sendungen die Top-Shelf-Karten deiner Apps zeigen, so wie jede App sie Android meldet. Drücke OK, um eine ein- oder auszuschalten.",,
 "Override the Top Shelf for apps without content: choose Classic Stage, Flow like, Wallpaper, or a Custom Photo per app. Default follows Default Style.","Lege das Obere Regal für Apps ohne Inhalte fest: Klassische Bühne, Wie Flow, Hintergrundbild oder ein eigenes Foto pro App. Standard folgt dem Standardstil.",,
 Choose what shows behind the dock when this app is focused. Custom Photo picks an image from your TV or Flow Wall photos.,"Wähle, was hinter dem Dock erscheint, wenn diese App fokussiert ist. Eigenes Foto wählt ein Bild von deinem Fernseher oder aus den Fotos der Flow Wall.",,
 Flow Launcher A home for your Android TV apps.,Flow Launcher – Ein Zuhause für deine Android TV-Apps.,,
@@ -684,7 +689,6 @@ Update Reminders: how often Home offers a new version. Important fixes come anyw
 Update-Hinweise: wie oft der Startbildschirm eine neue Version anbietet. Wichtige Korrekturen erscheinen trotzdem.",,keep the line breaks
 "Apps made for Flow, by Flow's maker. Each is checked to come from Flow's maker before it's installed.",Apps für Flow vom Flow-Entwickler. Jede App wird vor der Installation auf ihre Echtheit geprüft.,,
 Select an app to hide it from Home. Restore apps from Hidden Apps at the top.,"Wähle eine App, um sie vom Startbildschirm auszublenden. Über „Ausgeblendete Apps“ oben stellst du sie wieder her.",,
-Couldn't read %1$s's apps,Apps von %1$s nicht lesbar,,keep %1$s (filled in by Flow)
 Select a hidden app to restore it to Home. Your app order and appearance are preserved.,"Wähle eine ausgeblendete App, um sie wieder auf dem Startbildschirm anzuzeigen. Reihenfolge und Aussehen bleiben erhalten.",,
 "Select an app to keep it out of Recents, even when it opens by itself. It stays on Home. Select it again to show it.","Wähle eine App, um sie aus „Letzte Apps“ fernzuhalten, auch wenn sie selbst startet. Auf Start bleibt sie. Erneut wählen zum Anzeigen.",,
 Select an app to exclude it from Now Playing. Useful for video apps that don't play in the background. Select it again to show it.,"Wähle eine App, um sie aus „Aktuelle Wiedergabe“ auszuschließen. Nützlich für Video-Apps ohne Hintergrundwiedergabe. Erneut wählen zum Anzeigen.",,
@@ -703,35 +707,36 @@ How apps below the dock are arranged. The apps in the dock stay pinned. Manual r
 How many pages of six the dock holds. Press Left or Right twice at its end to turn to the next page.,Wie viele Seiten mit je sechs Apps das Dock hat. Drücke am Rand zweimal Links oder Rechts für die nächste Seite.,,
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,"Wähle, wann Uhr und Startsymbol erscheinen. Autom. ausblenden zeigt sie bei Druck nach oben. Ausblenden versteckt die Uhr; Nach oben öffnet Einstellungen.",,
 Make yourself at home. Manage your launcher and Android settings. Press Menu on the launcher to return here.,"Mach es dir gemütlich. Verwalte deinen Launcher und die Android-Einstellungen. Drücke Menü im Launcher, um hierher zurückzukehren.",,
-Give the profile a name,Gib dem Profil einen Namen,,short: about 29 letters fit
-Adding %1$s…,%1$s wird hinzugefügt…,,keep %1$s (filled in by Flow)
+Couldn't read %1$s's apps,Apps von %1$s nicht lesbar,,keep %1$s (filled in by Flow)
 Your Privacy,Datenschutz,,short: about 18 letters fit
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow verfolgt dich nicht. Es gibt keine Analysen, Werbung oder Konten, und nichts über dich oder deine Inhalte wird gesendet. Deine Einstellungen bleiben auf diesem TV.
 
 Flow geht nur für Funktionen online, die du nutzt: um Hintergrundbilder in Flow Wall abzurufen, App-Logos von Simple Icons, Bilder deiner Apps und (wenn du deinen eigenen Schlüssel hinzufügst) TMDB-Metadaten. Diese Server sehen nur eine normale Anfrage deines TVs, wie jede Website, und nichts weiter.",,keep the line breaks
+Give the profile a name,Gib dem Profil einen Namen,,short: about 29 letters fit
+Adding %1$s…,%1$s wird hinzugefügt…,,keep %1$s (filled in by Flow)
 Couldn't add %1$s,%1$s nicht hinzugefügt,,keep %1$s (filled in by Flow)
 Added %1$s. Choose its apps.,%1$s hinzugefügt. Wähle seine Apps.,,keep %1$s (filled in by Flow)
 New Profile,Neues Profil,,short: about 17 letters fit
 A name for the person it's for.,Ein Name für die Person.,,
 Name,Name,,short: about 12 letters fit
 Add,Hinzufügen,,short: about 12 letters fit
+A Fun Project,Ein Hobbyprojekt,,short: about 19 letters fit
+"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow ist ein persönliches Projekt, aus Spaß entstanden und ohne Gewährleistung bereitgestellt.",,
 Reset all apps?,Alle Apps zurücksetzen?,,short: about 21 letters fit
 Every app goes back to Default Style. Your Default Style stays.,Jede App kehrt zum Standardstil zurück. Dein Standardstil bleibt.,,
 Reset,Zurücksetzen,,short: about 12 letters fit
-A Fun Project,Ein Hobbyprojekt,,short: about 19 letters fit
-"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow ist ein persönliches Projekt, aus Spaß entstanden und ohne Gewährleistung bereitgestellt.",,
 Its apps' data and sign-ins in this profile are deleted. The apps stay on the TV for everyone else. This can't be undone.,App-Daten und Anmeldungen dieses Profils werden gelöscht. Die Apps bleiben für alle anderen auf dem TV. Dies kann nicht rückgängig gemacht werden.,,
 Remove %1$s?,%1$s entfernen?,,keep %1$s (filled in by Flow)
 Remove,Entfernen,,short: about 12 letters fit
-Removed %1$s,%1$s entfernt,,keep %1$s (filled in by Flow)
-Couldn't remove %1$s,%1$s konnte nicht entfernt werden,,keep %1$s (filled in by Flow)
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only to check GitHub for its own updates, to download Shizuku when you ask, to fetch app logos from Simple Icons, and to load artwork your apps publish. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow verfolgt dich nicht. Es gibt keine Analysen, Werbung oder Konten, und nichts über dich oder deine Inhalte wird gesendet. Deine Einstellungen bleiben auf diesem TV.
 
 Flow geht nur online, um auf GitHub nach Updates zu suchen, Shizuku auf Wunsch zu laden, App-Logos von Simple Icons abzurufen und Bilder deiner Apps zu laden. Diese Server sehen nur eine normale Anfrage deines TVs und nichts weiter.",,keep the line breaks
+Removed %1$s,%1$s entfernt,,keep %1$s (filled in by Flow)
+Couldn't remove %1$s,%1$s konnte nicht entfernt werden,,keep %1$s (filled in by Flow)
 Using Shizuku,Shizuku nutzen,,short: about 19 letters fit
 "Shizuku lets Flow do what a computer connected over adb could: change system settings, add and remove profiles, choose a profile's apps and more. Flow only does what you choose in it, but it's powerful access, so use it at your own risk.
 
@@ -745,8 +750,8 @@ Manual,Manuell,,short: about 12 letters fit
 Name (A–Z),Name (A–Z),,short: about 16 letters fit
 Most Used,Meistgenutzt,,short: about 15 letters fit
 Category Folders,Kategorie-Ordner,,short: about 22 letters fit
-Settings in %1$s needs the PIN.,Einstellungen in %1$s erfordern die PIN.,,keep %1$s (filled in by Flow)
 Categorized Grid,Kategorien-Raster,,short: about 22 letters fit
+Settings in %1$s needs the PIN.,Einstellungen in %1$s erfordern die PIN.,,keep %1$s (filled in by Flow)
 Install Date,Installationsdatum,,short: about 18 letters fit
 Show in Live TV,In Live TV zeigen,,short: about 21 letters fit
 "Which playlist the Live TV tab shows, or all of them.","Welche Playlist der Tab „Live TV“ zeigt, oder alle.",,
@@ -971,7 +976,17 @@ Running Android %1$s (API %2$d).,Läuft mit Android %1$s (API %2$d).,,keep %1$s 
 Cleared %.1f MB,%.1f MB geleert,,keep %.1f (filled in by Flow)
 Large,Groß,,short: about 12 letters fit
 Posters,Poster,,short: about 13 letters fit
-Minimize,Minimieren,,short: about 14 letters fit
+Focused,Fokussiert,,short: about 13 letters fit
+Always,Immer,,short: about 12 letters fit
+Continue Watching,Weiterschauen,,short: about 23 letters fit
+Next Episode,Nächste Folge,,short: about 18 letters fit
+New,Neu,,short: about 12 letters fit
+Watchlist,Merkliste,,short: about 15 letters fit
+Movies,Filme,,short: about 12 letters fit
+TV Shows,Serien,,short: about 14 letters fit
+Other,Sonstiges,,short: about 12 letters fit
+Card,Karte,,short: about 12 letters fit
+Stage,Bühne,,short: about 12 letters fit
 "Allow Flow to install apps, then select Get again.","Erlaube Flow, Apps zu installieren, und wähle dann erneut „Laden“.",,
 Downloading Shizuku…,Shizuku wird geladen…,,short: about 26 letters fit
 "That download wasn't Shizuku, so it wasn't installed",Dieser Download war nicht Shizuku und wurde daher nicht installiert,,
@@ -1165,7 +1180,6 @@ VIDEO,VIDEO,,short: about 12 letters fit
 Match Frame Rate,Bildrate anpassen,,short: about 22 letters fit
 Surround Sound,Surround-Sound,,short: about 20 letters fit
 Never,Nie,,short: about 12 letters fit
-Always,Immer,,short: about 12 letters fit
 AUDIO,AUDIO,,short: about 12 letters fit
 HDR,HDR,,short: about 12 letters fit
 Not available,Nicht verfügbar,,short: about 19 letters fit
@@ -1330,7 +1344,6 @@ NASA Space,NASA Weltall,,short: about 16 letters fit
 Could not load NASA Space,NASA Weltall konnte nicht geladen werden,,
 Could not reach Openverse,Openverse ist nicht erreichbar,,
 Public Domain,Gemeinfrei,,short: about 19 letters fit
-All,Alle,,short: about 12 letters fit
 Every 5 minutes,Alle 5 Minuten,,short: about 21 letters fit
 Every 15 minutes,Alle 15 Minuten,,short: about 22 letters fit
 Every 30 minutes,Alle 30 Minuten,,short: about 22 letters fit
