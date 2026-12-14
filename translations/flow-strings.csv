@@ -65,12 +65,14 @@ Programme guide,,,short: about 21 letters fit
 Add a guide URL in the playlist settings,,,
 Now,,,short: about 12 letters fit
 Playback timeline. Left and right to seek. Down for controls.,,,
+Large Frosted,,,short: about 19 letters fit
+Corner,,,short: about 12 letters fit
 Not Playing,,,short: about 17 letters fit
-Up Next,,,short: about 13 letters fit
-Next Wallpaper,,,short: about 20 letters fit
 Home,,,short: about 12 letters fit
 Controls,,,short: about 14 letters fit
 Profile,,,short: about 13 letters fit
+Up Next,,,short: about 13 letters fit
+Next Wallpaper,,,short: about 20 letters fit
 Power Off,,,short: about 15 letters fit
 Recent Apps,,,short: about 17 letters fit
 Audio,,,short: about 12 letters fit
@@ -237,9 +239,9 @@ Featured,,,short: about 14 letters fit
 Automatic,,,short: about 15 letters fit
 Loading wallpapers…,,,short: about 25 letters fit
 Loading…,,,short: about 14 letters fit
-"No local wallpapers yet. Select ""Send from Phone"" to upload photos or videos.",,,
-No wallpapers found.,,,short: about 26 letters fit
 Load More,,,short: about 15 letters fit
+"No local wallpapers yet. Select ""Manage from Phone"" to upload photos or videos.",,,
+No wallpapers found.,,,short: about 26 letters fit
 In Rotate ✓,,,short: about 17 letters fit
 Add to Rotate,,,short: about 19 letters fit
 Applying…,,,short: about 15 letters fit
@@ -261,6 +263,7 @@ Wallpaper received & applied,,,
 Saved %1$s,,,keep %1$s (filled in by Flow)
 Sources updated,,,short: about 21 letters fit
 Connect TV to Wi-Fi or Ethernet first,,,
+Manage from Phone,,,short: about 23 letters fit
 1. Connect your phone to the same Wi-Fi.,,,
 2. Scan this QR code with your phone camera.,,,
 "3. Turn sources on or off, and paste API keys.",,,
@@ -270,9 +273,7 @@ Waiting for uploads…,,,short: about 26 letters fit
 Daily & Curated,,,short: about 21 letters fit
 Explore,,,short: about 13 letters fit
 My Media,,,short: about 14 letters fit
-Shuffle,,,short: about 13 letters fit
-Sources,,,short: about 13 letters fit
-Send from Phone,,,short: about 21 letters fit
+Settings,,,short: about 14 letters fit
 Hide Home UI,,,short: about 18 letters fit
 Preview Home,,,short: about 18 letters fit
 No sources are turned on here.,,,
@@ -335,10 +336,14 @@ Flow %1$s is ready to install.,,,keep %1$s (filled in by Flow)
 Software Update,,,short: about 21 letters fit
 Update now,,,short: about 16 letters fit
 Later,,,short: about 12 letters fit
-Skip this version,,,short: about 23 letters fit
 Flow Like,,,short: about 15 letters fit
 Zoom,,,short: about 12 letters fit
+Skip this version,,,short: about 23 letters fit
 Couldn't open that,,,short: about 24 letters fit
+Category Folders,,,short: about 22 letters fit
+Categorized Grid,,,short: about 22 letters fit
+Install Date,,,short: about 18 letters fit
+Settings in %1$s needs the PIN.,,,keep %1$s (filled in by Flow)
 Home Button,,,short: about 17 letters fit
 Active,,,short: about 12 letters fit
 REMOTE BUTTONS,,,short: about 20 letters fit
@@ -351,6 +356,7 @@ HOME SCREEN,,,short: about 17 letters fit
 Hide from Recents,,,short: about 23 letters fit
 %d hidden,,,keep %d (filled in by Flow)
 RECENTS,,,short: about 13 letters fit
+Choose Photos & Videos,,,short: about 28 letters fit
 Open Flow App Info,,,short: about 24 letters fit
 Open Accessibility Settings,,,
 Status,,,short: about 12 letters fit
@@ -394,6 +400,8 @@ Settings Tile,,,short: about 19 letters fit
 Dock Chevron,,,short: about 18 letters fit
 Now Playing,,,short: about 17 letters fit
 Show In,,,short: about 13 letters fit
+Show For,,,short: about 14 letters fit
+Show in Clock Pill,,,short: about 24 letters fit
 Layout,,,short: about 12 letters fit
 Immersive,,,short: about 15 letters fit
 Background,,,short: about 16 letters fit
@@ -416,15 +424,13 @@ Refraction,,,short: about 16 letters fit
 Colour Split,,,short: about 18 letters fit
 Motion Effects,,,short: about 20 letters fit
 Show App Icon,,,short: about 19 letters fit
-Make Flow Default,,,short: about 23 letters fit
 About Flow,,,short: about 16 letters fit
 Language,,,short: about 14 letters fit
-TMDB,,,short: about 12 letters fit
-Manage from Phone,,,short: about 23 letters fit
-Set Up Flow Again,,,short: about 23 letters fit
 Update Reminders,,,short: about 22 letters fit
 Get More Flow Apps,,,short: about 24 letters fit
-Play Store Beta,,,short: about 21 letters fit
+TMDB,,,short: about 12 letters fit
+Make Flow Default,,,short: about 23 letters fit
+Set Up Flow Again,,,short: about 23 letters fit
 API Key,,,short: about 13 letters fit
 Region,,,short: about 12 letters fit
 Use for Top Shelf,,,short: about 23 letters fit
@@ -432,6 +438,7 @@ Use for Featured,,,short: about 22 letters fit
 System Default,,,short: about 20 letters fit
 Couldn't get the list,,,short: about 27 letters fit
 No apps yet,,,short: about 17 letters fit
+Play Store Beta,,,short: about 21 letters fit
 Version,,,short: about 13 letters fit
 Build,,,short: about 12 letters fit
 Installed,,,short: about 15 letters fit
@@ -444,8 +451,10 @@ Flow Video,,,short: about 16 letters fit
 Your Video,,,short: about 16 letters fit
 Flow Wall Shuffle,,,short: about 23 letters fit
 Rotate,,,short: about 12 letters fit
+Shuffle,,,short: about 13 letters fit
 Use Flow Wall Shuffle,,,short: about 27 letters fit
 Change,,,short: about 12 letters fit
+Photo Credits,,,short: about 19 letters fit
 Use %1$s,,,keep %1$s (filled in by Flow)
 Use Rotation,,,short: about 18 letters fit
 Order,,,short: about 12 letters fit
@@ -500,9 +509,9 @@ LAYOUT,,,short: about 12 letters fit
 TINT & FOLDERS,,,short: about 20 letters fit
 ULTRA LIQUID,,,short: about 18 letters fit
 BUTTONS,,,short: about 13 letters fit
+On,,,short: about 12 letters fit
 Home opens Flow,,,short: about 21 letters fit
 Not set up yet,,,short: about 20 letters fit
-On,,,short: about 12 letters fit
 Set,,,short: about 12 letters fit
 Not set,,,short: about 13 letters fit
 Kids,,,short: about 12 letters fit
@@ -518,11 +527,11 @@ Needs Shizuku,,,short: about 19 letters fit
 Custom,,,short: about 12 letters fit
 Smoother,,,short: about 14 letters fit
 Needs Android 12,,,short: about 22 letters fit
+1 Page,,,short: about 12 letters fit
+%d Pages,,,keep %d (filled in by Flow)
 Bends light,,,short: about 17 letters fit
 Softer behind,,,short: about 19 letters fit
 Experimental · Live,,,short: about 25 letters fit
-1 Page,,,short: about 12 letters fit
-%d Pages,,,keep %d (filled in by Flow)
 Automatic (%1$s),,,keep %1$s (filled in by Flow)
 Try again,,,short: about 15 letters fit
 Unavailable,,,short: about 17 letters fit
@@ -537,6 +546,7 @@ Unhide,,,short: about 12 letters fit
 "Use two letters, like US or GB",,,
 Country code,,,short: about 18 letters fit
 Save,,,short: about 12 letters fit
+Send photos and videos or manage wallpaper sources from your phone.,,,
 "Scan the code with a phone on the same Wi-Fi to send pictures, add API keys and keep backups. It works while this shows.",,,
 TMDB API Key,,,short: about 18 letters fit
 "Upgrades Top Shelf artwork, ratings, descriptions and trailers. Uses the TMDB API (not endorsed by TMDB). Leave blank to turn off.",,,
@@ -586,6 +596,9 @@ Theme: Glass,,,short: about 18 letters fit
 Keep %1$s,,,keep %1$s (filled in by Flow)
 Open Permissions and allow Videos,,,
 Open Permissions and allow Photos,,,
+Now Playing Tile,,,short: about 22 letters fit
+Playing App & Tile,,,short: about 24 letters fit
+All Apps,,,short: about 14 letters fit
 Both,,,short: about 12 letters fit
 Flow is already your default launcher,,,
 This TV doesn't provide default launcher settings,,,
@@ -595,23 +608,23 @@ Couldn't give %1$s,,,keep %1$s (filled in by Flow)
 Couldn't take away %1$s,,,keep %1$s (filled in by Flow)
 No web browser on this TV. Visit %1$s on your phone.,,,keep %1$s (filled in by Flow)
 Layout reset to defaults,,,short: about 30 letters fit
-All,,,short: about 12 letters fit
-None,,,short: about 12 letters fit
-%1$d of %2$d,,,keep %1$d %2$d (filled in by Flow)
 %1$s won't show in Now Playing,,,keep %1$s (filled in by Flow)
 %1$s shows in Now Playing again,,,keep %1$s (filled in by Flow)
 %1$s won't show in Recents,,,keep %1$s (filled in by Flow)
 %1$s shows in Recents again,,,keep %1$s (filled in by Flow)
 %1$s hidden,,,keep %1$s (filled in by Flow)
 %1$s restored to Home,,,keep %1$s (filled in by Flow)
-Classic Stage,,,short: about 19 letters fit
-Flow like,,,short: about 15 letters fit
-Wallpaper,,,short: about 15 letters fit
+All,,,short: about 12 letters fit
+None,,,short: about 12 letters fit
+%1$d of %2$d,,,keep %1$d %2$d (filled in by Flow)
 Setting Top Shelf photo…,,,short: about 30 letters fit
 This photo couldn't be opened,,,
 Top Shelf photo is set,,,short: about 28 letters fit
 Copying your video…,,,short: about 25 letters fit
 Setting your wallpaper…,,,short: about 29 letters fit
+Classic Stage,,,short: about 19 letters fit
+Flow like,,,short: about 15 letters fit
+Wallpaper,,,short: about 15 letters fit
 Your wallpaper is set,,,short: about 27 letters fit
 %1$s does its usual job again,,,keep %1$s (filled in by Flow)
 Sending a key needs Shizuku running,,,
@@ -624,8 +637,6 @@ Profile Name,,,short: about 18 letters fit
 Profile name,,,short: about 18 letters fit
 Choose Icon,,,short: about 17 letters fit
 From Photos,,,short: about 17 letters fit
-%1$s needs the PIN to leave,,,keep %1$s (filled in by Flow)
-%1$s is no longer a kids profile,,,keep %1$s (filled in by Flow)
 Photos from Flow Wall,,,short: about 27 letters fit
 Art from your apps,,,short: about 24 letters fit
 Content access needed,,,short: about 27 letters fit
@@ -638,6 +649,9 @@ Photo access needed,,,short: about 25 letters fit
 Choose photos and videos,,,short: about 30 letters fit
 Choose a video,,,short: about 20 letters fit
 Choose a photo,,,short: about 20 letters fit
+%1$s needs the PIN to leave,,,keep %1$s (filled in by Flow)
+%1$s is no longer a kids profile,,,keep %1$s (filled in by Flow)
+Flow Wall Settings,,,short: about 24 letters fit
 Button mapping,,,short: about 20 letters fit
 Top Shelf Photo,,,short: about 21 letters fit
 Profile Photo,,,short: about 19 letters fit
@@ -645,7 +659,11 @@ Recents button,,,short: about 20 letters fit
 Home button,,,short: about 17 letters fit
 Glass Settings,,,short: about 20 letters fit
 Time and home icon,,,short: about 24 letters fit
-Settings,,,short: about 14 letters fit
+Choose wallpaper sources and how often your wallpaper changes.,,,
+Your Privacy,,,short: about 18 letters fit
+"Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
+
+Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.",,,keep the line breaks
 Choose what Home and the app grid sit on. The grid shows it softly blurred. Featured: art from your apps' picks.,,,
 "Tick what Featured shows; tick Your Apps too to mix in your apps' picks. TMDB's lists refresh once a day. Browse with Up: Up from the dock pages through them, Up again for a trailer.",,,
 "TMDB adds artwork, title logos, details and trailers to the Top Shelf and Featured. Your apps' show titles are looked up; Featured's lists are read once a day. Uses the TMDB API but isn't endorsed or certified by TMDB.",,,
@@ -703,29 +721,25 @@ How many pages of six the dock holds. Press Left or Right twice at its end to tu
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,,,
 Make yourself at home. Manage your launcher and Android settings. Press Menu on the launcher to return here.,,,
 Couldn't read %1$s's apps,,,keep %1$s (filled in by Flow)
-Your Privacy,,,short: about 18 letters fit
-"Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
-
-Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.",,,keep the line breaks
 Give the profile a name,,,short: about 29 letters fit
 Adding %1$s…,,,keep %1$s (filled in by Flow)
+A Fun Project,,,short: about 19 letters fit
+"Flow is a personal project, made for fun and offered as it is, without warranty.",,,
 Couldn't add %1$s,,,keep %1$s (filled in by Flow)
 Added %1$s. Choose its apps.,,,keep %1$s (filled in by Flow)
 New Profile,,,short: about 17 letters fit
 A name for the person it's for.,,,
+"Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
+
+Flow goes online only to check GitHub for its own updates, to download Shizuku when you ask, to fetch app logos from Simple Icons, and to load artwork your apps publish. Those servers see an ordinary request from your TV, as any website would, and nothing more.",,,keep the line breaks
 Name,,,short: about 12 letters fit
 Add,,,short: about 12 letters fit
-A Fun Project,,,short: about 19 letters fit
-"Flow is a personal project, made for fun and offered as it is, without warranty.",,,
 Reset all apps?,,,short: about 21 letters fit
 Every app goes back to Default Style. Your Default Style stays.,,,
 Reset,,,short: about 12 letters fit
 Its apps' data and sign-ins in this profile are deleted. The apps stay on the TV for everyone else. This can't be undone.,,,
 Remove %1$s?,,,keep %1$s (filled in by Flow)
 Remove,,,short: about 12 letters fit
-"Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
-
-Flow goes online only to check GitHub for its own updates, to download Shizuku when you ask, to fetch app logos from Simple Icons, and to load artwork your apps publish. Those servers see an ordinary request from your TV, as any website would, and nothing more.",,,keep the line breaks
 Removed %1$s,,,keep %1$s (filled in by Flow)
 Couldn't remove %1$s,,,keep %1$s (filled in by Flow)
 Using Shizuku,,,short: about 19 letters fit
@@ -738,10 +752,6 @@ Hide,,,short: about 12 letters fit
 Manual,,,short: about 12 letters fit
 Name (A–Z),,,short: about 16 letters fit
 Most Used,,,short: about 15 letters fit
-Category Folders,,,short: about 22 letters fit
-Categorized Grid,,,short: about 22 letters fit
-Settings in %1$s needs the PIN.,,,keep %1$s (filled in by Flow)
-Install Date,,,short: about 18 letters fit
 Show in Live TV,,,short: about 21 letters fit
 "Which playlist the Live TV tab shows, or all of them.",,,
 Channel layout,,,short: about 20 letters fit
@@ -872,7 +882,6 @@ Learn More,,,short: about 16 letters fit
 No channels in this playlist,,,
 Not a web address,,,short: about 23 letters fit
 Couldn't save the playlist,,,
-Every 12 hours,,,short: about 20 letters fit
 Daily,,,short: about 12 letters fit
 Every 3 days,,,short: about 18 letters fit
 Current,,,short: about 13 letters fit
@@ -999,6 +1008,7 @@ Flow is paired. Starting Shizuku…,,,
 Pairing with %1$s…,,,keep %1$s (filled in by Flow)
 opens Flow,,,short: about 16 letters fit
 left to the system,,,short: about 24 letters fit
+Shizuku stopped. Start it again in the Shizuku app to join networks here.,,,
 Password,,,short: about 14 letters fit
 Enter the password for “%1$s”.,,,keep %1$s (filled in by Flow)
 Wi‑Fi passwords are at least 8 characters,,,
@@ -1076,77 +1086,77 @@ Flow Only,,,short: about 15 letters fit
 Turn Google TV Home Off,,,short: about 29 letters fit
 Off (12-hour),,,short: about 19 letters fit
 On (24-hour),,,short: about 18 letters fit
+Choose photos and videos for Flow Clock. Your wallpaper selection stays the same. Left and Right skip through the slideshow.,,,
 Your wallpaper,,,short: about 20 letters fit
 Mix of photos and videos,,,short: about 30 letters fit
 "Can you see this clearly? Without an answer, the TV goes back in %1$d seconds.",,,keep %1$d (filled in by Flow)
 Forget This Network,,,short: about 25 letters fit
 The TV leaves %1$s now and won't join it again until you enter its password.,,,keep %1$s (filled in by Flow)
 The TV won't join %1$s again until you enter its password.,,,keep %1$s (filled in by Flow)
+How this TV sends picture and sound. Resolution and formats come from your TV or receiver over HDMI.,,,
 Connection,,,short: about 16 letters fit
 Not connected,,,short: about 19 letters fit
 No internet,,,short: about 17 letters fit
 CONNECTION,,,short: about 16 letters fit
 Wi‑Fi Networks,,,short: about 20 letters fit
 Network Name,,,short: about 18 letters fit
+"What the TV shows when it's idle, and when it goes to sleep. In Flow Clock, Left and Right skip through a slideshow.",,,
 Signal,,,short: about 12 letters fit
 IP Address,,,short: about 16 letters fit
 Subnet Mask,,,short: about 17 letters fit
-How this TV sends picture and sound. Resolution and formats come from your TV or receiver over HDMI.,,,
 Router,,,short: about 12 letters fit
 DNS,,,short: about 12 letters fit
-"What the TV shows when it's idle, and when it goes to sleep. In Flow Clock, Left and Right skip through a slideshow.",,,
+"Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.",,,
 Pair a Remote or Device,,,short: about 29 letters fit
 PAIRED DEVICES,,,short: about 20 letters fit
 Bluetooth,,,short: about 15 letters fit
 Show Paired Devices,,,short: about 25 letters fit
-"Rotation plays what's picked in Wallpaper › Rotate: photos and videos, or only one kind. Left and Right skip.",,,
 No paired devices,,,short: about 23 letters fit
+"Restore puts these settings back, and Flow restarts. Delete removes this backup from the TV for good.",,,
 Control TV (HDMI-CEC),,,short: about 27 letters fit
 TV CONTROL,,,short: about 16 letters fit
-"Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.",,,
 Headphones,,,short: about 16 letters fit
+Android forgets a pairing left unused for a week; Flow checks in daily. Always keeps every computer paired with this TV trusted for good: choose it only if you trust each of them.,,,
 Speaker,,,short: about 13 letters fit
 Controller,,,short: about 16 letters fit
 Remote,,,short: about 12 letters fit
 Phone,,,short: about 12 letters fit
 Computer,,,short: about 14 letters fit
-"Restore puts these settings back, and Flow restarts. Delete removes this backup from the TV for good.",,,
-Android forgets a pairing left unused for a week; Flow checks in daily. Always keeps every computer paired with this TV trusted for good: choose it only if you trust each of them.,,,
 How long each photo stays before the next one fades in. Videos play to their end.,,,
+How this TV connects to the internet. Wi‑Fi networks opens Android's page to join or forget one.,,,
+"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.",,,
 INSTALLED APPS,,,short: about 20 letters fit
 All Apps in Android,,,short: about 25 letters fit
 Available,,,short: about 15 letters fit
 %1$s of %2$s,,,keep %1$s %2$s (filled in by Flow)
-How this TV connects to the internet. Wi‑Fi networks opens Android's page to join or forget one.,,,
-"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.",,,
+"Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.",,,
+Shown after the TV sits idle. Off goes straight to sleep instead.,,,
+"How long the TV waits, idle, before the screen saver starts.",,,
 Date and Time,,,short: about 19 letters fit
 REGION,,,short: about 12 letters fit
-"Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.",,,
+"How long the TV stays on, idle, before it goes to sleep.",,,
+Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,,,
 Back Up Now,,,short: about 17 letters fit
 Your Backup,,,short: about 17 letters fit
 Couldn't save a backup,,,short: about 28 letters fit
-Shown after the TV sits idle. Off goes straight to sleep instead.,,,
 TV Storage,,,short: about 16 letters fit
 Copies On,,,short: about 15 letters fit
 No backups yet,,,short: about 20 letters fit
 RESTORE,,,short: about 13 letters fit
-"How long the TV waits, idle, before the screen saver starts.",,,
-"How long the TV stays on, idle, before it goes to sleep.",,,
+Auto sends Dolby and DTS sound when your TV or receiver says it plays them. Always sends them anyway.,,,
 Restore,,,short: about 13 letters fit
 "Flow's folders, Home's layout and settings go back to how they were then. Flow restarts.",,,
-Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,,,
+Wi‑Fi networks near this TV. Choose one to join it. Changing networks stops Shizuku: start it again after.,,,
 Couldn't restore this backup,,,
 "This backup is removed from the TV, its copy on TV Storage too. It can't be brought back.",,,
 Couldn't delete this backup,,,
-Auto sends Dolby and DTS sound when your TV or receiver says it plays them. Always sends them anyway.,,,
-Wi‑Fi networks near this TV. Choose one to join it. Changing networks stops Shizuku: start it again after.,,,
-FLOW KEYBOARD,,,short: about 19 letters fit
 "Automatic lets the TV and this box agree on the best mode. A chosen one asks to be kept, and goes back if it isn't.",,,
 "Stop it, free its space, or remove it. Permissions and notifications open Android's page.",,,
+FLOW KEYBOARD,,,short: about 19 letters fit
 "Lets this box turn your TV on and off, switch its input, and lets the TV remote work here.",,,
-%1$s is unavailable on this TV,,,keep %1$s (filled in by Flow)
 A saved network. Forget it to stop joining it.,,,
 The TV sets its clock from the internet. Turn that off to set it by hand on Android's page.,,,
+%1$s is unavailable on this TV,,,keep %1$s (filled in by Flow)
 "Where this TV keeps its clock. Where it can find its own zone, choosing one turns that off.",,,
 "Menus and apps use this language, where they have it.",,,
 This TV and Flow. Flow shows its version and updates; Legal and More opens Android's page.,,,
@@ -1178,18 +1188,20 @@ Dolby Vision,,,short: about 18 letters fit
 Dolby Atmos,,,short: about 17 letters fit
 Dolby TrueHD,,,short: about 18 letters fit
 Dolby Digital,,,short: about 19 letters fit
-SCREEN SAVER,,,short: about 18 letters fit
-Start After,,,short: about 17 letters fit
 Preview,,,short: about 13 letters fit
+Back Starts Screen Saver,,,short: about 30 letters fit
 Mix,,,short: about 12 letters fit
+Clock Style,,,short: about 17 letters fit
+FLOW CLOCK,,,short: about 16 letters fit
 Shows,,,short: about 12 letters fit
 Pure Black (OLED),,,short: about 23 letters fit
 Wallpaper (no photos picked),,,
 Wallpaper (no videos picked),,,
 Wallpaper (no photos or videos picked),,,
-FLOW CLOCK,,,short: about 16 letters fit
+%1$s (%2$d),,,keep %1$s %2$d (filled in by Flow)
+ANDROID,,,short: about 13 letters fit
+Start After,,,short: about 17 letters fit
 Sleep After,,,short: about 17 letters fit
-SLEEP,,,short: about 12 letters fit
 Energy Saver,,,short: about 18 letters fit
 Ambient Mode in Android,,,short: about 29 letters fit
 Flow Clock,,,short: about 16 letters fit
@@ -1248,21 +1260,18 @@ Select Start Shizuku.,,,short: about 27 letters fit
 "Shizuku is a free helper app that lets Flow change more itself. Set it up once and Flow starts it for you, after every restart too. It needs the TV on Wi‑Fi.",,,
 "Shizuku is a free helper app that lets Flow unlock these itself. Set it up once and Flow starts it for you, after every restart too. It needs the TV on Wi‑Fi.",,,
 Open Permissions and allow Location,,,
-Turn on Location to see networks,,,
 Video and Audio,,,short: about 21 letters fit
 Screen Saver,,,short: about 18 letters fit
 Network,,,short: about 13 letters fit
 Remotes and Devices,,,short: about 25 letters fit
 System,,,short: about 12 letters fit
+Turn on Location to see networks,,,
 Screen saver,,,short: about 18 letters fit
 Start after,,,short: about 17 letters fit
 Sleep after,,,short: about 17 letters fit
 Match frame rate,,,short: about 22 letters fit
 Surround sound,,,short: about 20 letters fit
 Advanced Settings,,,short: about 23 letters fit
-Show nearby networks,,,short: about 26 letters fit
-Open Android's Wi‑Fi page,,,
-Wi‑Fi is off,,,short: about 18 letters fit
 Wi‑Fi,,,short: about 12 letters fit
 Pair a Device,,,short: about 19 letters fit
 Device,,,short: about 12 letters fit
@@ -1272,6 +1281,9 @@ Keep This Resolution?,,,short: about 27 letters fit
 App,,,short: about 12 letters fit
 HDMI-CEC,,,short: about 14 letters fit
 Are You Sure?,,,short: about 19 letters fit
+Show nearby networks,,,short: about 26 letters fit
+Open Android's Wi‑Fi page,,,
+Wi‑Fi is off,,,short: about 18 letters fit
 Google TV Home,,,short: about 20 letters fit
 Date & Time,,,short: about 17 letters fit
 Time Zone,,,short: about 15 letters fit
@@ -1289,13 +1301,12 @@ Use as App Picture,,,short: about 24 letters fit
 Keep Pairing,,,short: about 18 letters fit
 Backup and Restore,,,short: about 24 letters fit
 Backup,,,short: about 12 letters fit
+Keyboard Languages,,,short: about 24 letters fit
 Saved · %1$s,,,keep %1$s (filled in by Flow)
 Open · %1$s,,,keep %1$s (filled in by Flow)
-Keyboard Languages,,,short: about 24 letters fit
 Searching,,,short: about 15 letters fit
 Nothing found. Search again,,,
 Other network,,,short: about 19 letters fit
-Shizuku stopped. Start it again in the Shizuku app to join networks here.,,,
 All channels,,,short: about 18 letters fit
 Favorites,,,short: about 15 letters fit
 Icon and name,,,short: about 19 letters fit
@@ -1332,12 +1343,15 @@ Could not load NASA Space,,,
 Could not reach Openverse,,,
 Public Domain,,,short: about 19 letters fit
 Every 5 minutes,,,short: about 21 letters fit
+Every 10 minutes,,,short: about 22 letters fit
 Every 15 minutes,,,short: about 22 letters fit
 Every 30 minutes,,,short: about 22 letters fit
 Every hour,,,short: about 16 letters fit
 Every 3 hours,,,short: about 19 letters fit
 Every 6 hours,,,short: about 19 letters fit
+Every 12 hours,,,short: about 20 letters fit
 Every day,,,short: about 15 letters fit
+When Home opens,,,short: about 21 letters fit
 Photo by %1$s · Unsplash,,,keep %1$s (filled in by Flow)
 Wallpapers,,,short: about 16 letters fit
 Nature,,,short: about 12 letters fit
@@ -1348,11 +1362,11 @@ Textures,,,short: about 14 letters fit
 Film,,,short: about 12 letters fit
 Unsplash needs a key,,,short: about 26 letters fit
 Could not reach Unsplash,,,short: about 30 letters fit
+Could not reach Wallhaven,,,
 Top Picks,,,short: about 15 letters fit
 Abstract,,,short: about 14 letters fit
 Sci-Fi,,,short: about 12 letters fit
 Random,,,short: about 12 letters fit
-Could not reach Wallhaven,,,
 Picture of the Day,,,short: about 24 letters fit
 Could not load Picture of the Day,,,
 Crossfade,,,short: about 15 letters fit
@@ -1377,10 +1391,8 @@ Forest,,,short: about 12 letters fit
 Plum,,,short: about 12 letters fit
 Oxblood,,,short: about 13 letters fit
 Mocha,,,short: about 12 letters fit
-When Home opens,,,short: about 21 letters fit
 Every 20 seconds,,,short: about 22 letters fit
 Every minute,,,short: about 18 letters fit
-Every 10 minutes,,,short: about 22 letters fit
 Photo,,,short: about 12 letters fit
 After each video,,,short: about 22 letters fit
 Every 10 seconds,,,short: about 22 letters fit
