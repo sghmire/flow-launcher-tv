@@ -67,29 +67,73 @@ Now,Сейчас,,short: about 12 letters fit
 Playback timeline. Left and right to seek. Down for controls.,Шкала воспроизведения. Влево и вправо — перемотка. Вниз — элементы управления.,,
 Large Frosted,Крупные матовые,,short: about 19 letters fit
 Corner,В углу,,short: about 12 letters fit
-Not Playing,Не воспроизводится,,short: about 17 letters fit
-Home,Главная,,short: about 12 letters fit
-Controls,Управление,,short: about 14 letters fit
-Profile,Профиль,,short: about 13 letters fit
-Up Next,Далее,,short: about 13 letters fit
-Next Wallpaper,Следующие обои,,short: about 20 letters fit
-Power Off,Выключить,,short: about 15 letters fit
-Recent Apps,Недавние приложения,,short: about 17 letters fit
-Audio,Звук,,short: about 12 letters fit
-Search,Поиск,,short: about 12 letters fit
-Pair,Подключить,,short: about 12 letters fit
-Saver,Заставка,,short: about 12 letters fit
-Flow,Flow,,short: about 12 letters fit
+Move cancelled,Перемещение отменено,,short: about 20 letters fit
 %1$s · Profile Settings,%1$s · Настройки профиля,,keep %1$s (filled in by Flow)
 Switching to %1$s… Android takes a few seconds,Переключение на %1$s… Это займёт несколько секунд,,keep %1$s (filled in by Flow)
 %d min,%d мин,,keep %d (filled in by Flow)
 Sleep Timer,Таймер сна,,short: about 17 letters fit
+Weather unavailable,Погода недоступна,,short: about 25 letters fit
+Weather,Погода,,short: about 13 letters fit
 Wi-Fi,Wi-Fi,,short: about 12 letters fit
 Not Connected,Не подключено,,short: about 19 letters fit
 Ethernet,Ethernet,,short: about 14 letters fit
+Audio,Звук,,short: about 12 letters fit
 Restore to Home,Вернуть на экран,,short: about 21 letters fit
 Playing,Воспроизведение,,short: about 13 letters fit
 Paused,Пауза,,short: about 12 letters fit
+Home,Главная,,short: about 12 letters fit
+Controls,Управление,,short: about 14 letters fit
+Profile,Профиль,,short: about 13 letters fit
+Add Tile,Добавить плитку,,short: about 14 letters fit
+Not Playing,Не воспроизводится,,short: about 17 letters fit
+Move,Переместить,,short: about 12 letters fit
+Resize,Размер,,short: about 12 letters fit
+Remove Tile,Убрать плитку,,short: about 17 letters fit
+Reset Tab,Сбросить вкладку,,short: about 15 letters fit
+Tab reset to default,Вкладка сброшена,,short: about 26 letters fit
+Add New Tile,Новая плитка,,short: about 18 letters fit
+Replace,Заменить,,short: about 13 letters fit
+Tab is full (max 6 rows),Вкладка заполнена (макс. 6 рядов),,short: about 30 letters fit
+Not enough room for that size,Недостаточно места для этого размера,,
+Use arrows to move · Select to drop · Back to cancel,Стрелки — переместить · Выбор — оставить · Назад — отмена,,
+Layout saved,Макет сохранён,,short: about 18 letters fit
+No more tiles available,Больше нет плиток,,short: about 29 letters fit
+Add a tile,Добавить плитку,,short: about 16 letters fit
+Replace %1$s with,Заменить %1$s на,,keep %1$s (filled in by Flow)
+Power Off,Выключить,,short: about 15 letters fit
+Sleep or restart,Сон или перезагрузка,,short: about 22 letters fit
+Network status,Состояние сети,,short: about 20 letters fit
+Recent Apps,Недавние приложения,,short: about 17 letters fit
+Switch apps,Сменить приложение,,short: about 17 letters fit
+Output & sound,Выход и звук,,short: about 20 letters fit
+Auto sleep,Автосон,,short: about 16 letters fit
+Search,Поиск,,short: about 12 letters fit
+Apps & shows,Приложения и шоу,,short: about 18 letters fit
+Pair,Подключить,,short: about 12 letters fit
+Bluetooth,Bluetooth,,short: about 15 letters fit
+Saver,Заставка,,short: about 12 letters fit
+Screen saver,Заставка,,short: about 18 letters fit
+Flow,Flow,,short: about 12 letters fit
+Launcher settings,Настройки лаунчера,,short: about 23 letters fit
+TV Inputs,Входы ТВ,,short: about 15 letters fit
+Switch HDMI,Сменить HDMI,,short: about 17 letters fit
+Light,Светлый,,short: about 12 letters fit
+Light scene,Светлая сцена,,short: about 17 letters fit
+Dark,Тёмный,,short: about 12 letters fit
+Dark scene,Тёмная сцена,,short: about 16 letters fit
+Photos,Фото,,short: about 12 letters fit
+Photo wallpapers,Фотообои,,short: about 22 letters fit
+Video,Видео,,short: about 12 letters fit
+Video wallpapers,Видеообои,,short: about 22 letters fit
+Featured,Подборка,,short: about 14 letters fit
+Featured picks,Подборка,,short: about 20 letters fit
+Next Wallpaper,Следующие обои,,short: about 20 letters fit
+Shuffle wall,Перемешать стену,,short: about 18 letters fit
+Local forecast,Местный прогноз,,short: about 20 letters fit
+Up Next,Далее,,short: about 13 letters fit
+Continue watching,Продолжить просмотр,,short: about 23 letters fit
+Now Playing,Сейчас играет,,short: about 17 letters fit
+Media & controls,Медиа и управление,,short: about 22 letters fit
 Flow Control Center,Центр управления Flow,,short: about 25 letters fit
 Power Off needs Flow on in Accessibility,Для выключения через это меню нужно включить Flow в настройках специальных возможностей,,
 Restart,Перезагрузить,,short: about 13 letters fit
@@ -134,7 +178,6 @@ Select None,Снять выделение,,short: about 17 letters fit
 Rename,Переименовать,,short: about 12 letters fit
 ORGANIZE,УПОРЯДОЧИТЬ,,short: about 14 letters fit
 Copy,Копировать,,short: about 12 letters fit
-Move,Переместить,,short: about 12 letters fit
 The folder and everything in it are deleted. This can't be undone.,Папка и всё её содержимое будут удалены. Это действие нельзя отменить.,,
 The file is deleted. This can't be undone.,Файл будет удалён. Это действие нельзя отменить.,,
 Delete “%1$s”,Удалить «%1$s»,,keep %1$s (filled in by Flow)
@@ -231,11 +274,6 @@ Current PIN,Текущий PIN-код,,short: about 17 letters fit
 Enter the PIN you have now.,Введите текущий PIN-код.,,
 PIN,PIN-код,,short: about 12 letters fit
 Cancel,Отмена,,short: about 12 letters fit
-Light,Светлый,,short: about 12 letters fit
-Dark,Тёмный,,short: about 12 letters fit
-Photos,Фото,,short: about 12 letters fit
-Video,Видео,,short: about 12 letters fit
-Featured,Подборка,,short: about 14 letters fit
 Automatic,Автоматически,,short: about 15 letters fit
 Loading wallpapers…,Загрузка обоев…,,short: about 25 letters fit
 Loading…,Загрузка…,,short: about 14 letters fit
@@ -353,6 +391,8 @@ App Previews,Предпросмотр приложений,,short: about 18 lett
 FLOW,FLOW,,short: about 12 letters fit
 Hide Apps,Скрыть приложения,,short: about 15 letters fit
 HOME SCREEN,ГЛАВНЫЙ ЭКРАН,,short: about 17 letters fit
+Sideloaded Apps,Сторонние приложения,,short: about 21 letters fit
+On,Вкл.,,short: about 12 letters fit
 Hide from Recents,Скрыть из списка недавних,,short: about 23 letters fit
 %d hidden,Скрыто: %d,,keep %d (filled in by Flow)
 RECENTS,НЕДАВНИЕ,,short: about 13 letters fit
@@ -398,7 +438,6 @@ Arrange Apps,Упорядочить приложения,,short: about 18 letter
 Dock Pages,Страницы дока,,short: about 16 letters fit
 Settings Tile,Плитка настроек,,short: about 19 letters fit
 Dock Chevron,Стрелка над доком,,short: about 18 letters fit
-Now Playing,Сейчас играет,,short: about 17 letters fit
 Show In,Показывать в,,short: about 13 letters fit
 Show For,Показывать для,,short: about 14 letters fit
 Show in Clock Pill,Показывать в пилюле часов,,short: about 24 letters fit
@@ -509,7 +548,6 @@ LAYOUT,РАСКЛАДКА,,short: about 12 letters fit
 TINT & FOLDERS,ОТТЕНОК И ПАПКИ,,short: about 20 letters fit
 ULTRA LIQUID,ULTRA LIQUID,,short: about 18 letters fit
 BUTTONS,КНОПКИ,,short: about 13 letters fit
-On,Вкл.,,short: about 12 letters fit
 Home opens Flow,Кнопка Home открывает Flow,,short: about 21 letters fit
 Not set up yet,Ещё не настроено,,short: about 20 letters fit
 Set,Задать,,short: about 12 letters fit
@@ -525,10 +563,10 @@ Cover Colours,Цвета обложки,,short: about 19 letters fit
 Android Settings,Настройки Android,,short: about 22 letters fit
 Needs Shizuku,Требуется Shizuku,,short: about 19 letters fit
 Custom,Свои,,short: about 12 letters fit
-Smoother,Плавнее,,short: about 14 letters fit
-Needs Android 12,Нужен Android 12,,short: about 22 letters fit
 1 Page,1 страница,,short: about 12 letters fit
 %d Pages,%d стр.,,keep %d (filled in by Flow)
+Smoother,Плавнее,,short: about 14 letters fit
+Needs Android 12,Нужен Android 12,,short: about 22 letters fit
 Bends light,Преломляет свет,,short: about 17 letters fit
 Softer behind,Более мягкий фон,,short: about 19 letters fit
 Experimental · Live,Экспериментально · В реальном времени,,short: about 25 letters fit
@@ -621,11 +659,11 @@ None,Нет,,short: about 12 letters fit
 Setting Top Shelf photo…,Установка фото панели…,,short: about 30 letters fit
 This photo couldn't be opened,Не удалось открыть эту фотографию,,
 Top Shelf photo is set,Фото панели выбрано,,short: about 28 letters fit
-Copying your video…,Копирование видео…,,short: about 25 letters fit
-Setting your wallpaper…,Установка обоев…,,short: about 29 letters fit
 Classic Stage,Классическая сцена,,short: about 19 letters fit
 Flow like,В стиле Flow,,short: about 15 letters fit
 Wallpaper,Обои,,short: about 15 letters fit
+Copying your video…,Копирование видео…,,short: about 25 letters fit
+Setting your wallpaper…,Установка обоев…,,short: about 29 letters fit
 Your wallpaper is set,Обои установлены,,short: about 27 letters fit
 %1$s does its usual job again,%1$s снова работает как обычно,,keep %1$s (filled in by Flow)
 Sending a key needs Shizuku running,Для отправки нажатия кнопки должен быть запущен Shizuku,,
@@ -648,10 +686,10 @@ No photos,Нет фотографий,,short: about 15 letters fit
 Video access needed,Требуется доступ к видео,,short: about 25 letters fit
 Photo access needed,Требуется доступ к фото,,short: about 25 letters fit
 Choose photos and videos,Выбрать фото и видео,,short: about 30 letters fit
-Choose a video,Выбрать видео,,short: about 20 letters fit
-Choose a photo,Выбрать фотографию,,short: about 20 letters fit
 %1$s needs the PIN to leave,Для выхода из профиля %1$s требуется PIN-код,,keep %1$s (filled in by Flow)
 %1$s is no longer a kids profile,Профиль %1$s больше не является детским,,keep %1$s (filled in by Flow)
+Choose a video,Выбрать видео,,short: about 20 letters fit
+Choose a photo,Выбрать фотографию,,short: about 20 letters fit
 Flow Wall Settings,Настройки Flow Wall,,short: about 24 letters fit
 Button mapping,Назначение кнопок,,short: about 20 letters fit
 Top Shelf Photo,Фото панели,,short: about 21 letters fit
@@ -660,13 +698,13 @@ Recents button,Кнопка «Недавние»,,short: about 20 letters fit
 Home button,Кнопка Home,,short: about 17 letters fit
 Glass Settings,Настройки стекла,,short: about 20 letters fit
 Time and home icon,Время и значок главного экрана,,short: about 24 letters fit
-Choose wallpaper sources and how often your wallpaper changes.,Выберите источники обоев и частоту их смены.,,
 Your Privacy,Ваша конфиденциальность,,short: about 18 letters fit
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow не отслеживает вас. Здесь нет аналитики, рекламы или учётных записей; никакие сведения о вас и о том, что вы смотрите, никуда не отправляются. Ваши настройки хранятся на этом телевизоре.
 
 Flow подключается к интернету только для используемых вами функций: для загрузки обоев в Flow Wall, логотипов приложений из Simple Icons, изображений, публикуемых вашими приложениями, и (если вы добавите собственный ключ) метаданных TMDB. Эти серверы получают обычный запрос от вашего телевизора, как при посещении любого сайта, и не более того.",,keep the line breaks
+Choose wallpaper sources and how often your wallpaper changes.,Выберите источники обоев и частоту их смены.,,
 Choose what Home and the app grid sit on. The grid shows it softly blurred. Featured: art from your apps' picks.,Выберите фон главного экрана и сетки приложений. Фон сетки отображается с лёгким размытием. Подборка: изображения из рекомендаций ваших приложений.,,
 "Tick what Featured shows; tick Your Apps too to mix in your apps' picks. TMDB's lists refresh once a day. Browse with Up: Up from the dock pages through them, Up again for a trailer.","Отметьте, что показывает Featured; отметьте и Ваши приложения, чтобы добавить их подборки. Списки TMDB обновляются раз в день. Листать вверх: кнопка Вверх с дока листает их, ещё раз Вверх — трейлер.",,
 "TMDB adds artwork, title logos, details and trailers to the Top Shelf and Featured. Your apps' show titles are looked up; Featured's lists are read once a day. Uses the TMDB API but isn't endorsed or certified by TMDB.","TMDB добавляет обложки, логотипы названий, подробности и трейлеры в Top Shelf и Featured. Названия передач ваших приложений ищутся в TMDB; списки Featured читаются раз в день. Использует API TMDB, но не одобрено и не сертифицировано TMDB.",,
@@ -922,9 +960,13 @@ Double Home only,Только двойное нажатие Home,,short: about 2
 Hold Home,Удержание Home,,short: about 15 letters fit
 Double Home,Двойное нажатие Home,,short: about 17 letters fit
 %1$s: not a valid web address,%1$s: неверный веб-адрес,,keep %1$s (filled in by Flow)
+Voice,Голос,,short: about 12 letters fit
+Speak to search,"Скажите, что найти",,short: about 21 letters fit
 Shows and Movies,Фильмы и сериалы,,short: about 22 letters fit
 Everywhere,Везде,,short: about 16 letters fit
 Search Google TV for “%1$s”,Найти «%1$s» в Google TV,,keep %1$s (filled in by Flow)
+Search apps and shows,Поиск приложений и шоу,,short: about 27 letters fit
+Voice search is not available on this device,Голосовой поиск недоступен на этом устройстве,,
 "Find apps, shows and movies.","Поиск приложений, сериалов и фильмов.",,
 Right,Вправо,,short: about 12 letters fit
 Menu,Меню,,short: about 12 letters fit
@@ -987,6 +1029,7 @@ Large,Большой,,short: about 12 letters fit
 Posters,Постеры,,short: about 13 letters fit
 Focused,В фокусе,,short: about 13 letters fit
 Always,Всегда,,short: about 12 letters fit
+On Card,На карточке,,short: about 13 letters fit
 Continue Watching,Продолжить просмотр,,short: about 23 letters fit
 Next Episode,Следующая серия,,short: about 18 letters fit
 New,Новое,,short: about 12 letters fit
@@ -1122,7 +1165,6 @@ DNS,DNS,,short: about 12 letters fit
 "Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.","Папки, расположение главного экрана и все настройки, сохранённые на этом телевизоре. Перед каждым обновлением Flow автоматически создаёт резервную копию с указанием версии. Копии на телевизоре хранятся в Download › Flow Backups.",,
 Pair a Remote or Device,Подключить пульт или устройство,,short: about 29 letters fit
 PAIRED DEVICES,СОПРЯЖЁННЫЕ УСТРОЙСТВА,,short: about 20 letters fit
-Bluetooth,Bluetooth,,short: about 15 letters fit
 Show Paired Devices,Показать сопряжённые устройства,,short: about 25 letters fit
 No paired devices,Нет сопряжённых устройств,,short: about 23 letters fit
 "Restore puts these settings back, and Flow restarts. Delete removes this backup from the TV for good.","Восстановление возвращает эти настройки, после чего Flow перезапускается. Удаление безвозвратно стирает эту резервную копию с телевизора.",,
@@ -1279,7 +1321,6 @@ Network,Сеть,,short: about 13 letters fit
 Remotes and Devices,Пульты и устройства,,short: about 25 letters fit
 System,Система,,short: about 12 letters fit
 Turn on Location to see networks,Включите геолокацию для поиска сетей,,
-Screen saver,Заставка,,short: about 18 letters fit
 Start after,Запуск через,,short: about 17 letters fit
 Sleep after,Переход в сон через,,short: about 17 letters fit
 Match frame rate,Соответствие частоте кадров,,short: about 22 letters fit
@@ -1338,6 +1379,15 @@ Cards & Art,Карточки и изображения,,short: about 17 letters 
 Showcase,Витрина,,short: about 14 letters fit
 Play Button,Кнопка Play,,short: about 17 letters fit
 Autoplay,Автозапуск,,short: about 14 letters fit
+Could not switch to this input,Не удалось переключиться на этот вход,,
+Component,Компонентный,,short: about 15 letters fit
+Composite,Композитный,,short: about 15 letters fit
+Live TV,Эфирное ТВ,,short: about 13 letters fit
+No TV inputs available,Нет входов ТВ,,short: about 28 letters fit
+Can't read TV inputs,Не удаётся прочитать входы,,short: about 26 letters fit
+Use your TV remote’s Input button,Используйте кнопку Input на пульте ТВ,,
+Standby,Ожидание,,short: about 13 letters fit
+Disconnected,Отключено,,short: about 18 letters fit
 From %1$s,Из %1$s,,keep %1$s (filled in by Flow)
 %d min left,Осталось %d мин.,,keep %d (filled in by Flow)
 %d hr left,Осталось %d ч.,,keep %d (filled in by Flow)
@@ -1410,6 +1460,24 @@ Photo,Фото,,short: about 12 letters fit
 After each video,После каждого видео,,short: about 22 letters fit
 Every 10 seconds,Каждые 10 секунд,,short: about 22 letters fit
 Every 30 seconds,Каждые 30 секунд,,short: about 22 letters fit
+Clear,Ясно,,short: about 12 letters fit
+Partly Cloudy,Переменная облачность,,short: about 19 letters fit
+Fog,Туман,,short: about 12 letters fit
+Rain,Дождь,,short: about 12 letters fit
+Snow,Снег,,short: about 12 letters fit
+Showers,Ливни,,short: about 13 letters fit
+Storm,Гроза,,short: about 12 letters fit
+Cloudy,Облачно,,short: about 12 letters fit
+Search for a city,Найти город,,short: about 23 letters fit
+Use automatic location,Автоматическое место,,short: about 28 letters fit
+Switch to °C,Перейти на °C,,short: about 18 letters fit
+Switch to °F,Перейти на °F,,short: about 18 letters fit
+Weather location,Место для погоды,,short: about 22 letters fit
+City or postal code,Город или индекс,,short: about 25 letters fit
+Enter at least two characters,Введите хотя бы два символа,,
+Searching…,Поиск…,,short: about 16 letters fit
+Location search unavailable. Try again.,Поиск места недоступен. Попробуйте снова.,,
+No matches. Try a nearby city.,Ничего не найдено. Попробуйте ближайший город.,,
 Featured needs TV listings,Подборке нужна телепрограмма,,
 Featured shows artwork from your apps. Flow needs permission to read your TV listings and will ask Android for it now.,"Подборка показывает обложки из ваших приложений. Flow нужно разрешение на чтение телепрограммы, сейчас он запросит его у Android.",,
 Choose a Backup,Выберите копию,,short: about 21 letters fit

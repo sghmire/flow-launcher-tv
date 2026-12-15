@@ -67,29 +67,73 @@ Now,,,short: about 12 letters fit
 Playback timeline. Left and right to seek. Down for controls.,,,
 Large Frosted,,,short: about 19 letters fit
 Corner,,,short: about 12 letters fit
-Not Playing,,,short: about 17 letters fit
-Home,,,short: about 12 letters fit
-Controls,,,short: about 14 letters fit
-Profile,,,short: about 13 letters fit
-Up Next,,,short: about 13 letters fit
-Next Wallpaper,,,short: about 20 letters fit
-Power Off,,,short: about 15 letters fit
-Recent Apps,,,short: about 17 letters fit
-Audio,,,short: about 12 letters fit
-Search,,,short: about 12 letters fit
-Pair,,,short: about 12 letters fit
-Saver,,,short: about 12 letters fit
-Flow,,,short: about 12 letters fit
+Move cancelled,,,short: about 20 letters fit
 %1$s · Profile Settings,,,keep %1$s (filled in by Flow)
 Switching to %1$s… Android takes a few seconds,,,keep %1$s (filled in by Flow)
 %d min,,,keep %d (filled in by Flow)
 Sleep Timer,,,short: about 17 letters fit
+Weather unavailable,,,short: about 25 letters fit
+Weather,,,short: about 13 letters fit
 Wi-Fi,,,short: about 12 letters fit
 Not Connected,,,short: about 19 letters fit
 Ethernet,,,short: about 14 letters fit
+Audio,,,short: about 12 letters fit
 Restore to Home,,,short: about 21 letters fit
 Playing,,,short: about 13 letters fit
 Paused,,,short: about 12 letters fit
+Home,,,short: about 12 letters fit
+Controls,,,short: about 14 letters fit
+Profile,,,short: about 13 letters fit
+Add Tile,,,short: about 14 letters fit
+Not Playing,,,short: about 17 letters fit
+Move,,,short: about 12 letters fit
+Resize,,,short: about 12 letters fit
+Remove Tile,,,short: about 17 letters fit
+Reset Tab,,,short: about 15 letters fit
+Tab reset to default,,,short: about 26 letters fit
+Add New Tile,,,short: about 18 letters fit
+Replace,,,short: about 13 letters fit
+Tab is full (max 6 rows),,,short: about 30 letters fit
+Not enough room for that size,,,
+Use arrows to move · Select to drop · Back to cancel,,,
+Layout saved,,,short: about 18 letters fit
+No more tiles available,,,short: about 29 letters fit
+Add a tile,,,short: about 16 letters fit
+Replace %1$s with,,,keep %1$s (filled in by Flow)
+Power Off,,,short: about 15 letters fit
+Sleep or restart,,,short: about 22 letters fit
+Network status,,,short: about 20 letters fit
+Recent Apps,,,short: about 17 letters fit
+Switch apps,,,short: about 17 letters fit
+Output & sound,,,short: about 20 letters fit
+Auto sleep,,,short: about 16 letters fit
+Search,,,short: about 12 letters fit
+Apps & shows,,,short: about 18 letters fit
+Pair,,,short: about 12 letters fit
+Bluetooth,,,short: about 15 letters fit
+Saver,,,short: about 12 letters fit
+Screen saver,,,short: about 18 letters fit
+Flow,,,short: about 12 letters fit
+Launcher settings,,,short: about 23 letters fit
+TV Inputs,,,short: about 15 letters fit
+Switch HDMI,,,short: about 17 letters fit
+Light,,,short: about 12 letters fit
+Light scene,,,short: about 17 letters fit
+Dark,,,short: about 12 letters fit
+Dark scene,,,short: about 16 letters fit
+Photos,,,short: about 12 letters fit
+Photo wallpapers,,,short: about 22 letters fit
+Video,,,short: about 12 letters fit
+Video wallpapers,,,short: about 22 letters fit
+Featured,,,short: about 14 letters fit
+Featured picks,,,short: about 20 letters fit
+Next Wallpaper,,,short: about 20 letters fit
+Shuffle wall,,,short: about 18 letters fit
+Local forecast,,,short: about 20 letters fit
+Up Next,,,short: about 13 letters fit
+Continue watching,,,short: about 23 letters fit
+Now Playing,,,short: about 17 letters fit
+Media & controls,,,short: about 22 letters fit
 Flow Control Center,,,short: about 25 letters fit
 Power Off needs Flow on in Accessibility,,,
 Restart,,,short: about 13 letters fit
@@ -134,7 +178,6 @@ Select None,,,short: about 17 letters fit
 Rename,,,short: about 12 letters fit
 ORGANIZE,,,short: about 14 letters fit
 Copy,,,short: about 12 letters fit
-Move,,,short: about 12 letters fit
 The folder and everything in it are deleted. This can't be undone.,,,
 The file is deleted. This can't be undone.,,,
 Delete “%1$s”,,,keep %1$s (filled in by Flow)
@@ -231,11 +274,6 @@ Current PIN,,,short: about 17 letters fit
 Enter the PIN you have now.,,,
 PIN,,,short: about 12 letters fit
 Cancel,,,short: about 12 letters fit
-Light,,,short: about 12 letters fit
-Dark,,,short: about 12 letters fit
-Photos,,,short: about 12 letters fit
-Video,,,short: about 12 letters fit
-Featured,,,short: about 14 letters fit
 Automatic,,,short: about 15 letters fit
 Loading wallpapers…,,,short: about 25 letters fit
 Loading…,,,short: about 14 letters fit
@@ -353,6 +391,8 @@ App Previews,,,short: about 18 letters fit
 FLOW,,,short: about 12 letters fit
 Hide Apps,,,short: about 15 letters fit
 HOME SCREEN,,,short: about 17 letters fit
+Sideloaded Apps,,,short: about 21 letters fit
+On,,,short: about 12 letters fit
 Hide from Recents,,,short: about 23 letters fit
 %d hidden,,,keep %d (filled in by Flow)
 RECENTS,,,short: about 13 letters fit
@@ -398,7 +438,6 @@ Arrange Apps,,,short: about 18 letters fit
 Dock Pages,,,short: about 16 letters fit
 Settings Tile,,,short: about 19 letters fit
 Dock Chevron,,,short: about 18 letters fit
-Now Playing,,,short: about 17 letters fit
 Show In,,,short: about 13 letters fit
 Show For,,,short: about 14 letters fit
 Show in Clock Pill,,,short: about 24 letters fit
@@ -509,7 +548,6 @@ LAYOUT,,,short: about 12 letters fit
 TINT & FOLDERS,,,short: about 20 letters fit
 ULTRA LIQUID,,,short: about 18 letters fit
 BUTTONS,,,short: about 13 letters fit
-On,,,short: about 12 letters fit
 Home opens Flow,,,short: about 21 letters fit
 Not set up yet,,,short: about 20 letters fit
 Set,,,short: about 12 letters fit
@@ -525,10 +563,10 @@ Cover Colours,,,short: about 19 letters fit
 Android Settings,,,short: about 22 letters fit
 Needs Shizuku,,,short: about 19 letters fit
 Custom,,,short: about 12 letters fit
-Smoother,,,short: about 14 letters fit
-Needs Android 12,,,short: about 22 letters fit
 1 Page,,,short: about 12 letters fit
 %d Pages,,,keep %d (filled in by Flow)
+Smoother,,,short: about 14 letters fit
+Needs Android 12,,,short: about 22 letters fit
 Bends light,,,short: about 17 letters fit
 Softer behind,,,short: about 19 letters fit
 Experimental · Live,,,short: about 25 letters fit
@@ -620,11 +658,11 @@ None,,,short: about 12 letters fit
 Setting Top Shelf photo…,,,short: about 30 letters fit
 This photo couldn't be opened,,,
 Top Shelf photo is set,,,short: about 28 letters fit
-Copying your video…,,,short: about 25 letters fit
-Setting your wallpaper…,,,short: about 29 letters fit
 Classic Stage,,,short: about 19 letters fit
 Flow like,,,short: about 15 letters fit
 Wallpaper,,,short: about 15 letters fit
+Copying your video…,,,short: about 25 letters fit
+Setting your wallpaper…,,,short: about 29 letters fit
 Your wallpaper is set,,,short: about 27 letters fit
 %1$s does its usual job again,,,keep %1$s (filled in by Flow)
 Sending a key needs Shizuku running,,,
@@ -647,10 +685,10 @@ No photos,,,short: about 15 letters fit
 Video access needed,,,short: about 25 letters fit
 Photo access needed,,,short: about 25 letters fit
 Choose photos and videos,,,short: about 30 letters fit
-Choose a video,,,short: about 20 letters fit
-Choose a photo,,,short: about 20 letters fit
 %1$s needs the PIN to leave,,,keep %1$s (filled in by Flow)
 %1$s is no longer a kids profile,,,keep %1$s (filled in by Flow)
+Choose a video,,,short: about 20 letters fit
+Choose a photo,,,short: about 20 letters fit
 Flow Wall Settings,,,short: about 24 letters fit
 Button mapping,,,short: about 20 letters fit
 Top Shelf Photo,,,short: about 21 letters fit
@@ -659,11 +697,11 @@ Recents button,,,short: about 20 letters fit
 Home button,,,short: about 17 letters fit
 Glass Settings,,,short: about 20 letters fit
 Time and home icon,,,short: about 24 letters fit
-Choose wallpaper sources and how often your wallpaper changes.,,,
 Your Privacy,,,short: about 18 letters fit
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.",,,keep the line breaks
+Choose wallpaper sources and how often your wallpaper changes.,,,
 Choose what Home and the app grid sit on. The grid shows it softly blurred. Featured: art from your apps' picks.,,,
 "Tick what Featured shows; tick Your Apps too to mix in your apps' picks. TMDB's lists refresh once a day. Browse with Up: Up from the dock pages through them, Up again for a trailer.",,,
 "TMDB adds artwork, title logos, details and trailers to the Top Shelf and Featured. Your apps' show titles are looked up; Featured's lists are read once a day. Uses the TMDB API but isn't endorsed or certified by TMDB.",,,
@@ -909,9 +947,13 @@ Double Home only,,,short: about 22 letters fit
 Hold Home,,,short: about 15 letters fit
 Double Home,,,short: about 17 letters fit
 %1$s: not a valid web address,,,keep %1$s (filled in by Flow)
+Voice,,,short: about 12 letters fit
+Speak to search,,,short: about 21 letters fit
 Shows and Movies,,,short: about 22 letters fit
 Everywhere,,,short: about 16 letters fit
 Search Google TV for “%1$s”,,,keep %1$s (filled in by Flow)
+Search apps and shows,,,short: about 27 letters fit
+Voice search is not available on this device,,,
 "Find apps, shows and movies.",,,
 Right,,,short: about 12 letters fit
 Menu,,,short: about 12 letters fit
@@ -974,6 +1016,7 @@ Large,,,short: about 12 letters fit
 Posters,,,short: about 13 letters fit
 Focused,,,short: about 13 letters fit
 Always,,,short: about 12 letters fit
+On Card,,,short: about 13 letters fit
 Continue Watching,,,short: about 23 letters fit
 Next Episode,,,short: about 18 letters fit
 New,,,short: about 12 letters fit
@@ -1109,7 +1152,6 @@ DNS,,,short: about 12 letters fit
 "Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.",,,
 Pair a Remote or Device,,,short: about 29 letters fit
 PAIRED DEVICES,,,short: about 20 letters fit
-Bluetooth,,,short: about 15 letters fit
 Show Paired Devices,,,short: about 25 letters fit
 No paired devices,,,short: about 23 letters fit
 "Restore puts these settings back, and Flow restarts. Delete removes this backup from the TV for good.",,,
@@ -1266,7 +1308,6 @@ Network,,,short: about 13 letters fit
 Remotes and Devices,,,short: about 25 letters fit
 System,,,short: about 12 letters fit
 Turn on Location to see networks,,,
-Screen saver,,,short: about 18 letters fit
 Start after,,,short: about 17 letters fit
 Sleep after,,,short: about 17 letters fit
 Match frame rate,,,short: about 22 letters fit
@@ -1325,6 +1366,15 @@ Cards & Art,,,short: about 17 letters fit
 Showcase,,,short: about 14 letters fit
 Play Button,,,short: about 17 letters fit
 Autoplay,,,short: about 14 letters fit
+Could not switch to this input,,,
+Component,,,short: about 15 letters fit
+Composite,,,short: about 15 letters fit
+Live TV,,,short: about 13 letters fit
+No TV inputs available,,,short: about 28 letters fit
+Can't read TV inputs,,,short: about 26 letters fit
+Use your TV remote’s Input button,,,
+Standby,,,short: about 13 letters fit
+Disconnected,,,short: about 18 letters fit
 From %1$s,,,keep %1$s (filled in by Flow)
 %d min left,,,keep %d (filled in by Flow)
 %d hr left,,,keep %d (filled in by Flow)
@@ -1397,6 +1447,24 @@ Photo,,,short: about 12 letters fit
 After each video,,,short: about 22 letters fit
 Every 10 seconds,,,short: about 22 letters fit
 Every 30 seconds,,,short: about 22 letters fit
+Clear,,,short: about 12 letters fit
+Partly Cloudy,,,short: about 19 letters fit
+Fog,,,short: about 12 letters fit
+Rain,,,short: about 12 letters fit
+Snow,,,short: about 12 letters fit
+Showers,,,short: about 13 letters fit
+Storm,,,short: about 12 letters fit
+Cloudy,,,short: about 12 letters fit
+Search for a city,,,short: about 23 letters fit
+Use automatic location,,,short: about 28 letters fit
+Switch to °C,,,short: about 18 letters fit
+Switch to °F,,,short: about 18 letters fit
+Weather location,,,short: about 22 letters fit
+City or postal code,,,short: about 25 letters fit
+Enter at least two characters,,,
+Searching…,,,short: about 16 letters fit
+Location search unavailable. Try again.,,,
+No matches. Try a nearby city.,,,
 Featured needs TV listings,,,
 Featured shows artwork from your apps. Flow needs permission to read your TV listings and will ask Android for it now.,,,
 Choose a Backup,,,short: about 21 letters fit

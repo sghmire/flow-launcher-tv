@@ -67,29 +67,73 @@ Now,Şimdi,,short: about 12 letters fit
 Playback timeline. Left and right to seek. Down for controls.,Oynatma zaman çizelgesi. İleri geri sarmak için Sol/Sağ. Kontroller için Aşağı.,,
 Large Frosted,Büyük buzlu,,short: about 19 letters fit
 Corner,Köşe,,short: about 12 letters fit
-Not Playing,Oynatılmıyor,,short: about 17 letters fit
-Home,Ana ekran,,short: about 12 letters fit
-Controls,Kontroller,,short: about 14 letters fit
-Profile,Profil,,short: about 13 letters fit
-Up Next,Sırada,,short: about 13 letters fit
-Next Wallpaper,Sonraki duvar kağıdı,,short: about 20 letters fit
-Power Off,Kapat,,short: about 15 letters fit
-Recent Apps,Son uygulamalar,,short: about 17 letters fit
-Audio,Ses,,short: about 12 letters fit
-Search,Ara,,short: about 12 letters fit
-Pair,Eşleştir,,short: about 12 letters fit
-Saver,Koruyucu,,short: about 12 letters fit
-Flow,Flow,,short: about 12 letters fit
+Move cancelled,Taşıma iptal edildi,,short: about 20 letters fit
 %1$s · Profile Settings,%1$s · Profil ayarları,,keep %1$s (filled in by Flow)
 Switching to %1$s… Android takes a few seconds,%1$s kullanıcısına geçiliyor… Android'de bu birkaç saniye sürer,,keep %1$s (filled in by Flow)
 %d min,%d dk,,keep %d (filled in by Flow)
 Sleep Timer,Uyku zamanlayıcısı,,short: about 17 letters fit
+Weather unavailable,Hava durumu yok,,short: about 25 letters fit
+Weather,Hava durumu,,short: about 13 letters fit
 Wi-Fi,Wi-Fi,,short: about 12 letters fit
 Not Connected,Bağlı değil,,short: about 19 letters fit
 Ethernet,Ethernet,,short: about 14 letters fit
+Audio,Ses,,short: about 12 letters fit
 Restore to Home,Ana ekrana geri koy,,short: about 21 letters fit
 Playing,Oynatılıyor,,short: about 13 letters fit
 Paused,Duraklatıldı,,short: about 12 letters fit
+Home,Ana ekran,,short: about 12 letters fit
+Controls,Kontroller,,short: about 14 letters fit
+Profile,Profil,,short: about 13 letters fit
+Add Tile,Kutucuk ekle,,short: about 14 letters fit
+Not Playing,Oynatılmıyor,,short: about 17 letters fit
+Move,Taşı,,short: about 12 letters fit
+Resize,Boyut,,short: about 12 letters fit
+Remove Tile,Kutucuğu kaldır,,short: about 17 letters fit
+Reset Tab,Sekmeyi sıfırla,,short: about 15 letters fit
+Tab reset to default,Sekme sıfırlandı,,short: about 26 letters fit
+Add New Tile,Yeni kutucuk,,short: about 18 letters fit
+Replace,Değiştir,,short: about 13 letters fit
+Tab is full (max 6 rows),Sekme dolu (en fazla 6 satır),,short: about 30 letters fit
+Not enough room for that size,Bu boyut için yer yok,,
+Use arrows to move · Select to drop · Back to cancel,Taşımak için oklar · Bırakmak için Seç · İptal için Geri,,
+Layout saved,Düzen kaydedildi,,short: about 18 letters fit
+No more tiles available,Başka kutucuk yok,,short: about 29 letters fit
+Add a tile,Kutucuk ekle,,short: about 16 letters fit
+Replace %1$s with,%1$s yerine,,keep %1$s (filled in by Flow)
+Power Off,Kapat,,short: about 15 letters fit
+Sleep or restart,Uyku veya yeniden başlat,,short: about 22 letters fit
+Network status,Ağ durumu,,short: about 20 letters fit
+Recent Apps,Son uygulamalar,,short: about 17 letters fit
+Switch apps,Uygulama değiştir,,short: about 17 letters fit
+Output & sound,Çıkış ve ses,,short: about 20 letters fit
+Auto sleep,Otomatik uyku,,short: about 16 letters fit
+Search,Ara,,short: about 12 letters fit
+Apps & shows,Uygulamalar ve diziler,,short: about 18 letters fit
+Pair,Eşleştir,,short: about 12 letters fit
+Bluetooth,Bluetooth,,short: about 15 letters fit
+Saver,Koruyucu,,short: about 12 letters fit
+Screen saver,Ekran koruyucu,,short: about 18 letters fit
+Flow,Flow,,short: about 12 letters fit
+Launcher settings,Launcher ayarları,,short: about 23 letters fit
+TV Inputs,TV girişleri,,short: about 15 letters fit
+Switch HDMI,HDMI değiştir,,short: about 17 letters fit
+Light,Açık,,short: about 12 letters fit
+Light scene,Açık sahne,,short: about 17 letters fit
+Dark,Koyu,,short: about 12 letters fit
+Dark scene,Koyu sahne,,short: about 16 letters fit
+Photos,Fotoğraflar,,short: about 12 letters fit
+Photo wallpapers,Fotoğraf duvar kağıtları,,short: about 22 letters fit
+Video,Video,,short: about 12 letters fit
+Video wallpapers,Video duvar kağıtları,,short: about 22 letters fit
+Featured,Öne çıkan,,short: about 14 letters fit
+Featured picks,Öne çıkanlar,,short: about 20 letters fit
+Next Wallpaper,Sonraki duvar kağıdı,,short: about 20 letters fit
+Shuffle wall,Duvarı karıştır,,short: about 18 letters fit
+Local forecast,Yerel tahmin,,short: about 20 letters fit
+Up Next,Sırada,,short: about 13 letters fit
+Continue watching,İzlemeye devam et,,short: about 23 letters fit
+Now Playing,Şimdi oynatılıyor,,short: about 17 letters fit
+Media & controls,Medya ve kontroller,,short: about 22 letters fit
 Flow Control Center,Flow Kontrol Merkezi,,short: about 25 letters fit
 Power Off needs Flow on in Accessibility,Kapatma için Erişilebilirlik'te Flow açık olmalı,,
 Restart,Yeniden başlat,,short: about 13 letters fit
@@ -134,7 +178,6 @@ Select None,Seçimi temizle,,short: about 17 letters fit
 Rename,Ad değiştir,,short: about 12 letters fit
 ORGANIZE,DÜZENLE,,short: about 14 letters fit
 Copy,Kopyala,,short: about 12 letters fit
-Move,Taşı,,short: about 12 letters fit
 The folder and everything in it are deleted. This can't be undone.,Klasör ve içindeki her şey silinir. Bu geri alınamaz.,,
 The file is deleted. This can't be undone.,Dosya silinir. Bu geri alınamaz.,,
 Delete “%1$s”,“%1$s” öğesini sil,,keep %1$s (filled in by Flow)
@@ -231,11 +274,6 @@ Current PIN,Mevcut PIN,,short: about 17 letters fit
 Enter the PIN you have now.,Şu anki PIN'inizi girin.,,
 PIN,PIN,,short: about 12 letters fit
 Cancel,İptal,,short: about 12 letters fit
-Light,Açık,,short: about 12 letters fit
-Dark,Koyu,,short: about 12 letters fit
-Photos,Fotoğraflar,,short: about 12 letters fit
-Video,Video,,short: about 12 letters fit
-Featured,Öne çıkan,,short: about 14 letters fit
 Automatic,Otomatik,,short: about 15 letters fit
 Loading wallpapers…,Duvar kağıtları yükleniyor…,,short: about 25 letters fit
 Loading…,Yükleniyor…,,short: about 14 letters fit
@@ -353,6 +391,8 @@ App Previews,Uygulama önizleme,,short: about 18 letters fit
 FLOW,FLOW,,short: about 12 letters fit
 Hide Apps,Uygulama gizle,,short: about 15 letters fit
 HOME SCREEN,ANA EKRAN,,short: about 17 letters fit
+Sideloaded Apps,Harici yüklenen uygulamalar,,short: about 21 letters fit
+On,Açık,,short: about 12 letters fit
 Hide from Recents,Son uygulamalardan gizle,,short: about 23 letters fit
 %d hidden,%d gizli,,keep %d (filled in by Flow)
 RECENTS,SON UYGULAMALAR,,short: about 13 letters fit
@@ -398,7 +438,6 @@ Arrange Apps,Uygulama düzeni,,short: about 18 letters fit
 Dock Pages,Dock sayfaları,,short: about 16 letters fit
 Settings Tile,Ayarlar kutucuğu,,short: about 19 letters fit
 Dock Chevron,Dock oku,,short: about 18 letters fit
-Now Playing,Şimdi oynatılıyor,,short: about 17 letters fit
 Show In,Gösterim yeri,,short: about 13 letters fit
 Show For,Şunun için göster,,short: about 14 letters fit
 Show in Clock Pill,Saat hapında göster,,short: about 24 letters fit
@@ -509,7 +548,6 @@ LAYOUT,DÜZEN,,short: about 12 letters fit
 TINT & FOLDERS,TON VE KLASÖRLER,,short: about 20 letters fit
 ULTRA LIQUID,ULTRA SIVI,,short: about 18 letters fit
 BUTTONS,TUŞLAR,,short: about 13 letters fit
-On,Açık,,short: about 12 letters fit
 Home opens Flow,Ana ekran Flow'u açar,,short: about 21 letters fit
 Not set up yet,Henüz kurulmadı,,short: about 20 letters fit
 Set,Ayarlı,,short: about 12 letters fit
@@ -525,10 +563,10 @@ Cover Colours,Kapak renkleri,,short: about 19 letters fit
 Android Settings,Android Ayarları,,short: about 22 letters fit
 Needs Shizuku,Shizuku gerekir,,short: about 19 letters fit
 Custom,Özel,,short: about 12 letters fit
-Smoother,Daha akıcı,,short: about 14 letters fit
-Needs Android 12,Android 12 gerekir,,short: about 22 letters fit
 1 Page,1 sayfa,,short: about 12 letters fit
 %d Pages,%d sayfa,,keep %d (filled in by Flow)
+Smoother,Daha akıcı,,short: about 14 letters fit
+Needs Android 12,Android 12 gerekir,,short: about 22 letters fit
 Bends light,Işığı kırar,,short: about 17 letters fit
 Softer behind,Arkasını yumuşatır,,short: about 19 letters fit
 Experimental · Live,Deneysel · Canlı,,short: about 25 letters fit
@@ -621,11 +659,11 @@ None,Yok,,short: about 12 letters fit
 Setting Top Shelf photo…,Üst raf fotoğrafı ayarlanıyor…,,short: about 30 letters fit
 This photo couldn't be opened,Bu fotoğraf açılamadı,,
 Top Shelf photo is set,Üst raf fotoğrafı ayarlandı,,short: about 28 letters fit
-Copying your video…,Videonuz kopyalanıyor…,,short: about 25 letters fit
-Setting your wallpaper…,Duvar kağıdınız ayarlanıyor…,,short: about 29 letters fit
 Classic Stage,Klasik Sahne,,short: about 19 letters fit
 Flow like,Flow tarzı,,short: about 15 letters fit
 Wallpaper,Duvar kağıdı,,short: about 15 letters fit
+Copying your video…,Videonuz kopyalanıyor…,,short: about 25 letters fit
+Setting your wallpaper…,Duvar kağıdınız ayarlanıyor…,,short: about 29 letters fit
 Your wallpaper is set,Duvar kağıdınız ayarlandı,,short: about 27 letters fit
 %1$s does its usual job again,%1$s yine normal işini yapıyor,,keep %1$s (filled in by Flow)
 Sending a key needs Shizuku running,Tuş göndermek için Shizuku'nun çalışıyor olması gerekir,,
@@ -648,10 +686,10 @@ No photos,Fotoğraf yok,,short: about 15 letters fit
 Video access needed,Video erişimi gerekir,,short: about 25 letters fit
 Photo access needed,Fotoğraf erişimi gerekir,,short: about 25 letters fit
 Choose photos and videos,Fotoğraf ve video seçin,,short: about 30 letters fit
-Choose a video,Bir video seçin,,short: about 20 letters fit
-Choose a photo,Bir fotoğraf seçin,,short: about 20 letters fit
 %1$s needs the PIN to leave,%1$s profilinden çıkmak için PIN gerekir,,keep %1$s (filled in by Flow)
 %1$s is no longer a kids profile,%1$s artık çocuk profili değil,,keep %1$s (filled in by Flow)
+Choose a video,Bir video seçin,,short: about 20 letters fit
+Choose a photo,Bir fotoğraf seçin,,short: about 20 letters fit
 Flow Wall Settings,Flow Wall Ayarları,,short: about 24 letters fit
 Button mapping,Tuş eşleme,,short: about 20 letters fit
 Top Shelf Photo,Üst raf fotoğrafı,,short: about 21 letters fit
@@ -660,13 +698,13 @@ Recents button,Son uygulamalar tuşu,,short: about 20 letters fit
 Home button,Ana ekran tuşu,,short: about 17 letters fit
 Glass Settings,Cam ayarları,,short: about 20 letters fit
 Time and home icon,Saat ve ana ekran simgesi,,short: about 24 letters fit
-Choose wallpaper sources and how often your wallpaper changes.,Duvar kağıdı kaynaklarını ve duvar kağıdının ne sıklıkla değişeceğini seçin.,,
 Your Privacy,Gizliliğiniz,,short: about 18 letters fit
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow sizi izlemez. Analiz, reklam veya hesap yoktur ve sizinle ya da izlediklerinizle ilgili hiçbir şey hiçbir yere gönderilmez. Ayarlarınız bu TV'de kalır.
 
 Flow yalnızca kullandığınız özellikler için çevrimiçi olur: Flow Wall'dan duvar kağıtları, Simple Icons'tan uygulama logoları, uygulamalarınızın yayımladığı görselleri ve (kendi anahtarınızı eklerseniz) TMDB meta verilerini almak için. Bu sunucular TV'nizden yalnızca sıradan bir istek görür, herhangi bir web sitesinin göreceği gibi; fazlasını değil.",,keep the line breaks
+Choose wallpaper sources and how often your wallpaper changes.,Duvar kağıdı kaynaklarını ve duvar kağıdının ne sıklıkla değişeceğini seçin.,,
 Choose what Home and the app grid sit on. The grid shows it softly blurred. Featured: art from your apps' picks.,Ana ekranın ve uygulama ızgarasının neyin üzerinde duracağını seçin. Izgara bunu hafifçe bulanık gösterir. Öne çıkan: uygulamalarınızın seçtiği görseller.,,
 "Tick what Featured shows; tick Your Apps too to mix in your apps' picks. TMDB's lists refresh once a day. Browse with Up: Up from the dock pages through them, Up again for a trailer.","Featured'ın göstereceklerini işaretleyin; uygulamalarınızın önerilerini karıştırmak için Uygulamaların'ı da işaretleyin. TMDB listeleri günde bir kez yenilenir. Yukarı ile Gez: Dock'tan Yukarı ile aralarında gezinin, tekrar Yukarı ile fragman.",,
 "TMDB adds artwork, title logos, details and trailers to the Top Shelf and Featured. Your apps' show titles are looked up; Featured's lists are read once a day. Uses the TMDB API but isn't endorsed or certified by TMDB.","TMDB, Top Shelf'e ve Featured'a görseller, başlık logoları, ayrıntılar ve fragmanlar ekler. Uygulamalarınızdaki dizi adları aranır; Featured listeleri günde bir kez okunur. TMDB API'sini kullanır ancak TMDB tarafından onaylanmamış veya sertifikalandırılmamıştır.",,
@@ -922,9 +960,13 @@ Double Home only,Yalnızca çift Ana ekran,,short: about 22 letters fit
 Hold Home,Ana ekranı tut,,short: about 15 letters fit
 Double Home,Çift Ana ekran,,short: about 17 letters fit
 %1$s: not a valid web address,%1$s: geçerli bir web adresi değil,,keep %1$s (filled in by Flow)
+Voice,Ses,,short: about 12 letters fit
+Speak to search,Aramak için konuşun,,short: about 21 letters fit
 Shows and Movies,Diziler ve filmler,,short: about 22 letters fit
 Everywhere,Her yerde,,short: about 16 letters fit
 Search Google TV for “%1$s”,Google TV'de “%1$s” ara,,keep %1$s (filled in by Flow)
+Search apps and shows,Uygulama ve dizi ara,,short: about 27 letters fit
+Voice search is not available on this device,Sesli arama bu cihazda kullanılamıyor,,
 "Find apps, shows and movies.","Uygulama, dizi ve film bulun.",,
 Right,Sağ,,short: about 12 letters fit
 Menu,Menü,,short: about 12 letters fit
@@ -987,6 +1029,7 @@ Large,Büyük,,short: about 12 letters fit
 Posters,Afişler,,short: about 13 letters fit
 Focused,Odaktaki,,short: about 13 letters fit
 Always,Her zaman,,short: about 12 letters fit
+On Card,Kartta,,short: about 13 letters fit
 Continue Watching,İzlemeye devam et,,short: about 23 letters fit
 Next Episode,Sonraki bölüm,,short: about 18 letters fit
 New,Yeni,,short: about 12 letters fit
@@ -1122,7 +1165,6 @@ DNS,DNS,,short: about 12 letters fit
 "Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.","Klasörler, ana ekran düzeni ve her ayar bu TV'de tutulur. Flow her güncellemeden önce bunları kendiliğinden, ait oldukları sürümün altına kaydeder. TV depolaması, kopyaları İndirilenler › Flow yedekleri içinde tutar.",,
 Pair a Remote or Device,Kumanda veya cihaz eşleştir,,short: about 29 letters fit
 PAIRED DEVICES,EŞLEŞMİŞ CİHAZLAR,,short: about 20 letters fit
-Bluetooth,Bluetooth,,short: about 15 letters fit
 Show Paired Devices,Eşleşmiş cihazları göster,,short: about 25 letters fit
 No paired devices,Eşleşmiş cihaz yok,,short: about 23 letters fit
 "Restore puts these settings back, and Flow restarts. Delete removes this backup from the TV for good.","Geri yükle, bu ayarları eski hâline döndürür ve Flow'u yeniden başlatır. Sil ise bu yedeklemeyi TV'den kalıcı olarak kaldırır.",,
@@ -1279,7 +1321,6 @@ Network,Ağ,,short: about 13 letters fit
 Remotes and Devices,Kumandalar ve cihazlar,,short: about 25 letters fit
 System,Sistem,,short: about 12 letters fit
 Turn on Location to see networks,Ağları görmek için Konumu açın,,
-Screen saver,Ekran koruyucu,,short: about 18 letters fit
 Start after,Başlama süresi,,short: about 17 letters fit
 Sleep after,Uyku süresi,,short: about 17 letters fit
 Match frame rate,Kare hızını eşle,,short: about 22 letters fit
@@ -1338,6 +1379,15 @@ Cards & Art,Kartlar ve görsel,,short: about 17 letters fit
 Showcase,Vitrin,,short: about 14 letters fit
 Play Button,Oynat Düğmesi,,short: about 17 letters fit
 Autoplay,Otomatik Oynat,,short: about 14 letters fit
+Could not switch to this input,Bu girişe geçilemedi,,
+Component,Komponent,,short: about 15 letters fit
+Composite,Kompozit,,short: about 15 letters fit
+Live TV,Canlı TV,,short: about 13 letters fit
+No TV inputs available,TV girişi yok,,short: about 28 letters fit
+Can't read TV inputs,TV girişleri okunamıyor,,short: about 26 letters fit
+Use your TV remote’s Input button,TV kumandanızın Input düğmesini kullanın,,
+Standby,Bekleme,,short: about 13 letters fit
+Disconnected,Bağlı değil,,short: about 18 letters fit
 From %1$s,%1$s kaynağından,,keep %1$s (filled in by Flow)
 %d min left,%d dk kaldı,,keep %d (filled in by Flow)
 %d hr left,%d sa kaldı,,keep %d (filled in by Flow)
@@ -1410,6 +1460,24 @@ Photo,Fotoğraf,,short: about 12 letters fit
 After each video,Her videodan sonra,,short: about 22 letters fit
 Every 10 seconds,Her 10 saniyede bir,,short: about 22 letters fit
 Every 30 seconds,30 saniyede bir,,short: about 22 letters fit
+Clear,Açık,,short: about 12 letters fit
+Partly Cloudy,Parçalı bulutlu,,short: about 19 letters fit
+Fog,Sis,,short: about 12 letters fit
+Rain,Yağmur,,short: about 12 letters fit
+Snow,Kar,,short: about 12 letters fit
+Showers,Sağanak,,short: about 13 letters fit
+Storm,Fırtına,,short: about 12 letters fit
+Cloudy,Bulutlu,,short: about 12 letters fit
+Search for a city,Şehir ara,,short: about 23 letters fit
+Use automatic location,Otomatik konum kullan,,short: about 28 letters fit
+Switch to °C,°C'ye geç,,short: about 18 letters fit
+Switch to °F,°F'ye geç,,short: about 18 letters fit
+Weather location,Hava durumu konumu,,short: about 22 letters fit
+City or postal code,Şehir veya posta kodu,,short: about 25 letters fit
+Enter at least two characters,En az iki karakter girin,,
+Searching…,Aranıyor…,,short: about 16 letters fit
+Location search unavailable. Try again.,Konum araması kullanılamıyor. Tekrar deneyin.,,
+No matches. Try a nearby city.,Sonuç yok. Yakın bir şehir deneyin.,,
 Featured needs TV listings,Öne çıkan TV rehberi ister,,
 Featured shows artwork from your apps. Flow needs permission to read your TV listings and will ask Android for it now.,"Öne çıkan, uygulamalarınızdaki görselleri gösterir. Flow'un TV rehberinizi okuma iznine ihtiyacı var ve şimdi Android'den bunu isteyecek.",,
 Choose a Backup,Yedek seçin,,short: about 21 letters fit
