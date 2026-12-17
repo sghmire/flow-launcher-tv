@@ -45,7 +45,10 @@ Thank you to everyone who tests the betas, translates Flow into their language, 
 - **Recents** (double-press Home) and **Control Center** (hold Home)
 - **Search** across apps, shows, and Google TV
 - **Folders**, custom sorting, and app open and close animations
-- **Screen saver, profiles, button mapping** and navigation sounds
+- **Weather on Home**, your local sky with moving rain, snow, clouds and stars
+- **Aerials screen saver**, 19 videos of coasts, cities and Earth
+- **Phone Mouse**, your phone as the TV's trackpad
+- **Profiles, button mapping** and navigation sounds
 - **TV settings in Flow's style**, with more in [Advanced mode](#advanced-mode-shizuku)
 
 ## Screenshots
