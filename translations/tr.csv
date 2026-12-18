@@ -79,6 +79,7 @@ Large Frosted,Büyük buzlu,,short: about 19 letters fit
 Corner,Köşe,,short: about 12 letters fit
 1 min,1 dk,,short: about 12 letters fit
 %d sec,%d sn,,keep %d (filled in by Flow)
+Layout saved,Düzen kaydedildi,,short: about 18 letters fit
 Move cancelled,Taşıma iptal edildi,,short: about 20 letters fit
 %1$s · Profile Settings,%1$s · Profil ayarları,,keep %1$s (filled in by Flow)
 Switching to %1$s… Android takes a few seconds,%1$s kullanıcısına geçiliyor… Android'de bu birkaç saniye sürer,,keep %1$s (filled in by Flow)
@@ -86,6 +87,9 @@ Switching to %1$s… Android takes a few seconds,%1$s kullanıcısına geçiliyo
 Sleep Timer,Uyku zamanlayıcısı,,short: about 17 letters fit
 Weather unavailable,Hava durumu yok,,short: about 25 letters fit
 Weather,Hava durumu,,short: about 13 letters fit
+System,Sistem,,short: about 12 letters fit
+Memory,Bellek,,short: about 12 letters fit
+Storage,Depolama,,short: about 13 letters fit
 Wi-Fi,Wi-Fi,,short: about 12 letters fit
 Not Connected,Bağlı değil,,short: about 19 letters fit
 Ethernet,Ethernet,,short: about 14 letters fit
@@ -98,6 +102,8 @@ Controls,Kontroller,,short: about 14 letters fit
 Profile,Profil,,short: about 13 letters fit
 Add Tile,Kutucuk ekle,,short: about 14 letters fit
 Not Playing,Oynatılmıyor,,short: about 17 letters fit
+No apps yet,Uygulama yok,,short: about 17 letters fit
+Couldn't get the list,Liste alınamadı,,short: about 27 letters fit
 Move,Taşı,,short: about 12 letters fit
 Resize,Boyut,,short: about 12 letters fit
 Remove Tile,Kutucuğu kaldır,,short: about 17 letters fit
@@ -108,7 +114,6 @@ Replace,Değiştir,,short: about 13 letters fit
 Tab is full (max 6 rows),Sekme dolu (en fazla 6 satır),,short: about 30 letters fit
 Not enough room for that size,Bu boyut için yer yok,,
 Use arrows to move · Select to drop · Back to cancel,Taşımak için oklar · Bırakmak için Seç · İptal için Geri,,
-Layout saved,Düzen kaydedildi,,short: about 18 letters fit
 No more tiles available,Başka kutucuk yok,,short: about 29 letters fit
 Add a tile,Kutucuk ekle,,short: about 16 letters fit
 Replace %1$s with,%1$s yerine,,keep %1$s (filled in by Flow)
@@ -142,8 +147,11 @@ Featured picks,Öne çıkanlar,,short: about 20 letters fit
 Next Wallpaper,Sonraki duvar kağıdı,,short: about 20 letters fit
 Shuffle wall,Duvarı karıştır,,short: about 18 letters fit
 Local forecast,Yerel tahmin,,short: about 20 letters fit
+Memory & storage,Bellek ve depolama,,short: about 22 letters fit
 Up Next,Sırada,,short: about 13 letters fit
 Continue watching,İzlemeye devam et,,short: about 23 letters fit
+Flow Apps,Flow Uygulamaları,,short: about 15 letters fit
+Open,Aç,,short: about 12 letters fit
 Now Playing,Şimdi oynatılıyor,,short: about 17 letters fit
 Media & controls,Medya ve kontroller,,short: about 22 letters fit
 Phone Mouse,Telefon faresi,,short: about 17 letters fit
@@ -248,6 +256,7 @@ Rounded,Yuvarlak,,short: about 13 letters fit
 Floating,Yüzen,,short: about 14 letters fit
 Panel,Panel,,short: about 12 letters fit
 Compact,Kompakt,,short: about 13 letters fit
+Squared,Köşeli,,short: about 13 letters fit
 Auto,Otomatik,,short: about 12 letters fit
 Balanced,Dengeli,,short: about 14 letters fit
 Performance,Performans,,short: about 17 letters fit
@@ -474,6 +483,8 @@ Enter a keycode…,Tuş kodu girin…,,short: about 22 letters fit
 Settings Rows,Ayar satırları,,short: about 19 letters fit
 Menus,Menüler,,short: about 12 letters fit
 Dock Corners,Dock köşeleri,,short: about 18 letters fit
+Icons,Simgeler,,short: about 12 letters fit
+Settings Style,Ayar stili,,short: about 20 letters fit
 Reset Layout to Defaults,Düzeni varsayılana sıfırla,,short: about 30 letters fit
 Glass Tint,Cam tonu,,short: about 16 letters fit
 Glass Folders,Cam klasörler,,short: about 19 letters fit
@@ -494,8 +505,6 @@ Region,Bölge,,short: about 12 letters fit
 Use for Top Shelf,Top Shelf için kullan,,short: about 23 letters fit
 Use for Featured,Featured için kullan,,short: about 22 letters fit
 System Default,Sistem varsayılanı,,short: about 20 letters fit
-Couldn't get the list,Liste alınamadı,,short: about 27 letters fit
-No apps yet,Uygulama yok,,short: about 17 letters fit
 Play Store Beta,Play Store Beta,,short: about 21 letters fit
 Version,Sürüm,,short: about 13 letters fit
 Build,Derleme,,short: about 12 letters fit
@@ -686,10 +695,10 @@ Copying your video…,Videonuz kopyalanıyor…,,short: about 25 letters fit
 Setting your wallpaper…,Duvar kağıdınız ayarlanıyor…,,short: about 29 letters fit
 Your wallpaper is set,Duvar kağıdınız ayarlandı,,short: about 27 letters fit
 %1$s does its usual job again,%1$s yine normal işini yapıyor,,keep %1$s (filled in by Flow)
-Sending a key needs Shizuku running,Tuş göndermek için Shizuku'nun çalışıyor olması gerekir,,
 Classic Stage,Klasik Sahne,,short: about 19 letters fit
 Flow like,Flow tarzı,,short: about 15 letters fit
 Wallpaper,Duvar kağıdı,,short: about 15 letters fit
+Sending a key needs Shizuku running,Tuş göndermek için Shizuku'nun çalışıyor olması gerekir,,
 Turn on Flow in Accessibility for this button to open Recent apps,Bu tuşun son uygulamaları açması için Erişilebilirlik'te Flow'u açın,,
 Flow %1$s is available. Select again to install.,Flow %1$s kullanılabilir. Yüklemek için tekrar seçin.,,keep %1$s (filled in by Flow)
 The name on Android's own “Switching to…” screen (“%1$s”),Android'in kendi “Şuna geçiliyor…” ekranındaki ad (“%1$s”),,keep %1$s (filled in by Flow)
@@ -702,18 +711,18 @@ From Photos,Fotoğraflardan,,short: about 17 letters fit
 Photos from Flow Wall,Flow Wall'dan fotoğraflar,,short: about 27 letters fit
 Art from your apps,Uygulama görselleri,,short: about 24 letters fit
 Content access needed,İçerik erişimi gerekir,,short: about 27 letters fit
-Pick photos and videos,Fotoğraf ve video seçin,,short: about 28 letters fit
-Photo and video access needed,Fotoğraf ve video erişimi gerekir,,
-No videos,Video yok,,short: about 15 letters fit
-No photos,Fotoğraf yok,,short: about 15 letters fit
-Video access needed,Video erişimi gerekir,,short: about 25 letters fit
-Photo access needed,Fotoğraf erişimi gerekir,,short: about 25 letters fit
 Your Privacy,Gizliliğiniz,,short: about 18 letters fit
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow sizi izlemez. Analiz, reklam veya hesap yoktur ve sizinle ya da izlediklerinizle ilgili hiçbir şey hiçbir yere gönderilmez. Ayarlarınız bu TV'de kalır.
 
 Flow yalnızca kullandığınız özellikler için çevrimiçi olur: Flow Wall'dan duvar kağıtları, Simple Icons'tan uygulama logoları, uygulamalarınızın yayımladığı görselleri ve (kendi anahtarınızı eklerseniz) TMDB meta verilerini almak için. Bu sunucular TV'nizden yalnızca sıradan bir istek görür, herhangi bir web sitesinin göreceği gibi; fazlasını değil.",,keep the line breaks
+Pick photos and videos,Fotoğraf ve video seçin,,short: about 28 letters fit
+Photo and video access needed,Fotoğraf ve video erişimi gerekir,,
+No videos,Video yok,,short: about 15 letters fit
+No photos,Fotoğraf yok,,short: about 15 letters fit
+Video access needed,Video erişimi gerekir,,short: about 25 letters fit
+Photo access needed,Fotoğraf erişimi gerekir,,short: about 25 letters fit
 Choose photos and videos,Fotoğraf ve video seçin,,short: about 30 letters fit
 Choose a video,Bir video seçin,,short: about 20 letters fit
 Choose a photo,Bir fotoğraf seçin,,short: about 20 letters fit
@@ -1133,7 +1142,6 @@ Keep This Resolution,Bu çözünürlüğü koru,,short: about 26 letters fit
 Go Back,Geri dön,,short: about 13 letters fit
 %1$d s,%1$d sn,,keep %1$d (filled in by Flow)
 Not installed,Yüklü değil,,short: about 19 letters fit
-Open,Aç,,short: about 12 letters fit
 Clear Cache,Önbelleği temizle,,short: about 17 letters fit
 Couldn't clear the cache,Önbellek temizlenemedi,,short: about 30 letters fit
 Cleared %1$s's cache,%1$s önbelleği temizlendi,,keep %1$s (filled in by Flow)
@@ -1166,9 +1174,7 @@ Android,Android,,short: about 13 letters fit
 SOFTWARE,YAZILIM,,short: about 14 letters fit
 Security Update,Güvenlik güncellemesi,,short: about 21 letters fit
 Kernel,Çekirdek,,short: about 12 letters fit
-Memory,Bellek,,short: about 12 letters fit
 HARDWARE,DONANIM,,short: about 14 letters fit
-Storage,Depolama,,short: about 13 letters fit
 %1$s free of %2$s,%2$s içinde %1$s boş,,keep %1$s %2$s (filled in by Flow)
 Up For,Açık süre,,short: about 12 letters fit
 1 day,1 gün,,short: about 12 letters fit
@@ -1361,7 +1367,6 @@ Video and Audio,Video ve ses,,short: about 21 letters fit
 Screen Saver,Ekran koruyucu,,short: about 18 letters fit
 Network,Ağ,,short: about 13 letters fit
 Remotes and Devices,Kumandalar ve cihazlar,,short: about 25 letters fit
-System,Sistem,,short: about 12 letters fit
 Start after,Başlama süresi,,short: about 17 letters fit
 Sleep after,Uyku süresi,,short: about 17 letters fit
 Match frame rate,Kare hızını eşle,,short: about 22 letters fit
@@ -1599,15 +1604,13 @@ Set up Shizuku,Shizuku'yu kur,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,Flow'un kendi videosu. Bu TV hareketsiz karesini gösterir; Yüksek kalite efektleriyle oynar.,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.","Flow Wall'dan birkaç saatte bir yeni fotoğraf: doğa, şehirler, sanat ve uzay.",,
 Art from your apps: the shows and movies they suggest.,Uygulamalarınızdan görseller: önerdikleri diziler ve filmler.,,
-Weather on Home,Ana ekranda hava,,short: about 21 letters fit
-"The new Weather app fills Home with moving rain, snow, clouds and stars.","Yeni Hava durumu uygulaması Ana ekranı gökyüzünüzle doldurur: hareketli yağmur, kar, bulutlar ve yıldızlar.",,
-New Aerials,Yeni Aerials,,short: about 17 letters fit
-"19 new screen saver videos: coasts, cities and Earth. Up switches savers.","19 yeni ekran koruyucu videosu: kıyılar, şehirler ve Dünya. Değiştirmek için oynarken Yukarı'ya basın.",,
-Modern System Font,Modern yazı tipi,,short: about 24 letters fit
-"Switch between Default and Modern typography across Home, Settings, and clocks.","Ana ekran, Ayarlar ve saatlerde varsayılan ile modern yazı tipi arasında geçiş yapın.",,
-Phone Mouse Trackpad,Telefonla fare,,short: about 26 letters fit
-Use your phone over Wi-Fi as a smooth TV trackpad from Control Center.,Telefonunuzu Wi-Fi üzerinden Kontrol Merkezi'nden akıcı bir TV dokunmatik yüzeyi olarak kullanın.,,
-Clock Pill Audio Bars,Saatte ses çubukları,,short: about 27 letters fit
-"Animated bars by the clock as audio plays, or Mix to peek at the track.",Saatin yanında hareketli ses çubuklarını görün veya Karışım ile çalan parçaya göz atın.,,
+Rounder Dock and Tiles,Daha yuvarlak Dock ve kutular,,short: about 28 letters fit
+"Softer corners, a thinner rim that no longer sparkles, and richer Icon Depth.","Daha yumuşak köşeler, artık parlamayan ince bir kenar ve daha zengin simge derinliği.",,
+Squared Icons,Köşeli simgeler,,short: about 19 letters fit
+Layout adds larger Squared icons and a Settings Style of its own.,"Yerleşim, daha büyük köşeli simgeler ve ayrı bir ayar stili ekliyor.",,
+More for Control Center,Kontrol Merkezi'nde daha fazlası,,short: about 29 letters fit
+"A System tile for memory and storage, Flow Apps, and a wide Up Next.","Bellek ve depolama için Sistem kutusu, Flow Uygulamaları ve geniş Sırada.",,
+Smoother Glass,Daha akıcı cam,,short: about 20 letters fit
+"Frosted Glass slides more smoothly, and Now Playing minimizes like a genie.","Buzlu Cam daha akıcı kayıyor, Şimdi oynatılıyor da bir cin gibi küçülüyor.",,
 Invalid Xtream username or password,Geçersiz Xtream kullanıcı adı veya şifresi,,
 Account status: %1$s,Hesap durumu: %1$s,,keep %1$s (filled in by Flow)

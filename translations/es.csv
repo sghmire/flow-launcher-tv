@@ -79,6 +79,7 @@ Large Frosted,Grande esmerilado,,short: about 19 letters fit
 Corner,Esquina,,short: about 12 letters fit
 1 min,1 min,,short: about 12 letters fit
 %d sec,%d s,,keep %d (filled in by Flow)
+Layout saved,Diseño guardado,,short: about 18 letters fit
 Move cancelled,Movimiento cancelado,,short: about 20 letters fit
 %1$s · Profile Settings,%1$s · Ajustes del perfil,,keep %1$s (filled in by Flow)
 Switching to %1$s… Android takes a few seconds,Cambiando a %1$s… Android tarda unos segundos,,keep %1$s (filled in by Flow)
@@ -86,6 +87,9 @@ Switching to %1$s… Android takes a few seconds,Cambiando a %1$s… Android tar
 Sleep Timer,Temporizador,,short: about 17 letters fit
 Weather unavailable,Tiempo no disponible,,short: about 25 letters fit
 Weather,Tiempo,,short: about 13 letters fit
+System,Sistema,,short: about 12 letters fit
+Memory,Memoria,,short: about 12 letters fit
+Storage,Almacenamiento,,short: about 13 letters fit
 Wi-Fi,Wi-Fi,,short: about 12 letters fit
 Not Connected,Sin conexión,,short: about 19 letters fit
 Ethernet,Ethernet,,short: about 14 letters fit
@@ -98,6 +102,8 @@ Controls,Controles,,short: about 14 letters fit
 Profile,Perfil,,short: about 13 letters fit
 Add Tile,Añadir mosaico,,short: about 14 letters fit
 Not Playing,Sin reproducción,,short: about 17 letters fit
+No apps yet,Aún no hay apps,,short: about 17 letters fit
+Couldn't get the list,No se pudo obtener la lista,,short: about 27 letters fit
 Move,Mover,,short: about 12 letters fit
 Resize,Tamaño,,short: about 12 letters fit
 Remove Tile,Quitar mosaico,,short: about 17 letters fit
@@ -108,7 +114,6 @@ Replace,Reemplazar,,short: about 13 letters fit
 Tab is full (max 6 rows),Pestaña llena (máx. 6 filas),,short: about 30 letters fit
 Not enough room for that size,No hay espacio para ese tamaño,,
 Use arrows to move · Select to drop · Back to cancel,Flechas para mover · Seleccionar para soltar · Atrás para cancelar,,
-Layout saved,Diseño guardado,,short: about 18 letters fit
 No more tiles available,No hay más mosaicos,,short: about 29 letters fit
 Add a tile,Añadir un mosaico,,short: about 16 letters fit
 Replace %1$s with,Reemplazar %1$s por,,keep %1$s (filled in by Flow)
@@ -142,8 +147,11 @@ Featured picks,Destacados,,short: about 20 letters fit
 Next Wallpaper,Siguiente fondo,,short: about 20 letters fit
 Shuffle wall,Mezclar muro,,short: about 18 letters fit
 Local forecast,Previsión local,,short: about 20 letters fit
+Memory & storage,Memoria y almacenamiento,,short: about 22 letters fit
 Up Next,A continuación,,short: about 13 letters fit
 Continue watching,Seguir viendo,,short: about 23 letters fit
+Flow Apps,Apps de Flow,,short: about 15 letters fit
+Open,Abrir,,short: about 12 letters fit
 Now Playing,Reproduciendo,,short: about 17 letters fit
 Media & controls,Multimedia y control,,short: about 22 letters fit
 Phone Mouse,Ratón móvil,,short: about 17 letters fit
@@ -248,6 +256,7 @@ Rounded,Redondeado,,short: about 13 letters fit
 Floating,Flotante,,short: about 14 letters fit
 Panel,Panel,,short: about 12 letters fit
 Compact,Compacto,,short: about 13 letters fit
+Squared,Cuadrados,,short: about 13 letters fit
 Auto,Auto,,short: about 12 letters fit
 Balanced,Equilibrado,,short: about 14 letters fit
 Performance,Rendimiento,,short: about 17 letters fit
@@ -474,6 +483,8 @@ Enter a keycode…,Introducir código…,,short: about 22 letters fit
 Settings Rows,Filas de ajustes,,short: about 19 letters fit
 Menus,Menús,,short: about 12 letters fit
 Dock Corners,Esquinas del Dock,,short: about 18 letters fit
+Icons,Iconos,,short: about 12 letters fit
+Settings Style,Estilo de ajustes,,short: about 20 letters fit
 Reset Layout to Defaults,Restablecer diseño,,short: about 30 letters fit
 Glass Tint,Tinte del cristal,,short: about 16 letters fit
 Glass Folders,Carpetas de cristal,,short: about 19 letters fit
@@ -494,8 +505,6 @@ Region,Región,,short: about 12 letters fit
 Use for Top Shelf,Usar en Top Shelf,,short: about 23 letters fit
 Use for Featured,Usar en Featured,,short: about 22 letters fit
 System Default,Predet. del sistema,,short: about 20 letters fit
-Couldn't get the list,No se pudo obtener la lista,,short: about 27 letters fit
-No apps yet,Aún no hay apps,,short: about 17 letters fit
 Play Store Beta,Beta de Play Store,,short: about 21 letters fit
 Version,Versión,,short: about 13 letters fit
 Build,Compilación,,short: about 12 letters fit
@@ -686,10 +695,10 @@ Copying your video…,Copiando tu vídeo…,,short: about 25 letters fit
 Setting your wallpaper…,Aplicando tu fondo…,,short: about 29 letters fit
 Your wallpaper is set,Fondo aplicado,,short: about 27 letters fit
 %1$s does its usual job again,%1$s vuelve a su función habitual,,keep %1$s (filled in by Flow)
-Sending a key needs Shizuku running,Enviar una tecla requiere tener Shizuku activo,,
 Classic Stage,Escenario clásico,,short: about 19 letters fit
 Flow like,Estilo Flow,,short: about 15 letters fit
 Wallpaper,Fondo,,short: about 15 letters fit
+Sending a key needs Shizuku running,Enviar una tecla requiere tener Shizuku activo,,
 Turn on Flow in Accessibility for this button to open Recent apps,Activa Flow en Accesibilidad para que este botón abra Apps recientes,,
 Flow %1$s is available. Select again to install.,Flow %1$s está disponible. Selecciona de nuevo para instalar.,,keep %1$s (filled in by Flow)
 The name on Android's own “Switching to…” screen (“%1$s”),El nombre en la pantalla «Cambiando a…» de Android («%1$s»),,keep %1$s (filled in by Flow)
@@ -702,18 +711,18 @@ From Photos,Desde Fotos,,short: about 17 letters fit
 Photos from Flow Wall,Fotos de Flow Wall,,short: about 27 letters fit
 Art from your apps,Arte de tus apps,,short: about 24 letters fit
 Content access needed,Requiere acceso al contenido,,short: about 27 letters fit
-Pick photos and videos,Elegir fotos y vídeos,,short: about 28 letters fit
-Photo and video access needed,Requiere acceso a fotos y vídeos,,
-No videos,Sin vídeos,,short: about 15 letters fit
-No photos,Sin fotos,,short: about 15 letters fit
-Video access needed,Requiere acceso a vídeos,,short: about 25 letters fit
-Photo access needed,Requiere acceso a fotos,,short: about 25 letters fit
 Your Privacy,Tu privacidad,,short: about 18 letters fit
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow no te rastrea. No hay analíticas, anuncios ni cuentas, y nada sobre ti o lo que ves se envía a ninguna parte. Tus ajustes permanecen en este TV.
 
 Flow solo se conecta a internet para las funciones que usas: obtener fondos en Flow Wall, iconos de Simple Icons, el arte que publican tus apps y (si añades tu propia clave) metadatos de TMDB. Esos servidores ven una petición normal desde tu TV, como cualquier sitio web, y nada más.",,keep the line breaks
+Pick photos and videos,Elegir fotos y vídeos,,short: about 28 letters fit
+Photo and video access needed,Requiere acceso a fotos y vídeos,,
+No videos,Sin vídeos,,short: about 15 letters fit
+No photos,Sin fotos,,short: about 15 letters fit
+Video access needed,Requiere acceso a vídeos,,short: about 25 letters fit
+Photo access needed,Requiere acceso a fotos,,short: about 25 letters fit
 Choose photos and videos,Elegir fotos y vídeos,,short: about 30 letters fit
 Choose a video,Elegir un vídeo,,short: about 20 letters fit
 Choose a photo,Elegir una foto,,short: about 20 letters fit
@@ -1133,7 +1142,6 @@ Keep This Resolution,Mantener resolución,,short: about 26 letters fit
 Go Back,Volver,,short: about 13 letters fit
 %1$d s,%1$d s,,keep %1$d (filled in by Flow)
 Not installed,No instalada,,short: about 19 letters fit
-Open,Abrir,,short: about 12 letters fit
 Clear Cache,Borrar caché,,short: about 17 letters fit
 Couldn't clear the cache,No se pudo borrar la caché,,short: about 30 letters fit
 Cleared %1$s's cache,Caché de %1$s borrada,,keep %1$s (filled in by Flow)
@@ -1166,9 +1174,7 @@ Android,Android,,short: about 13 letters fit
 SOFTWARE,SOFTWARE,,short: about 14 letters fit
 Security Update,Parche seguridad,,short: about 21 letters fit
 Kernel,Kernel,,short: about 12 letters fit
-Memory,Memoria,,short: about 12 letters fit
 HARDWARE,HARDWARE,,short: about 14 letters fit
-Storage,Almacenamiento,,short: about 13 letters fit
 %1$s free of %2$s,%1$s libres de %2$s,,keep %1$s %2$s (filled in by Flow)
 Up For,Activo,,short: about 12 letters fit
 1 day,1 día,,short: about 12 letters fit
@@ -1361,7 +1367,6 @@ Video and Audio,Vídeo y audio,,short: about 21 letters fit
 Screen Saver,Salvapantallas,,short: about 18 letters fit
 Network,Red,,short: about 13 letters fit
 Remotes and Devices,Mandos y dispositivos,,short: about 25 letters fit
-System,Sistema,,short: about 12 letters fit
 Start after,Iniciar tras,,short: about 17 letters fit
 Sleep after,Suspender tras,,short: about 17 letters fit
 Match frame rate,Igualar fotogramas,,short: about 22 letters fit
@@ -1599,15 +1604,13 @@ Set up Shizuku,Configurar Shizuku,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,El vídeo propio de Flow. Este televisor muestra su imagen fija; se reproduce con efectos de Alta calidad.,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.","Una foto nueva cada pocas horas de Flow Wall: naturaleza, ciudades, arte y espacio.",,
 Art from your apps: the shows and movies they suggest.,Imágenes de tus apps: las series y películas que sugieren.,,
-Weather on Home,El tiempo en Inicio,,short: about 21 letters fit
-"The new Weather app fills Home with moving rain, snow, clouds and stars.","La nueva app Tiempo llena Inicio con tu cielo: lluvia, nieve, nubes y estrellas en movimiento.",,
-New Aerials,Nuevos Aerials,,short: about 17 letters fit
-"19 new screen saver videos: coasts, cities and Earth. Up switches savers.","19 vídeos nuevos de salvapantallas: costas, ciudades y la Tierra. Pulsa Arriba para cambiar al momento.",,
-Modern System Font,Fuente moderna,,short: about 24 letters fit
-"Switch between Default and Modern typography across Home, Settings, and clocks.","Cambia entre la fuente predeterminada y la moderna en Inicio, Ajustes y relojes.",,
-Phone Mouse Trackpad,Tu móvil como ratón,,short: about 26 letters fit
-Use your phone over Wi-Fi as a smooth TV trackpad from Control Center.,Usa el móvil por Wi-Fi como un panel táctil fluido para el TV desde el Centro de control.,,
-Clock Pill Audio Bars,Barras de audio en el reloj,,short: about 27 letters fit
-"Animated bars by the clock as audio plays, or Mix to peek at the track.","Mira barras de audio animadas junto al reloj, o usa Mezcla para ver también la pista actual.",,
+Rounder Dock and Tiles,Dock y mosaicos más redondos,,short: about 28 letters fit
+"Softer corners, a thinner rim that no longer sparkles, and richer Icon Depth.","Esquinas más suaves, un borde más fino que ya no destella y más relieve de iconos.",,
+Squared Icons,Iconos cuadrados,,short: about 19 letters fit
+Layout adds larger Squared icons and a Settings Style of its own.,Diseño añade iconos cuadrados más grandes y un estilo de ajustes propio.,,
+More for Control Center,Más en el Centro de control,,short: about 29 letters fit
+"A System tile for memory and storage, Flow Apps, and a wide Up Next.","Un mosaico Sistema con memoria y almacenamiento, Apps de Flow y A continuación ancho.",,
+Smoother Glass,Cristal más fluido,,short: about 20 letters fit
+"Frosted Glass slides more smoothly, and Now Playing minimizes like a genie.",El cristal esmerilado se desliza con más fluidez y Reproduciendo se minimiza como un genio.,,
 Invalid Xtream username or password,Usuario o contraseña de Xtream no válidos,,
 Account status: %1$s,Estado de la cuenta: %1$s,,keep %1$s (filled in by Flow)

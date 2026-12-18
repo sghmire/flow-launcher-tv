@@ -79,6 +79,7 @@ Large Frosted,,,short: about 19 letters fit
 Corner,,,short: about 12 letters fit
 1 min,,,short: about 12 letters fit
 %d sec,,,keep %d (filled in by Flow)
+Layout saved,,,short: about 18 letters fit
 Move cancelled,,,short: about 20 letters fit
 %1$s · Profile Settings,,,keep %1$s (filled in by Flow)
 Switching to %1$s… Android takes a few seconds,,,keep %1$s (filled in by Flow)
@@ -86,6 +87,9 @@ Switching to %1$s… Android takes a few seconds,,,keep %1$s (filled in by Flow)
 Sleep Timer,,,short: about 17 letters fit
 Weather unavailable,,,short: about 25 letters fit
 Weather,,,short: about 13 letters fit
+System,,,short: about 12 letters fit
+Memory,,,short: about 12 letters fit
+Storage,,,short: about 13 letters fit
 Wi-Fi,,,short: about 12 letters fit
 Not Connected,,,short: about 19 letters fit
 Ethernet,,,short: about 14 letters fit
@@ -98,6 +102,8 @@ Controls,,,short: about 14 letters fit
 Profile,,,short: about 13 letters fit
 Add Tile,,,short: about 14 letters fit
 Not Playing,,,short: about 17 letters fit
+No apps yet,,,short: about 17 letters fit
+Couldn't get the list,,,short: about 27 letters fit
 Move,,,short: about 12 letters fit
 Resize,,,short: about 12 letters fit
 Remove Tile,,,short: about 17 letters fit
@@ -108,7 +114,6 @@ Replace,,,short: about 13 letters fit
 Tab is full (max 6 rows),,,short: about 30 letters fit
 Not enough room for that size,,,
 Use arrows to move · Select to drop · Back to cancel,,,
-Layout saved,,,short: about 18 letters fit
 No more tiles available,,,short: about 29 letters fit
 Add a tile,,,short: about 16 letters fit
 Replace %1$s with,,,keep %1$s (filled in by Flow)
@@ -142,8 +147,11 @@ Featured picks,,,short: about 20 letters fit
 Next Wallpaper,,,short: about 20 letters fit
 Shuffle wall,,,short: about 18 letters fit
 Local forecast,,,short: about 20 letters fit
+Memory & storage,,,short: about 22 letters fit
 Up Next,,,short: about 13 letters fit
 Continue watching,,,short: about 23 letters fit
+Flow Apps,,,short: about 15 letters fit
+Open,,,short: about 12 letters fit
 Now Playing,,,short: about 17 letters fit
 Media & controls,,,short: about 22 letters fit
 Phone Mouse,,,short: about 17 letters fit
@@ -248,6 +256,7 @@ Rounded,,,short: about 13 letters fit
 Floating,,,short: about 14 letters fit
 Panel,,,short: about 12 letters fit
 Compact,,,short: about 13 letters fit
+Squared,,,short: about 13 letters fit
 Auto,,,short: about 12 letters fit
 Balanced,,,short: about 14 letters fit
 Performance,,,short: about 17 letters fit
@@ -474,6 +483,8 @@ Enter a keycode…,,,short: about 22 letters fit
 Settings Rows,,,short: about 19 letters fit
 Menus,,,short: about 12 letters fit
 Dock Corners,,,short: about 18 letters fit
+Icons,,,short: about 12 letters fit
+Settings Style,,,short: about 20 letters fit
 Reset Layout to Defaults,,,short: about 30 letters fit
 Glass Tint,,,short: about 16 letters fit
 Glass Folders,,,short: about 19 letters fit
@@ -494,8 +505,6 @@ Region,,,short: about 12 letters fit
 Use for Top Shelf,,,short: about 23 letters fit
 Use for Featured,,,short: about 22 letters fit
 System Default,,,short: about 20 letters fit
-Couldn't get the list,,,short: about 27 letters fit
-No apps yet,,,short: about 17 letters fit
 Play Store Beta,,,short: about 21 letters fit
 Version,,,short: about 13 letters fit
 Build,,,short: about 12 letters fit
@@ -685,10 +694,10 @@ Copying your video…,,,short: about 25 letters fit
 Setting your wallpaper…,,,short: about 29 letters fit
 Your wallpaper is set,,,short: about 27 letters fit
 %1$s does its usual job again,,,keep %1$s (filled in by Flow)
-Sending a key needs Shizuku running,,,
 Classic Stage,,,short: about 19 letters fit
 Flow like,,,short: about 15 letters fit
 Wallpaper,,,short: about 15 letters fit
+Sending a key needs Shizuku running,,,
 Turn on Flow in Accessibility for this button to open Recent apps,,,
 Flow %1$s is available. Select again to install.,,,keep %1$s (filled in by Flow)
 The name on Android's own “Switching to…” screen (“%1$s”),,,keep %1$s (filled in by Flow)
@@ -701,16 +710,16 @@ From Photos,,,short: about 17 letters fit
 Photos from Flow Wall,,,short: about 27 letters fit
 Art from your apps,,,short: about 24 letters fit
 Content access needed,,,short: about 27 letters fit
+Your Privacy,,,short: about 18 letters fit
+"Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
+
+Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.",,,keep the line breaks
 Pick photos and videos,,,short: about 28 letters fit
 Photo and video access needed,,,
 No videos,,,short: about 15 letters fit
 No photos,,,short: about 15 letters fit
 Video access needed,,,short: about 25 letters fit
 Photo access needed,,,short: about 25 letters fit
-Your Privacy,,,short: about 18 letters fit
-"Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
-
-Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.",,,keep the line breaks
 Choose photos and videos,,,short: about 30 letters fit
 Choose a video,,,short: about 20 letters fit
 Choose a photo,,,short: about 20 letters fit
@@ -1120,7 +1129,6 @@ Keep This Resolution,,,short: about 26 letters fit
 Go Back,,,short: about 13 letters fit
 %1$d s,,,keep %1$d (filled in by Flow)
 Not installed,,,short: about 19 letters fit
-Open,,,short: about 12 letters fit
 Clear Cache,,,short: about 17 letters fit
 Couldn't clear the cache,,,short: about 30 letters fit
 Cleared %1$s's cache,,,keep %1$s (filled in by Flow)
@@ -1153,9 +1161,7 @@ Android,,,short: about 13 letters fit
 SOFTWARE,,,short: about 14 letters fit
 Security Update,,,short: about 21 letters fit
 Kernel,,,short: about 12 letters fit
-Memory,,,short: about 12 letters fit
 HARDWARE,,,short: about 14 letters fit
-Storage,,,short: about 13 letters fit
 %1$s free of %2$s,,,keep %1$s %2$s (filled in by Flow)
 Up For,,,short: about 12 letters fit
 1 day,,,short: about 12 letters fit
@@ -1348,7 +1354,6 @@ Video and Audio,,,short: about 21 letters fit
 Screen Saver,,,short: about 18 letters fit
 Network,,,short: about 13 letters fit
 Remotes and Devices,,,short: about 25 letters fit
-System,,,short: about 12 letters fit
 Start after,,,short: about 17 letters fit
 Sleep after,,,short: about 17 letters fit
 Match frame rate,,,short: about 22 letters fit
@@ -1583,15 +1588,13 @@ Set up Shizuku,,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.",,,
 Art from your apps: the shows and movies they suggest.,,,
-Weather on Home,,,short: about 21 letters fit
-"The new Weather app fills Home with moving rain, snow, clouds and stars.",,,
-New Aerials,,,short: about 17 letters fit
-"19 new screen saver videos: coasts, cities and Earth. Up switches savers.",,,
-Modern System Font,,,short: about 24 letters fit
-"Switch between Default and Modern typography across Home, Settings, and clocks.",,,
-Phone Mouse Trackpad,,,short: about 26 letters fit
-Use your phone over Wi-Fi as a smooth TV trackpad from Control Center.,,,
-Clock Pill Audio Bars,,,short: about 27 letters fit
-"Animated bars by the clock as audio plays, or Mix to peek at the track.",,,
+Rounder Dock and Tiles,,,short: about 28 letters fit
+"Softer corners, a thinner rim that no longer sparkles, and richer Icon Depth.",,,
+Squared Icons,,,short: about 19 letters fit
+Layout adds larger Squared icons and a Settings Style of its own.,,,
+More for Control Center,,,short: about 29 letters fit
+"A System tile for memory and storage, Flow Apps, and a wide Up Next.",,,
+Smoother Glass,,,short: about 20 letters fit
+"Frosted Glass slides more smoothly, and Now Playing minimizes like a genie.",,,
 Invalid Xtream username or password,,,
 Account status: %1$s,,,keep %1$s (filled in by Flow)

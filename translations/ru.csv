@@ -79,6 +79,7 @@ Large Frosted,Крупные матовые,,short: about 19 letters fit
 Corner,В углу,,short: about 12 letters fit
 1 min,1 мин,,short: about 12 letters fit
 %d sec,%d с,,keep %d (filled in by Flow)
+Layout saved,Макет сохранён,,short: about 18 letters fit
 Move cancelled,Перемещение отменено,,short: about 20 letters fit
 %1$s · Profile Settings,%1$s · Настройки профиля,,keep %1$s (filled in by Flow)
 Switching to %1$s… Android takes a few seconds,Переключение на %1$s… Это займёт несколько секунд,,keep %1$s (filled in by Flow)
@@ -86,6 +87,9 @@ Switching to %1$s… Android takes a few seconds,Переключение на %
 Sleep Timer,Таймер сна,,short: about 17 letters fit
 Weather unavailable,Погода недоступна,,short: about 25 letters fit
 Weather,Погода,,short: about 13 letters fit
+System,Система,,short: about 12 letters fit
+Memory,Память,,short: about 12 letters fit
+Storage,Хранилище,,short: about 13 letters fit
 Wi-Fi,Wi-Fi,,short: about 12 letters fit
 Not Connected,Не подключено,,short: about 19 letters fit
 Ethernet,Ethernet,,short: about 14 letters fit
@@ -98,6 +102,8 @@ Controls,Управление,,short: about 14 letters fit
 Profile,Профиль,,short: about 13 letters fit
 Add Tile,Добавить плитку,,short: about 14 letters fit
 Not Playing,Не воспроизводится,,short: about 17 letters fit
+No apps yet,Пока нет приложений,,short: about 17 letters fit
+Couldn't get the list,Не удалось получить список,,short: about 27 letters fit
 Move,Переместить,,short: about 12 letters fit
 Resize,Размер,,short: about 12 letters fit
 Remove Tile,Убрать плитку,,short: about 17 letters fit
@@ -108,7 +114,6 @@ Replace,Заменить,,short: about 13 letters fit
 Tab is full (max 6 rows),Вкладка заполнена (макс. 6 рядов),,short: about 30 letters fit
 Not enough room for that size,Недостаточно места для этого размера,,
 Use arrows to move · Select to drop · Back to cancel,Стрелки — переместить · Выбор — оставить · Назад — отмена,,
-Layout saved,Макет сохранён,,short: about 18 letters fit
 No more tiles available,Больше нет плиток,,short: about 29 letters fit
 Add a tile,Добавить плитку,,short: about 16 letters fit
 Replace %1$s with,Заменить %1$s на,,keep %1$s (filled in by Flow)
@@ -142,8 +147,11 @@ Featured picks,Подборка,,short: about 20 letters fit
 Next Wallpaper,Следующие обои,,short: about 20 letters fit
 Shuffle wall,Перемешать стену,,short: about 18 letters fit
 Local forecast,Местный прогноз,,short: about 20 letters fit
+Memory & storage,Память и хранилище,,short: about 22 letters fit
 Up Next,Далее,,short: about 13 letters fit
 Continue watching,Продолжить просмотр,,short: about 23 letters fit
+Flow Apps,Приложения Flow,,short: about 15 letters fit
+Open,Открыть,,short: about 12 letters fit
 Now Playing,Сейчас играет,,short: about 17 letters fit
 Media & controls,Медиа и управление,,short: about 22 letters fit
 Phone Mouse,Телефон-мышь,,short: about 17 letters fit
@@ -248,6 +256,7 @@ Rounded,С закруглением,,short: about 13 letters fit
 Floating,Плавающий,,short: about 14 letters fit
 Panel,Панель,,short: about 12 letters fit
 Compact,Компактный,,short: about 13 letters fit
+Squared,Квадратные,,short: about 13 letters fit
 Auto,Авто,,short: about 12 letters fit
 Balanced,Сбалансированный,,short: about 14 letters fit
 Performance,Производительность,,short: about 17 letters fit
@@ -474,6 +483,8 @@ Enter a keycode…,Ввести код клавиши…,,short: about 22 letter
 Settings Rows,Строки настроек,,short: about 19 letters fit
 Menus,Меню,,short: about 12 letters fit
 Dock Corners,Скругления дока,,short: about 18 letters fit
+Icons,Значки,,short: about 12 letters fit
+Settings Style,Стиль настроек,,short: about 20 letters fit
 Reset Layout to Defaults,Сбросить раскладку,,short: about 30 letters fit
 Glass Tint,Оттенок стекла,,short: about 16 letters fit
 Glass Folders,Стеклянные папки,,short: about 19 letters fit
@@ -494,8 +505,6 @@ Region,Регион,,short: about 12 letters fit
 Use for Top Shelf,Для Top Shelf,,short: about 23 letters fit
 Use for Featured,Для Featured,,short: about 22 letters fit
 System Default,По умолчанию (системный),,short: about 20 letters fit
-Couldn't get the list,Не удалось получить список,,short: about 27 letters fit
-No apps yet,Пока нет приложений,,short: about 17 letters fit
 Play Store Beta,Бета в Play Store,,short: about 21 letters fit
 Version,Версия,,short: about 13 letters fit
 Build,Сборка,,short: about 12 letters fit
@@ -686,10 +695,10 @@ Copying your video…,Копирование видео…,,short: about 25 lett
 Setting your wallpaper…,Установка обоев…,,short: about 29 letters fit
 Your wallpaper is set,Обои установлены,,short: about 27 letters fit
 %1$s does its usual job again,%1$s снова работает как обычно,,keep %1$s (filled in by Flow)
-Sending a key needs Shizuku running,Для отправки нажатия кнопки должен быть запущен Shizuku,,
 Classic Stage,Классическая сцена,,short: about 19 letters fit
 Flow like,В стиле Flow,,short: about 15 letters fit
 Wallpaper,Обои,,short: about 15 letters fit
+Sending a key needs Shizuku running,Для отправки нажатия кнопки должен быть запущен Shizuku,,
 Turn on Flow in Accessibility for this button to open Recent apps,"Включите Flow в разделе «Специальные возможности», чтобы эта кнопка открывала список недавних приложений",,
 Flow %1$s is available. Select again to install.,"Доступна версия Flow %1$s. Выберите ещё раз, чтобы установить её.",,keep %1$s (filled in by Flow)
 The name on Android's own “Switching to…” screen (“%1$s”),Название на системном экране Android «Переключение на…» («%1$s»),,keep %1$s (filled in by Flow)
@@ -702,18 +711,18 @@ From Photos,Из фотографий,,short: about 17 letters fit
 Photos from Flow Wall,Фото из Flow Wall,,short: about 27 letters fit
 Art from your apps,Изображения из ваших приложений,,short: about 24 letters fit
 Content access needed,Требуется доступ к контенту,,short: about 27 letters fit
-Pick photos and videos,Выбрать фото и видео,,short: about 28 letters fit
-Photo and video access needed,Требуется доступ к фото и видео,,
-No videos,Нет видео,,short: about 15 letters fit
-No photos,Нет фотографий,,short: about 15 letters fit
-Video access needed,Требуется доступ к видео,,short: about 25 letters fit
-Photo access needed,Требуется доступ к фото,,short: about 25 letters fit
 Your Privacy,Ваша конфиденциальность,,short: about 18 letters fit
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow не отслеживает вас. Здесь нет аналитики, рекламы или учётных записей; никакие сведения о вас и о том, что вы смотрите, никуда не отправляются. Ваши настройки хранятся на этом телевизоре.
 
 Flow подключается к интернету только для используемых вами функций: для загрузки обоев в Flow Wall, логотипов приложений из Simple Icons, изображений, публикуемых вашими приложениями, и (если вы добавите собственный ключ) метаданных TMDB. Эти серверы получают обычный запрос от вашего телевизора, как при посещении любого сайта, и не более того.",,keep the line breaks
+Pick photos and videos,Выбрать фото и видео,,short: about 28 letters fit
+Photo and video access needed,Требуется доступ к фото и видео,,
+No videos,Нет видео,,short: about 15 letters fit
+No photos,Нет фотографий,,short: about 15 letters fit
+Video access needed,Требуется доступ к видео,,short: about 25 letters fit
+Photo access needed,Требуется доступ к фото,,short: about 25 letters fit
 Choose photos and videos,Выбрать фото и видео,,short: about 30 letters fit
 Choose a video,Выбрать видео,,short: about 20 letters fit
 Choose a photo,Выбрать фотографию,,short: about 20 letters fit
@@ -1133,7 +1142,6 @@ Keep This Resolution,Сохранить это разрешение экрана
 Go Back,Назад,,short: about 13 letters fit
 %1$d s,%1$d с,,keep %1$d (filled in by Flow)
 Not installed,Не установлено,,short: about 19 letters fit
-Open,Открыть,,short: about 12 letters fit
 Clear Cache,Очистить кэш,,short: about 17 letters fit
 Couldn't clear the cache,Не удалось очистить кэш,,short: about 30 letters fit
 Cleared %1$s's cache,Кэш %1$s очищен,,keep %1$s (filled in by Flow)
@@ -1166,9 +1174,7 @@ Android,Android,,short: about 13 letters fit
 SOFTWARE,ПРОГРАММНОЕ ОБЕСПЕЧЕНИЕ,,short: about 14 letters fit
 Security Update,Обновление безопасности,,short: about 21 letters fit
 Kernel,Ядро,,short: about 12 letters fit
-Memory,Память,,short: about 12 letters fit
 HARDWARE,ОБОРУДОВАНИЕ,,short: about 14 letters fit
-Storage,Хранилище,,short: about 13 letters fit
 %1$s free of %2$s,Свободно %1$s из %2$s,,keep %1$s %2$s (filled in by Flow)
 Up For,Время работы,,short: about 12 letters fit
 1 day,1 день,,short: about 12 letters fit
@@ -1361,7 +1367,6 @@ Video and Audio,Видео и звук,,short: about 21 letters fit
 Screen Saver,Заставка,,short: about 18 letters fit
 Network,Сеть,,short: about 13 letters fit
 Remotes and Devices,Пульты и устройства,,short: about 25 letters fit
-System,Система,,short: about 12 letters fit
 Start after,Запуск через,,short: about 17 letters fit
 Sleep after,Переход в сон через,,short: about 17 letters fit
 Match frame rate,Соответствие частоте кадров,,short: about 22 letters fit
@@ -1599,15 +1604,13 @@ Set up Shizuku,Настроить Shizuku,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,Собственное видео Flow. Этот телевизор показывает его кадр; видео играет с эффектами «Высокое качество».,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.","Новое фото каждые несколько часов из Flow Wall: природа, города, искусство и космос.",,
 Art from your apps: the shows and movies they suggest.,"Картинки из ваших приложений: сериалы и фильмы, которые они предлагают.",,
-Weather on Home,Погода на главной,,short: about 21 letters fit
-"The new Weather app fills Home with moving rain, snow, clouds and stars.","Новое приложение «Погода» показывает на главном экране ваше небо: живые дождь, снег, облака и звёзды.",,
-New Aerials,Новые Aerials,,short: about 17 letters fit
-"19 new screen saver videos: coasts, cities and Earth. Up switches savers.","19 новых видео для заставки: побережья, города и Земля. Нажмите «Вверх», чтобы сменить заставку.",,
-Modern System Font,Современный шрифт,,short: about 24 letters fit
-"Switch between Default and Modern typography across Home, Settings, and clocks.","Переключайтесь между стандартным и современным шрифтом на главной, в настройках и часах.",,
-Phone Mouse Trackpad,Телефон как тачпад,,short: about 26 letters fit
-Use your phone over Wi-Fi as a smooth TV trackpad from Control Center.,Используйте телефон по Wi-Fi как плавный тачпад для ТВ из Центра управления.,,
-Clock Pill Audio Bars,Полосы звука у часов,,short: about 27 letters fit
-"Animated bars by the clock as audio plays, or Mix to peek at the track.","Живые полосы звука рядом с часами, а с «Миксом» ещё и текущий трек.",,
+Rounder Dock and Tiles,Более круглые док и плитки,,short: about 28 letters fit
+"Softer corners, a thinner rim that no longer sparkles, and richer Icon Depth.","Мягче углы, тоньше рамка без мерцания и выразительнее глубина значков.",,
+Squared Icons,Квадратные значки,,short: about 19 letters fit
+Layout adds larger Squared icons and a Settings Style of its own.,В «Макете» — крупные квадратные значки и собственный стиль настроек.,,
+More for Control Center,Больше в Центре управления,,short: about 29 letters fit
+"A System tile for memory and storage, Flow Apps, and a wide Up Next.","Плитка «Система» с памятью и хранилищем, Приложения Flow и широкое «Далее».",,
+Smoother Glass,Более плавное стекло,,short: about 20 letters fit
+"Frosted Glass slides more smoothly, and Now Playing minimizes like a genie.","Матовое стекло скользит плавнее, а «Сейчас играет» сворачивается, как джинн.",,
 Invalid Xtream username or password,Неверное имя пользователя или пароль Xtream,,
 Account status: %1$s,Статус аккаунта: %1$s,,keep %1$s (filled in by Flow)
