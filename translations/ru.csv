@@ -236,6 +236,14 @@ Couldn't move all of %1$s,Не удалось полностью перемес�
 Couldn't copy all of %1$s,Не удалось полностью скопировать %1$s,,keep %1$s (filled in by Flow)
 Deleted %1$s,%1$s удалён,,keep %1$s (filled in by Flow)
 Couldn't delete all of %1$s,Не удалось полностью удалить %1$s,,keep %1$s (filled in by Flow)
+Not set up yet,Ещё не настроено,,short: about 20 letters fit
+Connected,Подключено,,short: about 15 letters fit
+Disconnected,Отключено,,short: about 18 letters fit
+Launch failed,Ошибка запуска,,short: about 19 letters fit
+Requested,Запрошено,,short: about 15 letters fit
+Flow appeared,Flow на экране,,short: about 19 letters fit
+Accessibility,Спец. возможности,,short: about 19 letters fit
+Last redirect,Последний переход,,short: about 19 letters fit
 Update to %1$s,Обновить до %1$s,,keep %1$s (filled in by Flow)
 %1$s isn't available to download yet,%1$s пока недоступно для скачивания,,keep %1$s (filled in by Flow)
 "Allow Flow to install apps, then select %1$s again.","Разрешите Flow устанавливать приложения, затем снова выберите %1$s.",,keep %1$s (filled in by Flow)
@@ -256,7 +264,6 @@ Rounded,С закруглением,,short: about 13 letters fit
 Floating,Плавающий,,short: about 14 letters fit
 Panel,Панель,,short: about 12 letters fit
 Compact,Компактный,,short: about 13 letters fit
-Squared,Квадратные,,short: about 13 letters fit
 Auto,Авто,,short: about 12 letters fit
 Balanced,Сбалансированный,,short: about 14 letters fit
 Performance,Производительность,,short: about 17 letters fit
@@ -368,6 +375,7 @@ App name,Название,,short: about 14 letters fit
 Hide %1$s,Скрыть %1$s,,keep %1$s (filled in by Flow)
 Delete App,Удалить приложение,,short: about 16 letters fit
 This app cannot be deleted,Это приложение нельзя удалить,,
+Background,Фон,,short: about 16 letters fit
 Choose Photo…,Выбрать фото…,,short: about 19 letters fit
 Your Photo,Ваше фото,,short: about 16 letters fit
 Rename Folder,Переименовать папку,,short: about 19 letters fit
@@ -425,6 +433,10 @@ Choose Photos & Videos,Выбрать фото и видео,,short: about 28 le
 Open Flow App Info,Открыть информацию о Flow,,short: about 24 letters fit
 Open Accessibility Settings,Открыть настройки специальных возможностей,,
 Status,Статус,,short: about 12 letters fit
+Open Fire TV Home,Открыть главный экран Fire TV,,short: about 23 letters fit
+Home redirect,Кнопка «Домой»,,short: about 19 letters fit
+Auto-restore Accessibility,Автовключение спецвозможностей,,
+Diagnostics,Диагностика,,short: about 17 letters fit
 Welcome Screen,Экран приветствия,,short: about 20 letters fit
 Icon,Значок,,short: about 12 letters fit
 Animated Icon,Анимация значка,,short: about 19 letters fit
@@ -469,7 +481,6 @@ Show For,Показывать для,,short: about 14 letters fit
 Show in Clock Pill,Показывать в пилюле часов,,short: about 24 letters fit
 Layout,Макет,,short: about 12 letters fit
 Immersive,Погружение,,short: about 15 letters fit
-Background,Фон,,short: about 16 letters fit
 Transition,Переход,,short: about 16 letters fit
 Pause Video Wallpaper,Пауза видеообоев,,short: about 27 letters fit
 Clear with Recents,Закрывать с недавними,,short: about 24 letters fit
@@ -483,8 +494,8 @@ Enter a keycode…,Ввести код клавиши…,,short: about 22 letter
 Settings Rows,Строки настроек,,short: about 19 letters fit
 Menus,Меню,,short: about 12 letters fit
 Dock Corners,Скругления дока,,short: about 18 letters fit
-Icons,Значки,,short: about 12 letters fit
 Settings Style,Стиль настроек,,short: about 20 letters fit
+Focus in Light,Фокус в светлой,,short: about 20 letters fit
 Reset Layout to Defaults,Сбросить раскладку,,short: about 30 letters fit
 Glass Tint,Оттенок стекла,,short: about 16 letters fit
 Glass Folders,Стеклянные папки,,short: about 19 letters fit
@@ -573,6 +584,7 @@ VERSION,ВЕРСИЯ,,short: about 13 letters fit
 MADE BY,РАЗРАБОТЧИК,,short: about 13 letters fit
 GOOD TO KNOW,ПОЛЕЗНО ЗНАТЬ,,short: about 18 letters fit
 STATUS,СТАТУС,,short: about 12 letters fit
+FIRE TV,FIRE TV,,short: about 13 letters fit
 SURFACE MATERIAL,МАТЕРИАЛ ПОВЕРХНОСТИ,,short: about 22 letters fit
 LAYOUT,РАСКЛАДКА,,short: about 12 letters fit
 TINT & FOLDERS,ОТТЕНОК И ПАПКИ,,short: about 20 letters fit
@@ -581,7 +593,6 @@ BUTTONS,КНОПКИ,,short: about 13 letters fit
 1 Page,1 страница,,short: about 12 letters fit
 %d Pages,%d стр.,,keep %d (filled in by Flow)
 Home opens Flow,Кнопка Home открывает Flow,,short: about 21 letters fit
-Not set up yet,Ещё не настроено,,short: about 20 letters fit
 Set,Задать,,short: about 12 letters fit
 Not set,Не задано,,short: about 13 letters fit
 Kids,Детские,,short: about 12 letters fit
@@ -601,6 +612,7 @@ Needs Android 12,Нужен Android 12,,short: about 22 letters fit
 Bends light,Преломляет свет,,short: about 17 letters fit
 Softer behind,Более мягкий фон,,short: about 19 letters fit
 Experimental · Live,Экспериментально · В реальном времени,,short: about 25 letters fit
+White,Белый,,short: about 12 letters fit
 Automatic (%1$s),Автоматически (%1$s),,keep %1$s (filled in by Flow)
 Try again,Повторить попытку,,short: about 15 letters fit
 Unavailable,Недоступно,,short: about 17 letters fit
@@ -674,6 +686,8 @@ Both,Везде,,short: about 12 letters fit
 Flow is already your default launcher,Flow уже выбран в качестве лаунчера по умолчанию,,
 This TV doesn't provide default launcher settings,Этот телевизор не предоставляет настройки лаунчера по умолчанию,,
 Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Не удалось сменить лаунчер по умолчанию. Попробуйте открыть «Настройки Android → Приложения → Приложения по умолчанию».,,
+ADB grant required,Нужен доступ через ADB,,short: about 24 letters fit
+Fire TV Home is unavailable,Главный экран Fire TV недоступен,,
 Accessibility settings are unavailable,Настройки специальных возможностей недоступны,,
 Couldn't give %1$s,Не удалось предоставить разрешение %1$s,,keep %1$s (filled in by Flow)
 Couldn't take away %1$s,Не удалось отозвать разрешение %1$s,,keep %1$s (filled in by Flow)
@@ -691,13 +705,13 @@ None,Нет,,short: about 12 letters fit
 Setting Top Shelf photo…,Установка фото панели…,,short: about 30 letters fit
 This photo couldn't be opened,Не удалось открыть эту фотографию,,
 Top Shelf photo is set,Фото панели выбрано,,short: about 28 letters fit
+Classic Stage,Классическая сцена,,short: about 19 letters fit
+Flow like,В стиле Flow,,short: about 15 letters fit
+Wallpaper,Обои,,short: about 15 letters fit
 Copying your video…,Копирование видео…,,short: about 25 letters fit
 Setting your wallpaper…,Установка обоев…,,short: about 29 letters fit
 Your wallpaper is set,Обои установлены,,short: about 27 letters fit
 %1$s does its usual job again,%1$s снова работает как обычно,,keep %1$s (filled in by Flow)
-Classic Stage,Классическая сцена,,short: about 19 letters fit
-Flow like,В стиле Flow,,short: about 15 letters fit
-Wallpaper,Обои,,short: about 15 letters fit
 Sending a key needs Shizuku running,Для отправки нажатия кнопки должен быть запущен Shizuku,,
 Turn on Flow in Accessibility for this button to open Recent apps,"Включите Flow в разделе «Специальные возможности», чтобы эта кнопка открывала список недавних приложений",,
 Flow %1$s is available. Select again to install.,"Доступна версия Flow %1$s. Выберите ещё раз, чтобы установить её.",,keep %1$s (filled in by Flow)
@@ -708,16 +722,18 @@ Profile Name,Название профиля,,short: about 18 letters fit
 Profile name,Название профиля,,short: about 18 letters fit
 Choose Icon,Выбрать значок,,short: about 17 letters fit
 From Photos,Из фотографий,,short: about 17 letters fit
-Photos from Flow Wall,Фото из Flow Wall,,short: about 27 letters fit
-Art from your apps,Изображения из ваших приложений,,short: about 24 letters fit
-Content access needed,Требуется доступ к контенту,,short: about 27 letters fit
 Your Privacy,Ваша конфиденциальность,,short: about 18 letters fit
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow не отслеживает вас. Здесь нет аналитики, рекламы или учётных записей; никакие сведения о вас и о том, что вы смотрите, никуда не отправляются. Ваши настройки хранятся на этом телевизоре.
 
 Flow подключается к интернету только для используемых вами функций: для загрузки обоев в Flow Wall, логотипов приложений из Simple Icons, изображений, публикуемых вашими приложениями, и (если вы добавите собственный ключ) метаданных TMDB. Эти серверы получают обычный запрос от вашего телевизора, как при посещении любого сайта, и не более того.",,keep the line breaks
+Photos from Flow Wall,Фото из Flow Wall,,short: about 27 letters fit
+Art from your apps,Изображения из ваших приложений,,short: about 24 letters fit
+Content access needed,Требуется доступ к контенту,,short: about 27 letters fit
 Pick photos and videos,Выбрать фото и видео,,short: about 28 letters fit
+%1$s needs the PIN to leave,Для выхода из профиля %1$s требуется PIN-код,,keep %1$s (filled in by Flow)
+%1$s is no longer a kids profile,Профиль %1$s больше не является детским,,keep %1$s (filled in by Flow)
 Photo and video access needed,Требуется доступ к фото и видео,,
 No videos,Нет видео,,short: about 15 letters fit
 No photos,Нет фотографий,,short: about 15 letters fit
@@ -726,8 +742,6 @@ Photo access needed,Требуется доступ к фото,,short: about 25
 Choose photos and videos,Выбрать фото и видео,,short: about 30 letters fit
 Choose a video,Выбрать видео,,short: about 20 letters fit
 Choose a photo,Выбрать фотографию,,short: about 20 letters fit
-%1$s needs the PIN to leave,Для выхода из профиля %1$s требуется PIN-код,,keep %1$s (filled in by Flow)
-%1$s is no longer a kids profile,Профиль %1$s больше не является детским,,keep %1$s (filled in by Flow)
 Flow Wall Settings,Настройки Flow Wall,,short: about 24 letters fit
 Button mapping,Назначение кнопок,,short: about 20 letters fit
 Top Shelf Photo,Фото панели,,short: about 21 letters fit
@@ -760,6 +774,7 @@ Photos stored on this TV. Add photos with a USB drive or an app that sends files
 "The key %1$s presses, as if from the remote, in whichever app is in front. Needs Shizuku running.","Клавиша %1$s будет нажата так, как если бы её нажали на пульте, независимо от открытого приложения. Требуется запущенный Shizuku.",,keep %1$s (filled in by Flow)
 Choose what %1$s on %2$s does. Sleep needs Flow on in Accessibility; Send a key needs Shizuku.,"Выберите действие для %1$s на кнопке %2$s. Для таймера сна требуется включить Flow в разделе «Специальные возможности», для отправки клавиши — Shizuku.",,keep %1$s %2$s (filled in by Flow)
 Double Home always opens Recent apps. Pick another button to open them too; it stops doing its usual job. Needs Flow turned on in Accessibility.,"Двойное нажатие Home всегда открывает список недавних приложений. Выберите другую кнопку, чтобы она тоже открывала этот список; её обычная функция будет отключена. Требуется включить Flow в разделе «Специальные возможности».",,
+"Enable Flow in Accessibility for Fire TV Home redirects (experimental). If blank, run this from a computer, then enable Auto-restore Accessibility: adb shell pm grant com.gfs.flow android.permission.WRITE_SECURE_SETTINGS","Включите Flow в спецвозможностях для перехвата кнопки «Домой» на Fire TV (экспериментально). Если страница пуста, выполните на компьютере команду и включите «Автовключение спецвозможностей»: adb shell pm grant com.gfs.flow android.permission.WRITE_SECURE_SETTINGS",,
 "Google TV keeps its own Home screen, so the Home button needs two steps: 1. In Flow's App info, allow restricted settings. 2. In Accessibility, turn on Flow.","Google TV использует собственный главный экран, поэтому для кнопки Home нужны два шага: 1. В информации о приложении Flow разрешите ограниченные настройки. 2. Включите Flow в разделе «Специальные возможности».",,
 "Choose the icon beside the clock. The welcome screen greets you with it when the TV starts or wakes, and when you come to Flow from another launcher.","Выберите значок рядом с часами. Экран приветствия будет показывать его при запуске или пробуждении телевизора, а также при переходе в Flow из другого лаунчера.",,
 "Each person on this TV can have a profile: their own apps, sign-ins and Home. Switch between them in Control Center. Kids profiles need the PIN to leave.","Для каждого пользователя телевизора можно создать профиль со своими приложениями, учётными записями и главным экраном. Переключайтесь между профилями в Пункте управления. Для выхода из детского профиля требуется PIN-код.",,
@@ -955,7 +970,6 @@ Open Flow Launcher,Открыть Flow Launcher,,short: about 24 letters fit
 Music and videos playing in your apps show here.,"Здесь отображаются музыка и видео, воспроизводимые в ваших приложениях.",,
 Turn on Flow’s Accessibility service in TV Settings › Accessibility (or Shizuku) so the cursor can click across apps.,"Включите службу специальных возможностей Flow в настройках ТВ › Специальные возможности (или Shizuku), чтобы курсор мог нажимать в любых приложениях.",,
 Scan with your phone on the same Wi-Fi to use it as a TV trackpad. Close this dialog to keep the mouse running across apps.,"Отсканируйте телефоном в той же сети Wi-Fi, чтобы использовать его как тачпад для ТВ. Закройте это окно, и мышь продолжит работать во всех приложениях.",,
-Accessibility,Спец. возможности,,short: about 19 letters fit
 Accessibility settings unavailable,Специальные возможности недоступны,,
 Keep Running,Оставить,,short: about 18 letters fit
 Phone Mouse stopped,Телефон-мышь остановлена,,short: about 25 letters fit
@@ -1334,7 +1348,6 @@ Start,Запустить,,short: about 12 letters fit
 Set up,Настроить,,short: about 12 letters fit
 1. Get Shizuku,1. Установить Shizuku,,short: about 20 letters fit
 Get,Получить,,short: about 12 letters fit
-Connected,Подключено,,short: about 15 letters fit
 2. Wi‑Fi,2. Подключиться к Wi-Fi,,short: about 14 letters fit
 Connect to Wi‑Fi,Подключиться к Wi-Fi,,short: about 22 letters fit
 3. Developer options,3. Параметры разработчика,,short: about 26 letters fit
@@ -1432,7 +1445,6 @@ No TV inputs available,Нет входов ТВ,,short: about 28 letters fit
 Can't read TV inputs,Не удаётся прочитать входы,,short: about 26 letters fit
 Use your TV remote’s Input button,Используйте кнопку Input на пульте ТВ,,
 Standby,Ожидание,,short: about 13 letters fit
-Disconnected,Отключено,,short: about 18 letters fit
 From %1$s,Из %1$s,,keep %1$s (filled in by Flow)
 %d min left,Осталось %d мин.,,keep %d (filled in by Flow)
 %d hr left,Осталось %d ч.,,keep %d (filled in by Flow)
@@ -1563,6 +1575,7 @@ adb shell pm grant com.gfs.flow android.permission.WRITE_SECURE_SETTINGS
 adb shell appops set com.gfs.flow WRITE_SETTINGS allow",,keep the line breaks
 Let Flow read TV listings to show Continue Watching and picks from your apps above the dock.,"Разрешите Flow читать телепрограмму, чтобы над доком отображались раздел «Продолжить просмотр» и рекомендации ваших приложений.",,
 Google TV keeps its own Home screen. Turn on Flow in Accessibility so the Home button opens Flow instead.,"Google TV использует собственный главный экран. Включите Flow в разделе «Специальные возможности», чтобы кнопка Home открывала Flow.",,
+"If that page is blank, see Settings › Remotes and Devices › Home Button.","Если страница пуста, откройте Настройки › Пульты и устройства › Кнопка Home.",,
 "If Flow is greyed out there, open Flow's App info and allow restricted settings first.","Если пункт Flow там неактивен, сначала откройте информацию о приложении Flow и разрешите ограниченные настройки.",,
 Open Accessibility,Открыть специальные возможности,,short: about 24 letters fit
 Allow Usage access so Recents can show the apps you used lately.,"Разрешите доступ к статистике использования, чтобы в разделе «Недавние» отображались приложения, которыми вы недавно пользовались.",,
@@ -1604,13 +1617,12 @@ Set up Shizuku,Настроить Shizuku,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,Собственное видео Flow. Этот телевизор показывает его кадр; видео играет с эффектами «Высокое качество».,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.","Новое фото каждые несколько часов из Flow Wall: природа, города, искусство и космос.",,
 Art from your apps: the shows and movies they suggest.,"Картинки из ваших приложений: сериалы и фильмы, которые они предлагают.",,
-Rounder Dock and Tiles,Более круглые док и плитки,,short: about 28 letters fit
-"Softer corners, a thinner rim that no longer sparkles, and richer Icon Depth.","Мягче углы, тоньше рамка без мерцания и выразительнее глубина значков.",,
-Squared Icons,Квадратные значки,,short: about 19 letters fit
-Layout adds larger Squared icons and a Settings Style of its own.,В «Макете» — крупные квадратные значки и собственный стиль настроек.,,
-More for Control Center,Больше в Центре управления,,short: about 29 letters fit
-"A System tile for memory and storage, Flow Apps, and a wide Up Next.","Плитка «Система» с памятью и хранилищем, Приложения Flow и широкое «Далее».",,
-Smoother Glass,Более плавное стекло,,short: about 20 letters fit
-"Frosted Glass slides more smoothly, and Now Playing minimizes like a genie.","Матовое стекло скользит плавнее, а «Сейчас играет» сворачивается, как джинн.",,
+Truer Tile Shape,Точнее форма плиток,,short: about 22 letters fit
+"Tiles and the dock's ends now have smooth, continuous corners, measured to the pixel.","Плитки и края дока теперь с плавными непрерывными углами, выверенными до пикселя.",,
+Backgrounds for Every App,Фоны для любого приложения,,
+"Apps with content cards can show Classic Stage, Flow like, a photo or the weather instead.","Приложения с карточками контента могут показывать Классическую сцену, стиль Flow, фото или погоду.",,
+"Pick a white or dark grey focus for Light, in Theme & Effects › Layout.",Выберите белый или тёмно-серый фокус для светлой темы в разделе Тема и эффекты › Макет.,,
+Smoother Control Center,Плавный Центр управления,,short: about 29 letters fit
+"Control Center opens faster, and the dock returns smoothly over Classic Stage.","Центр управления открывается быстрее, а док плавно возвращается над Классической сценой.",,
 Invalid Xtream username or password,Неверное имя пользователя или пароль Xtream,,
 Account status: %1$s,Статус аккаунта: %1$s,,keep %1$s (filled in by Flow)

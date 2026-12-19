@@ -236,6 +236,14 @@ Couldn't move all of %1$s,,,keep %1$s (filled in by Flow)
 Couldn't copy all of %1$s,,,keep %1$s (filled in by Flow)
 Deleted %1$s,,,keep %1$s (filled in by Flow)
 Couldn't delete all of %1$s,,,keep %1$s (filled in by Flow)
+Not set up yet,,,short: about 20 letters fit
+Connected,,,short: about 15 letters fit
+Disconnected,,,short: about 18 letters fit
+Launch failed,,,short: about 19 letters fit
+Requested,,,short: about 15 letters fit
+Flow appeared,,,short: about 19 letters fit
+Accessibility,,,short: about 19 letters fit
+Last redirect,,,short: about 19 letters fit
 Update to %1$s,,,keep %1$s (filled in by Flow)
 %1$s isn't available to download yet,,,keep %1$s (filled in by Flow)
 "Allow Flow to install apps, then select %1$s again.",,,keep %1$s (filled in by Flow)
@@ -256,7 +264,6 @@ Rounded,,,short: about 13 letters fit
 Floating,,,short: about 14 letters fit
 Panel,,,short: about 12 letters fit
 Compact,,,short: about 13 letters fit
-Squared,,,short: about 13 letters fit
 Auto,,,short: about 12 letters fit
 Balanced,,,short: about 14 letters fit
 Performance,,,short: about 17 letters fit
@@ -368,6 +375,7 @@ App name,,,short: about 14 letters fit
 Hide %1$s,,,keep %1$s (filled in by Flow)
 Delete App,,,short: about 16 letters fit
 This app cannot be deleted,,,
+Background,,,short: about 16 letters fit
 Choose Photo…,,,short: about 19 letters fit
 Your Photo,,,short: about 16 letters fit
 Rename Folder,,,short: about 19 letters fit
@@ -425,6 +433,10 @@ Choose Photos & Videos,,,short: about 28 letters fit
 Open Flow App Info,,,short: about 24 letters fit
 Open Accessibility Settings,,,
 Status,,,short: about 12 letters fit
+Open Fire TV Home,,,short: about 23 letters fit
+Home redirect,,,short: about 19 letters fit
+Auto-restore Accessibility,,,
+Diagnostics,,,short: about 17 letters fit
 Welcome Screen,,,short: about 20 letters fit
 Icon,,,short: about 12 letters fit
 Animated Icon,,,short: about 19 letters fit
@@ -469,7 +481,6 @@ Show For,,,short: about 14 letters fit
 Show in Clock Pill,,,short: about 24 letters fit
 Layout,,,short: about 12 letters fit
 Immersive,,,short: about 15 letters fit
-Background,,,short: about 16 letters fit
 Transition,,,short: about 16 letters fit
 Pause Video Wallpaper,,,short: about 27 letters fit
 Clear with Recents,,,short: about 24 letters fit
@@ -483,8 +494,8 @@ Enter a keycode…,,,short: about 22 letters fit
 Settings Rows,,,short: about 19 letters fit
 Menus,,,short: about 12 letters fit
 Dock Corners,,,short: about 18 letters fit
-Icons,,,short: about 12 letters fit
 Settings Style,,,short: about 20 letters fit
+Focus in Light,,,short: about 20 letters fit
 Reset Layout to Defaults,,,short: about 30 letters fit
 Glass Tint,,,short: about 16 letters fit
 Glass Folders,,,short: about 19 letters fit
@@ -573,6 +584,7 @@ VERSION,,,short: about 13 letters fit
 MADE BY,,,short: about 13 letters fit
 GOOD TO KNOW,,,short: about 18 letters fit
 STATUS,,,short: about 12 letters fit
+FIRE TV,,,short: about 13 letters fit
 SURFACE MATERIAL,,,short: about 22 letters fit
 LAYOUT,,,short: about 12 letters fit
 TINT & FOLDERS,,,short: about 20 letters fit
@@ -581,7 +593,6 @@ BUTTONS,,,short: about 13 letters fit
 1 Page,,,short: about 12 letters fit
 %d Pages,,,keep %d (filled in by Flow)
 Home opens Flow,,,short: about 21 letters fit
-Not set up yet,,,short: about 20 letters fit
 Set,,,short: about 12 letters fit
 Not set,,,short: about 13 letters fit
 Kids,,,short: about 12 letters fit
@@ -601,6 +612,7 @@ Needs Android 12,,,short: about 22 letters fit
 Bends light,,,short: about 17 letters fit
 Softer behind,,,short: about 19 letters fit
 Experimental · Live,,,short: about 25 letters fit
+White,,,short: about 12 letters fit
 Automatic (%1$s),,,keep %1$s (filled in by Flow)
 Try again,,,short: about 15 letters fit
 Unavailable,,,short: about 17 letters fit
@@ -673,6 +685,8 @@ Both,,,short: about 12 letters fit
 Flow is already your default launcher,,,
 This TV doesn't provide default launcher settings,,,
 Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,,,
+ADB grant required,,,short: about 24 letters fit
+Fire TV Home is unavailable,,,
 Accessibility settings are unavailable,,,
 Couldn't give %1$s,,,keep %1$s (filled in by Flow)
 Couldn't take away %1$s,,,keep %1$s (filled in by Flow)
@@ -690,13 +704,13 @@ None,,,short: about 12 letters fit
 Setting Top Shelf photo…,,,short: about 30 letters fit
 This photo couldn't be opened,,,
 Top Shelf photo is set,,,short: about 28 letters fit
+Classic Stage,,,short: about 19 letters fit
+Flow like,,,short: about 15 letters fit
+Wallpaper,,,short: about 15 letters fit
 Copying your video…,,,short: about 25 letters fit
 Setting your wallpaper…,,,short: about 29 letters fit
 Your wallpaper is set,,,short: about 27 letters fit
 %1$s does its usual job again,,,keep %1$s (filled in by Flow)
-Classic Stage,,,short: about 19 letters fit
-Flow like,,,short: about 15 letters fit
-Wallpaper,,,short: about 15 letters fit
 Sending a key needs Shizuku running,,,
 Turn on Flow in Accessibility for this button to open Recent apps,,,
 Flow %1$s is available. Select again to install.,,,keep %1$s (filled in by Flow)
@@ -707,14 +721,16 @@ Profile Name,,,short: about 18 letters fit
 Profile name,,,short: about 18 letters fit
 Choose Icon,,,short: about 17 letters fit
 From Photos,,,short: about 17 letters fit
-Photos from Flow Wall,,,short: about 27 letters fit
-Art from your apps,,,short: about 24 letters fit
-Content access needed,,,short: about 27 letters fit
 Your Privacy,,,short: about 18 letters fit
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.",,,keep the line breaks
+Photos from Flow Wall,,,short: about 27 letters fit
+Art from your apps,,,short: about 24 letters fit
+Content access needed,,,short: about 27 letters fit
 Pick photos and videos,,,short: about 28 letters fit
+%1$s needs the PIN to leave,,,keep %1$s (filled in by Flow)
+%1$s is no longer a kids profile,,,keep %1$s (filled in by Flow)
 Photo and video access needed,,,
 No videos,,,short: about 15 letters fit
 No photos,,,short: about 15 letters fit
@@ -723,8 +739,6 @@ Photo access needed,,,short: about 25 letters fit
 Choose photos and videos,,,short: about 30 letters fit
 Choose a video,,,short: about 20 letters fit
 Choose a photo,,,short: about 20 letters fit
-%1$s needs the PIN to leave,,,keep %1$s (filled in by Flow)
-%1$s is no longer a kids profile,,,keep %1$s (filled in by Flow)
 Flow Wall Settings,,,short: about 24 letters fit
 Button mapping,,,short: about 20 letters fit
 Top Shelf Photo,,,short: about 21 letters fit
@@ -757,6 +771,7 @@ Photos stored on this TV. Add photos with a USB drive or an app that sends files
 "The key %1$s presses, as if from the remote, in whichever app is in front. Needs Shizuku running.",,,keep %1$s (filled in by Flow)
 Choose what %1$s on %2$s does. Sleep needs Flow on in Accessibility; Send a key needs Shizuku.,,,keep %1$s %2$s (filled in by Flow)
 Double Home always opens Recent apps. Pick another button to open them too; it stops doing its usual job. Needs Flow turned on in Accessibility.,,,
+"Enable Flow in Accessibility for Fire TV Home redirects (experimental). If blank, run this from a computer, then enable Auto-restore Accessibility: adb shell pm grant com.gfs.flow android.permission.WRITE_SECURE_SETTINGS",,,
 "Google TV keeps its own Home screen, so the Home button needs two steps: 1. In Flow's App info, allow restricted settings. 2. In Accessibility, turn on Flow.",,,
 "Choose the icon beside the clock. The welcome screen greets you with it when the TV starts or wakes, and when you come to Flow from another launcher.",,,
 "Each person on this TV can have a profile: their own apps, sign-ins and Home. Switch between them in Control Center. Kids profiles need the PIN to leave.",,,
@@ -942,7 +957,6 @@ Open Flow Launcher,,,short: about 24 letters fit
 Music and videos playing in your apps show here.,,,
 Turn on Flow’s Accessibility service in TV Settings › Accessibility (or Shizuku) so the cursor can click across apps.,,,
 Scan with your phone on the same Wi-Fi to use it as a TV trackpad. Close this dialog to keep the mouse running across apps.,,,
-Accessibility,,,short: about 19 letters fit
 Accessibility settings unavailable,,,
 Keep Running,,,short: about 18 letters fit
 Phone Mouse stopped,,,short: about 25 letters fit
@@ -1321,7 +1335,6 @@ Start,,,short: about 12 letters fit
 Set up,,,short: about 12 letters fit
 1. Get Shizuku,,,short: about 20 letters fit
 Get,,,short: about 12 letters fit
-Connected,,,short: about 15 letters fit
 2. Wi‑Fi,,,short: about 14 letters fit
 Connect to Wi‑Fi,,,short: about 22 letters fit
 3. Developer options,,,short: about 26 letters fit
@@ -1419,7 +1432,6 @@ No TV inputs available,,,short: about 28 letters fit
 Can't read TV inputs,,,short: about 26 letters fit
 Use your TV remote’s Input button,,,
 Standby,,,short: about 13 letters fit
-Disconnected,,,short: about 18 letters fit
 From %1$s,,,keep %1$s (filled in by Flow)
 %d min left,,,keep %d (filled in by Flow)
 %d hr left,,,keep %d (filled in by Flow)
@@ -1547,6 +1559,7 @@ adb shell pm grant com.gfs.flow android.permission.WRITE_SECURE_SETTINGS
 adb shell appops set com.gfs.flow WRITE_SETTINGS allow",,,keep the line breaks
 Let Flow read TV listings to show Continue Watching and picks from your apps above the dock.,,,
 Google TV keeps its own Home screen. Turn on Flow in Accessibility so the Home button opens Flow instead.,,,
+"If that page is blank, see Settings › Remotes and Devices › Home Button.",,,
 "If Flow is greyed out there, open Flow's App info and allow restricted settings first.",,,
 Open Accessibility,,,short: about 24 letters fit
 Allow Usage access so Recents can show the apps you used lately.,,,
@@ -1588,13 +1601,12 @@ Set up Shizuku,,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.",,,
 Art from your apps: the shows and movies they suggest.,,,
-Rounder Dock and Tiles,,,short: about 28 letters fit
-"Softer corners, a thinner rim that no longer sparkles, and richer Icon Depth.",,,
-Squared Icons,,,short: about 19 letters fit
-Layout adds larger Squared icons and a Settings Style of its own.,,,
-More for Control Center,,,short: about 29 letters fit
-"A System tile for memory and storage, Flow Apps, and a wide Up Next.",,,
-Smoother Glass,,,short: about 20 letters fit
-"Frosted Glass slides more smoothly, and Now Playing minimizes like a genie.",,,
+Truer Tile Shape,,,short: about 22 letters fit
+"Tiles and the dock's ends now have smooth, continuous corners, measured to the pixel.",,,
+Backgrounds for Every App,,,
+"Apps with content cards can show Classic Stage, Flow like, a photo or the weather instead.",,,
+"Pick a white or dark grey focus for Light, in Theme & Effects › Layout.",,,
+Smoother Control Center,,,short: about 29 letters fit
+"Control Center opens faster, and the dock returns smoothly over Classic Stage.",,,
 Invalid Xtream username or password,,,
 Account status: %1$s,,,keep %1$s (filled in by Flow)

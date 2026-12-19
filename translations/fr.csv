@@ -236,6 +236,14 @@ Couldn't move all of %1$s,Impossible de tout déplacer (%1$s),,keep %1$s (filled
 Couldn't copy all of %1$s,Impossible de tout copier (%1$s),,keep %1$s (filled in by Flow)
 Deleted %1$s,%1$s supprimé(s),,keep %1$s (filled in by Flow)
 Couldn't delete all of %1$s,Impossible de tout supprimer (%1$s),,keep %1$s (filled in by Flow)
+Not set up yet,Non configuré,,short: about 20 letters fit
+Connected,Connecté,,short: about 15 letters fit
+Disconnected,Déconnecté,,short: about 18 letters fit
+Launch failed,Échec du lancement,,short: about 19 letters fit
+Requested,Demandé,,short: about 15 letters fit
+Flow appeared,Flow affiché,,short: about 19 letters fit
+Accessibility,Accessibilité,,short: about 19 letters fit
+Last redirect,Dernier renvoi,,short: about 19 letters fit
 Update to %1$s,Mettre à jour vers %1$s,,keep %1$s (filled in by Flow)
 %1$s isn't available to download yet,%1$s n'est pas encore disponible au téléchargement,,keep %1$s (filled in by Flow)
 "Allow Flow to install apps, then select %1$s again.","Autorisez Flow à installer des apps, puis sélectionnez %1$s à nouveau.",,keep %1$s (filled in by Flow)
@@ -256,7 +264,6 @@ Rounded,Arrondi,,short: about 13 letters fit
 Floating,Flottant,,short: about 14 letters fit
 Panel,Panneau,,short: about 12 letters fit
 Compact,Compact,,short: about 13 letters fit
-Squared,Carrées,,short: about 13 letters fit
 Auto,Auto,,short: about 12 letters fit
 Balanced,Équilibré,,short: about 14 letters fit
 Performance,Performance,,short: about 17 letters fit
@@ -368,6 +375,7 @@ App name,Nom de l'app,,short: about 14 letters fit
 Hide %1$s,Masquer %1$s,,keep %1$s (filled in by Flow)
 Delete App,Supprimer l'app,,short: about 16 letters fit
 This app cannot be deleted,Cette app ne peut pas être supprimée,,
+Background,Arrière-plan,,short: about 16 letters fit
 Choose Photo…,Choisir une photo…,,short: about 19 letters fit
 Your Photo,Votre photo,,short: about 16 letters fit
 Rename Folder,Renommer le dossier,,short: about 19 letters fit
@@ -425,6 +433,10 @@ Choose Photos & Videos,Choisir des photos et vidéos,,short: about 28 letters fi
 Open Flow App Info,Infos de l'app Flow,,short: about 24 letters fit
 Open Accessibility Settings,Ouvrir les paramètres d'accessibilité,,
 Status,État,,short: about 12 letters fit
+Open Fire TV Home,Ouvrir l'accueil Fire TV,,short: about 23 letters fit
+Home redirect,Rediriger Accueil,,short: about 19 letters fit
+Auto-restore Accessibility,Rétablir automatiquement l’accessibilité,,
+Diagnostics,Diagnostic,,short: about 17 letters fit
 Welcome Screen,Écran d'accueil,,short: about 20 letters fit
 Icon,Icône,,short: about 12 letters fit
 Animated Icon,Icône animée,,short: about 19 letters fit
@@ -469,7 +481,6 @@ Show For,Afficher pour,,short: about 14 letters fit
 Show in Clock Pill,Afficher dans la pilule d'horloge,,short: about 24 letters fit
 Layout,Disposition,,short: about 12 letters fit
 Immersive,Immersif,,short: about 15 letters fit
-Background,Arrière-plan,,short: about 16 letters fit
 Transition,Transition,,short: about 16 letters fit
 Pause Video Wallpaper,Mettre en pause la vidéo,,short: about 27 letters fit
 Clear with Recents,Effacer avec Récents,,short: about 24 letters fit
@@ -483,8 +494,8 @@ Enter a keycode…,Saisir un code touche…,,short: about 22 letters fit
 Settings Rows,Lignes Paramètres,,short: about 19 letters fit
 Menus,Menus,,short: about 12 letters fit
 Dock Corners,Coins du Dock,,short: about 18 letters fit
-Icons,Icônes,,short: about 12 letters fit
 Settings Style,Style des réglages,,short: about 20 letters fit
+Focus in Light,Focus en clair,,short: about 20 letters fit
 Reset Layout to Defaults,Réinitialiser la disposition,,short: about 30 letters fit
 Glass Tint,Teinte du verre,,short: about 16 letters fit
 Glass Folders,Dossiers en verre,,short: about 19 letters fit
@@ -573,6 +584,7 @@ VERSION,VERSION,,short: about 13 letters fit
 MADE BY,CRÉÉ PAR,,short: about 13 letters fit
 GOOD TO KNOW,BON À SAVOIR,,short: about 18 letters fit
 STATUS,ÉTAT,,short: about 12 letters fit
+FIRE TV,FIRE TV,,short: about 13 letters fit
 SURFACE MATERIAL,MATÉRIAU DE SURFACE,,short: about 22 letters fit
 LAYOUT,DISPOSITION,,short: about 12 letters fit
 TINT & FOLDERS,TEINTE ET DOSSIERS,,short: about 20 letters fit
@@ -581,7 +593,6 @@ BUTTONS,BOUTONS,,short: about 13 letters fit
 1 Page,1 page,,short: about 12 letters fit
 %d Pages,%d pages,,keep %d (filled in by Flow)
 Home opens Flow,Accueil ouvre Flow,,short: about 21 letters fit
-Not set up yet,Non configuré,,short: about 20 letters fit
 Set,Défini,,short: about 12 letters fit
 Not set,Non défini,,short: about 13 letters fit
 Kids,Enfants,,short: about 12 letters fit
@@ -601,6 +612,7 @@ Needs Android 12,Android 12 requis,,short: about 22 letters fit
 Bends light,Courbe la lumière,,short: about 17 letters fit
 Softer behind,Plus doux derrière,,short: about 19 letters fit
 Experimental · Live,Expérimental · Direct,,short: about 25 letters fit
+White,Blanc,,short: about 12 letters fit
 Automatic (%1$s),Automatique (%1$s),,keep %1$s (filled in by Flow)
 Try again,Réessayer,,short: about 15 letters fit
 Unavailable,Indisponible,,short: about 17 letters fit
@@ -674,6 +686,8 @@ Both,Les deux,,short: about 12 letters fit
 Flow is already your default launcher,Flow est déjà votre lanceur par défaut,,
 This TV doesn't provide default launcher settings,Ce téléviseur ne propose pas de paramètre de lanceur par défaut,,
 Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Le lanceur par défaut n'a pas changé. Essayez Paramètres Android → Applications → Applications par défaut.,,
+ADB grant required,Accès ADB requis,,short: about 24 letters fit
+Fire TV Home is unavailable,L'accueil Fire TV n'est pas disponible,,
 Accessibility settings are unavailable,Les paramètres d'accessibilité sont indisponibles,,
 Couldn't give %1$s,Impossible d'ajouter %1$s,,keep %1$s (filled in by Flow)
 Couldn't take away %1$s,Impossible de retirer %1$s,,keep %1$s (filled in by Flow)
@@ -691,13 +705,13 @@ None,Aucun,,short: about 12 letters fit
 Setting Top Shelf photo…,Application de la photo…,,short: about 30 letters fit
 This photo couldn't be opened,Impossible d'ouvrir cette photo,,
 Top Shelf photo is set,Photo de l'étagère définie,,short: about 28 letters fit
+Classic Stage,Scène classique,,short: about 19 letters fit
+Flow like,Style Flow,,short: about 15 letters fit
+Wallpaper,Fond d'écran,,short: about 15 letters fit
 Copying your video…,Copie de votre vidéo…,,short: about 25 letters fit
 Setting your wallpaper…,Application du fond d'écran…,,short: about 29 letters fit
 Your wallpaper is set,Fond d'écran appliqué,,short: about 27 letters fit
 %1$s does its usual job again,%1$s retrouve son rôle habituel,,keep %1$s (filled in by Flow)
-Classic Stage,Scène classique,,short: about 19 letters fit
-Flow like,Style Flow,,short: about 15 letters fit
-Wallpaper,Fond d'écran,,short: about 15 letters fit
 Sending a key needs Shizuku running,L'envoi d'une touche nécessite Shizuku en cours d'exécution,,
 Turn on Flow in Accessibility for this button to open Recent apps,Activez Flow dans Accessibilité pour que ce bouton ouvre les apps récentes,,
 Flow %1$s is available. Select again to install.,Flow %1$s est disponible. Sélectionnez à nouveau pour installer.,,keep %1$s (filled in by Flow)
@@ -708,16 +722,18 @@ Profile Name,Nom du profil,,short: about 18 letters fit
 Profile name,Nom du profil,,short: about 18 letters fit
 Choose Icon,Choisir une icône,,short: about 17 letters fit
 From Photos,Depuis Photos,,short: about 17 letters fit
-Photos from Flow Wall,Photos de Flow Wall,,short: about 27 letters fit
-Art from your apps,Visuels de vos apps,,short: about 24 letters fit
-Content access needed,Accès au contenu requis,,short: about 27 letters fit
 Your Privacy,Confidentialité,,short: about 18 letters fit
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow ne vous piste pas. Il n'y a aucune analyse, publicité ni compte, et rien sur vous ou ce que vous regardez n'est envoyé ailleurs. Vos paramètres restent sur ce téléviseur.
 
 Flow se connecte uniquement pour les fonctions que vous utilisez : récupérer des fonds d'écran dans Flow Wall, des logos sur Simple Icons, les visuels publiés par vos apps et (si vous ajoutez votre propre clé) les métadonnées TMDB. Ces serveurs ne reçoivent qu'une requête ordinaire de votre téléviseur, comme n'importe quel site web, et rien de plus.",,keep the line breaks
+Photos from Flow Wall,Photos de Flow Wall,,short: about 27 letters fit
+Art from your apps,Visuels de vos apps,,short: about 24 letters fit
+Content access needed,Accès au contenu requis,,short: about 27 letters fit
 Pick photos and videos,Choisir photos et vidéos,,short: about 28 letters fit
+%1$s needs the PIN to leave,%1$s nécessite le PIN pour être quitté,,keep %1$s (filled in by Flow)
+%1$s is no longer a kids profile,%1$s n'est plus un profil enfant,,keep %1$s (filled in by Flow)
 Photo and video access needed,Accès aux photos et vidéos requis,,
 No videos,Aucune vidéo,,short: about 15 letters fit
 No photos,Aucune photo,,short: about 15 letters fit
@@ -726,8 +742,6 @@ Photo access needed,Accès photos requis,,short: about 25 letters fit
 Choose photos and videos,Choisir photos et vidéos,,short: about 30 letters fit
 Choose a video,Choisir une vidéo,,short: about 20 letters fit
 Choose a photo,Choisir une photo,,short: about 20 letters fit
-%1$s needs the PIN to leave,%1$s nécessite le PIN pour être quitté,,keep %1$s (filled in by Flow)
-%1$s is no longer a kids profile,%1$s n'est plus un profil enfant,,keep %1$s (filled in by Flow)
 Flow Wall Settings,Réglages de Flow Wall,,short: about 24 letters fit
 Button mapping,Attribution boutons,,short: about 20 letters fit
 Top Shelf Photo,Photo de l'étagère,,short: about 21 letters fit
@@ -760,6 +774,7 @@ Photos stored on this TV. Add photos with a USB drive or an app that sends files
 "The key %1$s presses, as if from the remote, in whichever app is in front. Needs Shizuku running.","La touche simulée par %1$s, comme depuis la télécommande, dans l'app active. Nécessite Shizuku en cours d'exécution.",,keep %1$s (filled in by Flow)
 Choose what %1$s on %2$s does. Sleep needs Flow on in Accessibility; Send a key needs Shizuku.,Choisissez l'action de %1$s sur %2$s. Veille nécessite Flow dans Accessibilité ; Envoyer une touche nécessite Shizuku.,,keep %1$s %2$s (filled in by Flow)
 Double Home always opens Recent apps. Pick another button to open them too; it stops doing its usual job. Needs Flow turned on in Accessibility.,Un double appui sur Accueil ouvre toujours les apps récentes. Choisissez un autre bouton si souhaité (il perdra son action habituelle). Nécessite Flow dans Accessibilité.,,
+"Enable Flow in Accessibility for Fire TV Home redirects (experimental). If blank, run this from a computer, then enable Auto-restore Accessibility: adb shell pm grant com.gfs.flow android.permission.WRITE_SECURE_SETTINGS","Activez Flow dans Accessibilité pour rediriger Accueil sur Fire TV (expérimental). Si la page est vide, exécutez ceci sur un ordinateur puis activez « Rétablir automatiquement l’accessibilité »: adb shell pm grant com.gfs.flow android.permission.WRITE_SECURE_SETTINGS",,
 "Google TV keeps its own Home screen, so the Home button needs two steps: 1. In Flow's App info, allow restricted settings. 2. In Accessibility, turn on Flow.","Google TV conserve son propre écran d'accueil ; le bouton Accueil nécessite deux étapes : 1. Dans Infos app de Flow, autorisez les paramètres restreints. 2. Dans Accessibilité, activez Flow.",,
 "Choose the icon beside the clock. The welcome screen greets you with it when the TV starts or wakes, and when you come to Flow from another launcher.","Choisissez l'icône à côté de l'horloge. L'écran d'accueil vous salue avec elle au démarrage, au réveil ou en revenant vers Flow depuis un autre lanceur.",,
 "Each person on this TV can have a profile: their own apps, sign-ins and Home. Switch between them in Control Center. Kids profiles need the PIN to leave.","Chaque personne peut avoir son profil : ses propres apps, comptes et accueil. Changez de profil dans le Centre de contrôle. Les profils enfant demandent le PIN pour en sortir.",,
@@ -955,7 +970,6 @@ Open Flow Launcher,Ouvrir Flow Launcher,,short: about 24 letters fit
 Music and videos playing in your apps show here.,La musique et les vidéos en cours dans vos apps s'affichent ici.,,
 Turn on Flow’s Accessibility service in TV Settings › Accessibility (or Shizuku) so the cursor can click across apps.,Activez le service d'accessibilité de Flow dans Paramètres TV › Accessibilité (ou Shizuku) pour que le curseur puisse cliquer dans toutes les apps.,,
 Scan with your phone on the same Wi-Fi to use it as a TV trackpad. Close this dialog to keep the mouse running across apps.,Scannez avec votre téléphone sur le même Wi-Fi pour l'utiliser comme pavé tactile du TV. Fermez cette fenêtre : la souris reste active dans toutes les apps.,,
-Accessibility,Accessibilité,,short: about 19 letters fit
 Accessibility settings unavailable,Accessibilité indisponible,,
 Keep Running,Laisser actif,,short: about 18 letters fit
 Phone Mouse stopped,Souris mobile arrêtée,,short: about 25 letters fit
@@ -1334,7 +1348,6 @@ Start,Démarrer,,short: about 12 letters fit
 Set up,Configurer,,short: about 12 letters fit
 1. Get Shizuku,1. Obtenir Shizuku,,short: about 20 letters fit
 Get,Obtenir,,short: about 12 letters fit
-Connected,Connecté,,short: about 15 letters fit
 2. Wi‑Fi,2. Wi-Fi,,short: about 14 letters fit
 Connect to Wi‑Fi,Se connecter en Wi-Fi,,short: about 22 letters fit
 3. Developer options,3. Options développeur,,short: about 26 letters fit
@@ -1432,7 +1445,6 @@ No TV inputs available,Aucune entrée TV,,short: about 28 letters fit
 Can't read TV inputs,Entrées TV illisibles,,short: about 26 letters fit
 Use your TV remote’s Input button,Utilisez le bouton Input de la télécommande,,
 Standby,Veille,,short: about 13 letters fit
-Disconnected,Déconnecté,,short: about 18 letters fit
 From %1$s,De %1$s,,keep %1$s (filled in by Flow)
 %d min left,%d min restantes,,keep %d (filled in by Flow)
 %d hr left,%d h restantes,,keep %d (filled in by Flow)
@@ -1563,6 +1575,7 @@ adb shell pm grant com.gfs.flow android.permission.WRITE_SECURE_SETTINGS
 adb shell appops set com.gfs.flow WRITE_SETTINGS allow",,keep the line breaks
 Let Flow read TV listings to show Continue Watching and picks from your apps above the dock.,Autorisez Flow à lire les programmes TV pour afficher Continuer à regarder et les sélections de vos apps au-dessus du Dock.,,
 Google TV keeps its own Home screen. Turn on Flow in Accessibility so the Home button opens Flow instead.,Google TV conserve son propre écran d'accueil. Activez Flow dans Accessibilité pour que le bouton Accueil ouvre Flow.,,
+"If that page is blank, see Settings › Remotes and Devices › Home Button.","Si cette page est vide, voyez Paramètres › Télécommandes et app. › Bouton Accueil.",,
 "If Flow is greyed out there, open Flow's App info and allow restricted settings first.","Si Flow y est grisé, ouvrez Infos app de Flow et autorisez d'abord les paramètres restreints.",,
 Open Accessibility,Ouvrir Accessibilité,,short: about 24 letters fit
 Allow Usage access so Recents can show the apps you used lately.,Autorisez l'accès aux données d'utilisation pour que Récents affiche vos dernières apps.,,
@@ -1604,13 +1617,12 @@ Set up Shizuku,Configurer Shizuku,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,La vidéo de Flow. Ce téléviseur affiche son image fixe ; elle se lit avec les effets Haute qualité.,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.","Une nouvelle photo toutes les quelques heures depuis Flow Wall : nature, villes, art et espace.",,
 Art from your apps: the shows and movies they suggest.,Les images de vos apps : les séries et films qu'elles suggèrent.,,
-Rounder Dock and Tiles,Dock et tuiles plus ronds,,short: about 28 letters fit
-"Softer corners, a thinner rim that no longer sparkles, and richer Icon Depth.","Coins plus doux, un contour plus fin qui ne scintille plus et plus de profondeur d'icônes.",,
-Squared Icons,Icônes carrées,,short: about 19 letters fit
-Layout adds larger Squared icons and a Settings Style of its own.,Disposition ajoute de grandes icônes carrées et un style des réglages à part.,,
-More for Control Center,Plus de Centre de contrôle,,short: about 29 letters fit
-"A System tile for memory and storage, Flow Apps, and a wide Up Next.","Une tuile Système pour la mémoire et le stockage, les Apps Flow et un À suivre large.",,
-Smoother Glass,Verre plus fluide,,short: about 20 letters fit
-"Frosted Glass slides more smoothly, and Now Playing minimizes like a genie.","Le verre dépoli glisse plus en douceur, et Lecture en cours se réduit comme un génie.",,
+Truer Tile Shape,Tuiles affinées,,short: about 22 letters fit
+"Tiles and the dock's ends now have smooth, continuous corners, measured to the pixel.","Les tuiles et les bords du Dock ont désormais des coins doux et continus, mesurés au pixel près.",,
+Backgrounds for Every App,Des fonds pour chaque app,,
+"Apps with content cards can show Classic Stage, Flow like, a photo or the weather instead.","Les apps avec des cartes de contenu peuvent afficher Scène classique, Style Flow, une photo ou la météo.",,
+"Pick a white or dark grey focus for Light, in Theme & Effects › Layout.","Choisissez un focus blanc ou gris foncé en mode clair, dans Thème et effets › Disposition.",,
+Smoother Control Center,Centre de contrôle plus fluide,,short: about 29 letters fit
+"Control Center opens faster, and the dock returns smoothly over Classic Stage.","Le Centre de contrôle s'ouvre plus vite, et le dock revient en douceur sur la Scène classique.",,
 Invalid Xtream username or password,Nom d'utilisateur ou mot de passe Xtream invalide,,
 Account status: %1$s,État du compte : %1$s,,keep %1$s (filled in by Flow)
