@@ -274,10 +274,9 @@ Liquid Glass,Sıvı Cam,,short: about 18 letters fit
 Clear Glass,Berrak Cam,,short: about 17 letters fit
 Frosted Glass,Buzlu Cam,,short: about 19 letters fit
 Ultra Liquid,Ultra Sıvı,,short: about 18 letters fit
-Light|strength,Hafif,,"translate only 'Light', meaning strength; leave out '|strength'; short: about 20 letters fit"
+Subtle,Hafif,,short: about 12 letters fit
 Medium,Orta,,short: about 12 letters fit
 Strong,Güçlü,,short: about 12 letters fit
-Subtle,Hafif,,short: about 12 letters fit
 Standard,Standart,,short: about 14 letters fit
 Extreme,Aşırı,,short: about 13 letters fit
 Low,Düşük,,short: about 12 letters fit
@@ -498,6 +497,7 @@ Settings Style,Ayar stili,,short: about 20 letters fit
 Focus in Light,Açık modda odak,,short: about 20 letters fit
 Reset Layout to Defaults,Düzeni varsayılana sıfırla,,short: about 30 letters fit
 Glass Tint,Cam tonu,,short: about 16 letters fit
+Tint Tone,Ton rengi,,short: about 15 letters fit
 Glass Folders,Cam klasörler,,short: about 19 letters fit
 Refraction,Kırılma,,short: about 16 letters fit
 Colour Split,Renk ayrımı,,short: about 18 letters fit
@@ -527,8 +527,6 @@ App info,Uygulama bilgisi,,short: about 14 letters fit
 Flow Photo,Flow Fotoğraf,,short: about 16 letters fit
 Flow Video,Flow Video,,short: about 16 letters fit
 Your Video,Videonuz,,short: about 16 letters fit
-Flow Wall Shuffle,Flow Wall Shuffle,,short: about 23 letters fit
-Rotate,Döndür,,short: about 12 letters fit
 Shuffle,Karıştır,,short: about 13 letters fit
 Use Flow Wall Shuffle,Flow Wall Shuffle'ı kullan,,short: about 27 letters fit
 Change,Değiştir,,short: about 12 letters fit
@@ -566,10 +564,6 @@ APPS,UYGULAMALAR,,short: about 12 letters fit
 NOW PLAYING,ŞİMDİ OYNATILIYOR,,short: about 17 letters fit
 MORE,DAHA FAZLA,,short: about 12 letters fit
 INDICATOR,GÖSTERGE,,short: about 15 letters fit
-YOURS,SİZİN,,short: about 12 letters fit
-ROTATION,DÖNDÜRME,,short: about 14 letters fit
-FROM YOUR APPS,UYGULAMALARINIZDAN,,short: about 20 letters fit
-FROM FLOW WALL,FLOW WALL'DAN,,short: about 20 letters fit
 SOURCES,KAYNAKLAR,,short: about 13 letters fit
 CATEGORIES,KATEGORİLER,,short: about 16 letters fit
 OPENING,AÇILIŞ,,short: about 13 letters fit
@@ -604,8 +598,8 @@ Blurred Cover,Bulanık kapak,,short: about 19 letters fit
 Blurred Wallpaper,Bulanık Duvar Kağıdı,,short: about 23 letters fit
 Cover Colours,Kapak renkleri,,short: about 19 letters fit
 Android Settings,Android Ayarları,,short: about 22 letters fit
-Needs Shizuku,Shizuku gerekir,,short: about 19 letters fit
 12-hour with AM/PM,12 saat (AM/PM),,short: about 24 letters fit
+Needs Shizuku,Shizuku gerekir,,short: about 19 letters fit
 Custom,Özel,,short: about 12 letters fit
 Smoother,Daha akıcı,,short: about 14 letters fit
 Needs Android 12,Android 12 gerekir,,short: about 22 letters fit
@@ -642,6 +636,9 @@ Matte,Mat,,short: about 12 letters fit
 Frosted panels,Buzlu paneller,,short: about 20 letters fit
 "Flat, no animations","Düz, animasyonsuz",,short: about 25 letters fit
 "Flat, lighter","Düz, daha hafif",,short: about 19 letters fit
+Live Wallpapers,Canlı Duvar Kağıtları,,short: about 21 letters fit
+Rotate,Döndür,,short: about 12 letters fit
+Flow Wall Shuffle,Flow Wall Shuffle,,short: about 23 letters fit
 1 button,1 tuş,,short: about 14 letters fit
 %d buttons,%d tuş,,keep %d (filled in by Flow)
 "Enter a key's number, like 85, or its name, like MEDIA_PLAY_PAUSE",Tuşun numarasını (örneğin 85) veya adını (örneğin MEDIA_PLAY_PAUSE) girin,,
@@ -693,21 +690,21 @@ Couldn't give %1$s,%1$s verilemedi,,keep %1$s (filled in by Flow)
 Couldn't take away %1$s,%1$s geri alınamadı,,keep %1$s (filled in by Flow)
 No web browser on this TV. Visit %1$s on your phone.,Bu TV'de web tarayıcı yok. Telefonunuzdan %1$s adresini ziyaret edin.,,keep %1$s (filled in by Flow)
 Layout reset to defaults,Düzen varsayılana sıfırlandı,,short: about 30 letters fit
+All,Tümü,,short: about 12 letters fit
+None,Yok,,short: about 12 letters fit
+%1$d of %2$d,%1$d / %2$d,,keep %1$d %2$d (filled in by Flow)
 %1$s won't show in Now Playing,%1$s artık Şimdi Çalıyor'da görünmeyecek,,keep %1$s (filled in by Flow)
 %1$s shows in Now Playing again,%1$s artık Şimdi Çalıyor'da tekrar görünecek,,keep %1$s (filled in by Flow)
 %1$s won't show in Recents,%1$s son uygulamalarda görünmez,,keep %1$s (filled in by Flow)
 %1$s shows in Recents again,%1$s yeniden son uygulamalarda görünür,,keep %1$s (filled in by Flow)
 %1$s hidden,%1$s gizlendi,,keep %1$s (filled in by Flow)
 %1$s restored to Home,%1$s ana ekrana geri kondu,,keep %1$s (filled in by Flow)
-All,Tümü,,short: about 12 letters fit
-None,Yok,,short: about 12 letters fit
-%1$d of %2$d,%1$d / %2$d,,keep %1$d %2$d (filled in by Flow)
 Setting Top Shelf photo…,Üst raf fotoğrafı ayarlanıyor…,,short: about 30 letters fit
-This photo couldn't be opened,Bu fotoğraf açılamadı,,
-Top Shelf photo is set,Üst raf fotoğrafı ayarlandı,,short: about 28 letters fit
 Classic Stage,Klasik Sahne,,short: about 19 letters fit
 Flow like,Flow tarzı,,short: about 15 letters fit
 Wallpaper,Duvar kağıdı,,short: about 15 letters fit
+This photo couldn't be opened,Bu fotoğraf açılamadı,,
+Top Shelf photo is set,Üst raf fotoğrafı ayarlandı,,short: about 28 letters fit
 Copying your video…,Videonuz kopyalanıyor…,,short: about 25 letters fit
 Setting your wallpaper…,Duvar kağıdınız ayarlanıyor…,,short: about 29 letters fit
 Your wallpaper is set,Duvar kağıdınız ayarlandı,,short: about 27 letters fit
@@ -728,12 +725,12 @@ Your Privacy,Gizliliğiniz,,short: about 18 letters fit
 Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow sizi izlemez. Analiz, reklam veya hesap yoktur ve sizinle ya da izlediklerinizle ilgili hiçbir şey hiçbir yere gönderilmez. Ayarlarınız bu TV'de kalır.
 
 Flow yalnızca kullandığınız özellikler için çevrimiçi olur: Flow Wall'dan duvar kağıtları, Simple Icons'tan uygulama logoları, uygulamalarınızın yayımladığı görselleri ve (kendi anahtarınızı eklerseniz) TMDB meta verilerini almak için. Bu sunucular TV'nizden yalnızca sıradan bir istek görür, herhangi bir web sitesinin göreceği gibi; fazlasını değil.",,keep the line breaks
+%1$s needs the PIN to leave,%1$s profilinden çıkmak için PIN gerekir,,keep %1$s (filled in by Flow)
+%1$s is no longer a kids profile,%1$s artık çocuk profili değil,,keep %1$s (filled in by Flow)
 Photos from Flow Wall,Flow Wall'dan fotoğraflar,,short: about 27 letters fit
 Art from your apps,Uygulama görselleri,,short: about 24 letters fit
 Content access needed,İçerik erişimi gerekir,,short: about 27 letters fit
 Pick photos and videos,Fotoğraf ve video seçin,,short: about 28 letters fit
-%1$s needs the PIN to leave,%1$s profilinden çıkmak için PIN gerekir,,keep %1$s (filled in by Flow)
-%1$s is no longer a kids profile,%1$s artık çocuk profili değil,,keep %1$s (filled in by Flow)
 Photo and video access needed,Fotoğraf ve video erişimi gerekir,,
 No videos,Video yok,,short: about 15 letters fit
 No photos,Fotoğraf yok,,short: about 15 letters fit
@@ -752,6 +749,7 @@ Home button,Ana ekran tuşu,,short: about 17 letters fit
 Glass Settings,Cam ayarları,,short: about 20 letters fit
 Time and home icon,Saat ve ana ekran simgesi,,short: about 24 letters fit
 Choose wallpaper sources and how often your wallpaper changes.,Duvar kağıdı kaynaklarını ve duvar kağıdının ne sıklıkla değişeceğini seçin.,,
+Follows the city in Weather. Shows Color Drift until weather loads.,Hava Durumu’ndaki şehri kullanır. Veriler yüklenene kadar Renk Akışı gösterilir.,,
 Choose what Home and the app grid sit on. The grid shows it softly blurred. Featured: art from your apps' picks.,Ana ekranın ve uygulama ızgarasının neyin üzerinde duracağını seçin. Izgara bunu hafifçe bulanık gösterir. Öne çıkan: uygulamalarınızın seçtiği görseller.,,
 "Tick what Featured shows; tick Your Apps too to mix in your apps' picks. TMDB's lists refresh once a day. Browse with Up: Up from the dock pages through them, Up again for a trailer.","Featured'ın göstereceklerini işaretleyin; uygulamalarınızın önerilerini karıştırmak için Uygulamaların'ı da işaretleyin. TMDB listeleri günde bir kez yenilenir. Yukarı ile Gez: Dock'tan Yukarı ile aralarında gezinin, tekrar Yukarı ile fragman.",,
 "TMDB adds artwork, title logos, details and trailers to the Top Shelf and Featured. Your apps' show titles are looked up; Featured's lists are read once a day. Uses the TMDB API but isn't endorsed or certified by TMDB.","TMDB, Top Shelf'e ve Featured'a görseller, başlık logoları, ayrıntılar ve fragmanlar ekler. Uygulamalarınızdaki dizi adları aranır; Featured listeleri günde bir kez okunur. TMDB API'sini kullanır ancak TMDB tarafından onaylanmamış veya sertifikalandırılmamıştır.",,
@@ -806,17 +804,17 @@ Choose how apps open and close separately. Flow Like expands the tile or brings 
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
 Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","Sıvı Cam arkasındakini kırar. Berrak Cam daha hafif ve akıcıdır. Buzlu Cam onu yumuşatır, hareketli görsellerin üzerinde sakin durur. Ultra Sıvı (Deneysel): tam çözünürlüklü optik ve canlı video; kendi ayarları altında görünür.
 Ton: camın ne kadar renkli olduğu. Klasörler: klasör kutucuklarının saydam olup olmadığı.",,keep the line breaks
+Couldn't read %1$s's apps,%1$s uygulamaları okunamadı,,keep %1$s (filled in by Flow)
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Koyu veya açık görünüm ve duvar kağıdı seçin. Otomatik, belirlediğiniz saatlerde geçiş yapar. Efektler, malzemeyi ve derinliği ayarlar.
 Gezinme Sesleri: hareket ederken yumuşak tık, seçerken tıklama sesi. Simge Derinliği: uygulama kutularının kabartma düzeyi.",,keep the line breaks
 How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,"Ana ekran simgesinin yanındaki saatin nasıl okunduğu. Otomatik, TV'nin 24 saat ayarını izler. Kapsül, saat genişliğine uyar.",,
 How apps below the dock are arranged. The apps in the dock stay pinned. Manual restores your own order and folders.,"Dock'un altındaki uygulamaların nasıl düzenlendiği. Dock'taki uygulamalar sabit kalır. Manuel, kendi sıranızı ve klasörlerinizi geri getirir.",,
+A Fun Project,Eğlence amaçlı proje,,short: about 19 letters fit
+"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow, keyif için yapılmış kişisel bir projedir ve olduğu gibi, garantisiz sunulur.",,
 How many pages of six the dock holds. Press Left or Right twice at its end to turn to the next page.,Dock'ta altı uygulamalık kaç sayfa olacağı. Sonundayken sonraki sayfaya geçmek için Sol veya Sağ'a iki kez basın.,,
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,Saatin ve ana ekran simgesinin ne zaman görüneceğini seçin. Otomatik gizle: Yukarı'ya bastığınızda gösterir. Gizle: saati gizli tutar; Ayarlar için Yukarı'ya basın.,,
 Make yourself at home. Manage your launcher and Android settings. Press Menu on the launcher to return here.,Kendinizi evinizde hissedin. Başlatıcınızı ve Android ayarlarınızı yönetin. Buraya dönmek için başlatıcıda Menü'ye basın.,,
-Couldn't read %1$s's apps,%1$s uygulamaları okunamadı,,keep %1$s (filled in by Flow)
-A Fun Project,Eğlence amaçlı proje,,short: about 19 letters fit
-"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow, keyif için yapılmış kişisel bir projedir ve olduğu gibi, garantisiz sunulur.",,
 Give the profile a name,Profile bir ad verin,,short: about 29 letters fit
 Adding %1$s…,%1$s ekleniyor…,,keep %1$s (filled in by Flow)
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
@@ -962,6 +960,10 @@ Stereo,Stereo,,short: about 12 letters fit
 This channel has one audio track,Bu kanalda tek ses izi var,,
 No subtitles on this channel,Bu kanalda altyazı yok,,
 Subtitles,Altyazılar,,short: about 15 letters fit
+Live Weather,Canlı Hava Durumu,,short: about 18 letters fit
+Aurora,Kuzey Işıkları,,short: about 12 letters fit
+Color Drift,Renk Akışı,,short: about 17 letters fit
+Live Earth,Canlı Dünya,,short: about 16 letters fit
 Flow Launcher Required,Flow Launcher gerekli,,short: about 28 letters fit
 Set Flow as Default Launcher,Flow'u varsayılan başlatıcı yapın,,
 FlowTV is a companion app for Flow Launcher. Install Flow Launcher on your TV to use FlowTV.,"FlowTV, Flow Launcher için yardımcı bir uygulamadır. FlowTV'yi kullanmak için TV'nize Flow Launcher'ı yükleyin.",,
@@ -1617,12 +1619,11 @@ Set up Shizuku,Shizuku'yu kur,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,Flow'un kendi videosu. Bu TV hareketsiz karesini gösterir; Yüksek kalite efektleriyle oynar.,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.","Flow Wall'dan birkaç saatte bir yeni fotoğraf: doğa, şehirler, sanat ve uzay.",,
 Art from your apps: the shows and movies they suggest.,Uygulamalarınızdan görseller: önerdikleri diziler ve filmler.,,
-Truer Tile Shape,Daha doğru kutular,,short: about 22 letters fit
-"Tiles and the dock's ends now have smooth, continuous corners, measured to the pixel.","Kutular ve Dock uçları artık piksel piksel ölçülmüş yumuşak, kesintisiz köşelere sahip.",,
-Backgrounds for Every App,Her uygulama için arka planlar,,
-"Apps with content cards can show Classic Stage, Flow like, a photo or the weather instead.","İçerik kartı olan uygulamalar bunun yerine Klasik Sahne, Flow tarzı, bir fotoğraf veya hava durumu gösterebilir.",,
-"Pick a white or dark grey focus for Light, in Theme & Effects › Layout.",Açık mod için beyaz veya koyu gri odak seçin: Tema ve efektler › Düzen.,,
-Smoother Control Center,Daha akıcı Kontrol Merkezi,,short: about 29 letters fit
-"Control Center opens faster, and the dock returns smoothly over Classic Stage.",Kontrol Merkezi daha hızlı açılır ve dock Klasik Sahne üzerinde akıcı şekilde geri döner.,,
+"Live Earth, Aurora, Color Drift and Live Weather bring Home to life. Pick one in Wallpaper.","Canlı Dünya, Kuzey Işıkları, Renk Akışı ve Canlı Hava Durumu ana ekrana hayat katar. Duvar kağıdı bölümünden seçin.",,
+Livelier Weather,Daha canlı hava durumu,,short: about 22 letters fit
+"Drifting clouds, softer rain and snow, gentle lightning, and a temperature made of glass.","Süzülen bulutlar, daha yumuşak yağmur ve kar, hafif şimşekler ve camdan bir sıcaklık göstergesi.",,
+"Choose light or dark glass, or let it follow the scene, in Glass Settings.",Cam ayarlarında açık veya koyu camı seçin ya da sahneye uymasını sağlayın.,,
+Smoother Dock,Daha akıcı Dock,,short: about 19 letters fit
+"Pages glide, the rim is softer, and icons no longer go missing after you close an app.","Sayfalar süzülür, kenar daha yumuşaktır ve uygulama kapatınca simgeler artık kaybolmaz.",,
 Invalid Xtream username or password,Geçersiz Xtream kullanıcı adı veya şifresi,,
 Account status: %1$s,Hesap durumu: %1$s,,keep %1$s (filled in by Flow)

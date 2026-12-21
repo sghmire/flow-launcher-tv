@@ -274,10 +274,9 @@ Liquid Glass,,,short: about 18 letters fit
 Clear Glass,,,short: about 17 letters fit
 Frosted Glass,,,short: about 19 letters fit
 Ultra Liquid,,,short: about 18 letters fit
-Light|strength,,,"translate only 'Light', meaning strength; leave out '|strength'; short: about 20 letters fit"
+Subtle,,,short: about 12 letters fit
 Medium,,,short: about 12 letters fit
 Strong,,,short: about 12 letters fit
-Subtle,,,short: about 12 letters fit
 Standard,,,short: about 14 letters fit
 Extreme,,,short: about 13 letters fit
 Low,,,short: about 12 letters fit
@@ -498,6 +497,7 @@ Settings Style,,,short: about 20 letters fit
 Focus in Light,,,short: about 20 letters fit
 Reset Layout to Defaults,,,short: about 30 letters fit
 Glass Tint,,,short: about 16 letters fit
+Tint Tone,,,short: about 15 letters fit
 Glass Folders,,,short: about 19 letters fit
 Refraction,,,short: about 16 letters fit
 Colour Split,,,short: about 18 letters fit
@@ -527,8 +527,6 @@ App info,,,short: about 14 letters fit
 Flow Photo,,,short: about 16 letters fit
 Flow Video,,,short: about 16 letters fit
 Your Video,,,short: about 16 letters fit
-Flow Wall Shuffle,,,short: about 23 letters fit
-Rotate,,,short: about 12 letters fit
 Shuffle,,,short: about 13 letters fit
 Use Flow Wall Shuffle,,,short: about 27 letters fit
 Change,,,short: about 12 letters fit
@@ -566,10 +564,6 @@ APPS,,,short: about 12 letters fit
 NOW PLAYING,,,short: about 17 letters fit
 MORE,,,short: about 12 letters fit
 INDICATOR,,,short: about 15 letters fit
-YOURS,,,short: about 12 letters fit
-ROTATION,,,short: about 14 letters fit
-FROM YOUR APPS,,,short: about 20 letters fit
-FROM FLOW WALL,,,short: about 20 letters fit
 SOURCES,,,short: about 13 letters fit
 CATEGORIES,,,short: about 16 letters fit
 OPENING,,,short: about 13 letters fit
@@ -604,8 +598,8 @@ Blurred Cover,,,short: about 19 letters fit
 Blurred Wallpaper,,,short: about 23 letters fit
 Cover Colours,,,short: about 19 letters fit
 Android Settings,,,short: about 22 letters fit
-Needs Shizuku,,,short: about 19 letters fit
 12-hour with AM/PM,,,short: about 24 letters fit
+Needs Shizuku,,,short: about 19 letters fit
 Custom,,,short: about 12 letters fit
 Smoother,,,short: about 14 letters fit
 Needs Android 12,,,short: about 22 letters fit
@@ -642,6 +636,9 @@ Matte,,,short: about 12 letters fit
 Frosted panels,,,short: about 20 letters fit
 "Flat, no animations",,,short: about 25 letters fit
 "Flat, lighter",,,short: about 19 letters fit
+Live Wallpapers,,,short: about 21 letters fit
+Rotate,,,short: about 12 letters fit
+Flow Wall Shuffle,,,short: about 23 letters fit
 1 button,,,short: about 14 letters fit
 %d buttons,,,keep %d (filled in by Flow)
 "Enter a key's number, like 85, or its name, like MEDIA_PLAY_PAUSE",,,
@@ -692,21 +689,21 @@ Couldn't give %1$s,,,keep %1$s (filled in by Flow)
 Couldn't take away %1$s,,,keep %1$s (filled in by Flow)
 No web browser on this TV. Visit %1$s on your phone.,,,keep %1$s (filled in by Flow)
 Layout reset to defaults,,,short: about 30 letters fit
+All,,,short: about 12 letters fit
+None,,,short: about 12 letters fit
+%1$d of %2$d,,,keep %1$d %2$d (filled in by Flow)
 %1$s won't show in Now Playing,,,keep %1$s (filled in by Flow)
 %1$s shows in Now Playing again,,,keep %1$s (filled in by Flow)
 %1$s won't show in Recents,,,keep %1$s (filled in by Flow)
 %1$s shows in Recents again,,,keep %1$s (filled in by Flow)
 %1$s hidden,,,keep %1$s (filled in by Flow)
 %1$s restored to Home,,,keep %1$s (filled in by Flow)
-All,,,short: about 12 letters fit
-None,,,short: about 12 letters fit
-%1$d of %2$d,,,keep %1$d %2$d (filled in by Flow)
 Setting Top Shelf photo…,,,short: about 30 letters fit
-This photo couldn't be opened,,,
-Top Shelf photo is set,,,short: about 28 letters fit
 Classic Stage,,,short: about 19 letters fit
 Flow like,,,short: about 15 letters fit
 Wallpaper,,,short: about 15 letters fit
+This photo couldn't be opened,,,
+Top Shelf photo is set,,,short: about 28 letters fit
 Copying your video…,,,short: about 25 letters fit
 Setting your wallpaper…,,,short: about 29 letters fit
 Your wallpaper is set,,,short: about 27 letters fit
@@ -725,12 +722,12 @@ Your Privacy,,,short: about 18 letters fit
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.",,,keep the line breaks
+%1$s needs the PIN to leave,,,keep %1$s (filled in by Flow)
+%1$s is no longer a kids profile,,,keep %1$s (filled in by Flow)
 Photos from Flow Wall,,,short: about 27 letters fit
 Art from your apps,,,short: about 24 letters fit
 Content access needed,,,short: about 27 letters fit
 Pick photos and videos,,,short: about 28 letters fit
-%1$s needs the PIN to leave,,,keep %1$s (filled in by Flow)
-%1$s is no longer a kids profile,,,keep %1$s (filled in by Flow)
 Photo and video access needed,,,
 No videos,,,short: about 15 letters fit
 No photos,,,short: about 15 letters fit
@@ -749,6 +746,7 @@ Home button,,,short: about 17 letters fit
 Glass Settings,,,short: about 20 letters fit
 Time and home icon,,,short: about 24 letters fit
 Choose wallpaper sources and how often your wallpaper changes.,,,
+Follows the city in Weather. Shows Color Drift until weather loads.,,,
 Choose what Home and the app grid sit on. The grid shows it softly blurred. Featured: art from your apps' picks.,,,
 "Tick what Featured shows; tick Your Apps too to mix in your apps' picks. TMDB's lists refresh once a day. Browse with Up: Up from the dock pages through them, Up again for a trailer.",,,
 "TMDB adds artwork, title logos, details and trailers to the Top Shelf and Featured. Your apps' show titles are looked up; Featured's lists are read once a day. Uses the TMDB API but isn't endorsed or certified by TMDB.",,,
@@ -800,16 +798,16 @@ Choose how apps open and close separately. Flow Like expands the tile or brings 
 "Flow turns light at the first time and dark at the second, every day. Press to move a time on by an hour.",,,
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
 Tint: how tinted the glass is. Folders: whether folder tiles are see-through.",,,keep the line breaks
+Couldn't read %1$s's apps,,,keep %1$s (filled in by Flow)
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.",,,keep the line breaks
 How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,,,
 How apps below the dock are arranged. The apps in the dock stay pinned. Manual restores your own order and folders.,,,
+A Fun Project,,,short: about 19 letters fit
+"Flow is a personal project, made for fun and offered as it is, without warranty.",,,
 How many pages of six the dock holds. Press Left or Right twice at its end to turn to the next page.,,,
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,,,
 Make yourself at home. Manage your launcher and Android settings. Press Menu on the launcher to return here.,,,
-Couldn't read %1$s's apps,,,keep %1$s (filled in by Flow)
-A Fun Project,,,short: about 19 letters fit
-"Flow is a personal project, made for fun and offered as it is, without warranty.",,,
 Give the profile a name,,,short: about 29 letters fit
 Adding %1$s…,,,keep %1$s (filled in by Flow)
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
@@ -949,6 +947,10 @@ Stereo,,,short: about 12 letters fit
 This channel has one audio track,,,
 No subtitles on this channel,,,
 Subtitles,,,short: about 15 letters fit
+Live Weather,,,short: about 18 letters fit
+Aurora,,,short: about 12 letters fit
+Color Drift,,,short: about 17 letters fit
+Live Earth,,,short: about 16 letters fit
 Flow Launcher Required,,,short: about 28 letters fit
 Set Flow as Default Launcher,,,
 FlowTV is a companion app for Flow Launcher. Install Flow Launcher on your TV to use FlowTV.,,,
@@ -1601,12 +1603,11 @@ Set up Shizuku,,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.",,,
 Art from your apps: the shows and movies they suggest.,,,
-Truer Tile Shape,,,short: about 22 letters fit
-"Tiles and the dock's ends now have smooth, continuous corners, measured to the pixel.",,,
-Backgrounds for Every App,,,
-"Apps with content cards can show Classic Stage, Flow like, a photo or the weather instead.",,,
-"Pick a white or dark grey focus for Light, in Theme & Effects › Layout.",,,
-Smoother Control Center,,,short: about 29 letters fit
-"Control Center opens faster, and the dock returns smoothly over Classic Stage.",,,
+"Live Earth, Aurora, Color Drift and Live Weather bring Home to life. Pick one in Wallpaper.",,,
+Livelier Weather,,,short: about 22 letters fit
+"Drifting clouds, softer rain and snow, gentle lightning, and a temperature made of glass.",,,
+"Choose light or dark glass, or let it follow the scene, in Glass Settings.",,,
+Smoother Dock,,,short: about 19 letters fit
+"Pages glide, the rim is softer, and icons no longer go missing after you close an app.",,,
 Invalid Xtream username or password,,,
 Account status: %1$s,,,keep %1$s (filled in by Flow)

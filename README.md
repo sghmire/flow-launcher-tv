@@ -40,6 +40,7 @@ Thank you to everyone who tests the betas, translates Flow into their language, 
 - **Liquid Glass, Clear Glass or Matte**, each in Dark and Light
 - **Top Shelf rows** of Continue Watching and picks from your apps
 - **Featured and video wallpapers**, from your apps' art or your own photos and videos
+- **Live wallpapers**: Live Earth, Aurora, Color Drift and your local weather
 - **Up Next**, everything you're watching in one full-screen view
 - **Flow Keyboard**, a full-screen tvOS-style keyboard
 - **Recents** (double-press Home) and **Control Center** (hold Home)

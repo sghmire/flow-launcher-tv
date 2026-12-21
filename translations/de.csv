@@ -274,10 +274,9 @@ Liquid Glass,Liquid Glass,,short: about 18 letters fit
 Clear Glass,Klarglas,,short: about 17 letters fit
 Frosted Glass,Milchglas,,short: about 19 letters fit
 Ultra Liquid,Ultra Liquid,,short: about 18 letters fit
-Light|strength,Leicht,,"translate only 'Light', meaning strength; leave out '|strength'; short: about 20 letters fit"
+Subtle,Dezent,,short: about 12 letters fit
 Medium,Mittel,,short: about 12 letters fit
 Strong,Stark,,short: about 12 letters fit
-Subtle,Dezent,,short: about 12 letters fit
 Standard,Standard,,short: about 14 letters fit
 Extreme,Extrem,,short: about 13 letters fit
 Low,Niedrig,,short: about 12 letters fit
@@ -498,6 +497,7 @@ Settings Style,Einstellungsstil,,short: about 20 letters fit
 Focus in Light,Fokus bei Hell,,short: about 20 letters fit
 Reset Layout to Defaults,Layout zurücksetzen,,short: about 30 letters fit
 Glass Tint,Glastönung,,short: about 16 letters fit
+Tint Tone,Farbton,,short: about 15 letters fit
 Glass Folders,Glas-Ordner,,short: about 19 letters fit
 Refraction,Lichtbrechung,,short: about 16 letters fit
 Colour Split,Farbteilung,,short: about 18 letters fit
@@ -527,8 +527,6 @@ App info,App-Info,,short: about 14 letters fit
 Flow Photo,Flow Foto,,short: about 16 letters fit
 Flow Video,Flow Video,,short: about 16 letters fit
 Your Video,Dein Video,,short: about 16 letters fit
-Flow Wall Shuffle,Flow Wall Shuffle,,short: about 23 letters fit
-Rotate,Wechseln,,short: about 12 letters fit
 Shuffle,Zufällig,,short: about 13 letters fit
 Use Flow Wall Shuffle,Flow Wall Shuffle nutzen,,short: about 27 letters fit
 Change,Wechsel,,short: about 12 letters fit
@@ -566,10 +564,6 @@ APPS,APPS,,short: about 12 letters fit
 NOW PLAYING,AKTUELLE WIEDERGABE,,short: about 17 letters fit
 MORE,MEHR,,short: about 12 letters fit
 INDICATOR,ANZEIGE,,short: about 15 letters fit
-YOURS,DEINE,,short: about 12 letters fit
-ROTATION,WECHSEL,,short: about 14 letters fit
-FROM YOUR APPS,AUS DEINEN APPS,,short: about 20 letters fit
-FROM FLOW WALL,AUS FLOW WALL,,short: about 20 letters fit
 SOURCES,QUELLEN,,short: about 13 letters fit
 CATEGORIES,KATEGORIEN,,short: about 16 letters fit
 OPENING,ÖFFNEN,,short: about 13 letters fit
@@ -604,8 +598,8 @@ Blurred Cover,Unscharfes Cover,,short: about 19 letters fit
 Blurred Wallpaper,Unscharfer Hintergrund,,short: about 23 letters fit
 Cover Colours,Cover-Farben,,short: about 19 letters fit
 Android Settings,Android-Einstellungen,,short: about 22 letters fit
-Needs Shizuku,Benötigt Shizuku,,short: about 19 letters fit
 12-hour with AM/PM,12-Std. mit AM/PM,,short: about 24 letters fit
+Needs Shizuku,Benötigt Shizuku,,short: about 19 letters fit
 Custom,Eigene,,short: about 12 letters fit
 Smoother,Flüssiger,,short: about 14 letters fit
 Needs Android 12,Ab Android 12,,short: about 22 letters fit
@@ -642,6 +636,9 @@ Matte,Matt,,short: about 12 letters fit
 Frosted panels,Milchglas-Paneele,,short: about 20 letters fit
 "Flat, no animations","Flach, ohne Animationen",,short: about 25 letters fit
 "Flat, lighter","Flach, leichter",,short: about 19 letters fit
+Live Wallpapers,Live-Hintergründe,,short: about 21 letters fit
+Rotate,Wechseln,,short: about 12 letters fit
+Flow Wall Shuffle,Flow Wall Shuffle,,short: about 23 letters fit
 1 button,1 Taste,,short: about 14 letters fit
 %d buttons,%d Tasten,,keep %d (filled in by Flow)
 "Enter a key's number, like 85, or its name, like MEDIA_PLAY_PAUSE",Gib die Nummer einer Taste (z. B. 85) oder ihren Namen (z. B. MEDIA_PLAY_PAUSE) ein,,
@@ -693,21 +690,21 @@ Couldn't give %1$s,%1$s nicht freigegeben,,keep %1$s (filled in by Flow)
 Couldn't take away %1$s,%1$s konnte nicht entzogen werden,,keep %1$s (filled in by Flow)
 No web browser on this TV. Visit %1$s on your phone.,Kein Webbrowser auf diesem TV. Öffne %1$s auf deinem Smartphone.,,keep %1$s (filled in by Flow)
 Layout reset to defaults,Layout zurückgesetzt,,short: about 30 letters fit
+All,Alle,,short: about 12 letters fit
+None,Keine,,short: about 12 letters fit
+%1$d of %2$d,%1$d von %2$d,,keep %1$d %2$d (filled in by Flow)
 %1$s won't show in Now Playing,%1$s wird in „Aktuelle Wiedergabe“ nicht angezeigt,,keep %1$s (filled in by Flow)
 %1$s shows in Now Playing again,%1$s wird wieder in „Aktuelle Wiedergabe“ angezeigt,,keep %1$s (filled in by Flow)
 %1$s won't show in Recents,%1$s wird in „Letzte Apps“ nicht angezeigt,,keep %1$s (filled in by Flow)
 %1$s shows in Recents again,%1$s wird wieder in „Letzte Apps“ angezeigt,,keep %1$s (filled in by Flow)
 %1$s hidden,%1$s ausgeblendet,,keep %1$s (filled in by Flow)
 %1$s restored to Home,%1$s wieder auf Start,,keep %1$s (filled in by Flow)
-All,Alle,,short: about 12 letters fit
-None,Keine,,short: about 12 letters fit
-%1$d of %2$d,%1$d von %2$d,,keep %1$d %2$d (filled in by Flow)
 Setting Top Shelf photo…,Foto fürs Obere Regal wird gesetzt…,,short: about 30 letters fit
-This photo couldn't be opened,Dieses Foto konnte nicht geöffnet werden,,
-Top Shelf photo is set,Foto fürs Obere Regal gesetzt,,short: about 28 letters fit
 Classic Stage,Klassische Bühne,,short: about 19 letters fit
 Flow like,Wie Flow,,short: about 15 letters fit
 Wallpaper,Hintergrundbild,,short: about 15 letters fit
+This photo couldn't be opened,Dieses Foto konnte nicht geöffnet werden,,
+Top Shelf photo is set,Foto fürs Obere Regal gesetzt,,short: about 28 letters fit
 Copying your video…,Video wird kopiert…,,short: about 25 letters fit
 Setting your wallpaper…,Hintergrund wird gesetzt…,,short: about 29 letters fit
 Your wallpaper is set,Hintergrundbild gesetzt,,short: about 27 letters fit
@@ -728,12 +725,12 @@ Your Privacy,Datenschutz,,short: about 18 letters fit
 Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow verfolgt dich nicht. Es gibt keine Analysen, Werbung oder Konten, und nichts über dich oder deine Inhalte wird gesendet. Deine Einstellungen bleiben auf diesem TV.
 
 Flow geht nur für Funktionen online, die du nutzt: um Hintergrundbilder in Flow Wall abzurufen, App-Logos von Simple Icons, Bilder deiner Apps und (wenn du deinen eigenen Schlüssel hinzufügst) TMDB-Metadaten. Diese Server sehen nur eine normale Anfrage deines TVs, wie jede Website, und nichts weiter.",,keep the line breaks
+%1$s needs the PIN to leave,Zum Verlassen von %1$s ist die PIN nötig,,keep %1$s (filled in by Flow)
+%1$s is no longer a kids profile,%1$s ist kein Kinderprofil mehr,,keep %1$s (filled in by Flow)
 Photos from Flow Wall,Fotos aus Flow Wall,,short: about 27 letters fit
 Art from your apps,Bilder deiner Apps,,short: about 24 letters fit
 Content access needed,Inhaltszugriff nötig,,short: about 27 letters fit
 Pick photos and videos,Fotos & Videos wählen,,short: about 28 letters fit
-%1$s needs the PIN to leave,Zum Verlassen von %1$s ist die PIN nötig,,keep %1$s (filled in by Flow)
-%1$s is no longer a kids profile,%1$s ist kein Kinderprofil mehr,,keep %1$s (filled in by Flow)
 Photo and video access needed,Foto- und Videozugriff nötig,,
 No videos,Keine Videos,,short: about 15 letters fit
 No photos,Keine Fotos,,short: about 15 letters fit
@@ -752,6 +749,7 @@ Home button,Home-Taste,,short: about 17 letters fit
 Glass Settings,Glas-Einstellungen,,short: about 20 letters fit
 Time and home icon,Uhrzeit & Startsymbol,,short: about 24 letters fit
 Choose wallpaper sources and how often your wallpaper changes.,"Wähle die Quellen und lege fest, wie oft sich dein Hintergrund ändert.",,
+Follows the city in Weather. Shows Color Drift until weather loads.,"Nutzt den Ort aus Wetter. Bis die Daten geladen sind, siehst du Farbenspiel.",,
 Choose what Home and the app grid sit on. The grid shows it softly blurred. Featured: art from your apps' picks.,Wähle den Hintergrund für Start und App-Raster. Das Raster zeigt ihn sanft weichgezeichnet. Empfohlen: Bilder aus den Vorschlägen deiner Apps.,,
 "Tick what Featured shows; tick Your Apps too to mix in your apps' picks. TMDB's lists refresh once a day. Browse with Up: Up from the dock pages through them, Up again for a trailer.","Wähle, was Featured zeigt; wähle auch Deine Apps, um die Vorschläge deiner Apps einzumischen. Die TMDB-Listen werden einmal am Tag aktualisiert. Mit Hoch blättern: Hoch vom Dock blättert durch sie, erneut Hoch für einen Trailer.",,
 "TMDB adds artwork, title logos, details and trailers to the Top Shelf and Featured. Your apps' show titles are looked up; Featured's lists are read once a day. Uses the TMDB API but isn't endorsed or certified by TMDB.","TMDB ergänzt Bilder, Titellogos, Details und Trailer im Top Shelf und in Featured. Die Titel der Sendungen deiner Apps werden nachgeschlagen; die Featured-Listen werden einmal am Tag gelesen. Nutzt die TMDB-API, ist aber nicht von TMDB unterstützt oder zertifiziert.",,
@@ -806,17 +804,17 @@ Choose how apps open and close separately. Flow Like expands the tile or brings 
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
 Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","Liquid Glass bricht den Hintergrund. Klarglas ist leichter und flüssiger. Milchglas wirkt weich und ruhig über unruhigen Bildern. Ultra Liquid (Experimentell): volle Optik und Live-Video; eigene Optionen erscheinen darunter.
 Tönung: Stärke der Glastönung. Ordner: ob Ordnerkacheln durchscheinend sind.",,keep the line breaks
+Couldn't read %1$s's apps,Apps von %1$s nicht lesbar,,keep %1$s (filled in by Flow)
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Wähle ein helles oder dunkles Design und ein Hintergrundbild. Automatisch wechselt zu deinen Zeiten. Effekte steuert Material und Tiefe.
 Navigationstöne: sanftes Ticken beim Bewegen und Klicken beim Auswählen. Symboltiefe: wie erhaben App-Kacheln wirken.",,keep the line breaks
 How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,Wie die Uhrzeit neben dem Startsymbol angezeigt wird. Automatisch folgt der 24-Stunden-Einstellung des TVs. Die Pille passt sich an.,,
 How apps below the dock are arranged. The apps in the dock stay pinned. Manual restores your own order and folders.,Wie Apps unter dem Dock angeordnet werden. Apps im Dock bleiben angeheftet. Manuell stellt deine eigene Reihenfolge und Ordner wieder her.,,
+A Fun Project,Ein Hobbyprojekt,,short: about 19 letters fit
+"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow ist ein persönliches Projekt, aus Spaß entstanden und ohne Gewährleistung bereitgestellt.",,
 How many pages of six the dock holds. Press Left or Right twice at its end to turn to the next page.,Wie viele Seiten mit je sechs Apps das Dock hat. Drücke am Rand zweimal Links oder Rechts für die nächste Seite.,,
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,"Wähle, wann Uhr und Startsymbol erscheinen. Autom. ausblenden zeigt sie bei Druck nach oben. Ausblenden versteckt die Uhr; Nach oben öffnet Einstellungen.",,
 Make yourself at home. Manage your launcher and Android settings. Press Menu on the launcher to return here.,"Mach es dir gemütlich. Verwalte deinen Launcher und die Android-Einstellungen. Drücke Menü im Launcher, um hierher zurückzukehren.",,
-Couldn't read %1$s's apps,Apps von %1$s nicht lesbar,,keep %1$s (filled in by Flow)
-A Fun Project,Ein Hobbyprojekt,,short: about 19 letters fit
-"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow ist ein persönliches Projekt, aus Spaß entstanden und ohne Gewährleistung bereitgestellt.",,
 Give the profile a name,Gib dem Profil einen Namen,,short: about 29 letters fit
 Adding %1$s…,%1$s wird hinzugefügt…,,keep %1$s (filled in by Flow)
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
@@ -962,6 +960,10 @@ Stereo,Stereo,,short: about 12 letters fit
 This channel has one audio track,Dieser Sender hat nur eine Audiospur,,
 No subtitles on this channel,Keine Untertitel bei diesem Sender,,
 Subtitles,Untertitel,,short: about 15 letters fit
+Live Weather,Live-Wetter,,short: about 18 letters fit
+Aurora,Polarlicht,,short: about 12 letters fit
+Color Drift,Farbenspiel,,short: about 17 letters fit
+Live Earth,Live-Erde,,short: about 16 letters fit
 Flow Launcher Required,Flow Launcher erforderlich,,short: about 28 letters fit
 Set Flow as Default Launcher,Flow als Standard-Launcher festlegen,,
 FlowTV is a companion app for Flow Launcher. Install Flow Launcher on your TV to use FlowTV.,"FlowTV ist eine Begleit-App für Flow Launcher. Installiere Flow Launcher auf deinem Fernseher, um FlowTV zu nutzen.",,
@@ -1617,12 +1619,11 @@ Set up Shizuku,Shizuku einrichten,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,Flows eigenes Video. Dieser Fernseher zeigt ein Standbild; es läuft mit Effekten in Hoher Qualität.,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.","Alle paar Stunden ein neues Foto aus Flow Wall: Natur, Städte, Kunst und Weltraum.",,
 Art from your apps: the shows and movies they suggest.,"Bilder aus deinen Apps: die Serien und Filme, die sie empfehlen.",,
-Truer Tile Shape,Feinere Kachelform,,short: about 22 letters fit
-"Tiles and the dock's ends now have smooth, continuous corners, measured to the pixel.","Kacheln und Dock-Enden haben jetzt weiche, durchgehende Ecken, pixelgenau vermessen.",,
-Backgrounds for Every App,Hintergründe für jede App,,
-"Apps with content cards can show Classic Stage, Flow like, a photo or the weather instead.","Apps mit Inhaltskarten können stattdessen Klassische Bühne, Wie Flow, ein Foto oder das Wetter zeigen.",,
-"Pick a white or dark grey focus for Light, in Theme & Effects › Layout.","Wähle für Hell einen weißen oder dunkelgrauen Fokus, unter Design & Effekte › Layout.",,
-Smoother Control Center,Flüssigeres Kontrollzentrum,,short: about 29 letters fit
-"Control Center opens faster, and the dock returns smoothly over Classic Stage.","Das Kontrollzentrum öffnet schneller, und das Dock kehrt über der Klassischen Bühne flüssig zurück.",,
+"Live Earth, Aurora, Color Drift and Live Weather bring Home to life. Pick one in Wallpaper.","Live-Erde, Polarlicht, Farbenspiel und Live-Wetter bringen Leben auf den Home-Bildschirm. Wähle einen davon unter Hintergrundbild.",,
+Livelier Weather,Lebendigeres Wetter,,short: about 22 letters fit
+"Drifting clouds, softer rain and snow, gentle lightning, and a temperature made of glass.","Ziehende Wolken, sanfterer Regen und Schnee, dezente Blitze und eine Temperatur aus Glas.",,
+"Choose light or dark glass, or let it follow the scene, in Glass Settings.","Wähle helles oder dunkles Glas oder lass es der Szene folgen, in den Glas-Einstellungen.",,
+Smoother Dock,Flüssigeres Dock,,short: about 19 letters fit
+"Pages glide, the rim is softer, and icons no longer go missing after you close an app.","Seiten gleiten, der Rand ist weicher, und Symbole fehlen nach dem Schließen einer App nicht mehr.",,
 Invalid Xtream username or password,Ungültiger Xtream-Benutzername oder falsches Passwort,,
 Account status: %1$s,Kontostatus: %1$s,,keep %1$s (filled in by Flow)
