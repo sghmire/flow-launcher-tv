@@ -41,7 +41,10 @@ Thank you to everyone who tests the betas, translates Flow into their language, 
 - **Top Shelf rows** of Continue Watching and picks from your apps
 - **Featured and video wallpapers**, from your apps' art or your own photos and videos
 - **Live wallpapers**: Live Earth, Aurora, Color Drift and your local weather
-- **Up Next**, everything you're watching in one full-screen view
+- **Up Next**, tonight's shows on one page: the last one you watched, Almost Done and New Episodes
+- **Search** with keys on glass beside the results: apps, shows, movies and settings
+- **Weather** in four layouts, with your own cities
+- **Now Playing** with the app's queue, a Sleep Timer and lyrics
 - **Flow Keyboard**, a full-screen tvOS-style keyboard
 - **Recents** (double-press Home) and **Control Center** (hold Home)
 - **Search** across apps, shows, and Google TV
