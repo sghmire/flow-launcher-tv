@@ -570,17 +570,17 @@ Blurred Cover,Pochette floutée,,short: about 19 letters fit
 Wallpaper,Fond d'écran,,short: about 15 letters fit
 Blurred Wallpaper,Fond flouté,,short: about 23 letters fit
 Cover Colours,Couleurs pochette,,short: about 19 letters fit
+Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,Choisissez ce qu'affiche l'accueil. Étagère supérieure : contenu au-dessus du Dock pour l'app sélectionnée. Organiser les apps : trier ou grouper la grille.,,
 Always Show Indicator,Indicateur permanent,,short: about 27 letters fit
 INDICATOR,INDICATEUR,,short: about 15 letters fit
-Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,Choisissez ce qu'affiche l'accueil. Étagère supérieure : contenu au-dessus du Dock pour l'app sélectionnée. Organiser les apps : trier ou grouper la grille.,,
 Track Info,Infos du titre,,short: about 16 letters fit
 Audio Bars,Barres audio,,short: about 16 letters fit
 Mix,Mixte,,short: about 12 letters fit
 Now Playing Tile,Tuile Lecture en cours,,short: about 22 letters fit
 Playing App & Tile,Appli active et tuile,,short: about 24 letters fit
 All Apps,Toutes les applis,,short: about 14 letters fit
-Both,Les deux,,short: about 12 letters fit
 Time and home icon,Heure et icône Accueil,,short: about 24 letters fit
+Both,Les deux,,short: about 12 letters fit
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,Choisissez quand afficher l'horloge et l'icône Accueil. Masquage auto les affiche avec Haut. Masquer cache l'horloge ; appuyez sur Haut pour Paramètres.,,
 How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,Format de l'heure à côté de l'icône Accueil. Automatique suit le réglage 24 h du téléviseur. La pilule s'adapte à la largeur.,,
 Arrange Apps,Organiser les apps,,short: about 18 letters fit
@@ -594,6 +594,7 @@ Show playing audio in the top-right pill. Audio Bars animate beside the clock; M
 %d Pages,%d pages,,keep %d (filled in by Flow)
 Time and Home Icon,Heure et icône Accueil,,short: about 24 letters fit
 TOP RIGHT,EN HAUT À DROITE,,short: about 15 letters fit
+System Info,Infos système,,short: about 17 letters fit
 TOP SHELF,ÉTAGÈRE SUPÉRIEURE,,short: about 15 letters fit
 APPS,APPS,,short: about 12 letters fit
 Settings Tile,Vignette Paramètres,,short: about 19 letters fit
@@ -1359,6 +1360,7 @@ Open · %1$s,Ouvert · %1$s,,keep %1$s (filled in by Flow)
 Searching,Recherche…,,short: about 15 letters fit
 Nothing found. Search again,Aucun résultat. Rechercher à nouveau,,
 Other network,Autre réseau,,short: about 19 letters fit
+CPU,Processeur,,short: about 12 letters fit
 Icon and name,Icône et nom,,short: about 19 letters fit
 Icon on dark,Icône sur fond sombre,,short: about 18 letters fit
 Name only,Nom uniquement,,short: about 15 letters fit

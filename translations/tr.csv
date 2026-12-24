@@ -570,17 +570,17 @@ Blurred Cover,Bulanık kapak,,short: about 19 letters fit
 Wallpaper,Duvar kağıdı,,short: about 15 letters fit
 Blurred Wallpaper,Bulanık Duvar Kağıdı,,short: about 23 letters fit
 Cover Colours,Kapak renkleri,,short: about 19 letters fit
+Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,Ana ekranın ne göstereceğini seçin. Üst raf: odaktaki uygulama için dock'un üstünde görünenler. Uygulama düzeni: uygulama ızgarasını sıralayın veya gruplayın.,,
 Always Show Indicator,Göstergeyi hep göster,,short: about 27 letters fit
 INDICATOR,GÖSTERGE,,short: about 15 letters fit
-Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,Ana ekranın ne göstereceğini seçin. Üst raf: odaktaki uygulama için dock'un üstünde görünenler. Uygulama düzeni: uygulama ızgarasını sıralayın veya gruplayın.,,
 Track Info,Parça bilgisi,,short: about 16 letters fit
 Audio Bars,Ses çubukları,,short: about 16 letters fit
 Mix,Karışım,,short: about 12 letters fit
 Now Playing Tile,Şimdi Çalınıyor kutusu,,short: about 22 letters fit
 Playing App & Tile,Çalan uygulama ve kutu,,short: about 24 letters fit
 All Apps,Tüm uygulamalar,,short: about 14 letters fit
-Both,İkisi de,,short: about 12 letters fit
 Time and home icon,Saat ve ana ekran simgesi,,short: about 24 letters fit
+Both,İkisi de,,short: about 12 letters fit
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,Saatin ve ana ekran simgesinin ne zaman görüneceğini seçin. Otomatik gizle: Yukarı'ya bastığınızda gösterir. Gizle: saati gizli tutar; Ayarlar için Yukarı'ya basın.,,
 How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,"Ana ekran simgesinin yanındaki saatin nasıl okunduğu. Otomatik, TV'nin 24 saat ayarını izler. Kapsül, saat genişliğine uyar.",,
 Arrange Apps,Uygulama düzeni,,short: about 18 letters fit
@@ -594,6 +594,7 @@ Show playing audio in the top-right pill. Audio Bars animate beside the clock; M
 %d Pages,%d sayfa,,keep %d (filled in by Flow)
 Time and Home Icon,Saat ve ana ekran simgesi,,short: about 24 letters fit
 TOP RIGHT,SAĞ ÜST,,short: about 15 letters fit
+System Info,Sistem Bilgisi,,short: about 17 letters fit
 TOP SHELF,ÜST RAF,,short: about 15 letters fit
 APPS,UYGULAMALAR,,short: about 12 letters fit
 Settings Tile,Ayarlar kutucuğu,,short: about 19 letters fit
@@ -1359,6 +1360,7 @@ Open · %1$s,Açık · %1$s,,keep %1$s (filled in by Flow)
 Searching,Aranıyor,,short: about 15 letters fit
 Nothing found. Search again,Hiçbir şey bulunamadı. Tekrar arayın,,
 Other network,Başka ağ,,short: about 19 letters fit
+CPU,CPU,,short: about 12 letters fit
 Icon and name,Simge ve ad,,short: about 19 letters fit
 Icon on dark,Koyu zeminde simge,,short: about 18 letters fit
 Name only,Yalnızca ad,,short: about 15 letters fit

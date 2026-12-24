@@ -561,17 +561,17 @@ Blurred Cover,,,short: about 19 letters fit
 Wallpaper,,,short: about 15 letters fit
 Blurred Wallpaper,,,short: about 23 letters fit
 Cover Colours,,,short: about 19 letters fit
+Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,,,
 Always Show Indicator,,,short: about 27 letters fit
 INDICATOR,,,short: about 15 letters fit
-Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,,,
 Track Info,,,short: about 16 letters fit
 Audio Bars,,,short: about 16 letters fit
 Mix,,,short: about 12 letters fit
 Now Playing Tile,,,short: about 22 letters fit
 Playing App & Tile,,,short: about 24 letters fit
 All Apps,,,short: about 14 letters fit
-Both,,,short: about 12 letters fit
 Time and home icon,,,short: about 24 letters fit
+Both,,,short: about 12 letters fit
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,,,
 How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,,,
 Arrange Apps,,,short: about 18 letters fit
@@ -585,6 +585,7 @@ Show playing audio in the top-right pill. Audio Bars animate beside the clock; M
 %d Pages,,,keep %d (filled in by Flow)
 Time and Home Icon,,,short: about 24 letters fit
 TOP RIGHT,,,short: about 15 letters fit
+System Info,,,short: about 17 letters fit
 TOP SHELF,,,short: about 15 letters fit
 APPS,,,short: about 12 letters fit
 Settings Tile,,,short: about 19 letters fit
@@ -1346,6 +1347,7 @@ Open · %1$s,,,keep %1$s (filled in by Flow)
 Searching,,,short: about 15 letters fit
 Nothing found. Search again,,,
 Other network,,,short: about 19 letters fit
+CPU,,,short: about 12 letters fit
 Icon and name,,,short: about 19 letters fit
 Icon on dark,,,short: about 18 letters fit
 Name only,,,short: about 15 letters fit

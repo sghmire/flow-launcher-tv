@@ -570,17 +570,17 @@ Blurred Cover,Розмита обкладинка,,short: about 19 letters fit
 Wallpaper,Шпалери,,short: about 15 letters fit
 Blurred Wallpaper,Розмиті шпалери,,short: about 23 letters fit
 Cover Colours,Кольори обкладинки,,short: about 19 letters fit
+Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,"Виберіть, що показувати на головному екрані. Top Shelf: область над доком для вибраного застосунку. «Упорядкувати»: сортування або групування сітки застосунків.",,
 Always Show Indicator,Завжди показувати індикатор,,short: about 27 letters fit
 INDICATOR,ІНДИКАТОР,,short: about 15 letters fit
-Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,"Виберіть, що показувати на головному екрані. Top Shelf: область над доком для вибраного застосунку. «Упорядкувати»: сортування або групування сітки застосунків.",,
 Track Info,Про трек,,short: about 16 letters fit
 Audio Bars,Смуги звуку,,short: about 16 letters fit
 Mix,Мікс,,short: about 12 letters fit
 Now Playing Tile,Плитка «Зараз грає»,,short: about 22 letters fit
 Playing App & Tile,Додаток і плитка,,short: about 24 letters fit
 All Apps,Усі додатки,,short: about 14 letters fit
-Both,Обидва,,short: about 12 letters fit
 Time and home icon,Час та іконка дому,,short: about 24 letters fit
+Both,Обидва,,short: about 12 letters fit
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,Коли показувати годинник та іконку дому. «Автоприховування» показує їх при натисканні «Вгору». «Сховати» ховає годинник; натисніть «Вгору» для налаштувань.,,
 How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,Формат часу біля іконки дому. «Автоматично» відповідає 24-годинному налаштуванню ТВ. Капсула підлаштовується під час.,,
 Arrange Apps,Упорядкувати,,short: about 18 letters fit
@@ -594,6 +594,7 @@ Show playing audio in the top-right pill. Audio Bars animate beside the clock; M
 %d Pages,%d стор.,,keep %d (filled in by Flow)
 Time and Home Icon,Час та іконка дому,,short: about 24 letters fit
 TOP RIGHT,УГОРІ ПРАВОРУЧ,,short: about 15 letters fit
+System Info,Відомості про систему,,short: about 17 letters fit
 TOP SHELF,TOP SHELF,,short: about 15 letters fit
 APPS,ЗАСТОСУНКИ,,short: about 12 letters fit
 Settings Tile,Плитка налаштувань,,short: about 19 letters fit
@@ -1359,6 +1360,7 @@ Open · %1$s,Відкрита · %1$s,,keep %1$s (filled in by Flow)
 Searching,Пошук,,short: about 15 letters fit
 Nothing found. Search again,Нічого не знайдено. Шукати ще раз,,
 Other network,Інша мережа,,short: about 19 letters fit
+CPU,ЦП,,short: about 12 letters fit
 Icon and name,Іконка і назва,,short: about 19 letters fit
 Icon on dark,Іконка на темному,,short: about 18 letters fit
 Name only,Лише назва,,short: about 15 letters fit

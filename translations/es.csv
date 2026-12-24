@@ -570,17 +570,17 @@ Blurred Cover,Carátula difum.,,short: about 19 letters fit
 Wallpaper,Fondo,,short: about 15 letters fit
 Blurred Wallpaper,Fondo difuminado,,short: about 23 letters fit
 Cover Colours,Colores carátula,,short: about 19 letters fit
+Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,Elige qué muestra Inicio. Estante superior: lo que aparece sobre el Dock para la app enfocada. Ordenar apps: ordena o agrupa la cuadrícula de apps.,,
 Always Show Indicator,Mostrar siempre indicador,,short: about 27 letters fit
 INDICATOR,INDICADOR,,short: about 15 letters fit
-Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,Elige qué muestra Inicio. Estante superior: lo que aparece sobre el Dock para la app enfocada. Ordenar apps: ordena o agrupa la cuadrícula de apps.,,
 Track Info,Info de la pista,,short: about 16 letters fit
 Audio Bars,Barras de audio,,short: about 16 letters fit
 Mix,Mezcla,,short: about 12 letters fit
 Now Playing Tile,Mosaico En reproducción,,short: about 22 letters fit
 Playing App & Tile,App activa y mosaico,,short: about 24 letters fit
 All Apps,Todas las apps,,short: about 14 letters fit
-Both,Ambos,,short: about 12 letters fit
 Time and home icon,Hora e icono de Inicio,,short: about 24 letters fit
+Both,Ambos,,short: about 12 letters fit
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,Elige cuándo aparecen el reloj y el icono de inicio. Autoocultar los muestra al pulsar Arriba. Ocultar mantiene el reloj oculto; pulsa Arriba para Ajustes.,,
 How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,Cómo se muestra la hora junto al icono de inicio. Automático sigue el formato de 24 horas del TV. La píldora se ajusta a la hora.,,
 Arrange Apps,Ordenar apps,,short: about 18 letters fit
@@ -594,6 +594,7 @@ Show playing audio in the top-right pill. Audio Bars animate beside the clock; M
 %d Pages,%d páginas,,keep %d (filled in by Flow)
 Time and Home Icon,Hora e icono de Inicio,,short: about 24 letters fit
 TOP RIGHT,ARRIBA DERECHA,,short: about 15 letters fit
+System Info,Info del sistema,,short: about 17 letters fit
 TOP SHELF,ESTANTE SUPERIOR,,short: about 15 letters fit
 APPS,APPS,,short: about 12 letters fit
 Settings Tile,Mosaico Ajustes,,short: about 19 letters fit
@@ -1359,6 +1360,7 @@ Open · %1$s,Abierta · %1$s,,keep %1$s (filled in by Flow)
 Searching,Buscando,,short: about 15 letters fit
 Nothing found. Search again,Sin resultados. Buscar de nuevo,,
 Other network,Otra red,,short: about 19 letters fit
+CPU,CPU,,short: about 12 letters fit
 Icon and name,Icono y nombre,,short: about 19 letters fit
 Icon on dark,Icono en oscuro,,short: about 18 letters fit
 Name only,Solo nombre,,short: about 15 letters fit

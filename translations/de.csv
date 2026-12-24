@@ -570,17 +570,17 @@ Blurred Cover,Unscharfes Cover,,short: about 19 letters fit
 Wallpaper,Hintergrundbild,,short: about 15 letters fit
 Blurred Wallpaper,Unscharfer Hintergrund,,short: about 23 letters fit
 Cover Colours,Cover-Farben,,short: about 19 letters fit
+Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,"Wähle, was auf dem Startbildschirm erscheint. Oberes Regal: Inhalte über dem Dock für die fokussierte App. Apps anordnen: App-Raster sortieren oder gruppieren.",,
 Always Show Indicator,Anzeige immer einblenden,,short: about 27 letters fit
 INDICATOR,ANZEIGE,,short: about 15 letters fit
-Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,"Wähle, was auf dem Startbildschirm erscheint. Oberes Regal: Inhalte über dem Dock für die fokussierte App. Apps anordnen: App-Raster sortieren oder gruppieren.",,
 Track Info,Titelinfos,,short: about 16 letters fit
 Audio Bars,Audiobalken,,short: about 16 letters fit
 Mix,Mix,,short: about 12 letters fit
 Now Playing Tile,„Aktuelle Wiedergabe“-Kachel,,short: about 22 letters fit
 Playing App & Tile,Aktive App & Kachel,,short: about 24 letters fit
 All Apps,Alle Apps,,short: about 14 letters fit
-Both,Beide,,short: about 12 letters fit
 Time and home icon,Uhrzeit & Startsymbol,,short: about 24 letters fit
+Both,Beide,,short: about 12 letters fit
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,"Wähle, wann Uhr und Startsymbol erscheinen. Autom. ausblenden zeigt sie bei Druck nach oben. Ausblenden versteckt die Uhr; Nach oben öffnet Einstellungen.",,
 How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,Wie die Uhrzeit neben dem Startsymbol angezeigt wird. Automatisch folgt der 24-Stunden-Einstellung des TVs. Die Pille passt sich an.,,
 Arrange Apps,Apps anordnen,,short: about 18 letters fit
@@ -594,6 +594,7 @@ Show playing audio in the top-right pill. Audio Bars animate beside the clock; M
 %d Pages,%d Seiten,,keep %d (filled in by Flow)
 Time and Home Icon,Uhrzeit & Startsymbol,,short: about 24 letters fit
 TOP RIGHT,OBEN RECHTS,,short: about 15 letters fit
+System Info,Systeminfo,,short: about 17 letters fit
 TOP SHELF,OBERES REGAL,,short: about 15 letters fit
 APPS,APPS,,short: about 12 letters fit
 Settings Tile,Einstellungen-Kachel,,short: about 19 letters fit
@@ -1359,6 +1360,7 @@ Open · %1$s,Offen · %1$s,,keep %1$s (filled in by Flow)
 Searching,Suche…,,short: about 15 letters fit
 Nothing found. Search again,Nichts gefunden. Erneut suchen,,
 Other network,Anderes Netzwerk,,short: about 19 letters fit
+CPU,CPU,,short: about 12 letters fit
 Icon and name,Symbol & Name,,short: about 19 letters fit
 Icon on dark,Symbol auf Dunkel,,short: about 18 letters fit
 Name only,Nur Name,,short: about 15 letters fit

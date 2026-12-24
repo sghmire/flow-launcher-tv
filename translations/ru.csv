@@ -570,17 +570,17 @@ Blurred Cover,Размытая обложка,,short: about 19 letters fit
 Wallpaper,Обои,,short: about 15 letters fit
 Blurred Wallpaper,Размытые обои,,short: about 23 letters fit
 Cover Colours,Цвета обложки,,short: about 19 letters fit
+Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,Выберите содержимое главного экрана. «Верхняя панель» — содержимое над доком для выбранного приложения. «Упорядочить приложения» — сортировка или группировка сетки приложений.,,
 Always Show Indicator,Всегда показывать индикатор,,short: about 27 letters fit
 INDICATOR,ИНДИКАТОР,,short: about 15 letters fit
-Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,Выберите содержимое главного экрана. «Верхняя панель» — содержимое над доком для выбранного приложения. «Упорядочить приложения» — сортировка или группировка сетки приложений.,,
 Track Info,О треке,,short: about 16 letters fit
 Audio Bars,Полосы звука,,short: about 16 letters fit
 Mix,Микс,,short: about 12 letters fit
 Now Playing Tile,Плитка «Сейчас играет»,,short: about 22 letters fit
 Playing App & Tile,Приложение и плитка,,short: about 24 letters fit
 All Apps,Все приложения,,short: about 14 letters fit
-Both,Везде,,short: about 12 letters fit
 Time and home icon,Время и значок главного экрана,,short: about 24 letters fit
+Both,Везде,,short: about 12 letters fit
 Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,"Выберите, когда отображаются часы и значок главного экрана. Автоскрытие показывает их при нажатии «Вверх». При выборе «Скрыть» часы не отображаются; нажмите «Вверх», чтобы открыть настройки.",,
 How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,Формат отображения времени рядом со значком главного экрана. Автоматически — согласно 24-часовому формату телевизора. Время помещается в плашку.,,
 Arrange Apps,Упорядочить приложения,,short: about 18 letters fit
@@ -594,6 +594,7 @@ Show playing audio in the top-right pill. Audio Bars animate beside the clock; M
 %d Pages,%d стр.,,keep %d (filled in by Flow)
 Time and Home Icon,Время и значок главного экрана,,short: about 24 letters fit
 TOP RIGHT,В ПРАВОМ ВЕРХНЕМ УГЛУ,,short: about 15 letters fit
+System Info,Сведения о системе,,short: about 17 letters fit
 TOP SHELF,ВЕРХНЯЯ ПАНЕЛЬ,,short: about 15 letters fit
 APPS,ПРИЛОЖЕНИЯ,,short: about 12 letters fit
 Settings Tile,Плитка настроек,,short: about 19 letters fit
@@ -1359,6 +1360,7 @@ Open · %1$s,Открыто · %1$s,,keep %1$s (filled in by Flow)
 Searching,Поиск,,short: about 15 letters fit
 Nothing found. Search again,Ничего не найдено. Повторите поиск,,
 Other network,Другая сеть,,short: about 19 letters fit
+CPU,ЦП,,short: about 12 letters fit
 Icon and name,Значок и название,,short: about 19 letters fit
 Icon on dark,Значок на тёмном фоне,,short: about 18 letters fit
 Name only,Только название,,short: about 15 letters fit
