@@ -8,12 +8,20 @@ Hide All,Скрыть все,,short: about 14 letters fit
 Downloading Aerial clips…,Загрузка клипов Aerials…,,
 This video couldn't be downloaded.,Не удалось загрузить это видео.,,
 Hidden,Скрыто,,short: about 12 letters fit
+No apps to hide,Нет приложений для скрытия,,short: about 21 letters fit
+Hide,Скрыть,,short: about 12 letters fit
+No hidden apps,Нет скрытых приложений,,short: about 20 letters fit
+Unhide,Показать,,short: about 12 letters fit
+%1$s hidden,%1$s скрыто,,keep %1$s (filled in by Flow)
+%1$s restored to Home,%1$s возвращено на главный экран,,keep %1$s (filled in by Flow)
 No apps,Нет приложений,,short: about 13 letters fit
 %1$s won't show in Recents,%1$s не будет отображаться в разделе «Недавние»,,keep %1$s (filled in by Flow)
 %1$s shows in Recents again,%1$s снова отображается в разделе «Недавние»,,keep %1$s (filled in by Flow)
 Ignored,Игнорируется,,short: about 13 letters fit
 %1$s won't show in Now Playing,%1$s больше не будет отображаться в «Сейчас играет»,,keep %1$s (filled in by Flow)
 %1$s shows in Now Playing again,%1$s снова отображается в «Сейчас играет»,,keep %1$s (filled in by Flow)
+%1$s banners muted,Баннеры %1$s отключены,,keep %1$s (filled in by Flow)
+%1$s banners allowed,Баннеры %1$s включены,,keep %1$s (filled in by Flow)
 Hide Apps,Скрыть приложения,,short: about 15 letters fit
 Select an app to hide it from Home. Restore apps from Hidden Apps at the top.,"Выберите приложение, чтобы скрыть его с главного экрана. Восстановить приложения можно в разделе «Скрытые приложения» вверху.",,
 Hidden Apps,Скрытые приложения,,short: about 17 letters fit
@@ -22,15 +30,11 @@ Hide from Recents,Скрыть из списка недавних,,short: about 
 "Select an app to keep it out of Recents, even when it opens by itself. It stays on Home. Select it again to show it.","Выберите приложение, чтобы скрыть его из списка недавних, даже если оно запускается автоматически. На главном экране оно останется. Выберите его ещё раз, чтобы вернуть в список.",,
 Ignored Apps,Игнорируемые приложения,,short: about 18 letters fit
 Select an app to exclude it from Now Playing. Useful for video apps that don't play in the background. Select it again to show it.,"Выберите приложение, чтобы исключить его из «Сейчас играет». Полезно для видеоприложений без фонового воспроизведения. Выберите снова, чтобы вернуть.",,
-No apps to hide,Нет приложений для скрытия,,short: about 21 letters fit
-Hide,Скрыть,,short: about 12 letters fit
-No hidden apps,Нет скрытых приложений,,short: about 20 letters fit
-Unhide,Показать,,short: about 12 letters fit
-%1$s hidden,%1$s скрыто,,keep %1$s (filled in by Flow)
-%1$s restored to Home,%1$s возвращено на главный экран,,keep %1$s (filled in by Flow)
+Select an app to mute its floating notification banners. Select it again to allow banners from it.,"Выберите приложение, чтобы скрыть его всплывающие баннеры. Выберите снова, чтобы разрешить их.",,
 Check now,Проверить сейчас,,short: about 15 letters fit
 Update available (%1$s),Доступно обновление (%1$s),,keep %1$s (filled in by Flow)
 Up to date,Актуальная версия,,short: about 16 letters fit
+Wi-Fi sign-in required,Требуется вход в Wi-Fi,,short: about 28 letters fit
 Check failed (%1$s),Не удалось проверить (%1$s),,keep %1$s (filled in by Flow)
 Up to date (%1$s),Актуальная версия (%1$s),,keep %1$s (filled in by Flow)
 Offline / check failed,Нет подключения / ошибка проверки,,short: about 28 letters fit
@@ -171,6 +175,7 @@ Storage,Хранилище,,short: about 13 letters fit
 Wi-Fi,Wi-Fi,,short: about 12 letters fit
 Not Connected,Не подключено,,short: about 19 letters fit
 Ethernet,Ethernet,,short: about 14 letters fit
+Sign in required,Требуется вход,,short: about 22 letters fit
 Audio,Звук,,short: about 12 letters fit
 Restore to Home,Вернуть на экран,,short: about 21 letters fit
 Playing,Воспроизведение,,short: about 13 letters fit
@@ -381,8 +386,18 @@ Current PIN,Текущий PIN-код,,short: about 17 letters fit
 Enter the PIN you have now.,Введите текущий PIN-код.,,
 PIN,PIN-код,,short: about 12 letters fit
 Automatic,Автоматически,,short: about 15 letters fit
+Top Right,Справа сверху,,short: about 15 letters fit
+Top Center,Сверху по центру,,short: about 16 letters fit
+Card,Карточка,,short: about 12 letters fit
+Compact Pill,Компактная капсула,,short: about 18 letters fit
+Translucent,Полупрозрачный,,short: about 17 letters fit
+Soft Chime,Мягкий звон,,short: about 16 letters fit
+Glass Drop,Стеклянная капля,,short: about 16 letters fit
+Crisp Ping,Чёткий пинг,,short: about 16 letters fit
+Same as Apps,Как у приложений,,short: about 18 letters fit
 Default,По умолчанию,,short: about 13 letters fit
 Modern,Современный,,short: about 12 letters fit
+In %1$s,Где: %1$s,,keep %1$s (filled in by Flow)
 Search wallpapers…,Поиск обоев…,,short: about 24 letters fit
 "Type a word, or pick one above.",Введите слово или выберите одно выше.,,
 Nothing in Rotate yet,В ротации пока пусто,,short: about 27 letters fit
@@ -421,7 +436,6 @@ Sources updated,Источники обновлены,,short: about 21 letters f
 Scan the code with your phone on the same Wi-Fi. Photos and videos you send land in My Media.,Отсканируйте код телефоном в той же сети Wi-Fi. Отправленные фото и видео попадут в «Мои медиа».,,
 Settings,Настройки,,short: about 14 letters fit
 Loading…,Загрузка…,,short: about 14 letters fit
-In %1$s,Где: %1$s,,keep %1$s (filled in by Flow)
 Video · %1$s,Видео · %1$s,,keep %1$s (filled in by Flow)
 Photo · %1$s,Фото · %1$s,,keep %1$s (filled in by Flow)
 TV Video · %1$s,Видео ТВ · %1$s,,keep %1$s (filled in by Flow)
@@ -430,7 +444,6 @@ TV Video,Видео ТВ,,short: about 14 letters fit
 TV Photo,Фото ТВ,,short: about 14 letters fit
 Could not decode wallpaper,Не удалось прочитать обои,,
 Download failed,Ошибка загрузки,,short: about 21 letters fit
-Software Update,Обновление ПО,,short: about 21 letters fit
 Update Reminders,Напоминать обновить,,short: about 22 letters fit
 Make Flow Default,Сделать Flow основным,,short: about 23 letters fit
 Active,Активно,,short: about 12 letters fit
@@ -447,7 +460,6 @@ Website,Веб-сайт,,short: about 13 letters fit
 App info,Информация о приложении,,short: about 14 letters fit
 MORE,ЕЩЁ,,short: about 12 letters fit
 Manage from Phone,Управление с телефона,,short: about 23 letters fit
-Play Store Beta,Бета в Play Store,,short: about 21 letters fit
 GOOD TO KNOW,ПОЛЕЗНО ЗНАТЬ,,short: about 18 letters fit
 No web browser on this TV. Visit %1$s on your phone.,На этом телевизоре нет браузера. Откройте %1$s на телефоне.,,keep %1$s (filled in by Flow)
 Try again,Повторить попытку,,short: about 15 letters fit
@@ -466,11 +478,11 @@ Region,Регион,,short: about 12 letters fit
 Automatic (%1$s),Автоматически (%1$s),,keep %1$s (filled in by Flow)
 Use for Top Shelf,Для Top Shelf,,short: about 23 letters fit
 Use for Featured,Для Featured,,short: about 22 letters fit
-A Fun Project,Небольшой проект,,short: about 19 letters fit
-"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow — личный проект, созданный для удовольствия и предоставляемый как есть, без гарантий.",,
 "The country TMDB's lists are for, as two letters (US, GB, DE, IN). Leave blank to follow this TV.","Страна для списков TMDB, двумя буквами (US, GB, DE, IN). Оставьте пустым, чтобы следовать этому телевизору.",,
 "Use two letters, like US or GB","Введите две буквы, например US или GB",,
 Country code,Код страны,,short: about 18 letters fit
+A Fun Project,Небольшой проект,,short: about 19 letters fit
+"Flow is a personal project, made for fun and offered as it is, without warranty.","Flow — личный проект, созданный для удовольствия и предоставляемый как есть, без гарантий.",,
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only to check GitHub for its own updates, to download Shizuku when you ask, to fetch app logos from Simple Icons, and to load artwork your apps publish. Those servers see an ordinary request from your TV, as any website would, and nothing more.","Flow не отслеживает вас. Здесь нет аналитики, рекламы или учётных записей; никакие сведения о вас и о том, что вы смотрите, никуда не отправляются. Ваши настройки хранятся на этом телевизоре.
@@ -503,6 +515,7 @@ Get More Flow Apps,Другие приложения Flow,,short: about 24 lette
 "Apps made for Flow, by Flow's maker. Each is checked to come from Flow's maker before it's installed.",Приложения для Flow от его разработчика. Перед установкой каждое приложение проверяется на подлинность источника.,,
 What's New,Что нового,,short: about 16 letters fit
 System Default,По умолчанию (системный),,short: about 20 letters fit
+Software Update,Обновление ПО,,short: about 21 letters fit
 No guide information,Нет информации о телепрограмме,,short: about 26 letters fit
 Loading apps…,Загрузка приложений…,,short: about 19 letters fit
 Starting services…,Запуск служб…,,short: about 24 letters fit
@@ -546,11 +559,13 @@ Later,Позже,,short: about 12 letters fit
 Skip this version,Пропустить эту версию,,short: about 23 letters fit
 Flow Like,Flow Like,,short: about 15 letters fit
 Zoom,Масштаб,,short: about 12 letters fit
+Wi-Fi sign-in required. Open Network Settings to sign in.,Требуется вход в Wi-Fi. Откройте настройки сети для входа.,,
 No sources are turned on here.,Здесь нет включённых источников.,,
 Getting photos from Flow Wall…,Загрузка фото из Flow Wall…,,
 Couldn't get photos right now. Flow Wall Shuffle tries again later,Не удалось получить фото. Flow Wall Shuffle попробует позже,,
 Turn on Flow in Accessibility to use the sleep timer,"Включите Flow в разделе «Специальные возможности», чтобы использовать таймер сна",,
 Featured needs TV listings access. Turn it on in Settings › Wallpaper › Featured.,Для подборки нужен доступ к телепрограмме. Включите его в разделе «Настройки › Обои › Подборка».,,
+PAGES,СТРАНИЦЫ,,short: about 12 letters fit
 Show,Показать,,short: about 12 letters fit
 Auto-hide,Автоскрытие,,short: about 15 letters fit
 Show In,Показывать в,,short: about 13 letters fit
@@ -567,34 +582,35 @@ None,Нет,,short: about 12 letters fit
 %d ignored,%d игнорируется,,keep %d (filled in by Flow)
 Cover Art,Обложка трека,,short: about 15 letters fit
 Blurred Cover,Размытая обложка,,short: about 19 letters fit
+Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,Выберите содержимое главного экрана. «Верхняя панель» — содержимое над доком для выбранного приложения. «Упорядочить приложения» — сортировка или группировка сетки приложений.,,
 Wallpaper,Обои,,short: about 15 letters fit
 Blurred Wallpaper,Размытые обои,,short: about 23 letters fit
 Cover Colours,Цвета обложки,,short: about 19 letters fit
-Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,Выберите содержимое главного экрана. «Верхняя панель» — содержимое над доком для выбранного приложения. «Упорядочить приложения» — сортировка или группировка сетки приложений.,,
+Time and home icon,Время и значок главного экрана,,short: about 24 letters fit
 Always Show Indicator,Всегда показывать индикатор,,short: about 27 letters fit
 INDICATOR,ИНДИКАТОР,,short: about 15 letters fit
+Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,"Выберите, когда отображаются часы и значок главного экрана. Автоскрытие показывает их при нажатии «Вверх». При выборе «Скрыть» часы не отображаются; нажмите «Вверх», чтобы открыть настройки.",,
 Track Info,О треке,,short: about 16 letters fit
 Audio Bars,Полосы звука,,short: about 16 letters fit
 Mix,Микс,,short: about 12 letters fit
 Now Playing Tile,Плитка «Сейчас играет»,,short: about 22 letters fit
 Playing App & Tile,Приложение и плитка,,short: about 24 letters fit
 All Apps,Все приложения,,short: about 14 letters fit
-Time and home icon,Время и значок главного экрана,,short: about 24 letters fit
 Both,Везде,,short: about 12 letters fit
-Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,"Выберите, когда отображаются часы и значок главного экрана. Автоскрытие показывает их при нажатии «Вверх». При выборе «Скрыть» часы не отображаются; нажмите «Вверх», чтобы открыть настройки.",,
 How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,Формат отображения времени рядом со значком главного экрана. Автоматически — согласно 24-часовому формату телевизора. Время помещается в плашку.,,
 Arrange Apps,Упорядочить приложения,,short: about 18 letters fit
 How apps below the dock are arranged. The apps in the dock stay pinned. Manual restores your own order and folders.,Способ расположения приложений под доком. Приложения в доке остаются закреплёнными. Ручной режим восстанавливает ваш порядок и папки.,,
 Dock Pages,Страницы дока,,short: about 16 letters fit
 How many pages of six the dock holds. Press Left or Right twice at its end to turn to the next page.,"Количество страниц дока по шесть приложений. Дважды нажмите «Влево» или «Вправо» на краю страницы, чтобы перейти к следующей.",,
-"Choose where Now Playing shows: on Home, in Control Center, in both, or off. Layout: a card, a compact bar, or Stage, large on the backdrop. Immersive: after a while, the dock slides away and the music takes the screen. Press OK on the progress bar to minimize the widget to Control Center.","Выберите, где показывать плеер: на главном экране, в центре управления, в обоих местах или выключить. Макет: карточка, компактная панель или «Сцена» — крупно на фоне. Погружение: через некоторое время док уезжает вниз, и музыка занимает экран. Нажмите OK на полосе прогресса, чтобы свернуть виджет в центр управления.",,
+"Choose where Now Playing shows: on Home, in Control Center, in both, or off. Layout: Card, Compact, Stage, or Split with full-bleed cover art and controls. Immersive: after a while, the dock slides away and the music takes the screen. Press OK on the progress bar to minimize the widget to Control Center.","Выберите, где показывать плеер: на главном экране, в центре управления, в обоих местах или выключить. Макет: Карточка, Компактный, Сцена или Разделённый с крупной обложкой и управлением. Погружение: через некоторое время док уезжает вниз, и музыка занимает экран. Нажмите OK на полосе прогресса, чтобы свернуть виджет в центр управления.",,
+Clock Pill Info,Сведения в часах,,short: about 21 letters fit
+"With the clock pill in focus, press Left or Right to see these pages in it. Back or Down returns to the time.","Выделив часы, нажимайте влево или вправо, чтобы видеть в них эти страницы. «Назад» или вниз возвращает время.",,
 Clock Pill,Плашка часов,,short: about 16 letters fit
 Show playing audio in the top-right pill. Audio Bars animate beside the clock; Mix adds an occasional peek at the track. Always Show keeps the indicator visible even while Now Playing is open on Home.,"Показывает воспроизводимое аудио в плашке справа вверху. Полосы звука движутся рядом с часами; «Микс» иногда показывает и трек. «Всегда показывать» оставляет индикатор видимым, даже когда на главном экране открыто «Сейчас играет».",,
 1 Page,1 страница,,short: about 12 letters fit
 %d Pages,%d стр.,,keep %d (filled in by Flow)
 Time and Home Icon,Время и значок главного экрана,,short: about 24 letters fit
 TOP RIGHT,В ПРАВОМ ВЕРХНЕМ УГЛУ,,short: about 15 letters fit
-System Info,Сведения о системе,,short: about 17 letters fit
 TOP SHELF,ВЕРХНЯЯ ПАНЕЛЬ,,short: about 15 letters fit
 APPS,ПРИЛОЖЕНИЯ,,short: about 12 letters fit
 Settings Tile,Плитка настроек,,short: about 19 letters fit
@@ -609,6 +625,9 @@ From Photos,Из фотографий,,short: about 17 letters fit
 CLEAR,ОЧИСТИТЬ,,short: about 12 letters fit
 SPACE,ПРОБЕЛ,,short: about 12 letters fit
 Couldn't open that,Не удалось открыть,,short: about 24 letters fit
+Category Folders,Папки по категориям,,short: about 22 letters fit
+Categorized Grid,Сетка по категориям,,short: about 22 letters fit
+Install Date,Дата установки,,short: about 18 letters fit
 12-hour with AM/PM,12-часовой формат с AM/PM,,short: about 24 letters fit
 Settings in %1$s needs the PIN.,Для доступа к настройкам в профиле %1$s требуется PIN-код.,,keep %1$s (filled in by Flow)
 Home Button,Кнопка Home,,short: about 17 letters fit
@@ -624,21 +643,20 @@ Choose Photos & Videos,Выбрать фото и видео,,short: about 28 le
 Open Permissions and allow TV listings access,Откройте раздел «Разрешения» и разрешите доступ к телепрограмме,,
 Content access settings are unavailable on this TV,Настройки доступа к контенту недоступны на этом телевизоре,,
 Content access is off. Select Content access to try again.,"Доступ к контенту отключён. Выберите «Доступ к контенту», чтобы повторить попытку.",,
-Manual,Вручную,,short: about 12 letters fit
 Flow is already your default launcher,Flow уже выбран в качестве лаунчера по умолчанию,,
+This TV doesn't provide default launcher settings,Этот телевизор не предоставляет настройки лаунчера по умолчанию,,
+Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Не удалось сменить лаунчер по умолчанию. Попробуйте открыть «Настройки Android → Приложения → Приложения по умолчанию».,,
+Manual,Вручную,,short: about 12 letters fit
 Name (A–Z),По названию (А–Я),,short: about 16 letters fit
 Most Used,Часто используемые,,short: about 15 letters fit
-Category Folders,Папки по категориям,,short: about 22 letters fit
-This TV doesn't provide default launcher settings,Этот телевизор не предоставляет настройки лаунчера по умолчанию,,
-Categorized Grid,Сетка по категориям,,short: about 22 letters fit
-Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Не удалось сменить лаунчер по умолчанию. Попробуйте открыть «Настройки Android → Приложения → Приложения по умолчанию».,,
-Install Date,Дата установки,,short: about 18 letters fit
 Show in Live TV,Показывать в Live TV,,short: about 21 letters fit
 "Which playlist the Live TV tab shows, or all of them.",Какой плейлист показывать на вкладке Live TV: один или все.,,
 Hidden categories,Скрытые категории,,short: about 23 letters fit
 Categories taken off the sidebar; their channels stay in All channels.,Категории убраны с боковой панели; их каналы остаются во Всех каналах.,,
 Auto refresh,Автообновление,,short: about 18 letters fit
 Checked when FlowTV opens and every 30 minutes while it's open.,"Проверка при запуске FlowTV и каждые 30 минут, пока приложение открыто.",,
+With channel bar,С панелью канала,,short: about 22 letters fit
+"Shows the time over live TV, in the corner you choose.",Показывает время поверх эфирного ТВ в выбранном углу.,,
 Playlists,Плейлисты,,short: about 15 letters fit
 Added playlists,Добавленные плейлисты,,short: about 21 letters fit
 1 playlist,1 плейлист,,short: about 16 letters fit
@@ -660,6 +678,10 @@ Choose which playlist the Live TV tab shows.,"Выберите, какой пл�
 Every playlist's channels together.,Каналы из всех плейлистов вместе.,,
 Playlists and guides are checked when FlowTV opens and every 30 minutes while it's open.,"Плейлисты и телепрограммы проверяются при запуске FlowTV и каждые 30 минут, пока приложение открыто.",,
 Refresh playlists and guides by hand only.,Обновлять плейлисты и телепрограммы только вручную.,,
+No clock over live TV.,Без часов поверх эфирного ТВ.,,short: about 28 letters fit
+The corner the time sits in.,"Угол, в котором показано время.",,
+The time stays up while you watch; it steps aside for the guide.,Время видно во время просмотра и уступает место телепрограмме.,,
+"The time shows only while the channel bar, with what's on, is up.",Время видно только вместе с панелью канала и текущей передачей.,,
 Select a category to put its pill back on Live TV.,"Выберите категорию, чтобы вернуть её на вкладку Live TV.",,
 No hidden categories,Нет скрытых категорий,,short: about 26 letters fit
 All categories are shown on Live TV.,На вкладке Live TV отображаются все категории.,,
@@ -700,14 +722,14 @@ Enter a username,Введите имя пользователя,,short: about 22
 Enter a name,Введите название,,short: about 18 letters fit
 This channel isn't available right now,Этот канал сейчас недоступен,,
 ❚❚  Paused,❚❚  Пауза,,short: about 16 letters fit
+◀ ▶  Guide,◀ ▶  Программа,,short: about 16 letters fit
 Reconnecting…,Повторное подключение…,,short: about 19 letters fit
+Behind live,Отставание от эфира,,short: about 17 letters fit
 Track %d,Дорожка %d,,keep %d (filled in by Flow)
 Stereo,Стерео,,short: about 12 letters fit
 This channel has one audio track,У этого канала одна аудиодорожка,,
 No subtitles on this channel,У этого канала нет субтитров,,
 Subtitles,Субтитры,,short: about 15 letters fit
-◀ ▶  Guide,◀ ▶  Программа,,short: about 16 letters fit
-Behind live,Отставание от эфира,,short: about 17 letters fit
 Last channel: %1$s,Последний канал: %1$s,,keep %1$s (filled in by Flow)
 Sleep timer,Таймер сна,,short: about 17 letters fit
 Playback stops after,Остановить через,,short: about 26 letters fit
@@ -724,7 +746,14 @@ Favorites,Избранное,,short: about 15 letters fit
 All channels,Все каналы,,short: about 18 letters fit
 Results for “%1$s”,Результаты для «%1$s»,,keep %1$s (filled in by Flow)
 Hide category,Скрыть категорию,,short: about 19 letters fit
+Hide several…,Скрыть несколько…,,short: about 19 letters fit
 Its channels stay in All channels,Её каналы останутся в разделе «Все каналы»,,
+1 channel,1 канал,,short: about 15 letters fit
+Hide categories,Скрыть категории,,short: about 21 letters fit
+"Select each one to hide, then Done","Выберите каждую для скрытия, затем «Готово»",,
+Show all,Показать все,,short: about 14 letters fit
+Hide 1 category,Скрыть 1 категорию,,short: about 21 letters fit
+Hide %d categories,Скрыть категорий: %d,,keep %d (filled in by Flow)
 "No playlists yet.
 Add an M3U or Xtream playlist in Settings.","Плейлистов пока нет.
 Добавьте плейлист M3U или Xtream в Настройках.",,keep the line breaks
@@ -752,19 +781,41 @@ Live Weather,Погода в реальном времени,,short: about 18 le
 Aurora,Северное сияние,,short: about 12 letters fit
 Color Drift,Переливы цвета,,short: about 17 letters fit
 Live Earth,Живая Земля,,short: about 16 letters fit
-Custom,Свои,,short: about 12 letters fit
-Light from,Светлое оформление с,,short: about 16 letters fit
+Skywatch,Вид на небо,,short: about 14 letters fit
+Settings Tips,Подсказки в настройках,,short: about 19 letters fit
+NOTIFICATIONS & HELP,УВЕДОМЛЕНИЯ И ПОМОЩЬ,,short: about 26 letters fit
+Position,Положение,,short: about 14 letters fit
+Style,Стиль,,short: about 12 letters fit
+Theme,Тема,,short: about 12 letters fit
+Bluetooth Alerts,Уведомления Bluetooth,,short: about 22 letters fit
+Allow,Разрешить,,short: about 12 letters fit
+FILTERS,ФИЛЬТРЫ,,short: about 13 letters fit
+Ignore Media Playback,Скрывать плеер,,short: about 27 letters fit
 Appearance,Внешний вид,,short: about 16 letters fit
-Dark from,Тёмное оформление с,,short: about 15 letters fit
+Notification Sound,Звук уведомлений,,short: about 24 letters fit
+SOUND,ЗВУК,,short: about 12 letters fit
+Bluetooth Sound,Звук Bluetooth,,short: about 21 letters fit
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Выберите тёмное или светлое оформление и обои. Автоматически переключает их по расписанию. Эффекты задают материал и глубину.
 Звуки навигации: мягкий щелчок при перемещении и выборе. Глубина значков: объём плиток приложений.",,keep the line breaks
-OPENING,ОТКРЫТИЕ,,short: about 13 letters fit
-Show App Icon,Показывать значок приложения,,short: about 19 letters fit
-CLOSING,ЗАКРЫТИЕ,,short: about 13 letters fit
+Sound Volume,Громкость звука,,short: about 18 letters fit
+Quiet During Playback,Тишина при просмотре,,short: about 27 letters fit
+Preview Banner,Проверить баннер,,short: about 20 letters fit
+This is how banners will appear.,Так будут выглядеть баннеры.,,
+Open Permissions and allow Nearby devices,Откройте «Разрешения» и разрешите доступ к устройствам поблизости,,
 "Flow turns light at the first time and dark at the second, every day. Press to move a time on by an hour.","Flow переключается на светлое оформление в первое указанное время и на тёмное — во второе, каждый день. Нажмите, чтобы сдвинуть время на час вперёд.",,
 Theme & Effects,Тема и эффекты,,short: about 21 letters fit
+Custom,Свои,,short: about 12 letters fit
 "Surface Material controls how Flow draws glass, translucency and motion. Layout lets you mix and match Settings rows, Control Center, Menus and Dock corners independently of the material.","«Материал поверхности» управляет отображением стекла, прозрачности и анимации в Flow. В разделе «Раскладка» можно независимо настраивать строки раздела «Настройки», Пункт управления, меню и скругления дока — независимо от выбранного материала.",,
+Light from,Светлое оформление с,,short: about 16 letters fit
+Dark from,Тёмное оформление с,,short: about 15 letters fit
+OPENING,ОТКРЫТИЕ,,short: about 13 letters fit
+Show App Icon,Показывать значок приложения,,short: about 19 letters fit
+Glass Settings,Настройки стекла,,short: about 20 letters fit
+CLOSING,ЗАКРЫТИЕ,,short: about 13 letters fit
+"Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
+Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","Liquid Glass преломляет изображение за стеклом. Clear Glass выглядит светлее и плавнее. Frosted Glass смягчает фон и подходит для насыщенных изображений. Ultra Liquid (экспериментально): оптика в полном разрешении и видео в реальном времени; отдельные настройки отображаются ниже.
+Оттенок: степень тонирования стекла. Папки: прозрачность плиток папок.",,keep the line breaks
 SURFACE MATERIAL,МАТЕРИАЛ ПОВЕРХНОСТИ,,short: about 22 letters fit
 Settings Rows,Строки настроек,,short: about 19 letters fit
 LAYOUT,РАСКЛАДКА,,short: about 12 letters fit
@@ -774,18 +825,18 @@ Focus in Light,Фокус в светлой,,short: about 20 letters fit
 White,Белый,,short: about 12 letters fit
 Reset Layout to Defaults,Сбросить раскладку,,short: about 30 letters fit
 Layout reset to defaults,Раскладка сброшена к настройкам по умолчанию,,short: about 30 letters fit
-Glass Settings,Настройки стекла,,short: about 20 letters fit
-"Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
-Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","Liquid Glass преломляет изображение за стеклом. Clear Glass выглядит светлее и плавнее. Frosted Glass смягчает фон и подходит для насыщенных изображений. Ultra Liquid (экспериментально): оптика в полном разрешении и видео в реальном времени; отдельные настройки отображаются ниже.
-Оттенок: степень тонирования стекла. Папки: прозрачность плиток папок.",,keep the line breaks
+Tint by Surface,Оттенок по частям,,short: about 21 letters fit
+Each surface follows Glass Tint until you give it a level of its own. Press past Strong to follow Glass Tint again.,"Каждая часть следует оттенку стекла, пока вы не зададите ей свой уровень. Нажмите ещё раз после «Сильный», чтобы снова следовать ему.",,
 Refraction,Преломление,,short: about 16 letters fit
 ULTRA LIQUID,ULTRA LIQUID,,short: about 18 letters fit
 Colour Split,Разделение цветов,,short: about 18 letters fit
 Motion Effects,Эффекты движения,,short: about 20 letters fit
 Glass Tint,Оттенок стекла,,short: about 16 letters fit
 TINT & FOLDERS,ОТТЕНОК И ПАПКИ,,short: about 20 letters fit
+App Animations,Анимации приложений,,short: about 20 letters fit
 Tint Tone,Тон оттенка,,short: about 15 letters fit
 Glass Folders,Стеклянные папки,,short: about 19 letters fit
+Choose how apps open and close separately. Flow Like expands the tile or brings it back. Zoom moves the whole Home screen. Show App Icon only affects opening.,Выберите анимации открытия и закрытия отдельно. Flow Like увеличивает плитку или возвращает её на место. Масштаб перемещает весь главный экран. Показ значка влияет только на открытие.,,
 Default (%1$s),Общий (%1$s),,keep %1$s (filled in by Flow)
 Use Glass Tint for All,Общий оттенок для всех,,short: about 28 letters fit
 Smoother,Плавнее,,short: about 14 letters fit
@@ -793,36 +844,31 @@ Needs Android 12,Нужен Android 12,,short: about 22 letters fit
 Bends light,Преломляет свет,,short: about 17 letters fit
 Softer behind,Более мягкий фон,,short: about 19 letters fit
 Experimental · Live,Экспериментально · В реальном времени,,short: about 25 letters fit
-Tint by Surface,Оттенок по частям,,short: about 21 letters fit
-Each surface follows Glass Tint until you give it a level of its own. Press past Strong to follow Glass Tint again.,"Каждая часть следует оттенку стекла, пока вы не зададите ей свой уровень. Нажмите ещё раз после «Сильный», чтобы снова следовать ему.",,
+Focus Transitions,Переходы фокуса,,short: about 23 letters fit
+"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Как меняется картинка за Home при движении фокуса: на обложку или классическую сцену приложения, от приложения к приложению, от сцены к сцене и обратно к обоям. Нажмите OK, чтобы изменить стиль.",,
 Glass,Стекло,,short: about 12 letters fit
-Translucent,Полупрозрачный,,short: about 17 letters fit
 Opaque,Непрозрачный,,short: about 12 letters fit
 Reduced Transparency,Уменьшенная прозрачность,,short: about 26 letters fit
-App Animations,Анимации приложений,,short: about 20 letters fit
 Reduced Motion,Сокращение движения,,short: about 20 letters fit
-Choose how apps open and close separately. Flow Like expands the tile or brings it back. Zoom moves the whole Home screen. Show App Icon only affects opening.,Выберите анимации открытия и закрытия отдельно. Flow Like увеличивает плитку или возвращает её на место. Масштаб перемещает весь главный экран. Показ значка влияет только на открытие.,,
+Notification Banners,Баннеры уведомлений,,short: about 26 letters fit
+"Show floating notifications over any app for apps and Bluetooth accessories. Choose their position, style, sound, and which apps to ignore.","Показывает всплывающие уведомления поверх любых приложений для программ и устройств Bluetooth. Выберите положение, стиль, звук и исключения.",,
 "%1$s needs Android 12 or newer, and this TV runs Android %2$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","Для «%1$s» нужен Android 12 или новее, а на этом ТВ — Android %2$s. Здесь Стекло отображается как Прозрачное стекло: без размытия. Для матового эффекта выберите Полупрозрачный.",,keep %1$s %2$s (filled in by Flow)
 "Liquid, Frosted and Ultra Liquid Glass need Android 12 or newer, and this TV runs Android %1$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","Жидкое, матовое и ультра-жидкое стекло требуют Android 12 или новее, а на этом ТВ — Android %1$s. Здесь Стекло отображается как Прозрачное стекло: без размытия. Для матового эффекта выберите Полупрозрачный.",,keep %1$s (filled in by Flow)
 Clear Glass on this TV,Прозрачное стекло на этом ТВ,,short: about 28 letters fit
 Use Clear Glass,Прозрачное стекло,,short: about 21 letters fit
 Use Translucent,Полупрозрачный,,short: about 21 letters fit
-Focus Transitions,Переходы фокуса,,short: about 23 letters fit
 Not Now,Не сейчас,,short: about 13 letters fit
-"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Как меняется картинка за Home при движении фокуса: на обложку или классическую сцену приложения, от приложения к приложению, от сцены к сцене и обратно к обоям. Нажмите OK, чтобы изменить стиль.",,
 STYLE,СТИЛЬ,,short: about 12 letters fit
 Icon Depth,Глубина значков,,short: about 16 letters fit
 Font,Шрифт,,short: about 12 letters fit
 MOTION & SOUND,АНИМАЦИЯ И ЗВУК,,short: about 20 letters fit
 Navigation Sounds,Звуки навигации,,short: about 23 letters fit
-Notification Banners,Баннеры уведомлений,,short: about 26 letters fit
-Settings Tips,Подсказки в настройках,,short: about 19 letters fit
-NOTIFICATIONS & HELP,УВЕДОМЛЕНИЯ И ПОМОЩЬ,,short: about 26 letters fit
 Flow Launcher Required,Требуется Flow Launcher,,short: about 28 letters fit
 Set Flow as Default Launcher,Установите Flow лаунчером по умолчанию,,
 FlowTV is a companion app for Flow Launcher. Install Flow Launcher on your TV to use FlowTV.,"FlowTV — приложение-компаньон для Flow Launcher. Установите Flow Launcher на ваш ТВ, чтобы пользоваться FlowTV.",,
 FlowTV requires Flow Launcher to be set as your TV's default Home launcher.,Для работы FlowTV необходимо установить Flow Launcher в качестве домашнего экрана по умолчанию.,,
 Open Flow Launcher,Открыть Flow Launcher,,short: about 24 letters fit
+Close,Закрыть,,short: about 12 letters fit
 Make yourself at home. Manage your launcher and Android settings. Press Menu on the launcher to return here.,"Настройте Flow под себя. Управляйте лаунчером и настройками Android. Нажмите кнопку Menu на главном экране лаунчера, чтобы вернуться сюда.",,
 THIS TV,ЭТОТ ТЕЛЕВИЗОР,,short: about 13 letters fit
 Play Now,Слушать сейчас,,short: about 14 letters fit
@@ -848,17 +894,6 @@ Accessibility settings unavailable,Специальные возможности
 Keep Running,Оставить,,short: about 18 letters fit
 Phone Mouse stopped,Телефон-мышь остановлена,,short: about 25 letters fit
 Phone Mouse stopped: not used for 30 minutes,Телефон-мышь остановлена: не использовалась 30 минут,,
-"This TV doesn't have Google Play, so the Play Store version can't be installed here.","На этом телевизоре нет Google Play, поэтому версию из Play Store здесь установить нельзя.",,
-Testing on Google Play hasn't opened yet. Flow will let you know when it does.,"Тестирование в Google Play ещё не началось. Flow сообщит, когда оно откроется.",,
-You're testing the Play Store version. Scan the code with your phone to manage your test membership.,"Вы тестируете версию из Play Store. Отсканируйте код телефоном, чтобы управлять участием в тесте.",,
-"Scan the code with your phone to join the test (you can leave anytime), then choose Open in Play Store to install it alongside your GitHub version.","Отсканируйте код телефоном, чтобы присоединиться к тесту (выйти можно в любой момент), затем выберите «Открыть в Play Store», чтобы установить её рядом с версией с GitHub.",,
-Open Play Version,Открыть версию Play,,short: about 23 letters fit
-Open in Play Store,Открыть в Play Store,,short: about 24 letters fit
-Close,Закрыть,,short: about 12 letters fit
-Play Store is unavailable on this TV,Play Store недоступен на этом ТВ,,
-Help Test on Google Play,Помочь с тестом в Google Play,,short: about 30 letters fit
-Flow is coming to Google Play! The Play Store version installs alongside your full GitHub build without changing your current setup. Want to help test it?,Flow выходит в Google Play! Версия из Play Store устанавливается рядом с полной версией с GitHub и не затрагивает ваши настройки. Хотите помочь с тестированием?,,
-Learn More,Подробнее,,short: about 16 letters fit
 No channels in this playlist,В этом плейлисте нет каналов,,
 Not a web address,Неверный веб-адрес,,short: about 23 letters fit
 Couldn't save the playlist,Не удалось сохранить плейлист,,
@@ -1008,6 +1043,7 @@ Other,Другое,,short: about 12 letters fit
 APPS WITH CONTENT,ПРИЛОЖЕНИЯ С КОНТЕНТОМ,,short: about 23 letters fit
 Card Size,Размер карточек,,short: about 15 letters fit
 Titles,Названия,,short: about 12 letters fit
+Blur Background,Размытие фона,,short: about 21 letters fit
 Automatic Transition,Автоматический переход,,short: about 26 letters fit
 APPS WITHOUT CONTENT,ПРИЛОЖЕНИЯ БЕЗ КОНТЕНТА,,short: about 26 letters fit
 Full Screen Details,Детали на весь экран,,short: about 25 letters fit
@@ -1034,8 +1070,8 @@ Allow access,Разрешить доступ,,short: about 18 letters fit
 %1$d of %2$d,%1$d из %2$d,,keep %1$d %2$d (filled in by Flow)
 Content Access,Доступ к контенту,,short: about 20 letters fit
 Allowed,Разрешено,,short: about 13 letters fit
-Card,Карточка,,short: about 12 letters fit
 Stage,Сцена,,short: about 12 letters fit
+Split,Разделённый,,short: about 12 letters fit
 "Allow Flow to install apps, then select Get again.","Разрешите Flow устанавливать приложения, затем снова выберите «Получить».",,
 Downloading Shizuku…,Загрузка Shizuku…,,short: about 26 letters fit
 "That download wasn't Shizuku, so it wasn't installed","Этот файл не является Shizuku, поэтому он не был установлен",,
@@ -1055,17 +1091,24 @@ With Details,С подробностями,,short: about 18 letters fit
 With Summary,С описанием,,short: about 18 letters fit
 Full Screen Only,Только на весь экран,,short: about 22 letters fit
 Above Dock,Над доком,,short: about 16 letters fit
+Venus,Венера,,short: about 12 letters fit
+Mars,Марс,,short: about 12 letters fit
+Jupiter,Юпитер,,short: about 13 letters fit
+Saturn,Сатурн,,short: about 12 letters fit
+Sunrise,Восход,,short: about 13 letters fit
+Sunset,Закат,,short: about 12 letters fit
 Shuffle,Перемешать,,short: about 13 letters fit
 Aerials,Aerials,,short: about 13 letters fit
 Flow Wall,Flow Wall,,short: about 15 letters fit
 Slideshows,Слайд-шоу,,short: about 16 letters fit
 Pure Black (OLED),Чистый чёрный (OLED),,short: about 23 letters fit
+opens Flow,открывает Flow,,short: about 16 letters fit
+left to the system,передано системе,,short: about 24 letters fit
 Flow can't pair on this Android version. Start Shizuku from the Shizuku app.,На этой версии Android Flow не может выполнить сопряжение. Запустите Shizuku из приложения Shizuku.,,
 Flow couldn't pair. Choose Pair device with pairing code again.,Не удалось выполнить сопряжение Flow. Снова выберите «Подключить устройство с помощью кода сопряжения».,,
 Flow is paired. Starting Shizuku…,Flow сопряжён. Запуск Shizuku…,,
+Bluetooth Device,Устройство Bluetooth,,short: about 22 letters fit
 Pairing with %1$s…,Сопряжение с %1$s…,,keep %1$s (filled in by Flow)
-opens Flow,открывает Flow,,short: about 16 letters fit
-left to the system,передано системе,,short: about 24 letters fit
 Shizuku stopped. Start it again in the Shizuku app to join networks here.,"Shizuku остановлен. Запустите его снова в приложении Shizuku, чтобы подключаться к сетям отсюда.",,
 Password,Пароль,,short: about 14 letters fit
 Enter the password for “%1$s”.,Введите пароль для «%1$s».,,keep %1$s (filled in by Flow)
@@ -1152,76 +1195,76 @@ Refresh Photos,Обновить фото,,short: about 20 letters fit
 Fetching Flow Wall photos…,Загрузка фото Flow Wall…,,
 Include,Включать,,short: about 13 letters fit
 "Can you see this clearly? Without an answer, the TV goes back in %1$d seconds.","Вам хорошо видно это сообщение? Если не ответить, через %1$d секунд телевизор вернётся назад.",,keep %1$d (filled in by Flow)
+How this TV sends picture and sound. Resolution and formats come from your TV or receiver over HDMI.,Как телевизор передаёт изображение и звук. Разрешение и форматы определяются телевизором или ресивером через HDMI.,,
 Forget This Network,Забыть эту сеть,,short: about 25 letters fit
 The TV leaves %1$s now and won't join it again until you enter its password.,"Телевизор отключится от сети %1$s и не будет подключаться к ней, пока вы не введёте пароль.",,keep %1$s (filled in by Flow)
 The TV won't join %1$s again until you enter its password.,"Телевизор не будет подключаться к сети %1$s, пока вы не введёте пароль.",,keep %1$s (filled in by Flow)
-How this TV sends picture and sound. Resolution and formats come from your TV or receiver over HDMI.,Как телевизор передаёт изображение и звук. Разрешение и форматы определяются телевизором или ресивером через HDMI.,,
 Choose the screen saver you want to use. Press Up while it's running to switch screen savers live. Left and Right skip.,"Выберите заставку. Нажмите «Вверх» во время показа, чтобы сменить её на ходу. «Влево» и «Вправо» листают.",,
+Choose what Flow Clock displays. Aerials and Flow Wall cache media automatically for smooth playback.,"Выберите, что показывают Часы Flow. Aerials и Flow Wall сохраняют файлы автоматически для плавного показа.",,
 Connection,Подключение,,short: about 16 letters fit
 Not connected,Нет подключения,,short: about 19 letters fit
 No internet,Нет доступа к интернету,,short: about 17 letters fit
 CONNECTION,ПОДКЛЮЧЕНИЕ,,short: about 16 letters fit
+"Choose which videos play, and see who filmed them. Videos are downloaded and cached automatically.","Выберите, какие видео показывать, и узнайте, кто их снял. Видео загружаются и сохраняются автоматически.",,
 Wi‑Fi Networks,Сети Wi-Fi,,short: about 20 letters fit
 Network Name,Имя сети,,short: about 18 letters fit
 Signal,Сигнал,,short: about 12 letters fit
-Choose what Flow Clock displays. Aerials and Flow Wall cache media automatically for smooth playback.,"Выберите, что показывают Часы Flow. Aerials и Flow Wall сохраняют файлы автоматически для плавного показа.",,
 IP Address,IP-адрес,,short: about 16 letters fit
 Subnet Mask,Маска подсети,,short: about 17 letters fit
+"Curated HD photography from Flow Wall's free sources, with gentle Ken Burns motion and optional titles.",Отобранные HD-фото из бесплатных источников Flow Wall с мягким эффектом Кена Бёрнса и подписями по желанию.,,
 Router,Роутер,,short: about 12 letters fit
 DNS,DNS,,short: about 12 letters fit
-"Choose which videos play, and see who filmed them. Videos are downloaded and cached automatically.","Выберите, какие видео показывать, и узнайте, кто их снял. Видео загружаются и сохраняются автоматически.",,
 Pair a Remote or Device,Подключить пульт или устройство,,short: about 29 letters fit
 PAIRED DEVICES,СОПРЯЖЁННЫЕ УСТРОЙСТВА,,short: about 20 letters fit
-"Curated HD photography from Flow Wall's free sources, with gentle Ken Burns motion and optional titles.",Отобранные HD-фото из бесплатных источников Flow Wall с мягким эффектом Кена Бёрнса и подписями по желанию.,,
+"Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.","Папки, расположение главного экрана и все настройки, сохранённые на этом телевизоре. Перед каждым обновлением Flow автоматически создаёт резервную копию с указанием версии. Копии на телевизоре хранятся в Download › Flow Backups.",,
 Show Paired Devices,Показать сопряжённые устройства,,short: about 25 letters fit
 No paired devices,Нет сопряжённых устройств,,short: about 23 letters fit
 Control TV (HDMI-CEC),Управление телевизором (HDMI-CEC),,short: about 27 letters fit
 TV CONTROL,УПРАВЛЕНИЕ ТВ,,short: about 16 letters fit
-"Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.","Папки, расположение главного экрана и все настройки, сохранённые на этом телевизоре. Перед каждым обновлением Flow автоматически создаёт резервную копию с указанием версии. Копии на телевизоре хранятся в Download › Flow Backups.",,
+"Restore puts these settings back, and Flow restarts. Delete removes this backup from the TV for good.","Восстановление возвращает эти настройки, после чего Flow перезапускается. Удаление безвозвратно стирает эту резервную копию с телевизора.",,
 Headphones,Наушники,,short: about 16 letters fit
 Speaker,Динамик,,short: about 13 letters fit
 Controller,Геймпад,,short: about 16 letters fit
 Remote,Пульт,,short: about 12 letters fit
 Phone,Телефон,,short: about 12 letters fit
-Computer,Компьютер,,short: about 14 letters fit
-"Restore puts these settings back, and Flow restarts. Delete removes this backup from the TV for good.","Восстановление возвращает эти настройки, после чего Flow перезапускается. Удаление безвозвратно стирает эту резервную копию с телевизора.",,
 Android forgets a pairing left unused for a week; Flow checks in daily. Always keeps every computer paired with this TV trusted for good: choose it only if you trust each of them.,"Android удаляет сопряжение, которым не пользовались неделю; Flow проверяет его ежедневно. Режим «Всегда» навсегда сохраняет доверие ко всем компьютерам, сопряжённым с этим телевизором. Выбирайте его, только если доверяете каждому из них.",,
+Computer,Компьютер,,short: about 14 letters fit
 How long each photo stays before the next one fades in. Videos play to their end.,Время показа каждой фотографии до плавного перехода к следующей. Видео воспроизводятся до конца.,,
+How this TV connects to the internet. Wi‑Fi networks opens Android's page to join or forget one.,Как телевизор подключается к интернету. Раздел «Сети Wi-Fi» открывает страницу Android для подключения к сети или удаления сохранённой сети.,,
 INSTALLED APPS,УСТАНОВЛЕННЫЕ ПРИЛОЖЕНИЯ,,short: about 20 letters fit
+"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.","Пульты, геймпады и наушники, сопряжённые с телевизором, а также назначение кнопок пульта. Для работы кнопок необходимо включить Flow в разделе «Специальные возможности».",,
 All Apps in Android,Все приложения Android,,short: about 25 letters fit
 Available,Доступно,,short: about 15 letters fit
 %1$s of %2$s,%1$s из %2$s,,keep %1$s %2$s (filled in by Flow)
 Files,Файлы,,short: about 12 letters fit
-How this TV connects to the internet. Wi‑Fi networks opens Android's page to join or forget one.,Как телевизор подключается к интернету. Раздел «Сети Wi-Fi» открывает страницу Android для подключения к сети или удаления сохранённой сети.,,
-"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.","Пульты, геймпады и наушники, сопряжённые с телевизором, а также назначение кнопок пульта. Для работы кнопок необходимо включить Flow в разделе «Специальные возможности».",,
+"Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.","Приложения на этом телевизоре и занимаемое ими место. Функция «Скрыть приложения» убирает их с главного экрана. Выберите приложение, чтобы открыть его разрешения, хранилище и уведомления.",,
+Shown after the TV sits idle. Off goes straight to sleep instead.,"Отображается, когда телевизор бездействует. При выключении заставки телевизор сразу переходит в спящий режим.",,
 Date and Time,Дата и время,,short: about 19 letters fit
 REGION,РЕГИОН,,short: about 12 letters fit
-"Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.","Приложения на этом телевизоре и занимаемое ими место. Функция «Скрыть приложения» убирает их с главного экрана. Выберите приложение, чтобы открыть его разрешения, хранилище и уведомления.",,
+"How long the TV waits, idle, before the screen saver starts.",Через какое время бездействия запускается заставка.,,
+"How long the TV stays on, idle, before it goes to sleep.",Через какое время бездействия телевизор переходит в спящий режим.,,
 Back Up Now,Создать резервную копию,,short: about 17 letters fit
 Your Backup,Ваша резервная копия,,short: about 17 letters fit
 Couldn't save a backup,Не удалось сохранить резервную копию,,short: about 28 letters fit
-Shown after the TV sits idle. Off goes straight to sleep instead.,"Отображается, когда телевизор бездействует. При выключении заставки телевизор сразу переходит в спящий режим.",,
+Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,"Переключает телевизор на частоту кадров исходного видео. Режим «Плавное переключение» меняет частоту только тогда, когда это возможно без чёрного экрана.",,
 TV Storage,Память телевизора,,short: about 16 letters fit
 Copies On,Копии включены,,short: about 15 letters fit
 No backups yet,Резервных копий пока нет,,short: about 20 letters fit
 RESTORE,ВОССТАНОВЛЕНИЕ,,short: about 13 letters fit
-"How long the TV waits, idle, before the screen saver starts.",Через какое время бездействия запускается заставка.,,
-"How long the TV stays on, idle, before it goes to sleep.",Через какое время бездействия телевизор переходит в спящий режим.,,
+Auto sends Dolby and DTS sound when your TV or receiver says it plays them. Always sends them anyway.,"Авто передаёт звук Dolby и DTS, если телевизор или ресивер поддерживает эти форматы. «Всегда» передаёт их независимо от поддержки.",,
 Restore,Восстановить,,short: about 13 letters fit
 "Flow's folders, Home's layout and settings go back to how they were then. Flow restarts.","Папки Flow, расположение главного экрана и настройки вернутся к состоянию на тот момент. Flow перезапустится.",,
-Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,"Переключает телевизор на частоту кадров исходного видео. Режим «Плавное переключение» меняет частоту только тогда, когда это возможно без чёрного экрана.",,
 Couldn't restore this backup,Не удалось восстановить эту резервную копию,,
 "This backup is removed from the TV, its copy on TV Storage too. It can't be brought back.","Эта резервная копия будет удалена с телевизора, включая её копию в памяти телевизора. Восстановить её будет нельзя.",,
 Couldn't delete this backup,Не удалось удалить эту резервную копию,,
-Auto sends Dolby and DTS sound when your TV or receiver says it plays them. Always sends them anyway.,"Авто передаёт звук Dolby и DTS, если телевизор или ресивер поддерживает эти форматы. «Всегда» передаёт их независимо от поддержки.",,
 Wi‑Fi networks near this TV. Choose one to join it. Changing networks stops Shizuku: start it again after.,Сети Wi-Fi рядом с телевизором. Выберите сеть для подключения. Смена сети остановит Shizuku — после этого запустите его снова.,,
-FLOW KEYBOARD,КЛАВИАТУРА FLOW,,short: about 19 letters fit
 "Automatic lets the TV and this box agree on the best mode. A chosen one asks to be kept, and goes back if it isn't.","Автоматически позволяет телевизору и приставке выбрать оптимальный режим. Выбранный вручную режим будет применён; если он не поддерживается, произойдёт возврат к прежнему.",,
 "Stop it, free its space, or remove it. Permissions and notifications open Android's page.","Остановить приложение, освободить занимаемое им место или удалить его. Раздел «Разрешения и уведомления» открывает соответствующую страницу Android.",,
+FLOW KEYBOARD,КЛАВИАТУРА FLOW,,short: about 19 letters fit
 "Lets this box turn your TV on and off, switch its input, and lets the TV remote work here.","Позволяет приставке включать и выключать телевизор, переключать его входы, а также использовать пульт телевизора для управления приставкой.",,
-%1$s is unavailable on this TV,%1$s недоступно на этом телевизоре,,keep %1$s (filled in by Flow)
 A saved network. Forget it to stop joining it.,"Сохранённая сеть. Забудьте её, чтобы телевизор перестал к ней подключаться.",,
 The TV sets its clock from the internet. Turn that off to set it by hand on Android's page.,"Телевизор устанавливает время по интернету. Отключите эту функцию, чтобы вручную задать время на странице Android.",,
+%1$s is unavailable on this TV,%1$s недоступно на этом телевизоре,,keep %1$s (filled in by Flow)
 "Where this TV keeps its clock. Where it can find its own zone, choosing one turns that off.","Часовой пояс, используемый телевизором. При автоматическом определении часового пояса выбор вручную отключает эту функцию.",,
 "Menus and apps use this language, where they have it.","Меню и приложения используют этот язык, если он поддерживается.",,
 This TV and Flow. Flow shows its version and updates; Legal and More opens Android's page.,Телевизор и Flow. В Flow отображаются версия и обновления; раздел «Правовая информация и другое» открывает страницу Android.,,
@@ -1287,7 +1330,6 @@ Secure Settings,Защищённые настройки,,short: about 21 letters
 Not yet,Пока нет,,short: about 13 letters fit
 System Settings,Системные настройки,,short: about 21 letters fit
 Shizuku,Shizuku,,short: about 13 letters fit
-Allow,Разрешить,,short: about 12 letters fit
 Start,Запустить,,short: about 12 letters fit
 Set up,Настроить,,short: about 12 letters fit
 1. Get Shizuku,1. Установить Shizuku,,short: about 20 letters fit
@@ -1355,12 +1397,20 @@ Backup and Restore,Резервное копирование и восстано
 Backup,Резервная копия,,short: about 12 letters fit
 Wi‑Fi is off,Wi‑Fi выключен,,short: about 18 letters fit
 Keyboard Languages,Языки клавиатуры,,short: about 24 letters fit
+Sign in to network,Войти в сеть,,short: about 24 letters fit
 Saved · %1$s,Сохранено · %1$s,,keep %1$s (filled in by Flow)
 Open · %1$s,Открыто · %1$s,,keep %1$s (filled in by Flow)
 Searching,Поиск,,short: about 15 letters fit
 Nothing found. Search again,Ничего не найдено. Повторите поиск,,
 Other network,Другая сеть,,short: about 19 letters fit
+%1$s MB/s,%1$s МБ/с,,keep %1$s (filled in by Flow)
+%1$s KB/s,%1$s КБ/с,,keep %1$s (filled in by Flow)
+%1$d d %2$d h,%1$d д %2$d ч,,keep %1$d %2$d (filled in by Flow)
+%1$d h,%1$d ч,,keep %1$d (filled in by Flow)
+%1$d min,%1$d мин,,keep %1$d (filled in by Flow)
 CPU,ЦП,,short: about 12 letters fit
+Date,Дата,,short: about 12 letters fit
+Uptime,Время работы,,short: about 12 letters fit
 Icon and name,Значок и название,,short: about 19 letters fit
 Icon on dark,Значок на тёмном фоне,,short: about 18 letters fit
 Name only,Только название,,short: about 15 letters fit
@@ -1445,11 +1495,19 @@ Sci-Fi,Фантастика,,short: about 12 letters fit
 Random,Случайные,,short: about 12 letters fit
 Picture of the Day,Фото дня,,short: about 24 letters fit
 Could not load Picture of the Day,Не удалось загрузить «Фото дня»,,
+"Art from your apps' picks: a new one as Home opens and, with Change, on a timer. Order: in turn or shuffled. Press OK on Automatic Transition to change its style.","Обложки из подборок ваших приложений: новая при открытии Home и, со сменой, по таймеру. Порядок: по очереди или вперемешку. Нажмите OK на «Автоматический переход», чтобы изменить стиль.",,
+Pick photos and videos,Выбрать фото и видео,,short: about 28 letters fit
+Photo and video access needed,Требуется доступ к фото и видео,,
+No videos,Нет видео,,short: about 15 letters fit
+No photos,Нет фотографий,,short: about 15 letters fit
+Flow Wall Shuffle,Flow Wall Shuffle,,short: about 23 letters fit
+Video access needed,Требуется доступ к видео,,short: about 25 letters fit
+Photo access needed,Требуется доступ к фото,,short: about 25 letters fit
+"Random photos from Flow Wall's sources, saved ahead so a change never waits. Each source is asked only now and then. Unsplash shows here once its key is in.","Случайные фото из источников Flow Wall, сохранённые заранее, чтобы смена никогда не ждала. К каждому источнику обращаемся лишь изредка. Unsplash появится здесь, когда будет добавлен его ключ.",,
 Choose which categories Shuffle draws from for this source. Leave all ticked to mix across everything it offers.,"Выберите категории, из которых Shuffle будет брать фото для этого источника. Оставьте все отмеченными, чтобы смешивать всё.",,
 Flow Wall Settings,Настройки Flow Wall,,short: about 24 letters fit
 Choose wallpaper sources and how often your wallpaper changes.,Выберите источники обоев и частоту их смены.,,
 Choose what Home and the app grid sit on. The grid shows it softly blurred. Featured: art from your apps' picks.,Выберите фон главного экрана и сетки приложений. Фон сетки отображается с лёгким размытием. Подборка: изображения из рекомендаций ваших приложений.,,
-Live Wallpapers,Живые обои,,short: about 21 letters fit
 Flow Photo,Фото Flow,,short: about 16 letters fit
 Flow Video,Видео Flow,,short: about 16 letters fit
 Your Video,Ваше видео,,short: about 16 letters fit
@@ -1483,28 +1541,32 @@ Your wallpaper is set,Обои установлены,,short: about 27 letters f
 Use Rotation,Использовать ротацию,,short: about 18 letters fit
 Change,Изменить,,short: about 12 letters fit
 INCLUDED,ВКЛЮЧЕНО,,short: about 14 letters fit
+Clear All,Снять всё,,short: about 15 letters fit
+Select All,Выбрать всё,,short: about 16 letters fit
 Tick the videos to show. The number is each one's place in the rotation. Videos play with High Quality effects.,"Отметьте видео, которые нужно показывать. Число обозначает место видео в ротации. Для воспроизведения используются эффекты высокого качества.",,
 Tick the photos to show. The number is each one's place in the rotation.,"Отметьте фотографии, которые нужно показывать. Число обозначает место фотографии в ротации.",,
 Allow photo and video access,Разрешить доступ к фото и видео,,
-Clear All,Снять всё,,short: about 15 letters fit
-Select All,Выбрать всё,,short: about 16 letters fit
 Open Permissions and allow Photos and Videos,Откройте раздел «Разрешения» и разрешите доступ к фото и видео,,
 Pick photos to rotate first,Сначала выберите фотографии для ротации,,
 Pick videos to rotate first,Сначала выберите видео для ротации,,
-Pick photos or videos first,Сначала выберите фото или видео,,
+Pick live wallpapers to rotate first,Сначала выберите живые обои,,
+Pick what to rotate first,"Сначала выберите, что чередовать",,
 Rotation is on,Ротация включена,,short: about 20 letters fit
 Your rotation has videos,В ротации есть видео,,short: about 30 letters fit
+"The real sky over the city in Weather, right now.","Настоящее небо над городом из приложения «Погода», прямо сейчас.",,
 Use Featured,Использовать подборку,,short: about 18 letters fit
+Follows the city in Weather. Shows Color Drift until weather loads.,"Используется город из приложения «Погода». Пока данные загружаются, видны «Переливы цвета».",,
 Browse with Up,Листать вверх,,short: about 20 letters fit
 NAVIGATION,НАВИГАЦИЯ,,short: about 16 letters fit
 Needs TMDB key,Нужен ключ TMDB,,short: about 20 letters fit
 None installed,Не установлены,,short: about 20 letters fit
-No app art to show yet. Featured fills in as your apps recommend things,"Пока нечего показывать. В подборке появляется контент, рекомендованный вашими приложениями.",,
-Follows the city in Weather. Shows Color Drift until weather loads.,"Используется город из приложения «Погода». Пока данные загружаются, видны «Переливы цвета».",,
 Rotate,Повернуть,,short: about 12 letters fit
+No app art to show yet. Featured fills in as your apps recommend things,"Пока нечего показывать. В подборке появляется контент, рекомендованный вашими приложениями.",,
+"Photos, videos and live wallpapers, in turn or shuffled (Order). Select Change for how often. Videos play with High Quality effects.","Фото, видео и живые обои: по порядку или в случайном порядке («Порядок»). Выберите «Изменить», чтобы настроить частоту смены. Для видео используются эффекты высокого качества.",,
+Live Wallpapers,Живые обои,,short: about 21 letters fit
 Use Flow Wall Shuffle,Включить Flow Wall Shuffle,,short: about 27 letters fit
-"Photos and videos on this TV, in turn or shuffled (Order). Select Change for how often. Videos play with High Quality effects.","Фото и видео на этом телевизоре: по порядку или в случайном порядке («Порядок»). Выберите «Изменить», чтобы настроить частоту смены. Для видео используются эффекты высокого качества.",,
 Photo Credits,Авторы фотографий,,short: about 19 letters fit
+Tick the live wallpapers to show. The number is each one's place in the rotation.,"Отметьте живые обои, которые нужно показывать. Число обозначает их место в ротации.",,
 SOURCES,ИСТОЧНИКИ,,short: about 13 letters fit
 Use %1$s,Использовать %1$s,,keep %1$s (filled in by Flow)
 CATEGORIES,КАТЕГОРИИ,,short: about 16 letters fit
@@ -1512,18 +1574,9 @@ CATEGORIES,КАТЕГОРИИ,,short: about 16 letters fit
 Photos from Flow Wall,Фото из Flow Wall,,short: about 27 letters fit
 Art from your apps,Изображения из ваших приложений,,short: about 24 letters fit
 Content access needed,Требуется доступ к контенту,,short: about 27 letters fit
-Choose photos and videos,Выбрать фото и видео,,short: about 30 letters fit
+Choose what to rotate,"Выберите, что чередовать",,short: about 27 letters fit
 Choose a video,Выбрать видео,,short: about 20 letters fit
 Choose a photo,Выбрать фотографию,,short: about 20 letters fit
-Pick photos and videos,Выбрать фото и видео,,short: about 28 letters fit
-"Art from your apps' picks: a new one as Home opens and, with Change, on a timer. Order: in turn or shuffled. Press OK on Automatic Transition to change its style.","Обложки из подборок ваших приложений: новая при открытии Home и, со сменой, по таймеру. Порядок: по очереди или вперемешку. Нажмите OK на «Автоматический переход», чтобы изменить стиль.",,
-Photo and video access needed,Требуется доступ к фото и видео,,
-No videos,Нет видео,,short: about 15 letters fit
-No photos,Нет фотографий,,short: about 15 letters fit
-Flow Wall Shuffle,Flow Wall Shuffle,,short: about 23 letters fit
-Video access needed,Требуется доступ к видео,,short: about 25 letters fit
-Photo access needed,Требуется доступ к фото,,short: about 25 letters fit
-"Random photos from Flow Wall's sources, saved ahead so a change never waits. Each source is asked only now and then. Unsplash shows here once its key is in.","Случайные фото из источников Flow Wall, сохранённые заранее, чтобы смена никогда не ждала. К каждому источнику обращаемся лишь изредка. Unsplash появится здесь, когда будет добавлен его ключ.",,
 Crossfade,Плавное растворение,,short: about 15 letters fit
 Slide,Скольжение,,short: about 12 letters fit
 Parallax,Параллакс,,short: about 14 letters fit
@@ -1561,36 +1614,6 @@ Snow,Снег,,short: about 12 letters fit
 Showers,Ливни,,short: about 13 letters fit
 Storm,Гроза,,short: about 12 letters fit
 Cloudy,Облачно,,short: about 12 letters fit
-Cities,Города,,short: about 12 letters fit
-Add a City,Добавить город,,short: about 16 letters fit
-Horizon,Горизонт,,short: about 13 letters fit
-Modules,Модули,,short: about 13 letters fit
-Clean,Минимум,,short: about 12 letters fit
-With Hours,С часами,,short: about 16 letters fit
-Temperature,Температура,,short: about 17 letters fit
-Units,Единицы,,short: about 12 letters fit
-Use This City,Использовать этот город,,short: about 19 letters fit
-In Use,Используется,,short: about 12 letters fit
-Getting the weather…,Загрузка погоды…,,short: about 26 letters fit
-"Check the network, or press OK to choose a city.","Проверьте сеть или нажмите OK, чтобы выбрать город.",,
-Press OK for settings,Нажмите OK для настроек,,short: about 27 letters fit
-Updated %1$s,Обновлено: %1$s,,keep %1$s (filled in by Flow)
-Weather data by %1$s,Данные о погоде: %1$s,,keep %1$s (filled in by Flow)
-Feels Like,Ощущается,,short: about 16 letters fit
-Humidity,Влажность,,short: about 14 letters fit
-Wind,Ветер,,short: about 12 letters fit
-Chance of Rain,Вероятность дождя,,short: about 20 letters fit
-Sunrise,Восход,,short: about 13 letters fit
-Sunset,Закат,,short: about 12 letters fit
-Today,Сегодня,,short: about 12 letters fit
-Feels like %1$s,Ощущается как %1$s,,keep %1$s (filled in by Flow)
-Hourly Forecast,Почасовой прогноз,,short: about 21 letters fit
-Now,Сейчас,,short: about 12 letters fit
-Daily Forecast,Прогноз по дням,,short: about 20 letters fit
-UV Index,УФ-индекс,,short: about 14 letters fit
-Next 24 Hours,Ближайшие 24 часа,,short: about 19 letters fit
-"High %1$s, low %2$s","Макс. %1$s, мин. %2$s",,keep %1$s %2$s (filled in by Flow)
-%1$d-Day Forecast,Прогноз на %1$d дн.,,keep %1$d (filled in by Flow)
 Wind makes it feel colder.,Из-за ветра ощущается холоднее.,,
 Humidity makes it feel warmer.,Из-за влажности ощущается теплее.,,
 Similar to the actual temperature.,Примерно как фактическая температура.,,
@@ -1606,6 +1629,37 @@ N,С,,short: about 12 letters fit
 E,В,,short: about 12 letters fit
 S,Ю,,short: about 12 letters fit
 W,З,,short: about 12 letters fit
+Cities,Города,,short: about 12 letters fit
+Add a City,Добавить город,,short: about 16 letters fit
+Horizon,Горизонт,,short: about 13 letters fit
+Modules,Модули,,short: about 13 letters fit
+Panels,Панели,,short: about 12 letters fit
+Live Sky,Живое небо,,short: about 14 letters fit
+Home Wallpaper,Обои экрана,,short: about 20 letters fit
+Clean,Минимум,,short: about 12 letters fit
+With Hours,С часами,,short: about 16 letters fit
+Temperature,Температура,,short: about 17 letters fit
+Units,Единицы,,short: about 12 letters fit
+Use This City,Использовать этот город,,short: about 19 letters fit
+In Use,Используется,,short: about 12 letters fit
+Getting the weather…,Загрузка погоды…,,short: about 26 letters fit
+"Check the network, or press OK to choose a city.","Проверьте сеть или нажмите OK, чтобы выбрать город.",,
+Press OK for settings,Нажмите OK для настроек,,short: about 27 letters fit
+Updated %1$s,Обновлено: %1$s,,keep %1$s (filled in by Flow)
+Weather data by %1$s,Данные о погоде: %1$s,,keep %1$s (filled in by Flow)
+Feels Like,Ощущается,,short: about 16 letters fit
+Humidity,Влажность,,short: about 14 letters fit
+Wind,Ветер,,short: about 12 letters fit
+Chance of Rain,Вероятность дождя,,short: about 20 letters fit
+Today,Сегодня,,short: about 12 letters fit
+Feels like %1$s,Ощущается как %1$s,,keep %1$s (filled in by Flow)
+Hourly Forecast,Почасовой прогноз,,short: about 21 letters fit
+Now,Сейчас,,short: about 12 letters fit
+Daily Forecast,Прогноз по дням,,short: about 20 letters fit
+UV Index,УФ-индекс,,short: about 14 letters fit
+Next 24 Hours,Ближайшие 24 часа,,short: about 19 letters fit
+"High %1$s, low %2$s","Макс. %1$s, мин. %2$s",,keep %1$s %2$s (filled in by Flow)
+%1$d-Day Forecast,Прогноз на %1$d дн.,,keep %1$d (filled in by Flow)
 Location search unavailable. Try again.,Поиск места недоступен. Попробуйте снова.,,
 No matches. Try a nearby city.,Ничего не найдено. Попробуйте ближайший город.,,
 Search for a city,Найти город,,short: about 23 letters fit
@@ -1683,14 +1737,12 @@ Set up Shizuku,Настроить Shizuku,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,Собственное видео Flow. Этот телевизор показывает его кадр; видео играет с эффектами «Высокое качество».,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.","Новое фото каждые несколько часов из Flow Wall: природа, города, искусство и космос.",,
 Art from your apps: the shows and movies they suggest.,"Картинки из ваших приложений: сериалы и фильмы, которые они предлагают.",,
-A New Search,Новый поиск,,short: about 18 letters fit
-"Keys on glass beside your results: apps, shows, movies and settings, even with a typo.","Клавиши на стекле рядом с результатами: приложения, сериалы, фильмы и настройки, даже с опечаткой.",,
-"Up Next, Tonight",Далее: сегодня,,short: about 22 letters fit
-"Pick up the last show on a big card, with Almost Done and New Episodes beside it.","Продолжайте последний сериал на большой карточке, рядом Почти досмотрено и Новые серии.",,
-"Weather, Your Way",Погода по-вашему,,short: about 23 letters fit
-"Four layouts, your own cities in a sidebar, and a Top Shelf that shows what you choose.","Четыре вида, свои города на боковой панели и Верхняя панель, которая показывает что нужно.",,
-"Give the Dock, Control Center, menus and more a glass tint of their own.","Свой оттенок стекла для Дока, Центра управления, меню и не только.",,
-"Now Playing, With Lyrics",Сейчас играет: текст,,short: about 30 letters fit
-"The song's queue, a Sleep Timer, and lyrics that follow along as it plays.","Очередь песен, таймер сна и текст, который идёт вместе с песней.",,
+"A live wallpaper of the real sky over your city: the sun by day, stars and the moon at night.","Живые обои с настоящим небом над вашим городом: днём солнце, ночью звёзды и луна.",,
+Weather in Clear Glass,Погода в прозрачном стекле,,short: about 28 letters fit
+"Tall glass digits and clear panels, with the rain and snow falling behind them.","Высокие стеклянные цифры и прозрачные панели, за которыми идут дождь и снег.",,
+"Light and Dark, Instantly",Светлая и тёмная — сразу,,
+"Switch between Light and Dark and Home changes in place, with no wait.","Переключайте светлую и тёмную тему, и главный экран меняется на месте, без ожидания.",,
+"Choose where banners show and how they look, with Bluetooth alerts and a soft chime.","Выберите, где появляются баннеры и как они выглядят, с уведомлениями Bluetooth и мягким звуком.",,
+"Press Left or Right on the clock for CPU, storage, network, weather and more.","Нажмите влево или вправо на часах: ЦП, хранилище, сеть, погода и другое.",,
 Invalid Xtream username or password,Неверное имя пользователя или пароль Xtream,,
 Account status: %1$s,Статус аккаунта: %1$s,,keep %1$s (filled in by Flow)

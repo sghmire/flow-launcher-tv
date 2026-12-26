@@ -8,7 +8,7 @@ Liquid Glass, spring animations, a Top Shelf, Control Center and an app switcher
 
 [![Latest release](https://img.shields.io/github/v/release/sghmire/flow-launcher-tv?style=flat-square&label=latest&color=007AFF)](https://github.com/sghmire/flow-launcher-tv/releases/latest) [![Downloads](https://img.shields.io/github/downloads/sghmire/flow-launcher-tv/total?style=flat-square&color=34C759)](https://github.com/sghmire/flow-launcher-tv/releases) [![Free forever](https://img.shields.io/badge/price-free%20forever-34C759?style=flat-square)](#free-forever) [![Android TV 9+](https://img.shields.io/badge/Android%20TV%20%2F%20Google%20TV-9%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#installation)
 
-[![Download APK](https://img.shields.io/badge/Download-Latest%20APK-007AFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sghmire/flow-launcher-tv/releases/latest) [![Join the Beta](https://img.shields.io/badge/Join-the%20Beta-34C759?style=for-the-badge&logo=googleplay&logoColor=white)](#join-beta-testing)
+[![Download APK](https://img.shields.io/badge/Download-Latest%20APK-007AFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sghmire/flow-launcher-tv/releases/latest)
 
 ![Flow home screen with Liquid Glass](docs/images/home-v011.webp)
 
@@ -19,16 +19,6 @@ Liquid Glass, spring animations, a Top Shelf, Control Center and an app switcher
 > ## Free, forever
 >
 > **Flow is free to use, and it always will be.** If the day comes when I can't maintain Flow properly anymore, I'll release its source code as open source, so it can live on in the community's hands.
-
-> ## Join Beta Testing
->
-> Flow is coming to the Google Play Store, so anyone can install it from the store on their TV, with no APK to sideload, and get updates automatically.
->
-> Before a new app can go public, Google asks for a Closed Test: at least 12 testers who stay opted in for 14 days. That's where you can help: join the group, opt in, then install Flow from Google Play on your TV and keep it installed for 14 days. You don't need to use it every day.
->
-> The GitHub version isn't going anywhere. It stays here, free, with everything it has today, including [Advanced mode](#advanced-mode-shizuku).
->
-> [![Join the testers group](https://img.shields.io/badge/1.%20Join-the%20testers%20group-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://groups.google.com/g/flowlauncher-testers) [![Opt in on Google Play](https://img.shields.io/badge/2.%20Opt%20in-on%20Google%20Play-34C759?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/apps/testing/com.gfs.flowlauncher)
 
 ## Thank You
 
