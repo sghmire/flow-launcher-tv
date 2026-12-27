@@ -159,6 +159,7 @@ Home,,,short: about 12 letters fit
 Controls,,,short: about 14 letters fit
 Profile,,,short: about 13 letters fit
 Now Playing,,,short: about 17 letters fit
+VPN,,,short: about 12 letters fit
 Add Tile,,,short: about 14 letters fit
 Not Playing,,,short: about 17 letters fit
 No apps yet,,,short: about 17 letters fit
@@ -508,6 +509,7 @@ What's New,,,short: about 16 letters fit
 System Default,,,short: about 20 letters fit
 Software Update,,,short: about 21 letters fit
 No guide information,,,short: about 26 letters fit
+Wi-Fi sign-in required. Open Network Settings to sign in.,,,
 Loading apps…,,,short: about 19 letters fit
 Starting services…,,,short: about 24 letters fit
 Loading %1$s's apps…,,,keep %1$s (filled in by Flow)
@@ -550,15 +552,18 @@ Later,,,short: about 12 letters fit
 Skip this version,,,short: about 23 letters fit
 Flow Like,,,short: about 15 letters fit
 Zoom,,,short: about 12 letters fit
-Wi-Fi sign-in required. Open Network Settings to sign in.,,,
+Featured needs TV listings access. Turn it on in Settings › Wallpaper › Featured.,,,
 No sources are turned on here.,,,
 Getting photos from Flow Wall…,,,
 Couldn't get photos right now. Flow Wall Shuffle tries again later,,,
 Turn on Flow in Accessibility to use the sleep timer,,,
-Featured needs TV listings access. Turn it on in Settings › Wallpaper › Featured.,,,
-PAGES,,,short: about 12 letters fit
+Swipe up for full screen,,,short: about 30 letters fit
+Swipe up to explore content,,,
 Show,,,short: about 12 letters fit
 Auto-hide,,,short: about 15 letters fit
+Transparent Focus,,,short: about 23 letters fit
+PAGES,,,short: about 12 letters fit
+Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,,,
 Show In,,,short: about 13 letters fit
 SHOW,,,short: about 12 letters fit
 Show For,,,short: about 14 letters fit
@@ -566,36 +571,37 @@ Show in Clock Pill,,,short: about 24 letters fit
 Layout,,,short: about 12 letters fit
 APPEARANCE,,,short: about 16 letters fit
 Immersive,,,short: about 15 letters fit
+Time and home icon,,,short: about 24 letters fit
 Transition,,,short: about 16 letters fit
 Pause Video Wallpaper,,,short: about 27 letters fit
 Clear with Recents,,,short: about 24 letters fit
 None,,,short: about 12 letters fit
 %d ignored,,,keep %d (filled in by Flow)
+Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,,,
 Cover Art,,,short: about 15 letters fit
 Blurred Cover,,,short: about 19 letters fit
-Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,,,
 Wallpaper,,,short: about 15 letters fit
 Blurred Wallpaper,,,short: about 23 letters fit
 Cover Colours,,,short: about 19 letters fit
-Time and home icon,,,short: about 24 letters fit
+How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,,,
 Always Show Indicator,,,short: about 27 letters fit
 INDICATOR,,,short: about 15 letters fit
-Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,,,
 Track Info,,,short: about 16 letters fit
 Audio Bars,,,short: about 16 letters fit
 Mix,,,short: about 12 letters fit
+Arrange Apps,,,short: about 18 letters fit
 Now Playing Tile,,,short: about 22 letters fit
 Playing App & Tile,,,short: about 24 letters fit
 All Apps,,,short: about 14 letters fit
-Both,,,short: about 12 letters fit
-How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,,,
-Arrange Apps,,,short: about 18 letters fit
 How apps below the dock are arranged. The apps in the dock stay pinned. Manual restores your own order and folders.,,,
+Both,,,short: about 12 letters fit
 Dock Pages,,,short: about 16 letters fit
 How many pages of six the dock holds. Press Left or Right twice at its end to turn to the next page.,,,
 "Choose where Now Playing shows: on Home, in Control Center, in both, or off. Layout: Card, Compact, Stage, or Split with full-bleed cover art and controls. Immersive: after a while, the dock slides away and the music takes the screen. Press OK on the progress bar to minimize the widget to Control Center.",,,
 Clock Pill Info,,,short: about 21 letters fit
 "With the clock pill in focus, press Left or Right to see these pages in it. Back or Down returns to the time.",,,
+Dock Chevron,,,short: about 18 letters fit
+Choose the swipe-up indicator above the dock. Arrow and Label adds a hint below the arrow when Up opens full screen or content.,,,
 Clock Pill,,,short: about 16 letters fit
 Show playing audio in the top-right pill. Audio Bars animate beside the clock; Mix adds an occasional peek at the track. Always Show keeps the indicator visible even while Now Playing is open on Home.,,,
 1 Page,,,short: about 12 letters fit
@@ -606,8 +612,9 @@ TOP SHELF,,,short: about 15 letters fit
 APPS,,,short: about 12 letters fit
 Settings Tile,,,short: about 19 letters fit
 Android Settings,,,short: about 22 letters fit
-Dock Chevron,,,short: about 18 letters fit
 NOW PLAYING,,,short: about 17 letters fit
+Arrow and Label,,,short: about 21 letters fit
+Arrow Only,,,short: about 16 letters fit
 This TV has no Usage access screen; Recents will show app icons instead,,,
 This TV has no file access screen,,,
 Choose Flow as the Home app. Some TVs don't allow changing the launcher.,,,
@@ -618,7 +625,9 @@ SPACE,,,short: about 12 letters fit
 Couldn't open that,,,short: about 24 letters fit
 Category Folders,,,short: about 22 letters fit
 Categorized Grid,,,short: about 22 letters fit
+This TV doesn't provide default launcher settings,,,
 Install Date,,,short: about 18 letters fit
+Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,,,
 12-hour with AM/PM,,,short: about 24 letters fit
 Settings in %1$s needs the PIN.,,,keep %1$s (filled in by Flow)
 Home Button,,,short: about 17 letters fit
@@ -634,11 +643,9 @@ Choose Photos & Videos,,,short: about 28 letters fit
 Open Permissions and allow TV listings access,,,
 Content access settings are unavailable on this TV,,,
 Content access is off. Select Content access to try again.,,,
-Flow is already your default launcher,,,
-This TV doesn't provide default launcher settings,,,
-Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,,,
 Manual,,,short: about 12 letters fit
 Name (A–Z),,,short: about 16 letters fit
+Flow is already your default launcher,,,
 Most Used,,,short: about 15 letters fit
 Show in Live TV,,,short: about 21 letters fit
 "Which playlist the Live TV tab shows, or all of them.",,,
@@ -801,8 +808,7 @@ OPENING,,,short: about 13 letters fit
 Show App Icon,,,short: about 19 letters fit
 Glass Settings,,,short: about 20 letters fit
 CLOSING,,,short: about 13 letters fit
-"Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
-Tint: how tinted the glass is. Folders: whether folder tiles are see-through.",,,keep the line breaks
+"Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.",,,
 SURFACE MATERIAL,,,short: about 22 letters fit
 Settings Rows,,,short: about 19 letters fit
 LAYOUT,,,short: about 12 letters fit
@@ -811,34 +817,39 @@ Settings Style,,,short: about 20 letters fit
 Focus in Light,,,short: about 20 letters fit
 White,,,short: about 12 letters fit
 Reset Layout to Defaults,,,short: about 30 letters fit
-Layout reset to defaults,,,short: about 30 letters fit
 Tint by Surface,,,short: about 21 letters fit
-Each surface follows Glass Tint until you give it a level of its own. Press past Strong to follow Glass Tint again.,,,
+Layout reset to defaults,,,short: about 30 letters fit
+"Each surface follows Glass Tint until you give it a level of its own. Press past Strong to follow Glass Tint again.
+Glass Folders makes folder tiles see-through.",,,keep the line breaks
 Refraction,,,short: about 16 letters fit
+App Animations,,,short: about 20 letters fit
 ULTRA LIQUID,,,short: about 18 letters fit
 Colour Split,,,short: about 18 letters fit
 Motion Effects,,,short: about 20 letters fit
-Glass Tint,,,short: about 16 letters fit
 TINT & FOLDERS,,,short: about 20 letters fit
-App Animations,,,short: about 20 letters fit
-Tint Tone,,,short: about 15 letters fit
-Glass Folders,,,short: about 19 letters fit
 Choose how apps open and close separately. Flow Like expands the tile or brings it back. Zoom moves the whole Home screen. Show App Icon only affects opening.,,,
-Default (%1$s),,,keep %1$s (filled in by Flow)
+Glass Tint,,,short: about 16 letters fit
+ALL GLASS,,,short: about 15 letters fit
+Tint Tone,,,short: about 15 letters fit
 Use Glass Tint for All,,,short: about 28 letters fit
+BY SURFACE,,,short: about 16 letters fit
+Glass Folders,,,short: about 19 letters fit
+FOLDERS,,,short: about 13 letters fit
+Folder Tint,,,short: about 17 letters fit
+Default (%1$s),,,keep %1$s (filled in by Flow)
+Focus Transitions,,,short: about 23 letters fit
+"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.",,,
 Smoother,,,short: about 14 letters fit
 Needs Android 12,,,short: about 22 letters fit
 Bends light,,,short: about 17 letters fit
 Softer behind,,,short: about 19 letters fit
 Experimental · Live,,,short: about 25 letters fit
-Focus Transitions,,,short: about 23 letters fit
-"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.",,,
+Notification Banners,,,short: about 26 letters fit
+"Show floating notifications over any app for apps and Bluetooth accessories. Choose their position, style, sound, and which apps to ignore.",,,
 Glass,,,short: about 12 letters fit
 Opaque,,,short: about 12 letters fit
 Reduced Transparency,,,short: about 26 letters fit
 Reduced Motion,,,short: about 20 letters fit
-Notification Banners,,,short: about 26 letters fit
-"Show floating notifications over any app for apps and Bluetooth accessories. Choose their position, style, sound, and which apps to ignore.",,,
 "%1$s needs Android 12 or newer, and this TV runs Android %2$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.",,,keep %1$s %2$s (filled in by Flow)
 "Liquid, Frosted and Ultra Liquid Glass need Android 12 or newer, and this TV runs Android %1$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.",,,keep %1$s (filled in by Flow)
 Clear Glass on this TV,,,short: about 28 letters fit
@@ -1445,6 +1456,9 @@ Good afternoon,,,short: about 20 letters fit
 Good evening,,,short: about 18 letters fit
 New Episode,,,short: about 17 letters fit
 Pick Up Where You Left Off,,,
+Configuration,,,short: about 19 letters fit
+Disconnecting…,,,short: about 20 letters fit
+Open your VPN app to disconnect,,,
 Museum Art,,,short: about 16 letters fit
 Could not load Museum Art,,,
 Bing Daily,,,short: about 16 letters fit
@@ -1601,6 +1615,7 @@ Snow,,,short: about 12 letters fit
 Showers,,,short: about 13 letters fit
 Storm,,,short: about 12 letters fit
 Cloudy,,,short: about 12 letters fit
+%1$d-Day Forecast,,,keep %1$d (filled in by Flow)
 Wind makes it feel colder.,,,
 Humidity makes it feel warmer.,,,
 Similar to the actual temperature.,,,
@@ -1646,7 +1661,6 @@ Daily Forecast,,,short: about 20 letters fit
 UV Index,,,short: about 14 letters fit
 Next 24 Hours,,,short: about 19 letters fit
 "High %1$s, low %2$s",,,keep %1$s %2$s (filled in by Flow)
-%1$d-Day Forecast,,,keep %1$d (filled in by Flow)
 Location search unavailable. Try again.,,,
 No matches. Try a nearby city.,,,
 Search for a city,,,short: about 23 letters fit
@@ -1721,12 +1735,12 @@ Set up Shizuku,,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.",,,
 Art from your apps: the shows and movies they suggest.,,,
-"A live wallpaper of the real sky over your city: the sun by day, stars and the moon at night.",,,
-Weather in Clear Glass,,,short: about 28 letters fit
-"Tall glass digits and clear panels, with the rain and snow falling behind them.",,,
-"Light and Dark, Instantly",,,
-"Switch between Light and Dark and Home changes in place, with no wait.",,,
-"Choose where banners show and how they look, with Bluetooth alerts and a soft chime.",,,
-"Press Left or Right on the clock for CPU, storage, network, weather and more.",,,
+Colourful Glass,,,short: about 21 letters fit
+"Settings and Flow's apps sit on your wallpaper, on darker glass that keeps its colour.",,,
+"Control Center, Refreshed",,,
+"A VPN tab, a glass clock, and Now Playing that steps aside after a long pause.",,,
+Live Weather on Home,,,short: about 26 letters fit
+"The sky, clouds and rain keep moving on Home, seen through the dock's glass.",,,
+"A softer arrow above the dock that stays clear on any wallpaper, with an optional label.",,,
 Invalid Xtream username or password,,,
 Account status: %1$s,,,keep %1$s (filled in by Flow)

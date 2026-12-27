@@ -160,6 +160,7 @@ Home,Главная,,short: about 12 letters fit
 Controls,Управление,,short: about 14 letters fit
 Profile,Профиль,,short: about 13 letters fit
 Now Playing,Сейчас играет,,short: about 17 letters fit
+VPN,VPN,,short: about 12 letters fit
 Add Tile,Добавить плитку,,short: about 14 letters fit
 Not Playing,Не воспроизводится,,short: about 17 letters fit
 No apps yet,Пока нет приложений,,short: about 17 letters fit
@@ -517,6 +518,7 @@ What's New,Что нового,,short: about 16 letters fit
 System Default,По умолчанию (системный),,short: about 20 letters fit
 Software Update,Обновление ПО,,short: about 21 letters fit
 No guide information,Нет информации о телепрограмме,,short: about 26 letters fit
+Wi-Fi sign-in required. Open Network Settings to sign in.,Требуется вход в Wi-Fi. Откройте настройки сети для входа.,,
 Loading apps…,Загрузка приложений…,,short: about 19 letters fit
 Starting services…,Запуск служб…,,short: about 24 letters fit
 Loading %1$s's apps…,Загрузка приложений %1$s…,,keep %1$s (filled in by Flow)
@@ -559,15 +561,18 @@ Later,Позже,,short: about 12 letters fit
 Skip this version,Пропустить эту версию,,short: about 23 letters fit
 Flow Like,Flow Like,,short: about 15 letters fit
 Zoom,Масштаб,,short: about 12 letters fit
-Wi-Fi sign-in required. Open Network Settings to sign in.,Требуется вход в Wi-Fi. Откройте настройки сети для входа.,,
+Featured needs TV listings access. Turn it on in Settings › Wallpaper › Featured.,Для подборки нужен доступ к телепрограмме. Включите его в разделе «Настройки › Обои › Подборка».,,
 No sources are turned on here.,Здесь нет включённых источников.,,
 Getting photos from Flow Wall…,Загрузка фото из Flow Wall…,,
 Couldn't get photos right now. Flow Wall Shuffle tries again later,Не удалось получить фото. Flow Wall Shuffle попробует позже,,
 Turn on Flow in Accessibility to use the sleep timer,"Включите Flow в разделе «Специальные возможности», чтобы использовать таймер сна",,
-Featured needs TV listings access. Turn it on in Settings › Wallpaper › Featured.,Для подборки нужен доступ к телепрограмме. Включите его в разделе «Настройки › Обои › Подборка».,,
-PAGES,СТРАНИЦЫ,,short: about 12 letters fit
+Swipe up for full screen,Смахните вверх для полного экрана,,short: about 30 letters fit
+Swipe up to explore content,"Смахните вверх, чтобы открыть контент",,
 Show,Показать,,short: about 12 letters fit
 Auto-hide,Автоскрытие,,short: about 15 letters fit
+Transparent Focus,Прозрачный фокус,,short: about 23 letters fit
+PAGES,СТРАНИЦЫ,,short: about 12 letters fit
+Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,Выберите содержимое главного экрана. «Верхняя панель» — содержимое над доком для выбранного приложения. «Упорядочить приложения» — сортировка или группировка сетки приложений.,,
 Show In,Показывать в,,short: about 13 letters fit
 SHOW,ПОКАЗЫВАТЬ,,short: about 12 letters fit
 Show For,Показывать для,,short: about 14 letters fit
@@ -575,36 +580,37 @@ Show in Clock Pill,Показывать в пилюле часов,,short: about
 Layout,Макет,,short: about 12 letters fit
 APPEARANCE,ВНЕШНИЙ ВИД,,short: about 16 letters fit
 Immersive,Погружение,,short: about 15 letters fit
+Time and home icon,Время и значок главного экрана,,short: about 24 letters fit
 Transition,Переход,,short: about 16 letters fit
 Pause Video Wallpaper,Пауза видеообоев,,short: about 27 letters fit
 Clear with Recents,Закрывать с недавними,,short: about 24 letters fit
 None,Нет,,short: about 12 letters fit
 %d ignored,%d игнорируется,,keep %d (filled in by Flow)
+Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,"Выберите, когда отображаются часы и значок главного экрана. Автоскрытие показывает их при нажатии «Вверх». При выборе «Скрыть» часы не отображаются; нажмите «Вверх», чтобы открыть настройки.",,
 Cover Art,Обложка трека,,short: about 15 letters fit
 Blurred Cover,Размытая обложка,,short: about 19 letters fit
-Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,Выберите содержимое главного экрана. «Верхняя панель» — содержимое над доком для выбранного приложения. «Упорядочить приложения» — сортировка или группировка сетки приложений.,,
 Wallpaper,Обои,,short: about 15 letters fit
 Blurred Wallpaper,Размытые обои,,short: about 23 letters fit
 Cover Colours,Цвета обложки,,short: about 19 letters fit
-Time and home icon,Время и значок главного экрана,,short: about 24 letters fit
+How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,Формат отображения времени рядом со значком главного экрана. Автоматически — согласно 24-часовому формату телевизора. Время помещается в плашку.,,
 Always Show Indicator,Всегда показывать индикатор,,short: about 27 letters fit
 INDICATOR,ИНДИКАТОР,,short: about 15 letters fit
-Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,"Выберите, когда отображаются часы и значок главного экрана. Автоскрытие показывает их при нажатии «Вверх». При выборе «Скрыть» часы не отображаются; нажмите «Вверх», чтобы открыть настройки.",,
 Track Info,О треке,,short: about 16 letters fit
 Audio Bars,Полосы звука,,short: about 16 letters fit
 Mix,Микс,,short: about 12 letters fit
+Arrange Apps,Упорядочить приложения,,short: about 18 letters fit
 Now Playing Tile,Плитка «Сейчас играет»,,short: about 22 letters fit
 Playing App & Tile,Приложение и плитка,,short: about 24 letters fit
 All Apps,Все приложения,,short: about 14 letters fit
-Both,Везде,,short: about 12 letters fit
-How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,Формат отображения времени рядом со значком главного экрана. Автоматически — согласно 24-часовому формату телевизора. Время помещается в плашку.,,
-Arrange Apps,Упорядочить приложения,,short: about 18 letters fit
 How apps below the dock are arranged. The apps in the dock stay pinned. Manual restores your own order and folders.,Способ расположения приложений под доком. Приложения в доке остаются закреплёнными. Ручной режим восстанавливает ваш порядок и папки.,,
+Both,Везде,,short: about 12 letters fit
 Dock Pages,Страницы дока,,short: about 16 letters fit
 How many pages of six the dock holds. Press Left or Right twice at its end to turn to the next page.,"Количество страниц дока по шесть приложений. Дважды нажмите «Влево» или «Вправо» на краю страницы, чтобы перейти к следующей.",,
 "Choose where Now Playing shows: on Home, in Control Center, in both, or off. Layout: Card, Compact, Stage, or Split with full-bleed cover art and controls. Immersive: after a while, the dock slides away and the music takes the screen. Press OK on the progress bar to minimize the widget to Control Center.","Выберите, где показывать плеер: на главном экране, в центре управления, в обоих местах или выключить. Макет: Карточка, Компактный, Сцена или Разделённый с крупной обложкой и управлением. Погружение: через некоторое время док уезжает вниз, и музыка занимает экран. Нажмите OK на полосе прогресса, чтобы свернуть виджет в центр управления.",,
 Clock Pill Info,Сведения в часах,,short: about 21 letters fit
 "With the clock pill in focus, press Left or Right to see these pages in it. Back or Down returns to the time.","Выделив часы, нажимайте влево или вправо, чтобы видеть в них эти страницы. «Назад» или вниз возвращает время.",,
+Dock Chevron,Стрелка над доком,,short: about 18 letters fit
+Choose the swipe-up indicator above the dock. Arrow and Label adds a hint below the arrow when Up opens full screen or content.,"Выберите индикатор над доком. Стрелка и подпись показывает подсказку, когда «Вверх» открывает полный экран или контент.",,
 Clock Pill,Плашка часов,,short: about 16 letters fit
 Show playing audio in the top-right pill. Audio Bars animate beside the clock; Mix adds an occasional peek at the track. Always Show keeps the indicator visible even while Now Playing is open on Home.,"Показывает воспроизводимое аудио в плашке справа вверху. Полосы звука движутся рядом с часами; «Микс» иногда показывает и трек. «Всегда показывать» оставляет индикатор видимым, даже когда на главном экране открыто «Сейчас играет».",,
 1 Page,1 страница,,short: about 12 letters fit
@@ -615,8 +621,9 @@ TOP SHELF,ВЕРХНЯЯ ПАНЕЛЬ,,short: about 15 letters fit
 APPS,ПРИЛОЖЕНИЯ,,short: about 12 letters fit
 Settings Tile,Плитка настроек,,short: about 19 letters fit
 Android Settings,Настройки Android,,short: about 22 letters fit
-Dock Chevron,Стрелка над доком,,short: about 18 letters fit
 NOW PLAYING,СЕЙЧАС ИГРАЕТ,,short: about 17 letters fit
+Arrow and Label,Стрелка и подпись,,short: about 21 letters fit
+Arrow Only,Только стрелка,,short: about 16 letters fit
 This TV has no Usage access screen; Recents will show app icons instead,На этом телевизоре нет экрана статистики использования; вместо него в разделе «Недавние» будут показаны значки приложений,,
 This TV has no file access screen,На этом телевизоре нет экрана доступа к файлам,,
 Choose Flow as the Home app. Some TVs don't allow changing the launcher.,Выберите Flow в качестве приложения для главного экрана. На некоторых телевизорах сменить лаунчер нельзя.,,
@@ -627,7 +634,9 @@ SPACE,ПРОБЕЛ,,short: about 12 letters fit
 Couldn't open that,Не удалось открыть,,short: about 24 letters fit
 Category Folders,Папки по категориям,,short: about 22 letters fit
 Categorized Grid,Сетка по категориям,,short: about 22 letters fit
+This TV doesn't provide default launcher settings,Этот телевизор не предоставляет настройки лаунчера по умолчанию,,
 Install Date,Дата установки,,short: about 18 letters fit
+Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Не удалось сменить лаунчер по умолчанию. Попробуйте открыть «Настройки Android → Приложения → Приложения по умолчанию».,,
 12-hour with AM/PM,12-часовой формат с AM/PM,,short: about 24 letters fit
 Settings in %1$s needs the PIN.,Для доступа к настройкам в профиле %1$s требуется PIN-код.,,keep %1$s (filled in by Flow)
 Home Button,Кнопка Home,,short: about 17 letters fit
@@ -643,11 +652,9 @@ Choose Photos & Videos,Выбрать фото и видео,,short: about 28 le
 Open Permissions and allow TV listings access,Откройте раздел «Разрешения» и разрешите доступ к телепрограмме,,
 Content access settings are unavailable on this TV,Настройки доступа к контенту недоступны на этом телевизоре,,
 Content access is off. Select Content access to try again.,"Доступ к контенту отключён. Выберите «Доступ к контенту», чтобы повторить попытку.",,
-Flow is already your default launcher,Flow уже выбран в качестве лаунчера по умолчанию,,
-This TV doesn't provide default launcher settings,Этот телевизор не предоставляет настройки лаунчера по умолчанию,,
-Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Не удалось сменить лаунчер по умолчанию. Попробуйте открыть «Настройки Android → Приложения → Приложения по умолчанию».,,
 Manual,Вручную,,short: about 12 letters fit
 Name (A–Z),По названию (А–Я),,short: about 16 letters fit
+Flow is already your default launcher,Flow уже выбран в качестве лаунчера по умолчанию,,
 Most Used,Часто используемые,,short: about 15 letters fit
 Show in Live TV,Показывать в Live TV,,short: about 21 letters fit
 "Which playlist the Live TV tab shows, or all of them.",Какой плейлист показывать на вкладке Live TV: один или все.,,
@@ -813,9 +820,7 @@ OPENING,ОТКРЫТИЕ,,short: about 13 letters fit
 Show App Icon,Показывать значок приложения,,short: about 19 letters fit
 Glass Settings,Настройки стекла,,short: about 20 letters fit
 CLOSING,ЗАКРЫТИЕ,,short: about 13 letters fit
-"Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
-Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","Liquid Glass преломляет изображение за стеклом. Clear Glass выглядит светлее и плавнее. Frosted Glass смягчает фон и подходит для насыщенных изображений. Ultra Liquid (экспериментально): оптика в полном разрешении и видео в реальном времени; отдельные настройки отображаются ниже.
-Оттенок: степень тонирования стекла. Папки: прозрачность плиток папок.",,keep the line breaks
+"Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.",Liquid Glass преломляет изображение за стеклом. Clear Glass выглядит светлее и плавнее. Frosted Glass смягчает фон и подходит для насыщенных изображений. Ultra Liquid (экспериментально): оптика в полном разрешении и видео в реальном времени; отдельные настройки отображаются ниже.,,
 SURFACE MATERIAL,МАТЕРИАЛ ПОВЕРХНОСТИ,,short: about 22 letters fit
 Settings Rows,Строки настроек,,short: about 19 letters fit
 LAYOUT,РАСКЛАДКА,,short: about 12 letters fit
@@ -824,34 +829,40 @@ Settings Style,Стиль настроек,,short: about 20 letters fit
 Focus in Light,Фокус в светлой,,short: about 20 letters fit
 White,Белый,,short: about 12 letters fit
 Reset Layout to Defaults,Сбросить раскладку,,short: about 30 letters fit
-Layout reset to defaults,Раскладка сброшена к настройкам по умолчанию,,short: about 30 letters fit
 Tint by Surface,Оттенок по частям,,short: about 21 letters fit
-Each surface follows Glass Tint until you give it a level of its own. Press past Strong to follow Glass Tint again.,"Каждая часть следует оттенку стекла, пока вы не зададите ей свой уровень. Нажмите ещё раз после «Сильный», чтобы снова следовать ему.",,
+Layout reset to defaults,Раскладка сброшена к настройкам по умолчанию,,short: about 30 letters fit
+"Each surface follows Glass Tint until you give it a level of its own. Press past Strong to follow Glass Tint again.
+Glass Folders makes folder tiles see-through.","Каждая часть следует оттенку стекла, пока вы не зададите ей свой уровень. Нажмите ещё раз после «Сильный», чтобы снова следовать ему.
+«Стеклянные папки» делают плитки папок прозрачными.",,keep the line breaks
 Refraction,Преломление,,short: about 16 letters fit
+App Animations,Анимации приложений,,short: about 20 letters fit
 ULTRA LIQUID,ULTRA LIQUID,,short: about 18 letters fit
 Colour Split,Разделение цветов,,short: about 18 letters fit
 Motion Effects,Эффекты движения,,short: about 20 letters fit
-Glass Tint,Оттенок стекла,,short: about 16 letters fit
 TINT & FOLDERS,ОТТЕНОК И ПАПКИ,,short: about 20 letters fit
-App Animations,Анимации приложений,,short: about 20 letters fit
-Tint Tone,Тон оттенка,,short: about 15 letters fit
-Glass Folders,Стеклянные папки,,short: about 19 letters fit
 Choose how apps open and close separately. Flow Like expands the tile or brings it back. Zoom moves the whole Home screen. Show App Icon only affects opening.,Выберите анимации открытия и закрытия отдельно. Flow Like увеличивает плитку или возвращает её на место. Масштаб перемещает весь главный экран. Показ значка влияет только на открытие.,,
-Default (%1$s),Общий (%1$s),,keep %1$s (filled in by Flow)
+Glass Tint,Оттенок стекла,,short: about 16 letters fit
+ALL GLASS,ВСЁ СТЕКЛО,,short: about 15 letters fit
+Tint Tone,Тон оттенка,,short: about 15 letters fit
 Use Glass Tint for All,Общий оттенок для всех,,short: about 28 letters fit
+BY SURFACE,ПО ЧАСТЯМ,,short: about 16 letters fit
+Glass Folders,Стеклянные папки,,short: about 19 letters fit
+FOLDERS,ПАПКИ,,short: about 13 letters fit
+Folder Tint,Оттенок папок,,short: about 17 letters fit
+Default (%1$s),Общий (%1$s),,keep %1$s (filled in by Flow)
+Focus Transitions,Переходы фокуса,,short: about 23 letters fit
+"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Как меняется картинка за Home при движении фокуса: на обложку или классическую сцену приложения, от приложения к приложению, от сцены к сцене и обратно к обоям. Нажмите OK, чтобы изменить стиль.",,
 Smoother,Плавнее,,short: about 14 letters fit
 Needs Android 12,Нужен Android 12,,short: about 22 letters fit
 Bends light,Преломляет свет,,short: about 17 letters fit
 Softer behind,Более мягкий фон,,short: about 19 letters fit
 Experimental · Live,Экспериментально · В реальном времени,,short: about 25 letters fit
-Focus Transitions,Переходы фокуса,,short: about 23 letters fit
-"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Как меняется картинка за Home при движении фокуса: на обложку или классическую сцену приложения, от приложения к приложению, от сцены к сцене и обратно к обоям. Нажмите OK, чтобы изменить стиль.",,
+Notification Banners,Баннеры уведомлений,,short: about 26 letters fit
+"Show floating notifications over any app for apps and Bluetooth accessories. Choose their position, style, sound, and which apps to ignore.","Показывает всплывающие уведомления поверх любых приложений для программ и устройств Bluetooth. Выберите положение, стиль, звук и исключения.",,
 Glass,Стекло,,short: about 12 letters fit
 Opaque,Непрозрачный,,short: about 12 letters fit
 Reduced Transparency,Уменьшенная прозрачность,,short: about 26 letters fit
 Reduced Motion,Сокращение движения,,short: about 20 letters fit
-Notification Banners,Баннеры уведомлений,,short: about 26 letters fit
-"Show floating notifications over any app for apps and Bluetooth accessories. Choose their position, style, sound, and which apps to ignore.","Показывает всплывающие уведомления поверх любых приложений для программ и устройств Bluetooth. Выберите положение, стиль, звук и исключения.",,
 "%1$s needs Android 12 or newer, and this TV runs Android %2$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","Для «%1$s» нужен Android 12 или новее, а на этом ТВ — Android %2$s. Здесь Стекло отображается как Прозрачное стекло: без размытия. Для матового эффекта выберите Полупрозрачный.",,keep %1$s %2$s (filled in by Flow)
 "Liquid, Frosted and Ultra Liquid Glass need Android 12 or newer, and this TV runs Android %1$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","Жидкое, матовое и ультра-жидкое стекло требуют Android 12 или новее, а на этом ТВ — Android %1$s. Здесь Стекло отображается как Прозрачное стекло: без размытия. Для матового эффекта выберите Полупрозрачный.",,keep %1$s (filled in by Flow)
 Clear Glass on this TV,Прозрачное стекло на этом ТВ,,short: about 28 letters fit
@@ -1458,6 +1469,9 @@ Good afternoon,Добрый день,,short: about 20 letters fit
 Good evening,Добрый вечер,,short: about 18 letters fit
 New Episode,Новая серия,,short: about 17 letters fit
 Pick Up Where You Left Off,Продолжите с того же места,,
+Configuration,Конфигурация,,short: about 19 letters fit
+Disconnecting…,Отключение…,,short: about 20 letters fit
+Open your VPN app to disconnect,Откройте VPN-приложение для отключения,,
 Museum Art,Музейное искусство,,short: about 16 letters fit
 Could not load Museum Art,Не удалось загрузить «Музейное искусство»,,
 Bing Daily,Bing: день,,short: about 16 letters fit
@@ -1614,6 +1628,7 @@ Snow,Снег,,short: about 12 letters fit
 Showers,Ливни,,short: about 13 letters fit
 Storm,Гроза,,short: about 12 letters fit
 Cloudy,Облачно,,short: about 12 letters fit
+%1$d-Day Forecast,Прогноз на %1$d дн.,,keep %1$d (filled in by Flow)
 Wind makes it feel colder.,Из-за ветра ощущается холоднее.,,
 Humidity makes it feel warmer.,Из-за влажности ощущается теплее.,,
 Similar to the actual temperature.,Примерно как фактическая температура.,,
@@ -1659,7 +1674,6 @@ Daily Forecast,Прогноз по дням,,short: about 20 letters fit
 UV Index,УФ-индекс,,short: about 14 letters fit
 Next 24 Hours,Ближайшие 24 часа,,short: about 19 letters fit
 "High %1$s, low %2$s","Макс. %1$s, мин. %2$s",,keep %1$s %2$s (filled in by Flow)
-%1$d-Day Forecast,Прогноз на %1$d дн.,,keep %1$d (filled in by Flow)
 Location search unavailable. Try again.,Поиск места недоступен. Попробуйте снова.,,
 No matches. Try a nearby city.,Ничего не найдено. Попробуйте ближайший город.,,
 Search for a city,Найти город,,short: about 23 letters fit
@@ -1737,12 +1751,12 @@ Set up Shizuku,Настроить Shizuku,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,Собственное видео Flow. Этот телевизор показывает его кадр; видео играет с эффектами «Высокое качество».,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.","Новое фото каждые несколько часов из Flow Wall: природа, города, искусство и космос.",,
 Art from your apps: the shows and movies they suggest.,"Картинки из ваших приложений: сериалы и фильмы, которые они предлагают.",,
-"A live wallpaper of the real sky over your city: the sun by day, stars and the moon at night.","Живые обои с настоящим небом над вашим городом: днём солнце, ночью звёзды и луна.",,
-Weather in Clear Glass,Погода в прозрачном стекле,,short: about 28 letters fit
-"Tall glass digits and clear panels, with the rain and snow falling behind them.","Высокие стеклянные цифры и прозрачные панели, за которыми идут дождь и снег.",,
-"Light and Dark, Instantly",Светлая и тёмная — сразу,,
-"Switch between Light and Dark and Home changes in place, with no wait.","Переключайте светлую и тёмную тему, и главный экран меняется на месте, без ожидания.",,
-"Choose where banners show and how they look, with Bluetooth alerts and a soft chime.","Выберите, где появляются баннеры и как они выглядят, с уведомлениями Bluetooth и мягким звуком.",,
-"Press Left or Right on the clock for CPU, storage, network, weather and more.","Нажмите влево или вправо на часах: ЦП, хранилище, сеть, погода и другое.",,
+Colourful Glass,Цветное стекло,,short: about 21 letters fit
+"Settings and Flow's apps sit on your wallpaper, on darker glass that keeps its colour.","Настройки и приложения Flow лежат на ваших обоях, на более тёмном стекле, сохраняющем их цвет.",,
+"Control Center, Refreshed",Обновлённый Центр управления,,
+"A VPN tab, a glass clock, and Now Playing that steps aside after a long pause.","Вкладка VPN, стеклянные часы и «Сейчас играет», которая уходит после долгой паузы.",,
+Live Weather on Home,Живая погода на Главной,,short: about 26 letters fit
+"The sky, clouds and rain keep moving on Home, seen through the dock's glass.","Небо, облака и дождь продолжают двигаться на Главной, видимые сквозь стекло дока.",,
+"A softer arrow above the dock that stays clear on any wallpaper, with an optional label.","Более мягкая стрелка над доком, заметная на любых обоях, с подписью по желанию.",,
 Invalid Xtream username or password,Неверное имя пользователя или пароль Xtream,,
 Account status: %1$s,Статус аккаунта: %1$s,,keep %1$s (filled in by Flow)

@@ -27,16 +27,16 @@ Thank you to everyone who tests the betas, translates Flow into their language, 
 ## Key Features
 
 - **tvOS-like Home** with a glass dock and a Top Shelf above it
-- **Liquid Glass, Clear Glass or Matte**, each in Dark and Light
+- **Liquid Glass, Clear Glass or Matte**, each in Dark and Light, with Settings and Flow's apps on your wallpaper
 - **Top Shelf rows** of Continue Watching and picks from your apps
 - **Featured and video wallpapers**, from your apps' art or your own photos and videos
-- **Live wallpapers**: Live Earth, Aurora, Color Drift and your local weather
+- **Live wallpapers**: Skywatch (the real sky over your city), Live Earth, Aurora, Color Drift and your local weather
 - **Up Next**, tonight's shows on one page: the last one you watched, Almost Done and New Episodes
 - **Search** with keys on glass beside the results: apps, shows, movies and settings
 - **Weather** in four layouts, with your own cities
 - **Now Playing** with the app's queue, a Sleep Timer and lyrics
 - **Flow Keyboard**, a full-screen tvOS-style keyboard
-- **Recents** (double-press Home) and **Control Center** (hold Home)
+- **Recents** (double-press Home) and **Control Center** (hold Home), with a VPN tab
 - **Search** across apps, shows, and Google TV
 - **Folders**, custom sorting, and app open and close animations
 - **Weather on Home**, your local sky with moving rain, snow, clouds and stars

@@ -160,6 +160,7 @@ Home,Accueil,,short: about 12 letters fit
 Controls,Commandes,,short: about 14 letters fit
 Profile,Profil,,short: about 13 letters fit
 Now Playing,Lecture en cours,,short: about 17 letters fit
+VPN,VPN,,short: about 12 letters fit
 Add Tile,Ajouter une tuile,,short: about 14 letters fit
 Not Playing,Aucune lecture,,short: about 17 letters fit
 No apps yet,Aucune app encore,,short: about 17 letters fit
@@ -517,6 +518,7 @@ What's New,Nouveautés,,short: about 16 letters fit
 System Default,Langue du système,,short: about 20 letters fit
 Software Update,Mise à jour logicielle,,short: about 21 letters fit
 No guide information,Aucune info du guide,,short: about 26 letters fit
+Wi-Fi sign-in required. Open Network Settings to sign in.,Connexion Wi-Fi requise. Ouvrez les paramètres réseau pour vous connecter.,,
 Loading apps…,Chargement des apps…,,short: about 19 letters fit
 Starting services…,Démarrage des services…,,short: about 24 letters fit
 Loading %1$s's apps…,Chargement des apps de %1$s…,,keep %1$s (filled in by Flow)
@@ -559,15 +561,18 @@ Later,Plus tard,,short: about 12 letters fit
 Skip this version,Ignorer cette version,,short: about 23 letters fit
 Flow Like,Style Flow,,short: about 15 letters fit
 Zoom,Zoom,,short: about 12 letters fit
-Wi-Fi sign-in required. Open Network Settings to sign in.,Connexion Wi-Fi requise. Ouvrez les paramètres réseau pour vous connecter.,,
+Featured needs TV listings access. Turn it on in Settings › Wallpaper › Featured.,À la une nécessite l'accès aux programmes TV. Activez-le dans Paramètres › Fond d'écran › À la une.,,
 No sources are turned on here.,Aucune source activée ici.,,
 Getting photos from Flow Wall…,Récupération des photos de Flow Wall…,,
 Couldn't get photos right now. Flow Wall Shuffle tries again later,Impossible d'obtenir des photos pour l'instant. Flow Wall Shuffle réessaiera plus tard,,
 Turn on Flow in Accessibility to use the sleep timer,Activez Flow dans Accessibilité pour utiliser la mise en veille,,
-Featured needs TV listings access. Turn it on in Settings › Wallpaper › Featured.,À la une nécessite l'accès aux programmes TV. Activez-le dans Paramètres › Fond d'écran › À la une.,,
-PAGES,PAGES,,short: about 12 letters fit
+Swipe up for full screen,Balayez vers le haut pour le plein écran,,short: about 30 letters fit
+Swipe up to explore content,Balayez vers le haut pour explorer le contenu,,
 Show,Afficher,,short: about 12 letters fit
 Auto-hide,Masquage auto,,short: about 15 letters fit
+Transparent Focus,Focus transparent,,short: about 23 letters fit
+PAGES,PAGES,,short: about 12 letters fit
+Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,Choisissez ce qu'affiche l'accueil. Étagère supérieure : contenu au-dessus du Dock pour l'app sélectionnée. Organiser les apps : trier ou grouper la grille.,,
 Show In,Afficher dans,,short: about 13 letters fit
 SHOW,AFFICHER,,short: about 12 letters fit
 Show For,Afficher pour,,short: about 14 letters fit
@@ -575,36 +580,37 @@ Show in Clock Pill,Afficher dans la pilule d'horloge,,short: about 24 letters fi
 Layout,Disposition,,short: about 12 letters fit
 APPEARANCE,APPARENCE,,short: about 16 letters fit
 Immersive,Immersif,,short: about 15 letters fit
+Time and home icon,Heure et icône Accueil,,short: about 24 letters fit
 Transition,Transition,,short: about 16 letters fit
 Pause Video Wallpaper,Mettre en pause la vidéo,,short: about 27 letters fit
 Clear with Recents,Effacer avec Récents,,short: about 24 letters fit
 None,Aucun,,short: about 12 letters fit
 %d ignored,%d ignorée(s),,keep %d (filled in by Flow)
+Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,Choisissez quand afficher l'horloge et l'icône Accueil. Masquage auto les affiche avec Haut. Masquer cache l'horloge ; appuyez sur Haut pour Paramètres.,,
 Cover Art,Pochette,,short: about 15 letters fit
 Blurred Cover,Pochette floutée,,short: about 19 letters fit
-Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,Choisissez ce qu'affiche l'accueil. Étagère supérieure : contenu au-dessus du Dock pour l'app sélectionnée. Organiser les apps : trier ou grouper la grille.,,
 Wallpaper,Fond d'écran,,short: about 15 letters fit
 Blurred Wallpaper,Fond flouté,,short: about 23 letters fit
 Cover Colours,Couleurs pochette,,short: about 19 letters fit
-Time and home icon,Heure et icône Accueil,,short: about 24 letters fit
+How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,Format de l'heure à côté de l'icône Accueil. Automatique suit le réglage 24 h du téléviseur. La pilule s'adapte à la largeur.,,
 Always Show Indicator,Indicateur permanent,,short: about 27 letters fit
 INDICATOR,INDICATEUR,,short: about 15 letters fit
-Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,Choisissez quand afficher l'horloge et l'icône Accueil. Masquage auto les affiche avec Haut. Masquer cache l'horloge ; appuyez sur Haut pour Paramètres.,,
 Track Info,Infos du titre,,short: about 16 letters fit
 Audio Bars,Barres audio,,short: about 16 letters fit
 Mix,Mixte,,short: about 12 letters fit
+Arrange Apps,Organiser les apps,,short: about 18 letters fit
 Now Playing Tile,Tuile Lecture en cours,,short: about 22 letters fit
 Playing App & Tile,Appli active et tuile,,short: about 24 letters fit
 All Apps,Toutes les applis,,short: about 14 letters fit
-Both,Les deux,,short: about 12 letters fit
-How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,Format de l'heure à côté de l'icône Accueil. Automatique suit le réglage 24 h du téléviseur. La pilule s'adapte à la largeur.,,
-Arrange Apps,Organiser les apps,,short: about 18 letters fit
 How apps below the dock are arranged. The apps in the dock stay pinned. Manual restores your own order and folders.,Organisation des apps sous le Dock. Les apps du Dock restent épinglées. Manuel rétablit votre ordre et vos dossiers.,,
+Both,Les deux,,short: about 12 letters fit
 Dock Pages,Pages du Dock,,short: about 16 letters fit
 How many pages of six the dock holds. Press Left or Right twice at its end to turn to the next page.,Nombre de pages de six icônes dans le Dock. Appuyez deux fois sur Gauche ou Droite à l'extrémité pour changer de page.,,
 "Choose where Now Playing shows: on Home, in Control Center, in both, or off. Layout: Card, Compact, Stage, or Split with full-bleed cover art and controls. Immersive: after a while, the dock slides away and the music takes the screen. Press OK on the progress bar to minimize the widget to Control Center.","Choisissez où afficher Lecture en cours : sur l'accueil, dans le Centre de contrôle, les deux ou désactivé. Disposition : Carte, Compact, Scène ou Partagé avec pochette pleine hauteur et commandes. Immersif : le Dock s'efface et la musique occupe l'écran. Appuyez sur OK sur la barre de progression pour réduire le widget.",,
 Clock Pill Info,Infos dans l'horloge,,short: about 21 letters fit
 "With the clock pill in focus, press Left or Right to see these pages in it. Back or Down returns to the time.","Avec l'horloge sélectionnée, appuyez sur Gauche ou Droite pour y voir ces pages. Retour ou Bas revient à l'heure.",,
+Dock Chevron,Chevron du Dock,,short: about 18 letters fit
+Choose the swipe-up indicator above the dock. Arrow and Label adds a hint below the arrow when Up opens full screen or content.,Choisissez l’indicateur au-dessus du dock. Flèche et texte affiche un indice lorsque Haut ouvre le plein écran ou du contenu.,,
 Clock Pill,Pastille horloge,,short: about 16 letters fit
 Show playing audio in the top-right pill. Audio Bars animate beside the clock; Mix adds an occasional peek at the track. Always Show keeps the indicator visible even while Now Playing is open on Home.,Affiche l'audio en cours dans la pastille en haut à droite. Les barres audio s'animent à côté de l'horloge ; Mixte y ajoute de temps en temps un aperçu du titre. Toujours afficher garde l'indicateur visible même quand Lecture en cours est ouvert sur l'accueil.,,
 1 Page,1 page,,short: about 12 letters fit
@@ -615,8 +621,9 @@ TOP SHELF,ÉTAGÈRE SUPÉRIEURE,,short: about 15 letters fit
 APPS,APPS,,short: about 12 letters fit
 Settings Tile,Vignette Paramètres,,short: about 19 letters fit
 Android Settings,Paramètres Android,,short: about 22 letters fit
-Dock Chevron,Chevron du Dock,,short: about 18 letters fit
 NOW PLAYING,LECTURE EN COURS,,short: about 17 letters fit
+Arrow and Label,Flèche et texte,,short: about 21 letters fit
+Arrow Only,Flèche uniquement,,short: about 16 letters fit
 This TV has no Usage access screen; Recents will show app icons instead,Ce téléviseur n'a pas d'écran d'accès aux données d'utilisation ; Récents affichera les icônes,,
 This TV has no file access screen,Ce téléviseur n'a pas d'écran d'accès aux fichiers,,
 Choose Flow as the Home app. Some TVs don't allow changing the launcher.,Choisissez Flow comme application d'accueil. Certains téléviseurs ne permettent pas de changer de lanceur.,,
@@ -627,7 +634,9 @@ SPACE,ESPACE,,short: about 12 letters fit
 Couldn't open that,Impossible d'ouvrir,,short: about 24 letters fit
 Category Folders,Dossiers par catégorie,,short: about 22 letters fit
 Categorized Grid,Grille par catégorie,,short: about 22 letters fit
+This TV doesn't provide default launcher settings,Ce téléviseur ne propose pas de paramètre de lanceur par défaut,,
 Install Date,Date d'install.,,short: about 18 letters fit
+Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Le lanceur par défaut n'a pas changé. Essayez Paramètres Android → Applications → Applications par défaut.,,
 12-hour with AM/PM,12 heures avec AM/PM,,short: about 24 letters fit
 Settings in %1$s needs the PIN.,Les paramètres dans %1$s nécessitent le PIN.,,keep %1$s (filled in by Flow)
 Home Button,Bouton Accueil,,short: about 17 letters fit
@@ -643,11 +652,9 @@ Choose Photos & Videos,Choisir des photos et vidéos,,short: about 28 letters fi
 Open Permissions and allow TV listings access,Ouvrez Autorisations et autorisez l'accès aux programmes TV,,
 Content access settings are unavailable on this TV,Les paramètres d'accès au contenu ne sont pas disponibles sur ce téléviseur,,
 Content access is off. Select Content access to try again.,L'accès au contenu est désactivé. Sélectionnez Accès au contenu pour réessayer.,,
-Flow is already your default launcher,Flow est déjà votre lanceur par défaut,,
-This TV doesn't provide default launcher settings,Ce téléviseur ne propose pas de paramètre de lanceur par défaut,,
-Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Le lanceur par défaut n'a pas changé. Essayez Paramètres Android → Applications → Applications par défaut.,,
 Manual,Manuel,,short: about 12 letters fit
 Name (A–Z),Nom (A–Z),,short: about 16 letters fit
+Flow is already your default launcher,Flow est déjà votre lanceur par défaut,,
 Most Used,Plus utilisées,,short: about 15 letters fit
 Show in Live TV,Afficher en TV direct,,short: about 21 letters fit
 "Which playlist the Live TV tab shows, or all of them.","Quelle playlist afficher dans l'onglet TV en direct, ou toutes.",,
@@ -813,9 +820,7 @@ OPENING,OUVERTURE,,short: about 13 letters fit
 Show App Icon,Afficher l'icône d'app,,short: about 19 letters fit
 Glass Settings,Paramètres Verre,,short: about 20 letters fit
 CLOSING,FERMETURE,,short: about 13 letters fit
-"Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.
-Tint: how tinted the glass is. Folders: whether folder tiles are see-through.","Verre liquide déforme l'arrière-plan. Verre clair est plus léger et fluide. Verre dépoli adoucit les images chargées. Ultra liquide (Expérimental) : optique pleine résolution et vidéo en direct ; ses réglages apparaissent dessous.
-Teinte : intensité de la teinte du verre. Dossiers : transparence des vignettes de dossiers.",,keep the line breaks
+"Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.",Verre liquide déforme l'arrière-plan. Verre clair est plus léger et fluide. Verre dépoli adoucit les images chargées. Ultra liquide (Expérimental) : optique pleine résolution et vidéo en direct ; ses réglages apparaissent dessous.,,
 SURFACE MATERIAL,MATÉRIAU DE SURFACE,,short: about 22 letters fit
 Settings Rows,Lignes Paramètres,,short: about 19 letters fit
 LAYOUT,DISPOSITION,,short: about 12 letters fit
@@ -824,34 +829,40 @@ Settings Style,Style des réglages,,short: about 20 letters fit
 Focus in Light,Focus en clair,,short: about 20 letters fit
 White,Blanc,,short: about 12 letters fit
 Reset Layout to Defaults,Réinitialiser la disposition,,short: about 30 letters fit
-Layout reset to defaults,Disposition réinitialisée,,short: about 30 letters fit
 Tint by Surface,Teinte par surface,,short: about 21 letters fit
-Each surface follows Glass Tint until you give it a level of its own. Press past Strong to follow Glass Tint again.,Chaque surface suit la teinte du verre jusqu'à ce que vous lui donniez son propre niveau. Appuyez après « Fort » pour la suivre à nouveau.,,
+Layout reset to defaults,Disposition réinitialisée,,short: about 30 letters fit
+"Each surface follows Glass Tint until you give it a level of its own. Press past Strong to follow Glass Tint again.
+Glass Folders makes folder tiles see-through.","Chaque surface suit la teinte du verre jusqu'à ce que vous lui donniez son propre niveau. Appuyez après « Fort » pour la suivre à nouveau.
+Dossiers en verre rend les vignettes de dossiers transparentes.",,keep the line breaks
 Refraction,Réfraction,,short: about 16 letters fit
+App Animations,Animations des apps,,short: about 20 letters fit
 ULTRA LIQUID,ULTRA LIQUIDE,,short: about 18 letters fit
 Colour Split,Dispersion couleur,,short: about 18 letters fit
 Motion Effects,Effets de mouvement,,short: about 20 letters fit
-Glass Tint,Teinte du verre,,short: about 16 letters fit
 TINT & FOLDERS,TEINTE ET DOSSIERS,,short: about 20 letters fit
-App Animations,Animations des apps,,short: about 20 letters fit
-Tint Tone,Nuance de teinte,,short: about 15 letters fit
-Glass Folders,Dossiers en verre,,short: about 19 letters fit
 Choose how apps open and close separately. Flow Like expands the tile or brings it back. Zoom moves the whole Home screen. Show App Icon only affects opening.,Choisissez séparément les animations d’ouverture et de fermeture. Style Flow agrandit la tuile ou la ramène à sa place. Zoom déplace tout l’écran d’accueil. Afficher l’icône d’app ne concerne que l’ouverture.,,
-Default (%1$s),Par défaut (%1$s),,keep %1$s (filled in by Flow)
+Glass Tint,Teinte du verre,,short: about 16 letters fit
+ALL GLASS,TOUT LE VERRE,,short: about 15 letters fit
+Tint Tone,Nuance de teinte,,short: about 15 letters fit
 Use Glass Tint for All,Même teinte pour tout,,short: about 28 letters fit
+BY SURFACE,PAR SURFACE,,short: about 16 letters fit
+Glass Folders,Dossiers en verre,,short: about 19 letters fit
+FOLDERS,DOSSIERS,,short: about 13 letters fit
+Folder Tint,Teinte des dossiers,,short: about 17 letters fit
+Default (%1$s),Par défaut (%1$s),,keep %1$s (filled in by Flow)
+Focus Transitions,Transitions de focus,,short: about 23 letters fit
+"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Comment l'image derrière Home change quand le focus bouge : vers le visuel ou la Scène classique d'une app, d'app en app, de scène en scène, et retour au fond d'écran. Appuyez sur OK pour changer un style.",,
 Smoother,Plus fluide,,short: about 14 letters fit
 Needs Android 12,Android 12 requis,,short: about 22 letters fit
 Bends light,Courbe la lumière,,short: about 17 letters fit
 Softer behind,Plus doux derrière,,short: about 19 letters fit
 Experimental · Live,Expérimental · Direct,,short: about 25 letters fit
-Focus Transitions,Transitions de focus,,short: about 23 letters fit
-"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Comment l'image derrière Home change quand le focus bouge : vers le visuel ou la Scène classique d'une app, d'app en app, de scène en scène, et retour au fond d'écran. Appuyez sur OK pour changer un style.",,
+Notification Banners,Bannières de notif.,,short: about 26 letters fit
+"Show floating notifications over any app for apps and Bluetooth accessories. Choose their position, style, sound, and which apps to ignore.","Affiche des notifications flottantes au-dessus de toute application pour les apps et accessoires Bluetooth. Choisissez position, style, son et apps ignorées.",,
 Glass,Verre,,short: about 12 letters fit
 Opaque,Opaque,,short: about 12 letters fit
 Reduced Transparency,Transparence réduite,,short: about 26 letters fit
 Reduced Motion,Animations réduites,,short: about 20 letters fit
-Notification Banners,Bannières de notif.,,short: about 26 letters fit
-"Show floating notifications over any app for apps and Bluetooth accessories. Choose their position, style, sound, and which apps to ignore.","Affiche des notifications flottantes au-dessus de toute application pour les apps et accessoires Bluetooth. Choisissez position, style, son et apps ignorées.",,
 "%1$s needs Android 12 or newer, and this TV runs Android %2$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","%1$s nécessite Android 12 ou plus, et ce téléviseur utilise Android %2$s. Ici, Verre s'affiche en Verre clair : transparent, sans flou. Pour un aspect givré, utilisez Translucide.",,keep %1$s %2$s (filled in by Flow)
 "Liquid, Frosted and Ultra Liquid Glass need Android 12 or newer, and this TV runs Android %1$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","Verre liquide, Givré et Ultra liquide nécessitent Android 12 ou plus, et ce téléviseur utilise Android %1$s. Ici, Verre s'affiche en Verre clair : transparent, sans flou. Pour un aspect givré, utilisez Translucide.",,keep %1$s (filled in by Flow)
 Clear Glass on this TV,Verre clair sur ce téléviseur,,short: about 28 letters fit
@@ -1458,6 +1469,9 @@ Good afternoon,Bon après-midi,,short: about 20 letters fit
 Good evening,Bonsoir,,short: about 18 letters fit
 New Episode,Nouvel épisode,,short: about 17 letters fit
 Pick Up Where You Left Off,Reprenez où vous en étiez,,
+Configuration,Configuration,,short: about 19 letters fit
+Disconnecting…,Déconnexion…,,short: about 20 letters fit
+Open your VPN app to disconnect,Ouvrez votre app VPN pour déconnecter,,
 Museum Art,Art des musées,,short: about 16 letters fit
 Could not load Museum Art,Impossible de charger Art des musées,,
 Bing Daily,Bing du jour,,short: about 16 letters fit
@@ -1614,6 +1628,7 @@ Snow,Neige,,short: about 12 letters fit
 Showers,Averses,,short: about 13 letters fit
 Storm,Orage,,short: about 12 letters fit
 Cloudy,Nuageux,,short: about 12 letters fit
+%1$d-Day Forecast,Prévisions sur %1$d jours,,keep %1$d (filled in by Flow)
 Wind makes it feel colder.,Le vent donne une sensation plus froide.,,
 Humidity makes it feel warmer.,L'humidité donne une sensation plus chaude.,,
 Similar to the actual temperature.,Proche de la température réelle.,,
@@ -1659,7 +1674,6 @@ Daily Forecast,Prévisions quotidiennes,,short: about 20 letters fit
 UV Index,Indice UV,,short: about 14 letters fit
 Next 24 Hours,Prochaines 24 heures,,short: about 19 letters fit
 "High %1$s, low %2$s","Max. %1$s, min. %2$s",,keep %1$s %2$s (filled in by Flow)
-%1$d-Day Forecast,Prévisions sur %1$d jours,,keep %1$d (filled in by Flow)
 Location search unavailable. Try again.,Recherche de lieu indisponible. Réessayez.,,
 No matches. Try a nearby city.,Aucun résultat. Essayez une ville proche.,,
 Search for a city,Chercher une ville,,short: about 23 letters fit
@@ -1737,12 +1751,12 @@ Set up Shizuku,Configurer Shizuku,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,La vidéo de Flow. Ce téléviseur affiche son image fixe ; elle se lit avec les effets Haute qualité.,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.","Une nouvelle photo toutes les quelques heures depuis Flow Wall : nature, villes, art et espace.",,
 Art from your apps: the shows and movies they suggest.,Les images de vos apps : les séries et films qu'elles suggèrent.,,
-"A live wallpaper of the real sky over your city: the sun by day, stars and the moon at night.","Un fond animé avec le vrai ciel au-dessus de votre ville : le soleil le jour, les étoiles et la lune la nuit.",,
-Weather in Clear Glass,Météo en verre clair,,short: about 28 letters fit
-"Tall glass digits and clear panels, with the rain and snow falling behind them.","De grands chiffres en verre et des panneaux clairs, avec la pluie et la neige derrière.",,
-"Light and Dark, Instantly","Clair et sombre, aussitôt",,
-"Switch between Light and Dark and Home changes in place, with no wait.","Passez du clair au sombre et l'écran d'accueil change sur place, sans attendre.",,
-"Choose where banners show and how they look, with Bluetooth alerts and a soft chime.","Choisissez où s'affichent les bannières et leur style, avec alertes Bluetooth et un son doux.",,
-"Press Left or Right on the clock for CPU, storage, network, weather and more.","Appuyez sur Gauche ou Droite sur l'horloge pour le CPU, le stockage, le réseau, la météo et plus.",,
+Colourful Glass,Verre coloré,,short: about 21 letters fit
+"Settings and Flow's apps sit on your wallpaper, on darker glass that keeps its colour.","Les Paramètres et les apps de Flow reposent sur votre fond d'écran, sur un verre plus sombre qui garde sa couleur.",,
+"Control Center, Refreshed",Centre de contrôle repensé,,
+"A VPN tab, a glass clock, and Now Playing that steps aside after a long pause.","Un onglet VPN, une horloge en verre, et Lecture en cours qui s'efface après une longue pause.",,
+Live Weather on Home,Météo en direct sur l'Accueil,,short: about 26 letters fit
+"The sky, clouds and rain keep moving on Home, seen through the dock's glass.","Le ciel, les nuages et la pluie continuent de bouger sur l'Accueil, vus à travers le verre du Dock.",,
+"A softer arrow above the dock that stays clear on any wallpaper, with an optional label.","Une flèche plus douce au-dessus du Dock, lisible sur tout fond d'écran, avec une légende en option.",,
 Invalid Xtream username or password,Nom d'utilisateur ou mot de passe Xtream invalide,,
 Account status: %1$s,État du compte : %1$s,,keep %1$s (filled in by Flow)
