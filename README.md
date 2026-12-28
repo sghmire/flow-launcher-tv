@@ -167,6 +167,12 @@ Wi‑Fi, resolution, language, and Send a key still need Shizuku.
 | **Up in Recents** | Dismiss an app |
 | **Menu** | Flow Settings |
 
+## Made from scratch
+
+Flow takes its look from Apple TV, but nothing in it comes from Apple. No icons, images, sounds, fonts or code have been copied from Apple's products. The look, the motion and the sounds are all recreated in Flow's own code. The few outside assets Flow ships with, such as its fonts, aerial footage and Earth maps, are openly licensed.
+
+Flow is an independent project and isn't affiliated with or endorsed by Apple. Apple TV and tvOS are trademarks of Apple Inc.
+
 ## Source Code & Collaboration
 
 Flow's source is private for now, and signed APKs are published on [GitHub Releases](https://github.com/sghmire/flow-launcher-tv/releases). As promised [above](#free-forever), Flow stays free, and if it can no longer be maintained properly its source will be released as open source.
