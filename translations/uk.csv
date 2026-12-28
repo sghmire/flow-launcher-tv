@@ -52,7 +52,6 @@ Update couldn't be installed,Не вдалося встановити оновл
 Right Away,Одразу,,short: about 16 letters fit
 Weekly,Щотижня,,short: about 12 letters fit
 Monthly,Щомісяця,,short: about 13 letters fit
-Charcoal,Вугільний,,short: about 14 letters fit
 Espresso,Еспресо,,short: about 14 letters fit
 Top bar,Верхня панель,,short: about 13 letters fit
 Sidebar,Бічна панель,,short: about 13 letters fit
@@ -632,11 +631,14 @@ From Photos,Із фото,,short: about 17 letters fit
 CLEAR,ОЧИСТИТИ,,short: about 12 letters fit
 SPACE,ПРОБІЛ,,short: about 12 letters fit
 Couldn't open that,Не вдалося відкрити,,short: about 24 letters fit
+Manual,Вручну,,short: about 12 letters fit
+Name (A–Z),За назвою (А–Я),,short: about 16 letters fit
+This TV doesn't provide default launcher settings,Цей ТВ не має налаштувань лаунчера за замовчуванням,,
+Most Used,Найчастіші,,short: about 15 letters fit
+Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Лаунчер за замовчуванням не змінено. Спробуйте Налаштування Android → Застосунки → Застосунки за замовчуванням.,,
 Category Folders,Папки категорій,,short: about 22 letters fit
 Categorized Grid,Сітка за категоріями,,short: about 22 letters fit
-This TV doesn't provide default launcher settings,Цей ТВ не має налаштувань лаунчера за замовчуванням,,
 Install Date,За датою встановл.,,short: about 18 letters fit
-Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Лаунчер за замовчуванням не змінено. Спробуйте Налаштування Android → Застосунки → Застосунки за замовчуванням.,,
 12-hour with AM/PM,12-год з AM/PM,,short: about 24 letters fit
 Settings in %1$s needs the PIN.,Для налаштувань у %1$s потрібен PIN-код.,,keep %1$s (filled in by Flow)
 Home Button,Кнопка «Додому»,,short: about 17 letters fit
@@ -652,10 +654,7 @@ Choose Photos & Videos,Вибрати фото та відео,,short: about 28 
 Open Permissions and allow TV listings access,Відкрийте «Дозволи» та надайте доступ до телепрограм,,
 Content access settings are unavailable on this TV,Налаштування доступу до контенту недоступні на цьому ТВ,,
 Content access is off. Select Content access to try again.,"Доступ до контенту вимкнено. Виберіть «Доступ до контенту», щоб спробувати ще раз.",,
-Manual,Вручну,,short: about 12 letters fit
-Name (A–Z),За назвою (А–Я),,short: about 16 letters fit
 Flow is already your default launcher,Flow уже є вашим лаунчером за замовчуванням,,
-Most Used,Найчастіші,,short: about 15 letters fit
 Show in Live TV,Показ у Live TV,,short: about 21 letters fit
 "Which playlist the Live TV tab shows, or all of them.","Який плейлист показує вкладка Live TV, або всі одразу.",,
 Hidden categories,Сховані категорії,,short: about 23 letters fit
@@ -800,11 +799,11 @@ FILTERS,ФІЛЬТРИ,,short: about 13 letters fit
 Ignore Media Playback,Ігнорувати плеєр,,short: about 27 letters fit
 Appearance,Оформлення,,short: about 16 letters fit
 Notification Sound,Звук сповіщень,,short: about 24 letters fit
-SOUND,ЗВУК,,short: about 12 letters fit
-Bluetooth Sound,Звук Bluetooth,,short: about 21 letters fit
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Оберіть темне або світле оформлення та шпалери. Автоматично перемикає їх у заданий час. Ефекти задають матеріал і глибину.
 Звуки навігації: м'яке клацання під час переміщення й вибору. Глибина значків: об'єм плиток застосунків.",,keep the line breaks
+SOUND,ЗВУК,,short: about 12 letters fit
+Bluetooth Sound,Звук Bluetooth,,short: about 21 letters fit
 Sound Volume,Гучність звуку,,short: about 18 letters fit
 Quiet During Playback,Тиша під час перегляду,,short: about 27 letters fit
 Preview Banner,Перевірити банер,,short: about 20 letters fit
@@ -817,8 +816,8 @@ Custom,Власний,,short: about 12 letters fit
 Light from,Світла з,,short: about 16 letters fit
 Dark from,Темна з,,short: about 15 letters fit
 OPENING,ВІДКРИТТЯ,,short: about 13 letters fit
-Show App Icon,Іконка застосунку,,short: about 19 letters fit
 Glass Settings,Налаштування скла,,short: about 20 letters fit
+Show App Icon,Іконка застосунку,,short: about 19 letters fit
 CLOSING,ЗАКРИТТЯ,,short: about 13 letters fit
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.","«Рідке скло» заломлює те, що за ним. «Прозоре скло» легше й плавніше. «Матове скло» пом’якшує строкатий фон. «Ультра рідке» (експериментальне): оптика повної роздільності та живе відео; його налаштування з’являться нижче.",,
 SURFACE MATERIAL,МАТЕРІАЛ ПОВЕРХНІ,,short: about 22 letters fit
@@ -826,43 +825,47 @@ Settings Rows,Рядки налаштувань,,short: about 19 letters fit
 LAYOUT,МАКЕТ,,short: about 12 letters fit
 Dock Corners,Кути доку,,short: about 18 letters fit
 Settings Style,Стиль налаштувань,,short: about 20 letters fit
+Tint by Surface,Відтінок за частинами,,short: about 21 letters fit
 Focus in Light,Фокус у світлій,,short: about 20 letters fit
 White,Білий,,short: about 12 letters fit
 Reset Layout to Defaults,Скинути макет за замовч.,,short: about 30 letters fit
-Tint by Surface,Відтінок за частинами,,short: about 21 letters fit
 Layout reset to defaults,Макет скинуто за замовч.,,short: about 30 letters fit
 "Each surface follows Glass Tint until you give it a level of its own. Press past Strong to follow Glass Tint again.
-Glass Folders makes folder tiles see-through.","Кожна частина має відтінок скла, доки ви не задасте їй власний рівень. Натисніть ще раз після «Сильний», щоб повернути спільний відтінок.
-«Скляні папки» роблять плитки папок прозорими.",,keep the line breaks
+Clock Pill and Folders have settings of their own.","Кожна частина має відтінок скла, доки ви не задасте їй власний рівень. Натисніть ще раз після «Сильний», щоб повернути спільний відтінок.
+Плашка годинника та папки мають власні налаштування.",,keep the line breaks
 Refraction,Заломлення,,short: about 16 letters fit
-App Animations,Анімації застосунків,,short: about 20 letters fit
 ULTRA LIQUID,УЛЬТРА РІДКЕ,,short: about 18 letters fit
 Colour Split,Розщеплення кольору,,short: about 18 letters fit
 Motion Effects,Ефекти руху,,short: about 20 letters fit
+Grey Tint gives the clock pill the dock's grey. Glass Digits lets the colour behind show through the time.,Сірий відтінок дає плашці годинника сірий колір дока. Скляні цифри пропускають колір тла крізь час.,,
 TINT & FOLDERS,ВІДТІНОК І ПАПКИ,,short: about 20 letters fit
-Choose how apps open and close separately. Flow Like expands the tile or brings it back. Zoom moves the whole Home screen. Show App Icon only affects opening.,Виберіть анімації відкриття й закриття окремо. «У стилі Flow» збільшує плитку або повертає її на місце. «Масштаб» рухає весь головний екран. Іконка застосунку з’являється лише під час відкриття.,,
 Glass Tint,Відтінок скла,,short: about 16 letters fit
 ALL GLASS,УСЕ СКЛО,,short: about 15 letters fit
 Tint Tone,Тон відтінку,,short: about 15 letters fit
-Use Glass Tint for All,Спільний для всіх,,short: about 28 letters fit
 BY SURFACE,ЗА ЧАСТИНАМИ,,short: about 16 letters fit
+Glass Folders makes folder tiles see-through.,Скляні папки роблять плитки папок прозорими.,,
+Use Glass Tint for All,Спільний для всіх,,short: about 28 letters fit
+App Animations,Анімації застосунків,,short: about 20 letters fit
+Clock Tint,Відтінок годинника,,short: about 16 letters fit
+Grey Tint,Сірий відтінок,,short: about 15 letters fit
+Glass Digits,Скляні цифри,,short: about 18 letters fit
+Choose how apps open and close separately. Flow Like expands the tile or brings it back. Zoom moves the whole Home screen. Show App Icon only affects opening.,Виберіть анімації відкриття й закриття окремо. «У стилі Flow» збільшує плитку або повертає її на місце. «Масштаб» рухає весь головний екран. Іконка застосунку з’являється лише під час відкриття.,,
 Glass Folders,Скляні папки,,short: about 19 letters fit
-FOLDERS,ПАПКИ,,short: about 13 letters fit
 Folder Tint,Відтінок папок,,short: about 17 letters fit
 Default (%1$s),Спільний (%1$s),,keep %1$s (filled in by Flow)
-Focus Transitions,Переходи фокуса,,short: about 23 letters fit
-"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Як змінюється зображення за Home під час руху фокуса: на обкладинку або класичну сцену застосунку, від застосунку до застосунку, від сцени до сцени й назад до шпалер. Натисніть OK, щоб змінити стиль.",,
 Smoother,Плавніше,,short: about 14 letters fit
 Needs Android 12,Потрібен Android 12,,short: about 22 letters fit
 Bends light,Заломлює світло,,short: about 17 letters fit
 Softer behind,М’якший фон,,short: about 19 letters fit
 Experimental · Live,Експерим. · Наживо,,short: about 25 letters fit
-Notification Banners,Банери сповіщень,,short: about 26 letters fit
-"Show floating notifications over any app for apps and Bluetooth accessories. Choose their position, style, sound, and which apps to ignore.","Показує спливні сповіщення поверх будь-яких програм для додатків і аксесуарів Bluetooth. Оберіть розташування, стиль, звук і винятки.",,
+Focus Transitions,Переходи фокуса,,short: about 23 letters fit
+"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Як змінюється зображення за Home під час руху фокуса: на обкладинку або класичну сцену застосунку, від застосунку до застосунку, від сцени до сцени й назад до шпалер. Натисніть OK, щоб змінити стиль.",,
 Glass,Скло,,short: about 12 letters fit
 Opaque,Непрозорий,,short: about 12 letters fit
 Reduced Transparency,Менше прозорості,,short: about 26 letters fit
 Reduced Motion,Менше руху,,short: about 20 letters fit
+Notification Banners,Банери сповіщень,,short: about 26 letters fit
+"Show floating notifications over any app for apps and Bluetooth accessories. Choose their position, style, sound, and which apps to ignore.","Показує спливні сповіщення поверх будь-яких програм для додатків і аксесуарів Bluetooth. Оберіть розташування, стиль, звук і винятки.",,
 "%1$s needs Android 12 or newer, and this TV runs Android %2$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","Для «%1$s» потрібен Android 12 або новіший, а на цьому ТБ — Android %2$s. Тут Скло показується як Прозоре скло: без розмиття. Для матового вигляду оберіть Напівпрозорий.",,keep %1$s %2$s (filled in by Flow)
 "Liquid, Frosted and Ultra Liquid Glass need Android 12 or newer, and this TV runs Android %1$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","Рідке, матове та ультрарідке скло потребують Android 12 або новіший, а на цьому ТБ — Android %1$s. Тут Скло показується як Прозоре скло: без розмиття. Для матового вигляду оберіть Напівпрозорий.",,keep %1$s (filled in by Flow)
 Clear Glass on this TV,Прозоре скло на цьому ТВ,,short: about 28 letters fit
@@ -1039,11 +1042,23 @@ DEVICE,ПРИСТРІЙ,,short: about 12 letters fit
 "%1$s, Android %2$s","%1$s, Android %2$s",,keep %1$s %2$s (filled in by Flow)
 Running Android %1$s (API %2$d).,Працює на Android %1$s (API %2$d).,,keep %1$s %2$d (filled in by Flow)
 Cleared %.1f MB,Очищено %.1f МБ,,keep %.1f (filled in by Flow)
-Large,Великий,,short: about 12 letters fit
-Posters,Постери,,short: about 13 letters fit
+Bottom,Знизу,,short: about 12 letters fit
+Center,По центру,,short: about 12 letters fit
+Top,Зверху,,short: about 12 letters fit
 Focused,У фокусі,,short: about 13 letters fit
 Always,Завжди,,short: about 12 letters fit
 On Card,На картці,,short: about 13 letters fit
+Wallpaper Blur,Розмиття шпалер,,short: about 20 letters fit
+App Color,Колір додатку,,short: about 15 letters fit
+Fixed Color,Власний колір,,short: about 17 letters fit
+Charcoal,Вугільний,,short: about 14 letters fit
+Midnight,Північний,,short: about 14 letters fit
+Slate,Сланцевий,,short: about 12 letters fit
+Forest,Лісовий,,short: about 12 letters fit
+Burgundy,Бордовий,,short: about 14 letters fit
+Indigo,Індиго,,short: about 12 letters fit
+Cards,Картки,,short: about 12 letters fit
+Posters,Постери,,short: about 13 letters fit
 Continue Watching,Продовжити перегляд,,short: about 23 letters fit
 Next Episode,Наступна серія,,short: about 18 letters fit
 New,Нове,,short: about 12 letters fit
@@ -1051,10 +1066,13 @@ Watchlist,Переглянути пізніше,,short: about 15 letters fit
 Movies,Фільми,,short: about 12 letters fit
 TV Shows,Серіали,,short: about 14 letters fit
 Other,Інше,,short: about 12 letters fit
+Small,Малий,,short: about 12 letters fit
+Large,Великий,,short: about 12 letters fit
+1 Row,1 ряд,,short: about 12 letters fit
+2 Rows,2 ряди,,short: about 12 letters fit
+Content Access,Доступ до контенту,,short: about 20 letters fit
+Allowed,Дозволено,,short: about 13 letters fit
 APPS WITH CONTENT,ЗАСТОСУНКИ З КОНТЕНТОМ,,short: about 23 letters fit
-Card Size,Розмір карток,,short: about 15 letters fit
-Titles,Назви,,short: about 12 letters fit
-Blur Background,Розмиття фону,,short: about 21 letters fit
 Automatic Transition,Автоматичний перехід,,short: about 26 letters fit
 APPS WITHOUT CONTENT,ЗАСТОСУНКИ БЕЗ КОНТЕНТУ,,short: about 26 letters fit
 Full Screen Details,Деталі на весь екран,,short: about 25 letters fit
@@ -1062,12 +1080,20 @@ FULL SCREEN,ВЕСЬ ЕКРАН,,short: about 17 letters fit
 Title Placement,Розташування назви,,short: about 21 letters fit
 Trailers,Трейлери,,short: about 14 letters fit
 Trailer Sound,Звук трейлера,,short: about 19 letters fit
+Card Style,Стиль карток,,short: about 16 letters fit
+Card Size,Розмір карток,,short: about 15 letters fit
+Poster Rows,Ряди постерів,,short: about 17 letters fit
+Card Position,Розташування,,short: about 19 letters fit
+Titles,Назви,,short: about 12 letters fit
+Progress Bar,Шкала прогресу,,short: about 18 letters fit
+Card Background,Фон карток,,short: about 21 letters fit
+Background Color,Колір фону,,short: about 22 letters fit
+Classic Stage,Класична сцена,,short: about 19 letters fit
+Flow like,У стилі Flow,,short: about 15 letters fit
 Default Style,Стиль за замовч.,,short: about 19 letters fit
 Reset All to Default,Скинути все,,short: about 26 letters fit
 No apps with content yet,Ще немає застосунків із контентом,,short: about 30 letters fit
 PER-APP STYLE,СТИЛЬ ЗАСТОСУНКІВ,,short: about 19 letters fit
-Classic Stage,Класична сцена,,short: about 19 letters fit
-Flow like,У стилі Flow,,short: about 15 letters fit
 Reset all apps?,Скинути все?,,short: about 21 letters fit
 Every app goes back to Default Style. Your Default Style stays.,Кожен застосунок повернеться до стилю за замовчуванням. Сам стиль за замовчуванням залишиться.,,
 Reset,Скинути,,short: about 12 letters fit
@@ -1075,12 +1101,11 @@ Reset,Скинути,,short: about 12 letters fit
 "Each app's Top Shelf: its Content Cards, its art, both, or just your wallpaper. Showcase: Up browses its shows full screen; OK opens one. Press OK to change an app. Apps on Default Style follow it.","Top Shelf кожного застосунку: його картки, обкладинка, і те й інше або лише ваші шпалери. Showcase: «Вгору» гортає його шоу на весь екран; OK відкриває. Натисніть OK, щоб змінити застосунок. Застосунки на стилі за замовчуванням слідують йому.",,
 Categories,Категорії,,short: about 16 letters fit
 "Which kinds of programs your apps' Top Shelf cards show, as each app tells Android what they are. Press OK to turn one on or off.","Які види програм показують картки Top Shelf ваших застосунків — так, як кожен застосунок повідомляє їх Android. Натисніть OK, щоб увімкнути або вимкнути.",,
+Default Content Cards,Картки за замовчуванням,,short: about 27 letters fit
 "Override the Top Shelf for apps without content: choose Classic Stage, Flow like, Wallpaper, a Custom Photo or Weather. Default follows Default Style.","Змінює Top Shelf для застосунків без вмісту: «Класична сцена», «У стилі Flow», «Шпалери», «Власне фото» або «Погода». «За замовчуванням» відповідає стилю за замовчуванням.",,
 Choose what shows behind the dock when this app is focused. Custom Photo picks an image from your TV or Flow Wall photos.,"Виберіть, що показувати за доком, коли цей застосунок вибрано. «Власне фото» бере зображення з телевізора або з фото Flow Wall.",,
 Allow access,Дозволити доступ,,short: about 18 letters fit
 %1$d of %2$d,%1$d із %2$d,,keep %1$d %2$d (filled in by Flow)
-Content Access,Доступ до контенту,,short: about 20 letters fit
-Allowed,Дозволено,,short: about 13 letters fit
 Stage,Сцена,,short: about 12 letters fit
 Split,Розділений,,short: about 12 letters fit
 "Allow Flow to install apps, then select Get again.","Дозвольте Flow встановлювати застосунки, потім знову виберіть «Отримати».",,
@@ -1101,7 +1126,8 @@ Title Only,Лише назва,,short: about 16 letters fit
 With Details,З подробицями,,short: about 18 letters fit
 With Summary,З описом,,short: about 18 letters fit
 Full Screen Only,Лише на весь екран,,short: about 22 letters fit
-Above Dock,Над доком,,short: about 16 letters fit
+Details Above Dock,Деталі над доком,,short: about 24 letters fit
+Title Above Dock,Назва над доком,,short: about 22 letters fit
 Venus,Венера,,short: about 12 letters fit
 Mars,Марс,,short: about 12 letters fit
 Jupiter,Юпітер,,short: about 13 letters fit
@@ -1607,9 +1633,6 @@ Back to Wallpaper,Назад до шпалер,,short: about 23 letters fit
 Between Stages,Між сценами,,short: about 20 letters fit
 Matte Black,Матовий чорний,,short: about 17 letters fit
 Graphite,Графітовий,,short: about 14 letters fit
-Slate,Сланцевий,,short: about 12 letters fit
-Midnight,Північний,,short: about 14 letters fit
-Forest,Лісовий,,short: about 12 letters fit
 Plum,Сливовий,,short: about 12 letters fit
 Oxblood,Бордовий,,short: about 13 letters fit
 Mocha,Мокко,,short: about 12 letters fit
@@ -1751,12 +1774,12 @@ Set up Shizuku,Налаштувати Shizuku,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,Власне відео Flow. Цей телевізор показує його кадр; відео грає з ефектами «Висока якість».,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.","Нове фото щокілька годин із Flow Wall: природа, міста, мистецтво й космос.",,
 Art from your apps: the shows and movies they suggest.,"Зображення з ваших застосунків: серіали й фільми, які вони пропонують.",,
-Colourful Glass,Кольорове скло,,short: about 21 letters fit
-"Settings and Flow's apps sit on your wallpaper, on darker glass that keeps its colour.","Налаштування й застосунки Flow лежать на ваших шпалерах, на темнішому склі, що зберігає їхній колір.",,
-"Control Center, Refreshed",Оновлений Центр керування,,
-"A VPN tab, a glass clock, and Now Playing that steps aside after a long pause.","Вкладка VPN, скляний годинник і «Зараз грає», що зникає після довгої паузи.",,
-Live Weather on Home,Жива погода на Головній,,short: about 26 letters fit
-"The sky, clouds and rain keep moving on Home, seen through the dock's glass.","Небо, хмари й дощ і далі рухаються на Головній, видимі крізь скло доку.",,
-"A softer arrow above the dock that stays clear on any wallpaper, with an optional label.","М’якша стрілка над доком, помітна на будь-яких шпалерах, з підписом за бажанням.",,
+"Content Cards, Your Way",Картки на ваш смак,,short: about 29 letters fit
+"Cards or posters in one or two rows, three sizes, and a blur or colour behind them, for each app.","Картки або постери в один чи два ряди, три розміри та розмиття або колір за ними, для кожного застосунку.",,
+Top Shelf can show just the title above the dock; press Up for the details.,"Top Shelf може показувати над доком лише назву; натисніть вгору, щоб побачити подробиці.",,
+A Slimmer Clock Pill,Тонший годинник,,short: about 26 letters fit
+"A narrower pill with glass digits, and an optional grey tint to match the dock.",Вужча плашка зі скляними цифрами та сірим відтінком під колір дока за бажанням.,,
+Smoother Return to Home,Плавніше повернення додому,,short: about 29 letters fit
+"Coming back from a music app, Home and Now Playing are already in place.",Після повернення з музичного застосунку головний екран і «Зараз грає» вже на місці.,,
 Invalid Xtream username or password,Невірне ім'я користувача або пароль Xtream,,
 Account status: %1$s,Статус облікового запису: %1$s,,keep %1$s (filled in by Flow)

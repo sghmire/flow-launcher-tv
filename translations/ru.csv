@@ -52,7 +52,6 @@ Update couldn't be installed,Не удалось установить обнов
 Right Away,Сразу,,short: about 16 letters fit
 Weekly,Еженедельно,,short: about 12 letters fit
 Monthly,Ежемесячно,,short: about 13 letters fit
-Charcoal,Угольный,,short: about 14 letters fit
 Espresso,Эспрессо,,short: about 14 letters fit
 Top bar,Верхняя панель,,short: about 13 letters fit
 Sidebar,Боковая панель,,short: about 13 letters fit
@@ -632,11 +631,14 @@ From Photos,Из фотографий,,short: about 17 letters fit
 CLEAR,ОЧИСТИТЬ,,short: about 12 letters fit
 SPACE,ПРОБЕЛ,,short: about 12 letters fit
 Couldn't open that,Не удалось открыть,,short: about 24 letters fit
+Manual,Вручную,,short: about 12 letters fit
+Name (A–Z),По названию (А–Я),,short: about 16 letters fit
+This TV doesn't provide default launcher settings,Этот телевизор не предоставляет настройки лаунчера по умолчанию,,
+Most Used,Часто используемые,,short: about 15 letters fit
+Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Не удалось сменить лаунчер по умолчанию. Попробуйте открыть «Настройки Android → Приложения → Приложения по умолчанию».,,
 Category Folders,Папки по категориям,,short: about 22 letters fit
 Categorized Grid,Сетка по категориям,,short: about 22 letters fit
-This TV doesn't provide default launcher settings,Этот телевизор не предоставляет настройки лаунчера по умолчанию,,
 Install Date,Дата установки,,short: about 18 letters fit
-Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Не удалось сменить лаунчер по умолчанию. Попробуйте открыть «Настройки Android → Приложения → Приложения по умолчанию».,,
 12-hour with AM/PM,12-часовой формат с AM/PM,,short: about 24 letters fit
 Settings in %1$s needs the PIN.,Для доступа к настройкам в профиле %1$s требуется PIN-код.,,keep %1$s (filled in by Flow)
 Home Button,Кнопка Home,,short: about 17 letters fit
@@ -652,10 +654,7 @@ Choose Photos & Videos,Выбрать фото и видео,,short: about 28 le
 Open Permissions and allow TV listings access,Откройте раздел «Разрешения» и разрешите доступ к телепрограмме,,
 Content access settings are unavailable on this TV,Настройки доступа к контенту недоступны на этом телевизоре,,
 Content access is off. Select Content access to try again.,"Доступ к контенту отключён. Выберите «Доступ к контенту», чтобы повторить попытку.",,
-Manual,Вручную,,short: about 12 letters fit
-Name (A–Z),По названию (А–Я),,short: about 16 letters fit
 Flow is already your default launcher,Flow уже выбран в качестве лаунчера по умолчанию,,
-Most Used,Часто используемые,,short: about 15 letters fit
 Show in Live TV,Показывать в Live TV,,short: about 21 letters fit
 "Which playlist the Live TV tab shows, or all of them.",Какой плейлист показывать на вкладке Live TV: один или все.,,
 Hidden categories,Скрытые категории,,short: about 23 letters fit
@@ -800,11 +799,11 @@ FILTERS,ФИЛЬТРЫ,,short: about 13 letters fit
 Ignore Media Playback,Скрывать плеер,,short: about 27 letters fit
 Appearance,Внешний вид,,short: about 16 letters fit
 Notification Sound,Звук уведомлений,,short: about 24 letters fit
-SOUND,ЗВУК,,short: about 12 letters fit
-Bluetooth Sound,Звук Bluetooth,,short: about 21 letters fit
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Выберите тёмное или светлое оформление и обои. Автоматически переключает их по расписанию. Эффекты задают материал и глубину.
 Звуки навигации: мягкий щелчок при перемещении и выборе. Глубина значков: объём плиток приложений.",,keep the line breaks
+SOUND,ЗВУК,,short: about 12 letters fit
+Bluetooth Sound,Звук Bluetooth,,short: about 21 letters fit
 Sound Volume,Громкость звука,,short: about 18 letters fit
 Quiet During Playback,Тишина при просмотре,,short: about 27 letters fit
 Preview Banner,Проверить баннер,,short: about 20 letters fit
@@ -817,8 +816,8 @@ Custom,Свои,,short: about 12 letters fit
 Light from,Светлое оформление с,,short: about 16 letters fit
 Dark from,Тёмное оформление с,,short: about 15 letters fit
 OPENING,ОТКРЫТИЕ,,short: about 13 letters fit
-Show App Icon,Показывать значок приложения,,short: about 19 letters fit
 Glass Settings,Настройки стекла,,short: about 20 letters fit
+Show App Icon,Показывать значок приложения,,short: about 19 letters fit
 CLOSING,ЗАКРЫТИЕ,,short: about 13 letters fit
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.",Liquid Glass преломляет изображение за стеклом. Clear Glass выглядит светлее и плавнее. Frosted Glass смягчает фон и подходит для насыщенных изображений. Ultra Liquid (экспериментально): оптика в полном разрешении и видео в реальном времени; отдельные настройки отображаются ниже.,,
 SURFACE MATERIAL,МАТЕРИАЛ ПОВЕРХНОСТИ,,short: about 22 letters fit
@@ -826,43 +825,47 @@ Settings Rows,Строки настроек,,short: about 19 letters fit
 LAYOUT,РАСКЛАДКА,,short: about 12 letters fit
 Dock Corners,Скругления дока,,short: about 18 letters fit
 Settings Style,Стиль настроек,,short: about 20 letters fit
+Tint by Surface,Оттенок по частям,,short: about 21 letters fit
 Focus in Light,Фокус в светлой,,short: about 20 letters fit
 White,Белый,,short: about 12 letters fit
 Reset Layout to Defaults,Сбросить раскладку,,short: about 30 letters fit
-Tint by Surface,Оттенок по частям,,short: about 21 letters fit
 Layout reset to defaults,Раскладка сброшена к настройкам по умолчанию,,short: about 30 letters fit
 "Each surface follows Glass Tint until you give it a level of its own. Press past Strong to follow Glass Tint again.
-Glass Folders makes folder tiles see-through.","Каждая часть следует оттенку стекла, пока вы не зададите ей свой уровень. Нажмите ещё раз после «Сильный», чтобы снова следовать ему.
-«Стеклянные папки» делают плитки папок прозрачными.",,keep the line breaks
+Clock Pill and Folders have settings of their own.","Каждая часть следует оттенку стекла, пока вы не зададите ей свой уровень. Нажмите ещё раз после «Сильный», чтобы снова следовать ему.
+У плашки часов и папок есть свои настройки.",,keep the line breaks
 Refraction,Преломление,,short: about 16 letters fit
-App Animations,Анимации приложений,,short: about 20 letters fit
 ULTRA LIQUID,ULTRA LIQUID,,short: about 18 letters fit
 Colour Split,Разделение цветов,,short: about 18 letters fit
 Motion Effects,Эффекты движения,,short: about 20 letters fit
+Grey Tint gives the clock pill the dock's grey. Glass Digits lets the colour behind show through the time.,Серый оттенок придаёт плашке часов серый цвет дока. Стеклянные цифры пропускают цвет фона сквозь время.,,
 TINT & FOLDERS,ОТТЕНОК И ПАПКИ,,short: about 20 letters fit
-Choose how apps open and close separately. Flow Like expands the tile or brings it back. Zoom moves the whole Home screen. Show App Icon only affects opening.,Выберите анимации открытия и закрытия отдельно. Flow Like увеличивает плитку или возвращает её на место. Масштаб перемещает весь главный экран. Показ значка влияет только на открытие.,,
 Glass Tint,Оттенок стекла,,short: about 16 letters fit
 ALL GLASS,ВСЁ СТЕКЛО,,short: about 15 letters fit
 Tint Tone,Тон оттенка,,short: about 15 letters fit
-Use Glass Tint for All,Общий оттенок для всех,,short: about 28 letters fit
 BY SURFACE,ПО ЧАСТЯМ,,short: about 16 letters fit
+Glass Folders makes folder tiles see-through.,Стеклянные папки делают плитки папок прозрачными.,,
+Use Glass Tint for All,Общий оттенок для всех,,short: about 28 letters fit
+App Animations,Анимации приложений,,short: about 20 letters fit
+Clock Tint,Оттенок часов,,short: about 16 letters fit
+Grey Tint,Серый оттенок,,short: about 15 letters fit
+Glass Digits,Стеклянные цифры,,short: about 18 letters fit
+Choose how apps open and close separately. Flow Like expands the tile or brings it back. Zoom moves the whole Home screen. Show App Icon only affects opening.,Выберите анимации открытия и закрытия отдельно. Flow Like увеличивает плитку или возвращает её на место. Масштаб перемещает весь главный экран. Показ значка влияет только на открытие.,,
 Glass Folders,Стеклянные папки,,short: about 19 letters fit
-FOLDERS,ПАПКИ,,short: about 13 letters fit
 Folder Tint,Оттенок папок,,short: about 17 letters fit
 Default (%1$s),Общий (%1$s),,keep %1$s (filled in by Flow)
-Focus Transitions,Переходы фокуса,,short: about 23 letters fit
-"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Как меняется картинка за Home при движении фокуса: на обложку или классическую сцену приложения, от приложения к приложению, от сцены к сцене и обратно к обоям. Нажмите OK, чтобы изменить стиль.",,
 Smoother,Плавнее,,short: about 14 letters fit
 Needs Android 12,Нужен Android 12,,short: about 22 letters fit
 Bends light,Преломляет свет,,short: about 17 letters fit
 Softer behind,Более мягкий фон,,short: about 19 letters fit
 Experimental · Live,Экспериментально · В реальном времени,,short: about 25 letters fit
-Notification Banners,Баннеры уведомлений,,short: about 26 letters fit
-"Show floating notifications over any app for apps and Bluetooth accessories. Choose their position, style, sound, and which apps to ignore.","Показывает всплывающие уведомления поверх любых приложений для программ и устройств Bluetooth. Выберите положение, стиль, звук и исключения.",,
+Focus Transitions,Переходы фокуса,,short: about 23 letters fit
+"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Как меняется картинка за Home при движении фокуса: на обложку или классическую сцену приложения, от приложения к приложению, от сцены к сцене и обратно к обоям. Нажмите OK, чтобы изменить стиль.",,
 Glass,Стекло,,short: about 12 letters fit
 Opaque,Непрозрачный,,short: about 12 letters fit
 Reduced Transparency,Уменьшенная прозрачность,,short: about 26 letters fit
 Reduced Motion,Сокращение движения,,short: about 20 letters fit
+Notification Banners,Баннеры уведомлений,,short: about 26 letters fit
+"Show floating notifications over any app for apps and Bluetooth accessories. Choose their position, style, sound, and which apps to ignore.","Показывает всплывающие уведомления поверх любых приложений для программ и устройств Bluetooth. Выберите положение, стиль, звук и исключения.",,
 "%1$s needs Android 12 or newer, and this TV runs Android %2$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","Для «%1$s» нужен Android 12 или новее, а на этом ТВ — Android %2$s. Здесь Стекло отображается как Прозрачное стекло: без размытия. Для матового эффекта выберите Полупрозрачный.",,keep %1$s %2$s (filled in by Flow)
 "Liquid, Frosted and Ultra Liquid Glass need Android 12 or newer, and this TV runs Android %1$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","Жидкое, матовое и ультра-жидкое стекло требуют Android 12 или новее, а на этом ТВ — Android %1$s. Здесь Стекло отображается как Прозрачное стекло: без размытия. Для матового эффекта выберите Полупрозрачный.",,keep %1$s (filled in by Flow)
 Clear Glass on this TV,Прозрачное стекло на этом ТВ,,short: about 28 letters fit
@@ -1039,11 +1042,23 @@ DEVICE,УСТРОЙСТВО,,short: about 12 letters fit
 "%1$s, Android %2$s","%1$s, Android %2$s",,keep %1$s %2$s (filled in by Flow)
 Running Android %1$s (API %2$d).,Работает на Android %1$s (API %2$d).,,keep %1$s %2$d (filled in by Flow)
 Cleared %.1f MB,Очищено %.1f МБ,,keep %.1f (filled in by Flow)
-Large,Большой,,short: about 12 letters fit
-Posters,Постеры,,short: about 13 letters fit
+Bottom,Внизу,,short: about 12 letters fit
+Center,По центру,,short: about 12 letters fit
+Top,Вверху,,short: about 12 letters fit
 Focused,В фокусе,,short: about 13 letters fit
 Always,Всегда,,short: about 12 letters fit
 On Card,На карточке,,short: about 13 letters fit
+Wallpaper Blur,Размытие обоев,,short: about 20 letters fit
+App Color,Цвет приложения,,short: about 15 letters fit
+Fixed Color,Свой цвет,,short: about 17 letters fit
+Charcoal,Угольный,,short: about 14 letters fit
+Midnight,Полночный,,short: about 14 letters fit
+Slate,Сланцевый,,short: about 12 letters fit
+Forest,Лесной,,short: about 12 letters fit
+Burgundy,Бордовый,,short: about 14 letters fit
+Indigo,Индиго,,short: about 12 letters fit
+Cards,Карточки,,short: about 12 letters fit
+Posters,Постеры,,short: about 13 letters fit
 Continue Watching,Продолжить просмотр,,short: about 23 letters fit
 Next Episode,Следующая серия,,short: about 18 letters fit
 New,Новое,,short: about 12 letters fit
@@ -1051,10 +1066,13 @@ Watchlist,Смотреть позже,,short: about 15 letters fit
 Movies,Фильмы,,short: about 12 letters fit
 TV Shows,Сериалы,,short: about 14 letters fit
 Other,Другое,,short: about 12 letters fit
+Small,Маленький,,short: about 12 letters fit
+Large,Большой,,short: about 12 letters fit
+1 Row,1 ряд,,short: about 12 letters fit
+2 Rows,2 ряда,,short: about 12 letters fit
+Content Access,Доступ к контенту,,short: about 20 letters fit
+Allowed,Разрешено,,short: about 13 letters fit
 APPS WITH CONTENT,ПРИЛОЖЕНИЯ С КОНТЕНТОМ,,short: about 23 letters fit
-Card Size,Размер карточек,,short: about 15 letters fit
-Titles,Названия,,short: about 12 letters fit
-Blur Background,Размытие фона,,short: about 21 letters fit
 Automatic Transition,Автоматический переход,,short: about 26 letters fit
 APPS WITHOUT CONTENT,ПРИЛОЖЕНИЯ БЕЗ КОНТЕНТА,,short: about 26 letters fit
 Full Screen Details,Детали на весь экран,,short: about 25 letters fit
@@ -1062,12 +1080,20 @@ FULL SCREEN,ВЕСЬ ЭКРАН,,short: about 17 letters fit
 Title Placement,Положение заголовка,,short: about 21 letters fit
 Trailers,Трейлеры,,short: about 14 letters fit
 Trailer Sound,Звук трейлера,,short: about 19 letters fit
+Card Style,Стиль карточек,,short: about 16 letters fit
+Card Size,Размер карточек,,short: about 15 letters fit
+Poster Rows,Ряды постеров,,short: about 17 letters fit
+Card Position,Положение,,short: about 19 letters fit
+Titles,Названия,,short: about 12 letters fit
+Progress Bar,Полоса прогресса,,short: about 18 letters fit
+Card Background,Фон карточек,,short: about 21 letters fit
+Background Color,Цвет фона,,short: about 22 letters fit
+Classic Stage,Классическая сцена,,short: about 19 letters fit
+Flow like,В стиле Flow,,short: about 15 letters fit
 Default Style,Стиль по умолчанию,,short: about 19 letters fit
 Reset All to Default,Сбросить все,,short: about 26 letters fit
 No apps with content yet,Пока нет приложений с контентом,,short: about 30 letters fit
 PER-APP STYLE,СТИЛЬ ПРИЛОЖЕНИЙ,,short: about 19 letters fit
-Classic Stage,Классическая сцена,,short: about 19 letters fit
-Flow like,В стиле Flow,,short: about 15 letters fit
 Reset all apps?,Сбросить все?,,short: about 21 letters fit
 Every app goes back to Default Style. Your Default Style stays.,Все приложения вернутся к стилю по умолчанию. Сам стиль по умолчанию останется.,,
 Reset,Сбросить,,short: about 12 letters fit
@@ -1075,12 +1101,11 @@ Reset,Сбросить,,short: about 12 letters fit
 "Each app's Top Shelf: its Content Cards, its art, both, or just your wallpaper. Showcase: Up browses its shows full screen; OK opens one. Press OK to change an app. Apps on Default Style follow it.","Верхняя панель каждого приложения: его карточки, обложка, и то и другое или только ваши обои. Showcase: «Вверх» листает его шоу на весь экран; OK открывает. Нажмите OK, чтобы изменить приложение. Приложения на стиле по умолчанию следуют ему.",,
 Categories,Категории,,short: about 16 letters fit
 "Which kinds of programs your apps' Top Shelf cards show, as each app tells Android what they are. Press OK to turn one on or off.","Какие виды программ показывают карточки Top Shelf ваших приложений — так, как каждое приложение сообщает их Android. Нажмите OK, чтобы включить или выключить.",,
+Default Content Cards,Карточки по умолчанию,,short: about 27 letters fit
 "Override the Top Shelf for apps without content: choose Classic Stage, Flow like, Wallpaper, a Custom Photo or Weather. Default follows Default Style.","Меняет верхнюю панель для приложений без контента: «Классическая сцена», «В стиле Flow», «Обои», «Своё фото» или «Погода». «По умолчанию» следует стилю по умолчанию.",,
 Choose what shows behind the dock when this app is focused. Custom Photo picks an image from your TV or Flow Wall photos.,"Выберите, что показывать за доком, когда это приложение выбрано. «Своё фото» берёт изображение с телевизора или из фото Flow Wall.",,
 Allow access,Разрешить доступ,,short: about 18 letters fit
 %1$d of %2$d,%1$d из %2$d,,keep %1$d %2$d (filled in by Flow)
-Content Access,Доступ к контенту,,short: about 20 letters fit
-Allowed,Разрешено,,short: about 13 letters fit
 Stage,Сцена,,short: about 12 letters fit
 Split,Разделённый,,short: about 12 letters fit
 "Allow Flow to install apps, then select Get again.","Разрешите Flow устанавливать приложения, затем снова выберите «Получить».",,
@@ -1101,7 +1126,8 @@ Title Only,Только название,,short: about 16 letters fit
 With Details,С подробностями,,short: about 18 letters fit
 With Summary,С описанием,,short: about 18 letters fit
 Full Screen Only,Только на весь экран,,short: about 22 letters fit
-Above Dock,Над доком,,short: about 16 letters fit
+Details Above Dock,Детали над доком,,short: about 24 letters fit
+Title Above Dock,Название над доком,,short: about 22 letters fit
 Venus,Венера,,short: about 12 letters fit
 Mars,Марс,,short: about 12 letters fit
 Jupiter,Юпитер,,short: about 13 letters fit
@@ -1607,9 +1633,6 @@ Back to Wallpaper,При возврате к обоям,,short: about 23 letters
 Between Stages,Между сценами,,short: about 20 letters fit
 Matte Black,Матовый чёрный,,short: about 17 letters fit
 Graphite,Графитовый,,short: about 14 letters fit
-Slate,Сланцевый,,short: about 12 letters fit
-Midnight,Полночный,,short: about 14 letters fit
-Forest,Лесной,,short: about 12 letters fit
 Plum,Сливовый,,short: about 12 letters fit
 Oxblood,Бордовый,,short: about 13 letters fit
 Mocha,Мокко,,short: about 12 letters fit
@@ -1751,12 +1774,12 @@ Set up Shizuku,Настроить Shizuku,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,Собственное видео Flow. Этот телевизор показывает его кадр; видео играет с эффектами «Высокое качество».,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.","Новое фото каждые несколько часов из Flow Wall: природа, города, искусство и космос.",,
 Art from your apps: the shows and movies they suggest.,"Картинки из ваших приложений: сериалы и фильмы, которые они предлагают.",,
-Colourful Glass,Цветное стекло,,short: about 21 letters fit
-"Settings and Flow's apps sit on your wallpaper, on darker glass that keeps its colour.","Настройки и приложения Flow лежат на ваших обоях, на более тёмном стекле, сохраняющем их цвет.",,
-"Control Center, Refreshed",Обновлённый Центр управления,,
-"A VPN tab, a glass clock, and Now Playing that steps aside after a long pause.","Вкладка VPN, стеклянные часы и «Сейчас играет», которая уходит после долгой паузы.",,
-Live Weather on Home,Живая погода на Главной,,short: about 26 letters fit
-"The sky, clouds and rain keep moving on Home, seen through the dock's glass.","Небо, облака и дождь продолжают двигаться на Главной, видимые сквозь стекло дока.",,
-"A softer arrow above the dock that stays clear on any wallpaper, with an optional label.","Более мягкая стрелка над доком, заметная на любых обоях, с подписью по желанию.",,
+"Content Cards, Your Way",Карточки на ваш вкус,,short: about 29 letters fit
+"Cards or posters in one or two rows, three sizes, and a blur or colour behind them, for each app.","Карточки или постеры в один или два ряда, три размера и размытие или цвет за ними, для каждого приложения.",,
+Top Shelf can show just the title above the dock; press Up for the details.,"Top Shelf может показывать над доком только название; нажмите вверх, чтобы увидеть подробности.",,
+A Slimmer Clock Pill,Более тонкие часы,,short: about 26 letters fit
+"A narrower pill with glass digits, and an optional grey tint to match the dock.",Более узкая плашка со стеклянными цифрами и серым оттенком под цвет дока по желанию.,,
+Smoother Return to Home,Плавный возврат домой,,short: about 29 letters fit
+"Coming back from a music app, Home and Now Playing are already in place.",При возврате из музыкального приложения главный экран и «Сейчас играет» уже на месте.,,
 Invalid Xtream username or password,Неверное имя пользователя или пароль Xtream,,
 Account status: %1$s,Статус аккаунта: %1$s,,keep %1$s (filled in by Flow)

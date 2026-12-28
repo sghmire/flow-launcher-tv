@@ -28,7 +28,7 @@ Thank you to everyone who tests the betas, translates Flow into their language, 
 
 - **tvOS-like Home** with a glass dock and a Top Shelf above it
 - **Liquid Glass, Clear Glass or Matte**, each in Dark and Light, with Settings and Flow's apps on your wallpaper
-- **Top Shelf rows** of Continue Watching and picks from your apps
+- **Top Shelf rows** of Continue Watching and picks from your apps, as cards or posters in one or two rows, set for each app
 - **Featured and video wallpapers**, from your apps' art or your own photos and videos
 - **Live wallpapers**: Skywatch (the real sky over your city), Live Earth, Aurora, Color Drift and your local weather
 - **Up Next**, tonight's shows on one page: the last one you watched, Almost Done and New Episodes

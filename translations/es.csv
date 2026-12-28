@@ -52,7 +52,6 @@ Update couldn't be installed,No se pudo instalar la actualización,,
 Right Away,De inmediato,,short: about 16 letters fit
 Weekly,Semanal,,short: about 12 letters fit
 Monthly,Mensual,,short: about 13 letters fit
-Charcoal,Carbón,,short: about 14 letters fit
 Espresso,Expreso,,short: about 14 letters fit
 Top bar,Barra sup.,,short: about 13 letters fit
 Sidebar,Barra lateral,,short: about 13 letters fit
@@ -632,11 +631,14 @@ From Photos,Desde Fotos,,short: about 17 letters fit
 CLEAR,BORRAR,,short: about 12 letters fit
 SPACE,ESPACIO,,short: about 12 letters fit
 Couldn't open that,No se pudo abrir,,short: about 24 letters fit
+Manual,Manual,,short: about 12 letters fit
+Name (A–Z),Nombre (A–Z),,short: about 16 letters fit
+This TV doesn't provide default launcher settings,Este TV no ofrece ajustes de lanzador predeterminado,,
+Most Used,Más usadas,,short: about 15 letters fit
+Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,No se cambió el lanzador predeterminado. Prueba en Ajustes de Android → Apps → Apps predeterminadas.,,
 Category Folders,Carpetas categoría,,short: about 22 letters fit
 Categorized Grid,Cuadrícula categor.,,short: about 22 letters fit
-This TV doesn't provide default launcher settings,Este TV no ofrece ajustes de lanzador predeterminado,,
 Install Date,Fecha instalación,,short: about 18 letters fit
-Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,No se cambió el lanzador predeterminado. Prueba en Ajustes de Android → Apps → Apps predeterminadas.,,
 12-hour with AM/PM,12 horas con AM/PM,,short: about 24 letters fit
 Settings in %1$s needs the PIN.,Los ajustes en %1$s requieren el PIN.,,keep %1$s (filled in by Flow)
 Home Button,Botón Inicio,,short: about 17 letters fit
@@ -652,10 +654,7 @@ Choose Photos & Videos,Elegir fotos y videos,,short: about 28 letters fit
 Open Permissions and allow TV listings access,Abre Permisos y permite el acceso a la programación de TV,,
 Content access settings are unavailable on this TV,Los ajustes de acceso al contenido no están disponibles en este TV,,
 Content access is off. Select Content access to try again.,El acceso al contenido está desactivado. Selecciona Acceso al contenido para reintentar.,,
-Manual,Manual,,short: about 12 letters fit
-Name (A–Z),Nombre (A–Z),,short: about 16 letters fit
 Flow is already your default launcher,Flow ya es tu lanzador predeterminado,,
-Most Used,Más usadas,,short: about 15 letters fit
 Show in Live TV,Mostrar en TV en vivo,,short: about 21 letters fit
 "Which playlist the Live TV tab shows, or all of them.","Qué lista muestra la pestaña TV en vivo, o todas ellas.",,
 Hidden categories,Categorías ocultas,,short: about 23 letters fit
@@ -800,11 +799,11 @@ FILTERS,FILTROS,,short: about 13 letters fit
 Ignore Media Playback,Ignorar reproducción,,short: about 27 letters fit
 Appearance,Apariencia,,short: about 16 letters fit
 Notification Sound,Sonido de notificación,,short: about 24 letters fit
-SOUND,SONIDO,,short: about 12 letters fit
-Bluetooth Sound,Sonido de Bluetooth,,short: about 21 letters fit
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Elige un aspecto oscuro o claro y un fondo de pantalla. Automático cambia a las horas que fijes. Efectos ajusta el material y la profundidad.
 Sonidos de navegación: un toque suave al moverte y un clic al elegir. Profundidad de iconos: relieve de los mosaicos.",,keep the line breaks
+SOUND,SONIDO,,short: about 12 letters fit
+Bluetooth Sound,Sonido de Bluetooth,,short: about 21 letters fit
 Sound Volume,Volumen del sonido,,short: about 18 letters fit
 Quiet During Playback,Silencio al reproducir,,short: about 27 letters fit
 Preview Banner,Probar banner,,short: about 20 letters fit
@@ -817,8 +816,8 @@ Custom,Personalizado,,short: about 12 letters fit
 Light from,Claro desde,,short: about 16 letters fit
 Dark from,Oscuro desde,,short: about 15 letters fit
 OPENING,APERTURA,,short: about 13 letters fit
-Show App Icon,Mostrar icono app,,short: about 19 letters fit
 Glass Settings,Ajustes de cristal,,short: about 20 letters fit
+Show App Icon,Mostrar icono app,,short: about 19 letters fit
 CLOSING,CIERRE,,short: about 13 letters fit
 "Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.","Cristal líquido refracta lo que hay detrás. Cristal claro es más ligero y fluido. Cristal esmerilado suaviza el fondo, ideal sobre imágenes recargadas. Ultra líquido (Experimental): óptica a resolución completa y vídeo en vivo; sus ajustes aparecen debajo.",,
 SURFACE MATERIAL,MATERIAL DE SUPERFICIE,,short: about 22 letters fit
@@ -826,43 +825,47 @@ Settings Rows,Filas de ajustes,,short: about 19 letters fit
 LAYOUT,DISEÑO,,short: about 12 letters fit
 Dock Corners,Esquinas del Dock,,short: about 18 letters fit
 Settings Style,Estilo de ajustes,,short: about 20 letters fit
+Tint by Surface,Tinte por superficie,,short: about 21 letters fit
 Focus in Light,Foco en claro,,short: about 20 letters fit
 White,Blanco,,short: about 12 letters fit
 Reset Layout to Defaults,Restablecer diseño,,short: about 30 letters fit
-Tint by Surface,Tinte por superficie,,short: about 21 letters fit
 Layout reset to defaults,Diseño restablecido,,short: about 30 letters fit
 "Each surface follows Glass Tint until you give it a level of its own. Press past Strong to follow Glass Tint again.
-Glass Folders makes folder tiles see-through.","Cada superficie sigue el tinte del cristal hasta que le das un nivel propio. Pulsa después de «Fuerte» para volver a seguirlo.
-Carpetas de cristal hace transparentes los mosaicos de carpetas.",,keep the line breaks
+Clock Pill and Folders have settings of their own.","Cada superficie sigue el tinte del cristal hasta que le das un nivel propio. Pulsa después de «Fuerte» para volver a seguirlo.
+Cápsula reloj y Carpetas tienen sus propios ajustes.",,keep the line breaks
 Refraction,Refracción,,short: about 16 letters fit
-App Animations,Animaciones de apps,,short: about 20 letters fit
 ULTRA LIQUID,ULTRA LÍQUIDO,,short: about 18 letters fit
 Colour Split,Separación color,,short: about 18 letters fit
 Motion Effects,Efectos movimiento,,short: about 20 letters fit
+Grey Tint gives the clock pill the dock's grey. Glass Digits lets the colour behind show through the time.,Tinte gris da a la cápsula del reloj el gris del dock. Dígitos de cristal deja ver el color de detrás a través de la hora.,,
 TINT & FOLDERS,TINTE Y CARPETAS,,short: about 20 letters fit
-Choose how apps open and close separately. Flow Like expands the tile or brings it back. Zoom moves the whole Home screen. Show App Icon only affects opening.,Elige por separado cómo se abren y cierran las apps. Estilo Flow amplía el mosaico o lo devuelve a su sitio. Zoom mueve toda la pantalla de inicio. Mostrar icono app solo afecta a la apertura.,,
 Glass Tint,Tinte del cristal,,short: about 16 letters fit
 ALL GLASS,TODO EL CRISTAL,,short: about 15 letters fit
 Tint Tone,Tono del tinte,,short: about 15 letters fit
-Use Glass Tint for All,Usar tinte general,,short: about 28 letters fit
 BY SURFACE,POR SUPERFICIE,,short: about 16 letters fit
+Glass Folders makes folder tiles see-through.,Carpetas de cristal hace que las carpetas sean translúcidas.,,
+Use Glass Tint for All,Usar tinte general,,short: about 28 letters fit
+App Animations,Animaciones de apps,,short: about 20 letters fit
+Clock Tint,Tinte del reloj,,short: about 16 letters fit
+Grey Tint,Tinte gris,,short: about 15 letters fit
+Glass Digits,Dígitos de cristal,,short: about 18 letters fit
+Choose how apps open and close separately. Flow Like expands the tile or brings it back. Zoom moves the whole Home screen. Show App Icon only affects opening.,Elige por separado cómo se abren y cierran las apps. Estilo Flow amplía el mosaico o lo devuelve a su sitio. Zoom mueve toda la pantalla de inicio. Mostrar icono app solo afecta a la apertura.,,
 Glass Folders,Carpetas de cristal,,short: about 19 letters fit
-FOLDERS,CARPETAS,,short: about 13 letters fit
 Folder Tint,Tinte de carpetas,,short: about 17 letters fit
 Default (%1$s),General (%1$s),,keep %1$s (filled in by Flow)
-Focus Transitions,Transiciones de foco,,short: about 23 letters fit
-"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Cómo cambia la imagen detrás de Home al mover el foco: al arte o Escenario clásico de una app, de app en app, de escenario en escenario y de vuelta al fondo. Pulsa OK para cambiar un estilo.",,
 Smoother,Más fluido,,short: about 14 letters fit
 Needs Android 12,Requiere Android 12,,short: about 22 letters fit
 Bends light,Refracta la luz,,short: about 17 letters fit
 Softer behind,Fondo más suave,,short: about 19 letters fit
 Experimental · Live,Experimental · En vivo,,short: about 25 letters fit
-Notification Banners,Banners de notificación,,short: about 26 letters fit
-"Show floating notifications over any app for apps and Bluetooth accessories. Choose their position, style, sound, and which apps to ignore.","Muestra notificaciones flotantes sobre cualquier app para apps y accesorios Bluetooth. Elige posición, estilo, sonido y qué apps ignorar.",,
+Focus Transitions,Transiciones de foco,,short: about 23 letters fit
+"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Cómo cambia la imagen detrás de Home al mover el foco: al arte o Escenario clásico de una app, de app en app, de escenario en escenario y de vuelta al fondo. Pulsa OK para cambiar un estilo.",,
 Glass,Cristal,,short: about 12 letters fit
 Opaque,Opaco,,short: about 12 letters fit
 Reduced Transparency,Transparencia reducida,,short: about 26 letters fit
 Reduced Motion,Movimiento reducido,,short: about 20 letters fit
+Notification Banners,Banners de notificación,,short: about 26 letters fit
+"Show floating notifications over any app for apps and Bluetooth accessories. Choose their position, style, sound, and which apps to ignore.","Muestra notificaciones flotantes sobre cualquier app para apps y accesorios Bluetooth. Elige posición, estilo, sonido y qué apps ignorar.",,
 "%1$s needs Android 12 or newer, and this TV runs Android %2$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","%1$s requiere Android 12 o posterior y este televisor usa Android %2$s. Aquí Cristal se muestra como Cristal claro: transparente y sin desenfoque. Para un aspecto esmerilado, usa Translúcido.",,keep %1$s %2$s (filled in by Flow)
 "Liquid, Frosted and Ultra Liquid Glass need Android 12 or newer, and this TV runs Android %1$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","Cristal líquido, Esmerilado y Ultra líquido requieren Android 12 o posterior y este televisor usa Android %1$s. Aquí Cristal se muestra como Cristal claro: transparente y sin desenfoque. Para un aspecto esmerilado, usa Translúcido.",,keep %1$s (filled in by Flow)
 Clear Glass on this TV,Cristal claro en este TV,,short: about 28 letters fit
@@ -1039,11 +1042,23 @@ DEVICE,DISPOSITIVO,,short: about 12 letters fit
 "%1$s, Android %2$s","%1$s, Android %2$s",,keep %1$s %2$s (filled in by Flow)
 Running Android %1$s (API %2$d).,Ejecutando Android %1$s (API %2$d).,,keep %1$s %2$d (filled in by Flow)
 Cleared %.1f MB,%.1f MB borrados,,keep %.1f (filled in by Flow)
-Large,Grande,,short: about 12 letters fit
-Posters,Pósteres,,short: about 13 letters fit
+Bottom,Abajo,,short: about 12 letters fit
+Center,Centro,,short: about 12 letters fit
+Top,Arriba,,short: about 12 letters fit
 Focused,Enfocado,,short: about 13 letters fit
 Always,Siempre,,short: about 12 letters fit
 On Card,En la tarjeta,,short: about 13 letters fit
+Wallpaper Blur,Fondo difuminado,,short: about 20 letters fit
+App Color,Color de app,,short: about 15 letters fit
+Fixed Color,Color fijo,,short: about 17 letters fit
+Charcoal,Carbón,,short: about 14 letters fit
+Midnight,Medianoche,,short: about 14 letters fit
+Slate,Pizarra,,short: about 12 letters fit
+Forest,Bosque,,short: about 12 letters fit
+Burgundy,Burdeos,,short: about 14 letters fit
+Indigo,Índigo,,short: about 12 letters fit
+Cards,Tarjetas,,short: about 12 letters fit
+Posters,Pósteres,,short: about 13 letters fit
 Continue Watching,Seguir viendo,,short: about 23 letters fit
 Next Episode,Siguiente episodio,,short: about 18 letters fit
 New,Nuevo,,short: about 12 letters fit
@@ -1051,10 +1066,13 @@ Watchlist,Mi lista,,short: about 15 letters fit
 Movies,Películas,,short: about 12 letters fit
 TV Shows,Series,,short: about 14 letters fit
 Other,Otros,,short: about 12 letters fit
+Small,Pequeño,,short: about 12 letters fit
+Large,Grande,,short: about 12 letters fit
+1 Row,1 fila,,short: about 12 letters fit
+2 Rows,2 filas,,short: about 12 letters fit
+Content Access,Acceso al contenido,,short: about 20 letters fit
+Allowed,Permitido,,short: about 13 letters fit
 APPS WITH CONTENT,APPS CON CONTENIDO,,short: about 23 letters fit
-Card Size,Tamaño tarjeta,,short: about 15 letters fit
-Titles,Títulos,,short: about 12 letters fit
-Blur Background,Difuminar fondo,,short: about 21 letters fit
 Automatic Transition,Transición automática,,short: about 26 letters fit
 APPS WITHOUT CONTENT,APPS SIN CONTENIDO,,short: about 26 letters fit
 Full Screen Details,Detalles a pantalla completa,,short: about 25 letters fit
@@ -1062,12 +1080,20 @@ FULL SCREEN,PANTALLA COMPLETA,,short: about 17 letters fit
 Title Placement,Posición del título,,short: about 21 letters fit
 Trailers,Tráileres,,short: about 14 letters fit
 Trailer Sound,Sonido del tráiler,,short: about 19 letters fit
+Card Style,Estilo de tarjetas,,short: about 16 letters fit
+Card Size,Tamaño tarjeta,,short: about 15 letters fit
+Poster Rows,Filas de pósteres,,short: about 17 letters fit
+Card Position,Posición,,short: about 19 letters fit
+Titles,Títulos,,short: about 12 letters fit
+Progress Bar,Barra de progreso,,short: about 18 letters fit
+Card Background,Fondo de tarjetas,,short: about 21 letters fit
+Background Color,Color de fondo,,short: about 22 letters fit
+Classic Stage,Escenario clásico,,short: about 19 letters fit
+Flow like,Estilo Flow,,short: about 15 letters fit
 Default Style,Estilo predeterminado,,short: about 19 letters fit
 Reset All to Default,Restablecer todas,,short: about 26 letters fit
 No apps with content yet,Aún no hay apps con contenido,,short: about 30 letters fit
 PER-APP STYLE,ESTILO POR APP,,short: about 19 letters fit
-Classic Stage,Escenario clásico,,short: about 19 letters fit
-Flow like,Estilo Flow,,short: about 15 letters fit
 Reset all apps?,¿Restablecer todas?,,short: about 21 letters fit
 Every app goes back to Default Style. Your Default Style stays.,Cada app vuelve al Estilo predeterminado. Tu Estilo predeterminado se mantiene.,,
 Reset,Restablecer,,short: about 12 letters fit
@@ -1075,12 +1101,11 @@ Reset,Restablecer,,short: about 12 letters fit
 "Each app's Top Shelf: its Content Cards, its art, both, or just your wallpaper. Showcase: Up browses its shows full screen; OK opens one. Press OK to change an app. Apps on Default Style follow it.","El estante superior de cada app: sus tarjetas, su arte, ambos o solo tu fondo. Showcase: Arriba recorre sus títulos a pantalla completa; OK abre uno. Pulsa OK para cambiar una app. Las apps en Estilo predeterminado lo siguen.",,
 Categories,Categorías,,short: about 16 letters fit
 "Which kinds of programs your apps' Top Shelf cards show, as each app tells Android what they are. Press OK to turn one on or off.","Qué tipos de programas muestran las tarjetas del Top Shelf de tus apps, según lo que cada app indica a Android. Pulsa OK para activar o desactivar una.",,
+Default Content Cards,Tarjetas predeterminadas,,short: about 27 letters fit
 "Override the Top Shelf for apps without content: choose Classic Stage, Flow like, Wallpaper, a Custom Photo or Weather. Default follows Default Style.","Cambia el estante superior de las apps sin contenido: elige Escenario clásico, Estilo Flow, Fondo, Foto propia o Tiempo. Predeterminado sigue el Estilo predeterminado.",,
 Choose what shows behind the dock when this app is focused. Custom Photo picks an image from your TV or Flow Wall photos.,Elige lo que aparece detrás del dock cuando esta app está enfocada. Foto propia elige una imagen de tu TV o de las fotos de Flow Wall.,,
 Allow access,Permitir acceso,,short: about 18 letters fit
 %1$d of %2$d,%1$d de %2$d,,keep %1$d %2$d (filled in by Flow)
-Content Access,Acceso al contenido,,short: about 20 letters fit
-Allowed,Permitido,,short: about 13 letters fit
 Stage,Escenario,,short: about 12 letters fit
 Split,Dividido,,short: about 12 letters fit
 "Allow Flow to install apps, then select Get again.",Permite que Flow instale apps y vuelve a seleccionar Obtener.,,
@@ -1101,7 +1126,8 @@ Title Only,Solo título,,short: about 16 letters fit
 With Details,Con detalles,,short: about 18 letters fit
 With Summary,Con sinopsis,,short: about 18 letters fit
 Full Screen Only,Solo pantalla completa,,short: about 22 letters fit
-Above Dock,Sobre el dock,,short: about 16 letters fit
+Details Above Dock,Detalles sobre el dock,,short: about 24 letters fit
+Title Above Dock,Título sobre el dock,,short: about 22 letters fit
 Venus,Venus,,short: about 12 letters fit
 Mars,Marte,,short: about 12 letters fit
 Jupiter,Júpiter,,short: about 13 letters fit
@@ -1607,9 +1633,6 @@ Back to Wallpaper,Al volver al fondo,,short: about 23 letters fit
 Between Stages,Entre escenarios,,short: about 20 letters fit
 Matte Black,Negro mate,,short: about 17 letters fit
 Graphite,Grafito,,short: about 14 letters fit
-Slate,Pizarra,,short: about 12 letters fit
-Midnight,Medianoche,,short: about 14 letters fit
-Forest,Bosque,,short: about 12 letters fit
 Plum,Ciruela,,short: about 12 letters fit
 Oxblood,Burdeos,,short: about 13 letters fit
 Mocha,Moca,,short: about 12 letters fit
@@ -1751,12 +1774,12 @@ Set up Shizuku,Configurar Shizuku,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,El vídeo propio de Flow. Este televisor muestra su imagen fija; se reproduce con efectos de Alta calidad.,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.","Una foto nueva cada pocas horas de Flow Wall: naturaleza, ciudades, arte y espacio.",,
 Art from your apps: the shows and movies they suggest.,Imágenes de tus apps: las series y películas que sugieren.,,
-Colourful Glass,Cristal con color,,short: about 21 letters fit
-"Settings and Flow's apps sit on your wallpaper, on darker glass that keeps its colour.","Los Ajustes y las apps de Flow se ven sobre tu fondo, en un cristal más oscuro que conserva su color.",,
-"Control Center, Refreshed",Centro de control renovado,,
-"A VPN tab, a glass clock, and Now Playing that steps aside after a long pause.","Una pestaña VPN, un reloj de cristal y Reproduciendo, que se aparta tras una pausa larga.",,
-Live Weather on Home,Tiempo en vivo en Inicio,,short: about 26 letters fit
-"The sky, clouds and rain keep moving on Home, seen through the dock's glass.","El cielo, las nubes y la lluvia siguen moviéndose en Inicio, vistos a través del cristal del Dock.",,
-"A softer arrow above the dock that stays clear on any wallpaper, with an optional label.","Una flecha más suave sobre el Dock, clara sobre cualquier fondo, con una etiqueta opcional.",,
+"Content Cards, Your Way",Tarjetas a tu manera,,short: about 29 letters fit
+"Cards or posters in one or two rows, three sizes, and a blur or colour behind them, for each app.","Tarjetas o pósteres en una o dos filas, tres tamaños y desenfoque o color detrás, para cada app.",,
+Top Shelf can show just the title above the dock; press Up for the details.,Top Shelf puede mostrar solo el título sobre el dock; pulsa Arriba para ver los detalles.,,
+A Slimmer Clock Pill,Un reloj más delgado,,short: about 26 letters fit
+"A narrower pill with glass digits, and an optional grey tint to match the dock.",Una píldora más estrecha con dígitos de cristal y un tono gris opcional a juego con el dock.,,
+Smoother Return to Home,Regreso más suave a Inicio,,short: about 29 letters fit
+"Coming back from a music app, Home and Now Playing are already in place.","Al volver de una app de música, Inicio y Reproduciendo ya están en su sitio.",,
 Invalid Xtream username or password,Usuario o contraseña de Xtream no válidos,,
 Account status: %1$s,Estado de la cuenta: %1$s,,keep %1$s (filled in by Flow)
