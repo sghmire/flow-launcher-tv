@@ -18,7 +18,7 @@ Liquid Glass, spring animations, a Top Shelf, Control Center and an app switcher
 
 > ## Free, forever
 >
-> **Flow is free to use, and it always will be.** If the day comes when I can't maintain Flow properly anymore, I'll release its source code as open source, so it can live on in the community's hands.
+> **Flow is free, and that's not changing.** I build it because I want a better TV home screen. If I ever have to step away, I'll put the code out there for anyone to pick up.
 
 ## Thank You
 
