@@ -323,6 +323,16 @@ Requested,Запит надіслано,,short: about 15 letters fit
 Flow appeared,Flow на екрані,,short: about 19 letters fit
 Accessibility,Спец. можливості,,short: about 19 letters fit
 Last redirect,Останній перехід,,short: about 19 letters fit
+Indigo,Індиго,,short: about 12 letters fit
+Orange,Помаранчевий,,short: about 12 letters fit
+Teal,Бірюзовий,,short: about 12 letters fit
+Purple,Фіолетовий,,short: about 12 letters fit
+Pink,Рожевий,,short: about 12 letters fit
+Blue,Синій,,short: about 12 letters fit
+Green,Зелений,,short: about 12 letters fit
+Red,Червоний,,short: about 12 letters fit
+Files,Файли,,short: about 12 letters fit
+Flow Wall,Flow Wall,,short: about 15 letters fit
 Update to %1$s,Оновити до %1$s,,keep %1$s (filled in by Flow)
 %1$s isn't available to download yet,%1$s ще недоступно для завантаження,,keep %1$s (filled in by Flow)
 "Allow Flow to install apps, then select %1$s again.","Дозвольте Flow встановлювати застосунки, потім знову виберіть %1$s.",,keep %1$s (filled in by Flow)
@@ -567,47 +577,53 @@ Couldn't get photos right now. Flow Wall Shuffle tries again later,Не вдал
 Turn on Flow in Accessibility to use the sleep timer,Увімкніть Flow у Спеціальних можливостях для таймера сну,,
 Swipe up for full screen,Проведіть угору для повного екрана,,short: about 30 letters fit
 Swipe up to explore content,"Проведіть угору, щоб переглянути контент",,
+Arrow and Label,Стрілка і підпис,,short: about 21 letters fit
+Arrow Only,Лише стрілка,,short: about 16 letters fit
 Show,Показувати,,short: about 12 letters fit
 Auto-hide,Автоприховування,,short: about 15 letters fit
 Transparent Focus,Прозорий фокус,,short: about 23 letters fit
 PAGES,СТОРІНКИ,,short: about 12 letters fit
 Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,"Виберіть, що показувати на головному екрані. Top Shelf: область над доком для вибраного застосунку. «Упорядкувати»: сортування або групування сітки застосунків.",,
+Time and home icon,Час та іконка дому,,short: about 24 letters fit
+Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,Коли показувати годинник та іконку дому. «Автоприховування» показує їх при натисканні «Вгору». «Сховати» ховає годинник; натисніть «Вгору» для налаштувань.,,
+How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,Формат часу біля іконки дому. «Автоматично» відповідає 24-годинному налаштуванню ТВ. Капсула підлаштовується під час.,,
+Arrange Apps,Упорядкувати,,short: about 18 letters fit
+How apps below the dock are arranged. The apps in the dock stay pinned. Manual restores your own order and folders.,Як упорядковано застосунки під доком. Застосунки в доці залишаються закріпленими. «Вручну» відновлює ваш власний порядок і папки.,,
 Show In,Показувати в,,short: about 13 letters fit
 SHOW,ПОКАЗУВАТИ,,short: about 12 letters fit
 Show For,Показувати для,,short: about 14 letters fit
 Show in Clock Pill,Показувати в пігулці годинника,,short: about 24 letters fit
 Layout,Макет,,short: about 12 letters fit
 APPEARANCE,ОФОРМЛЕННЯ,,short: about 16 letters fit
+Flow Apps Bar,Панель програм Flow,,short: about 19 letters fit
 Immersive,Імерсивний,,short: about 15 letters fit
-Time and home icon,Час та іконка дому,,short: about 24 letters fit
 Transition,Перехід,,short: about 16 letters fit
 Pause Video Wallpaper,Пауза відеошпалер,,short: about 27 letters fit
 Clear with Recents,Очищати з недавніми,,short: about 24 letters fit
 None,Немає,,short: about 12 letters fit
 %d ignored,Ігноровано: %d,,keep %d (filled in by Flow)
-Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,Коли показувати годинник та іконку дому. «Автоприховування» показує їх при натисканні «Вгору». «Сховати» ховає годинник; натисніть «Вгору» для налаштувань.,,
+Press Left from the clock to open the bar. Choose a color to move an app there. Off restores its place on Home.,"На годиннику натисніть ліворуч, щоб відкрити панель. Виберіть колір, щоб перемістити туди програму. Після вимкнення вона повернеться на своє місце.",,
 Cover Art,Обкладинка,,short: about 15 letters fit
 Blurred Cover,Розмита обкладинка,,short: about 19 letters fit
 Wallpaper,Шпалери,,short: about 15 letters fit
 Blurred Wallpaper,Розмиті шпалери,,short: about 23 letters fit
 Cover Colours,Кольори обкладинки,,short: about 19 letters fit
-How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,Формат часу біля іконки дому. «Автоматично» відповідає 24-годинному налаштуванню ТВ. Капсула підлаштовується під час.,,
 Always Show Indicator,Завжди показувати індикатор,,short: about 27 letters fit
 INDICATOR,ІНДИКАТОР,,short: about 15 letters fit
 Track Info,Про трек,,short: about 16 letters fit
 Audio Bars,Смуги звуку,,short: about 16 letters fit
 Mix,Мікс,,short: about 12 letters fit
-Arrange Apps,Упорядкувати,,short: about 18 letters fit
 Now Playing Tile,Плитка «Зараз грає»,,short: about 22 letters fit
 Playing App & Tile,Додаток і плитка,,short: about 24 letters fit
 All Apps,Усі додатки,,short: about 14 letters fit
-How apps below the dock are arranged. The apps in the dock stay pinned. Manual restores your own order and folders.,Як упорядковано застосунки під доком. Застосунки в доці залишаються закріпленими. «Вручну» відновлює ваш власний порядок і папки.,,
-Both,Обидва,,short: about 12 letters fit
 Dock Pages,Сторінки доку,,short: about 16 letters fit
+Both,Обидва,,short: about 12 letters fit
 How many pages of six the dock holds. Press Left or Right twice at its end to turn to the next page.,"Скільки сторінок по шість застосунків вміщує док. Натисніть «Вліво» або «Вправо» двічі на краю, щоб перегорнути сторінку.",,
 "Choose where Now Playing shows: on Home, in Control Center, in both, or off. Layout: Card, Compact, Stage, or Split with full-bleed cover art and controls. Immersive: after a while, the dock slides away and the music takes the screen. Press OK on the progress bar to minimize the widget to Control Center.","Виберіть, де показувати «Зараз грає»: на головному екрані, у Центрі керування, в обох місцях або вимкнути. Макет: Картка, Компактний, Сцена або Розділений із великою обкладинкою та керуванням. «Імерсивний»: через деякий час док ховається, і музика займає весь екран. Натисніть OK на шкалі, щоб згорнути віджет у Центр керування.",,
 Clock Pill Info,Відомості в годиннику,,short: about 21 letters fit
 "With the clock pill in focus, press Left or Right to see these pages in it. Back or Down returns to the time.","Виділивши годинник, натискайте вліво або вправо, щоб бачити в ньому ці сторінки. «Назад» або вниз повертає час.",,
+Focus Color,Колір фокуса,,short: about 17 letters fit
+Focus color for the clock pill and Flow Apps Bar. Default follows the theme's focus color.,Колір фокуса для годинника та панелі додатків Flow. За замовчуванням відповідає кольору фокуса теми.,,
 Dock Chevron,Стрілка доку,,short: about 18 letters fit
 Choose the swipe-up indicator above the dock. Arrow and Label adds a hint below the arrow when Up opens full screen or content.,"Виберіть індикатор над доком. Стрілка і підпис показує підказку, коли «Угору» відкриває повний екран або контент.",,
 Clock Pill,Плашка годинника,,short: about 16 letters fit
@@ -621,8 +637,6 @@ APPS,ЗАСТОСУНКИ,,short: about 12 letters fit
 Settings Tile,Плитка налаштувань,,short: about 19 letters fit
 Android Settings,Налаштування Android,,short: about 22 letters fit
 NOW PLAYING,ЗАРАЗ ГРАЄ,,short: about 17 letters fit
-Arrow and Label,Стрілка і підпис,,short: about 21 letters fit
-Arrow Only,Лише стрілка,,short: about 16 letters fit
 This TV has no Usage access screen; Recents will show app icons instead,На цьому ТВ немає екрана «Доступ до даних про використання»; у Недавніх будуть іконки застосунків,,
 This TV has no file access screen,На цьому телевізорі немає екрана доступу до файлів,,
 Choose Flow as the Home app. Some TVs don't allow changing the launcher.,Виберіть Flow як головний застосунок. Деякі ТВ не дозволяють змінювати лаунчер.,,
@@ -631,11 +645,11 @@ From Photos,Із фото,,short: about 17 letters fit
 CLEAR,ОЧИСТИТИ,,short: about 12 letters fit
 SPACE,ПРОБІЛ,,short: about 12 letters fit
 Couldn't open that,Не вдалося відкрити,,short: about 24 letters fit
-Manual,Вручну,,short: about 12 letters fit
-Name (A–Z),За назвою (А–Я),,short: about 16 letters fit
 This TV doesn't provide default launcher settings,Цей ТВ не має налаштувань лаунчера за замовчуванням,,
-Most Used,Найчастіші,,short: about 15 letters fit
+Manual,Вручну,,short: about 12 letters fit
 Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Лаунчер за замовчуванням не змінено. Спробуйте Налаштування Android → Застосунки → Застосунки за замовчуванням.,,
+Name (A–Z),За назвою (А–Я),,short: about 16 letters fit
+Most Used,Найчастіші,,short: about 15 letters fit
 Category Folders,Папки категорій,,short: about 22 letters fit
 Categorized Grid,Сітка за категоріями,,short: about 22 letters fit
 Install Date,За датою встановл.,,short: about 18 letters fit
@@ -788,8 +802,21 @@ Aurora,Північне сяйво,,short: about 12 letters fit
 Color Drift,Переливи кольорів,,short: about 17 letters fit
 Live Earth,Жива Земля,,short: about 16 letters fit
 Skywatch,Вид на небо,,short: about 14 letters fit
+Custom,Власний,,short: about 12 letters fit
 Settings Tips,Підказки налаштувань,,short: about 19 letters fit
 NOTIFICATIONS & HELP,СПОВІЩЕННЯ ТА ПІДКАЗКИ,,short: about 26 letters fit
+Folder & Menu Sounds,Звуки папок і меню,,short: about 26 letters fit
+Upload from Phone,Завантажити з телефону,,short: about 23 letters fit
+Upload Navigation Sounds,Завантажити звуки навігації,,short: about 30 letters fit
+Scan the code with a phone on the same Wi-Fi to upload custom sounds for each action. It works while this shows.,"Відскануйте код телефоном у тій самій мережі Wi-Fi, щоб завантажити власні звуки для кожної дії. Працює, поки це вікно відкрите.",,
+CUSTOM SOUNDS,ВЛАСНІ ЗВУКИ,,short: about 19 letters fit
+Reset to Default,Скинути за замовчуванням,,short: about 22 letters fit
+Keep,Залишити,,short: about 12 letters fit
+Reset All to Default,Скинути все,,short: about 26 letters fit
+Appearance,Оформлення,,short: about 16 letters fit
+"Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
+Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Оберіть темне або світле оформлення та шпалери. Автоматично перемикає їх у заданий час. Ефекти задають матеріал і глибину.
+Звуки навігації: м'яке клацання під час переміщення й вибору. Глибина значків: об'єм плиток застосунків.",,keep the line breaks
 Position,Розташування,,short: about 14 letters fit
 Style,Стиль,,short: about 12 letters fit
 Theme,Тема,,short: about 12 letters fit
@@ -797,74 +824,71 @@ Bluetooth Alerts,Сповіщення Bluetooth,,short: about 22 letters fit
 Allow,Дозволити,,short: about 12 letters fit
 FILTERS,ФІЛЬТРИ,,short: about 13 letters fit
 Ignore Media Playback,Ігнорувати плеєр,,short: about 27 letters fit
-Appearance,Оформлення,,short: about 16 letters fit
+"Flow turns light at the first time and dark at the second, every day. Press to move a time on by an hour.","Flow щодня переходить на світлу тему в перший час і на темну в другий. Натисніть, щоб пересунути час на годину вперед.",,
 Notification Sound,Звук сповіщень,,short: about 24 letters fit
-"Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
-Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Оберіть темне або світле оформлення та шпалери. Автоматично перемикає їх у заданий час. Ефекти задають матеріал і глибину.
-Звуки навігації: м'яке клацання під час переміщення й вибору. Глибина значків: об'єм плиток застосунків.",,keep the line breaks
 SOUND,ЗВУК,,short: about 12 letters fit
 Bluetooth Sound,Звук Bluetooth,,short: about 21 letters fit
 Sound Volume,Гучність звуку,,short: about 18 letters fit
+Theme & Effects,Тема й ефекти,,short: about 21 letters fit
 Quiet During Playback,Тиша під час перегляду,,short: about 27 letters fit
 Preview Banner,Перевірити банер,,short: about 20 letters fit
 This is how banners will appear.,Так виглядатимуть банери.,,
-Open Permissions and allow Nearby devices,Відкрийте «Дозволи» та надайте доступ до пристроїв поблизу,,
-"Flow turns light at the first time and dark at the second, every day. Press to move a time on by an hour.","Flow щодня переходить на світлу тему в перший час і на темну в другий. Натисніть, щоб пересунути час на годину вперед.",,
-Theme & Effects,Тема й ефекти,,short: about 21 letters fit
-Custom,Власний,,short: about 12 letters fit
 "Surface Material controls how Flow draws glass, translucency and motion. Layout lets you mix and match Settings rows, Control Center, Menus and Dock corners independently of the material.","«Матеріал поверхні» керує склом, напівпрозорістю та рухом у Flow. «Макет» дозволяє окремо комбінувати рядки налаштувань, Центр керування, меню та кути доку.",,
+Open Permissions and allow Nearby devices,Відкрийте «Дозволи» та надайте доступ до пристроїв поблизу,,
+Glass Settings,Налаштування скла,,short: about 20 letters fit
 Light from,Світла з,,short: about 16 letters fit
 Dark from,Темна з,,short: about 15 letters fit
+"Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.","«Рідке скло» заломлює те, що за ним. «Прозоре скло» легше й плавніше. «Матове скло» пом’якшує строкатий фон. «Ультра рідке» (експериментальне): оптика повної роздільності та живе відео; його налаштування з’являться нижче.",,
 OPENING,ВІДКРИТТЯ,,short: about 13 letters fit
-Glass Settings,Налаштування скла,,short: about 20 letters fit
 Show App Icon,Іконка застосунку,,short: about 19 letters fit
 CLOSING,ЗАКРИТТЯ,,short: about 13 letters fit
-"Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.","«Рідке скло» заломлює те, що за ним. «Прозоре скло» легше й плавніше. «Матове скло» пом’якшує строкатий фон. «Ультра рідке» (експериментальне): оптика повної роздільності та живе відео; його налаштування з’являться нижче.",,
+Tint by Surface,Відтінок за частинами,,short: about 21 letters fit
+"Each surface follows Glass Tint until you give it a level of its own. Press past Strong to follow Glass Tint again.
+Clock Pill and Folders have settings of their own.","Кожна частина має відтінок скла, доки ви не задасте їй власний рівень. Натисніть ще раз після «Сильний», щоб повернути спільний відтінок.
+Плашка годинника та папки мають власні налаштування.",,keep the line breaks
 SURFACE MATERIAL,МАТЕРІАЛ ПОВЕРХНІ,,short: about 22 letters fit
 Settings Rows,Рядки налаштувань,,short: about 19 letters fit
 LAYOUT,МАКЕТ,,short: about 12 letters fit
 Dock Corners,Кути доку,,short: about 18 letters fit
 Settings Style,Стиль налаштувань,,short: about 20 letters fit
-Tint by Surface,Відтінок за частинами,,short: about 21 letters fit
 Focus in Light,Фокус у світлій,,short: about 20 letters fit
 White,Білий,,short: about 12 letters fit
 Reset Layout to Defaults,Скинути макет за замовч.,,short: about 30 letters fit
 Layout reset to defaults,Макет скинуто за замовч.,,short: about 30 letters fit
-"Each surface follows Glass Tint until you give it a level of its own. Press past Strong to follow Glass Tint again.
-Clock Pill and Folders have settings of their own.","Кожна частина має відтінок скла, доки ви не задасте їй власний рівень. Натисніть ще раз після «Сильний», щоб повернути спільний відтінок.
-Плашка годинника та папки мають власні налаштування.",,keep the line breaks
+Grey Tint gives the clock pill the dock's grey. Glass Digits lets the colour behind show through the time.,Сірий відтінок дає плашці годинника сірий колір дока. Скляні цифри пропускають колір тла крізь час.,,
+Glass Folders makes folder tiles see-through.,Скляні папки роблять плитки папок прозорими.,,
 Refraction,Заломлення,,short: about 16 letters fit
+App Animations,Анімації застосунків,,short: about 20 letters fit
 ULTRA LIQUID,УЛЬТРА РІДКЕ,,short: about 18 letters fit
 Colour Split,Розщеплення кольору,,short: about 18 letters fit
 Motion Effects,Ефекти руху,,short: about 20 letters fit
-Grey Tint gives the clock pill the dock's grey. Glass Digits lets the colour behind show through the time.,Сірий відтінок дає плашці годинника сірий колір дока. Скляні цифри пропускають колір тла крізь час.,,
 TINT & FOLDERS,ВІДТІНОК І ПАПКИ,,short: about 20 letters fit
+Choose how apps open and close separately. Flow Like expands the tile or brings it back. Zoom moves the whole Home screen. Show App Icon only affects opening.,Виберіть анімації відкриття й закриття окремо. «У стилі Flow» збільшує плитку або повертає її на місце. «Масштаб» рухає весь головний екран. Іконка застосунку з’являється лише під час відкриття.,,
 Glass Tint,Відтінок скла,,short: about 16 letters fit
 ALL GLASS,УСЕ СКЛО,,short: about 15 letters fit
 Tint Tone,Тон відтінку,,short: about 15 letters fit
 BY SURFACE,ЗА ЧАСТИНАМИ,,short: about 16 letters fit
-Glass Folders makes folder tiles see-through.,Скляні папки роблять плитки папок прозорими.,,
 Use Glass Tint for All,Спільний для всіх,,short: about 28 letters fit
-App Animations,Анімації застосунків,,short: about 20 letters fit
 Clock Tint,Відтінок годинника,,short: about 16 letters fit
 Grey Tint,Сірий відтінок,,short: about 15 letters fit
 Glass Digits,Скляні цифри,,short: about 18 letters fit
-Choose how apps open and close separately. Flow Like expands the tile or brings it back. Zoom moves the whole Home screen. Show App Icon only affects opening.,Виберіть анімації відкриття й закриття окремо. «У стилі Flow» збільшує плитку або повертає її на місце. «Масштаб» рухає весь головний екран. Іконка застосунку з’являється лише під час відкриття.,,
+Focus Transitions,Переходи фокуса,,short: about 23 letters fit
 Glass Folders,Скляні папки,,short: about 19 letters fit
 Folder Tint,Відтінок папок,,short: about 17 letters fit
+"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Як змінюється зображення за Home під час руху фокуса: на обкладинку або класичну сцену застосунку, від застосунку до застосунку, від сцени до сцени й назад до шпалер. Натисніть OK, щоб змінити стиль.",,
 Default (%1$s),Спільний (%1$s),,keep %1$s (filled in by Flow)
 Smoother,Плавніше,,short: about 14 letters fit
 Needs Android 12,Потрібен Android 12,,short: about 22 letters fit
+Navigation Sounds,Звуки навігації,,short: about 23 letters fit
 Bends light,Заломлює світло,,short: about 17 letters fit
 Softer behind,М’якший фон,,short: about 19 letters fit
 Experimental · Live,Експерим. · Наживо,,short: about 25 letters fit
-Focus Transitions,Переходи фокуса,,short: about 23 letters fit
-"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Як змінюється зображення за Home під час руху фокуса: на обкладинку або класичну сцену застосунку, від застосунку до застосунку, від сцени до сцени й назад до шпалер. Натисніть OK, щоб змінити стиль.",,
+"Play sounds as you move, select and go back. Upload your own short audio clips from a phone on the same Wi-Fi, or press any action to preview.","Відтворює звуки під час переміщення, вибору та повернення. Завантажте короткі аудіофайли з телефону в тій самій мережі Wi-Fi або натисніть на дію для прослуховування.",,
 Glass,Скло,,short: about 12 letters fit
+Notification Banners,Банери сповіщень,,short: about 26 letters fit
 Opaque,Непрозорий,,short: about 12 letters fit
 Reduced Transparency,Менше прозорості,,short: about 26 letters fit
 Reduced Motion,Менше руху,,short: about 20 letters fit
-Notification Banners,Банери сповіщень,,short: about 26 letters fit
 "Show floating notifications over any app for apps and Bluetooth accessories. Choose their position, style, sound, and which apps to ignore.","Показує спливні сповіщення поверх будь-яких програм для додатків і аксесуарів Bluetooth. Оберіть розташування, стиль, звук і винятки.",,
 "%1$s needs Android 12 or newer, and this TV runs Android %2$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","Для «%1$s» потрібен Android 12 або новіший, а на цьому ТБ — Android %2$s. Тут Скло показується як Прозоре скло: без розмиття. Для матового вигляду оберіть Напівпрозорий.",,keep %1$s %2$s (filled in by Flow)
 "Liquid, Frosted and Ultra Liquid Glass need Android 12 or newer, and this TV runs Android %1$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","Рідке, матове та ультрарідке скло потребують Android 12 або новіший, а на цьому ТБ — Android %1$s. Тут Скло показується як Прозоре скло: без розмиття. Для матового вигляду оберіть Напівпрозорий.",,keep %1$s (filled in by Flow)
@@ -876,7 +900,6 @@ STYLE,СТИЛЬ,,short: about 12 letters fit
 Icon Depth,Глибина іконок,,short: about 16 letters fit
 Font,Шрифт,,short: about 12 letters fit
 MOTION & SOUND,РУХ І ЗВУК,,short: about 20 letters fit
-Navigation Sounds,Звуки навігації,,short: about 23 letters fit
 Flow Launcher Required,Потрібен Flow Launcher,,short: about 28 letters fit
 Set Flow as Default Launcher,Встановіть Flow лаунчером за замовчуванням,,
 FlowTV is a companion app for Flow Launcher. Install Flow Launcher on your TV to use FlowTV.,"FlowTV — застосунок-компаньйон для Flow Launcher. Встановіть Flow Launcher на ваш ТВ, щоб користуватися FlowTV.",,
@@ -1011,10 +1034,10 @@ Fast forward,Вперед,,short: about 18 letters fit
 Up,Вгору,,short: about 12 letters fit
 Down,Вниз,,short: about 12 letters fit
 Left,Ліворуч,,short: about 12 letters fit
+Send photos and videos or manage wallpaper sources from your phone.,Надсилайте фото й відео або керуйте джерелами шпалер із телефона.,,
 "Scan the code with a phone on the same Wi-Fi to send pictures, add API keys and keep backups. It works while this shows.","Відскануйте код телефоном у тій самій мережі Wi-Fi, щоб надсилати зображення, додавати API-ключі та зберігати резервні копії. Працює, поки це вікно відкрите.",,
 Wallpaper received & applied,Шпалери отримано й застосовано,,
 Saved %1$s,Збережено: %1$s,,keep %1$s (filled in by Flow)
-Send photos and videos or manage wallpaper sources from your phone.,Надсилайте фото й відео або керуйте джерелами шпалер із телефона.,,
 "Live TV from your playlists, made for Flow.","Live TV із ваших плейлистів, створено для Flow.",,
 LIVE TV,LIVE TV,,short: about 13 letters fit
 Colour,Колір,,short: about 12 letters fit
@@ -1056,7 +1079,6 @@ Midnight,Північний,,short: about 14 letters fit
 Slate,Сланцевий,,short: about 12 letters fit
 Forest,Лісовий,,short: about 12 letters fit
 Burgundy,Бордовий,,short: about 14 letters fit
-Indigo,Індиго,,short: about 12 letters fit
 Cards,Картки,,short: about 12 letters fit
 Posters,Постери,,short: about 13 letters fit
 Continue Watching,Продовжити перегляд,,short: about 23 letters fit
@@ -1091,7 +1113,6 @@ Background Color,Колір фону,,short: about 22 letters fit
 Classic Stage,Класична сцена,,short: about 19 letters fit
 Flow like,У стилі Flow,,short: about 15 letters fit
 Default Style,Стиль за замовч.,,short: about 19 letters fit
-Reset All to Default,Скинути все,,short: about 26 letters fit
 No apps with content yet,Ще немає застосунків із контентом,,short: about 30 letters fit
 PER-APP STYLE,СТИЛЬ ЗАСТОСУНКІВ,,short: about 19 letters fit
 Reset all apps?,Скинути все?,,short: about 21 letters fit
@@ -1136,7 +1157,6 @@ Sunrise,Схід,,short: about 13 letters fit
 Sunset,Захід,,short: about 12 letters fit
 Shuffle,Випадково,,short: about 13 letters fit
 Aerials,Aerials,,short: about 13 letters fit
-Flow Wall,Flow Wall,,short: about 15 letters fit
 Slideshows,Слайд-шоу,,short: about 16 letters fit
 Pure Black (OLED),Чистий чорний (OLED),,short: about 23 letters fit
 opens Flow,відкриває Flow,,short: about 16 letters fit
@@ -1146,6 +1166,9 @@ Flow couldn't pair. Choose Pair device with pairing code again.,Flow не вда
 Flow is paired. Starting Shizuku…,Flow підключено в пару. Запуск Shizuku…,,
 Bluetooth Device,Пристрій Bluetooth,,short: about 22 letters fit
 Pairing with %1$s…,Створення пари з %1$s…,,keep %1$s (filled in by Flow)
+Move (Home),Переміщення (Головна),,short: about 17 letters fit
+Move (Menus),Переміщення (Меню),,short: about 18 letters fit
+Select,Вибір,,short: about 12 letters fit
 Shizuku stopped. Start it again in the Shizuku app to join networks here.,"Shizuku зупинено. Запустіть його знову в застосунку Shizuku, щоб підключатися до мереж тут.",,
 Password,Пароль,,short: about 14 letters fit
 Enter the password for “%1$s”.,Введіть пароль для «%1$s».,,keep %1$s (filled in by Flow)
@@ -1232,76 +1255,75 @@ Refresh Photos,Оновити фото,,short: about 20 letters fit
 Fetching Flow Wall photos…,Завантаження фото Flow Wall…,,
 Include,Включати,,short: about 13 letters fit
 "Can you see this clearly? Without an answer, the TV goes back in %1$d seconds.",Ви бачите все чітко? Без відповіді ТВ повернеться назад через %1$d с.,,keep %1$d (filled in by Flow)
-How this TV sends picture and sound. Resolution and formats come from your TV or receiver over HDMI.,Як цей ТВ передає зображення і звук. Роздільність та формати надходять із ТВ або ресивера через HDMI.,,
 Forget This Network,Забути цю мережу,,short: about 25 letters fit
 The TV leaves %1$s now and won't join it again until you enter its password.,"ТВ від’єднається від %1$s і не підключатиметься знову, доки ви не введете пароль.",,keep %1$s (filled in by Flow)
 The TV won't join %1$s again until you enter its password.,"ТВ не підключатиметься до %1$s знову, доки ви не введете пароль.",,keep %1$s (filled in by Flow)
+How this TV sends picture and sound. Resolution and formats come from your TV or receiver over HDMI.,Як цей ТВ передає зображення і звук. Роздільність та формати надходять із ТВ або ресивера через HDMI.,,
 Choose the screen saver you want to use. Press Up while it's running to switch screen savers live. Left and Right skip.,"Виберіть заставку. Натисніть «Вгору» під час показу, щоб змінити її на ходу. «Вліво» і «Вправо» гортають.",,
 Choose what Flow Clock displays. Aerials and Flow Wall cache media automatically for smooth playback.,"Виберіть, що показує Flow Clock. Aerials і Flow Wall зберігають файли автоматично для плавного показу.",,
 Connection,Підключення,,short: about 16 letters fit
 Not connected,Не підключено,,short: about 19 letters fit
 No internet,Немає інтернету,,short: about 17 letters fit
 CONNECTION,ПІДКЛЮЧЕННЯ,,short: about 16 letters fit
-"Choose which videos play, and see who filmed them. Videos are downloaded and cached automatically.","Виберіть, які відео показувати, і дізнайтеся, хто їх зняв. Відео завантажуються й зберігаються автоматично.",,
 Wi‑Fi Networks,Мережі Wi‑Fi,,short: about 20 letters fit
 Network Name,Назва мережі,,short: about 18 letters fit
+"Choose which videos play, and see who filmed them. Videos are downloaded and cached automatically.","Виберіть, які відео показувати, і дізнайтеся, хто їх зняв. Відео завантажуються й зберігаються автоматично.",,
 Signal,Сигнал,,short: about 12 letters fit
 IP Address,IP-адреса,,short: about 16 letters fit
 Subnet Mask,Маска підмережі,,short: about 17 letters fit
-"Curated HD photography from Flow Wall's free sources, with gentle Ken Burns motion and optional titles.",Добірні HD-фото з безкоштовних джерел Flow Wall із м'яким ефектом Кена Бернса та підписами за бажанням.,,
 Router,Маршрутизатор,,short: about 12 letters fit
 DNS,DNS,,short: about 12 letters fit
+"Curated HD photography from Flow Wall's free sources, with gentle Ken Burns motion and optional titles.",Добірні HD-фото з безкоштовних джерел Flow Wall із м'яким ефектом Кена Бернса та підписами за бажанням.,,
 Pair a Remote or Device,Підключити пульт чи пристрій,,short: about 29 letters fit
 PAIRED DEVICES,ПІДКЛЮЧЕНІ ПРИСТРОЇ,,short: about 20 letters fit
-"Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.","Папки, макет головного екрана та всі налаштування зберігаються на цьому ТВ. Перед кожним оновленням Flow зберігає їх автоматично за версією. Копії також зберігаються в Download › Flow Backups.",,
 Show Paired Devices,Показати підключені,,short: about 25 letters fit
+"Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.","Папки, макет головного екрана та всі налаштування зберігаються на цьому ТВ. Перед кожним оновленням Flow зберігає їх автоматично за версією. Копії також зберігаються в Download › Flow Backups.",,
 No paired devices,Немає підключених,,short: about 23 letters fit
 Control TV (HDMI-CEC),Керування ТВ (HDMI-CEC),,short: about 27 letters fit
 TV CONTROL,КЕРУВАННЯ ТВ,,short: about 16 letters fit
-"Restore puts these settings back, and Flow restarts. Delete removes this backup from the TV for good.",«Відновити» повертає ці налаштування та перезапускає Flow. «Видалити» назавжди прибирає цю резервну копію з ТВ.,,
 Headphones,Навушники,,short: about 16 letters fit
+"Restore puts these settings back, and Flow restarts. Delete removes this backup from the TV for good.",«Відновити» повертає ці налаштування та перезапускає Flow. «Видалити» назавжди прибирає цю резервну копію з ТВ.,,
 Speaker,Колонка,,short: about 13 letters fit
 Controller,Геймпад,,short: about 16 letters fit
 Remote,Пульт,,short: about 12 letters fit
 Phone,Телефон,,short: about 12 letters fit
-Android forgets a pairing left unused for a week; Flow checks in daily. Always keeps every computer paired with this TV trusted for good: choose it only if you trust each of them.,"Android забуває пару, що не використовувалася тиждень; Flow перевіряє її щодня. «Завжди» постійно довіряє всім комп’ютерам у парі з цим ТВ: вибирайте лише якщо довіряєте кожному.",,
 Computer,Комп’ютер,,short: about 14 letters fit
+Android forgets a pairing left unused for a week; Flow checks in daily. Always keeps every computer paired with this TV trusted for good: choose it only if you trust each of them.,"Android забуває пару, що не використовувалася тиждень; Flow перевіряє її щодня. «Завжди» постійно довіряє всім комп’ютерам у парі з цим ТВ: вибирайте лише якщо довіряєте кожному.",,
 How long each photo stays before the next one fades in. Videos play to their end.,Скільки показується кожне фото перед зміною. Відео відтворюються до кінця.,,
 How this TV connects to the internet. Wi‑Fi networks opens Android's page to join or forget one.,Як цей ТВ підключається до інтернету. «Мережі Wi‑Fi» відкриває сторінку Android для підключення або видалення мережі.,,
 INSTALLED APPS,ВСТАНОВЛЕНІ ЗАСТОСУНКИ,,short: about 20 letters fit
-"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.","Пульти, геймпади й навушники в парі з цим ТВ, а також дії кнопок пульта. Для кнопок потрібен увімкнений Flow у Спеціальних можливостях.",,
 All Apps in Android,Усі застосунки в Android,,short: about 25 letters fit
 Available,Доступно,,short: about 15 letters fit
 %1$s of %2$s,%1$s із %2$s,,keep %1$s %2$s (filled in by Flow)
-Files,Файли,,short: about 12 letters fit
+"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.","Пульти, геймпади й навушники в парі з цим ТВ, а також дії кнопок пульта. Для кнопок потрібен увімкнений Flow у Спеціальних можливостях.",,
 "Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.","Застосунки на цьому ТВ і місце, яке вони займають. «Сховати застосунки» прибирає їх із головного екрана. Виберіть застосунок для дозволів, сховища та сповіщень.",,
-Shown after the TV sits idle. Off goes straight to sleep instead.,Показується після простою ТВ. «Вимк.» одразу переводить ТВ у сон.,,
 Date and Time,Дата і час,,short: about 19 letters fit
 REGION,РЕГІОН,,short: about 12 letters fit
+Shown after the TV sits idle. Off goes straight to sleep instead.,Показується після простою ТВ. «Вимк.» одразу переводить ТВ у сон.,,
 "How long the TV waits, idle, before the screen saver starts.",Скільки ТВ чекає без дій перед запуском заставки.,,
-"How long the TV stays on, idle, before it goes to sleep.",Скільки ТВ залишається увімкненим без дій перед переходом у сон.,,
 Back Up Now,Створити копію,,short: about 17 letters fit
 Your Backup,Ваша копія,,short: about 17 letters fit
 Couldn't save a backup,Не вдалося зберегти копію,,short: about 28 letters fit
-Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,Перемикати ТВ на власну частоту кадрів відео. «Лише плавно» перемикає лише без чорного спалаху.,,
+"How long the TV stays on, idle, before it goes to sleep.",Скільки ТВ залишається увімкненим без дій перед переходом у сон.,,
 TV Storage,Пам’ять ТВ,,short: about 16 letters fit
 Copies On,Копії ввімк.,,short: about 15 letters fit
 No backups yet,Резервних копій ще немає,,short: about 20 letters fit
 RESTORE,ВІДНОВИТИ,,short: about 13 letters fit
-Auto sends Dolby and DTS sound when your TV or receiver says it plays them. Always sends them anyway.,"«Авто» передає Dolby і DTS, коли ТВ або ресивер підтримує їх. «Завжди» передає в будь-якому разі.",,
+Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,Перемикати ТВ на власну частоту кадрів відео. «Лише плавно» перемикає лише без чорного спалаху.,,
 Restore,Відновити,,short: about 13 letters fit
 "Flow's folders, Home's layout and settings go back to how they were then. Flow restarts.","Папки, макет головного екрана та налаштування Flow повернуться до того стану. Flow перезапуститься.",,
+Auto sends Dolby and DTS sound when your TV or receiver says it plays them. Always sends them anyway.,"«Авто» передає Dolby і DTS, коли ТВ або ресивер підтримує їх. «Завжди» передає в будь-якому разі.",,
 Couldn't restore this backup,Не вдалося відновити цю копію,,
 "This backup is removed from the TV, its copy on TV Storage too. It can't be brought back.","Цю резервну копію буде видалено з ТВ, включно з копією в пам’яті ТВ. Її неможливо повернути.",,
 Couldn't delete this backup,Не вдалося видалити цю копію,,
 Wi‑Fi networks near this TV. Choose one to join it. Changing networks stops Shizuku: start it again after.,Мережі Wi‑Fi поруч із цим ТВ. Виберіть для підключення. Зміна мережі зупиняє Shizuku: запустіть його знову після цього.,,
 "Automatic lets the TV and this box agree on the best mode. A chosen one asks to be kept, and goes back if it isn't.","«Автоматично» дозволяє ТВ і приставці обрати найкращий режим. Вибраний вручну потребує підтвердження, інакше повертається назад.",,
-"Stop it, free its space, or remove it. Permissions and notifications open Android's page.","Зупиніть його, звільніть місце або видаліть. Дозволи та сповіщення відкривають сторінку Android.",,
 FLOW KEYBOARD,FLOW KEYBOARD,,short: about 19 letters fit
+"Stop it, free its space, or remove it. Permissions and notifications open Android's page.","Зупиніть його, звільніть місце або видаліть. Дозволи та сповіщення відкривають сторінку Android.",,
 "Lets this box turn your TV on and off, switch its input, and lets the TV remote work here.","Дозволяє цій приставці вмикати й вимикати ТВ, перемикати вхід і керувати нею з пульта ТВ.",,
 A saved network. Forget it to stop joining it.,"Збережена мережа. Забудьте її, щоб не підключатися автоматично.",,
-The TV sets its clock from the internet. Turn that off to set it by hand on Android's page.,"ТВ встановлює час з інтернету. Вимкніть, щоб задати його вручну на сторінці Android.",,
 %1$s is unavailable on this TV,%1$s недоступно на цьому ТВ,,keep %1$s (filled in by Flow)
+The TV sets its clock from the internet. Turn that off to set it by hand on Android's page.,"ТВ встановлює час з інтернету. Вимкніть, щоб задати його вручну на сторінці Android.",,
 "Where this TV keeps its clock. Where it can find its own zone, choosing one turns that off.","Часовий пояс цього ТВ. Якщо ТВ визначає пояс сам, вибір вручну вимикає автовизначення.",,
 "Menus and apps use this language, where they have it.","Меню й застосунки використовують цю мову, якщо вона підтримується.",,
 This TV and Flow. Flow shows its version and updates; Legal and More opens Android's page.,Цей ТВ і Flow. Flow показує версію та оновлення; «Правова інфо» відкриває сторінку Android.,,
@@ -1440,14 +1462,14 @@ Open · %1$s,Відкрита · %1$s,,keep %1$s (filled in by Flow)
 Searching,Пошук,,short: about 15 letters fit
 Nothing found. Search again,Нічого не знайдено. Шукати ще раз,,
 Other network,Інша мережа,,short: about 19 letters fit
+Date,Дата,,short: about 12 letters fit
+Uptime,Час роботи,,short: about 12 letters fit
 %1$s MB/s,%1$s МБ/с,,keep %1$s (filled in by Flow)
 %1$s KB/s,%1$s КБ/с,,keep %1$s (filled in by Flow)
 %1$d d %2$d h,%1$d д %2$d год,,keep %1$d %2$d (filled in by Flow)
 %1$d h,%1$d год,,keep %1$d (filled in by Flow)
 %1$d min,%1$d хв,,keep %1$d (filled in by Flow)
 CPU,ЦП,,short: about 12 letters fit
-Date,Дата,,short: about 12 letters fit
-Uptime,Час роботи,,short: about 12 letters fit
 Icon and name,Іконка і назва,,short: about 19 letters fit
 Icon on dark,Іконка на темному,,short: about 18 letters fit
 Name only,Лише назва,,short: about 15 letters fit
@@ -1774,12 +1796,12 @@ Set up Shizuku,Налаштувати Shizuku,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,Власне відео Flow. Цей телевізор показує його кадр; відео грає з ефектами «Висока якість».,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.","Нове фото щокілька годин із Flow Wall: природа, міста, мистецтво й космос.",,
 Art from your apps: the shows and movies they suggest.,"Зображення з ваших застосунків: серіали й фільми, які вони пропонують.",,
-"Content Cards, Your Way",Картки на ваш смак,,short: about 29 letters fit
-"Cards or posters in one or two rows, three sizes, and a blur or colour behind them, for each app.","Картки або постери в один чи два ряди, три розміри та розмиття або колір за ними, для кожного застосунку.",,
-Top Shelf can show just the title above the dock; press Up for the details.,"Top Shelf може показувати над доком лише назву; натисніть вгору, щоб побачити подробиці.",,
-A Slimmer Clock Pill,Тонший годинник,,short: about 26 letters fit
-"A narrower pill with glass digits, and an optional grey tint to match the dock.",Вужча плашка зі скляними цифрами та сірим відтінком під колір дока за бажанням.,,
-Smoother Return to Home,Плавніше повернення додому,,short: about 29 letters fit
-"Coming back from a music app, Home and Now Playing are already in place.",Після повернення з музичного застосунку головний екран і «Зараз грає» вже на місці.,,
+Flow's own apps in glass pills beside the clock. Press Left from the clock to open it.,"Програми Flow у скляних плашках біля годинника. Натисніть Ліворуч від годинника, щоб відкрити.",,
+Your Own Navigation Sounds,Власні звуки навігації,,
+"Upload a sound for moving, selecting and going back, right from your phone.","Завантажте з телефона звук для руху, вибору та повернення.",,
+"Weather Panels, Your Way",Панелі погоди на ваш смак,,short: about 30 letters fit
+"Liquid Glass, Clear Glass, Translucent or Off, with smoother moves in and out.","Рідке скло, Прозоре скло, Напівпрозорий або Вимк., з плавнішими переходами.",,
+Smoother Glass,Плавніше скло,,short: about 20 letters fit
+"Crisper glass edges and clock pill, capsule menu rows, and a dock that settles cleanly.","Чіткіші краї скла й плашка годинника, рядки меню-капсули та док, що рівно стає на місце.",,
 Invalid Xtream username or password,Невірне ім'я користувача або пароль Xtream,,
 Account status: %1$s,Статус облікового запису: %1$s,,keep %1$s (filled in by Flow)

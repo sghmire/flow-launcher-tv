@@ -37,12 +37,13 @@ Thank you to everyone who tests the betas, translates Flow into their language, 
 - **Now Playing** with the app's queue, a Sleep Timer and lyrics
 - **Flow Keyboard**, a full-screen tvOS-style keyboard
 - **Recents** (double-press Home) and **Control Center** (hold Home), with a VPN tab
+- **Flow Apps Bar**, Flow's own apps in glass pills beside the clock
 - **Search** across apps, shows, and Google TV
 - **Folders**, custom sorting, and app open and close animations
 - **Weather on Home**, your local sky with moving rain, snow, clouds and stars
 - **Aerials screen saver**, 19 videos of coasts, cities and Earth
 - **Phone Mouse**, your phone as the TV's trackpad
-- **Profiles, button mapping** and navigation sounds
+- **Profiles, button mapping** and navigation sounds, including your own uploaded from a phone
 - **TV settings in Flow's style**, with more in [Advanced mode](#advanced-mode-shizuku)
 
 ## Screenshots

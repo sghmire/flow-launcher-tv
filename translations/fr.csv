@@ -323,6 +323,16 @@ Requested,Demandé,,short: about 15 letters fit
 Flow appeared,Flow affiché,,short: about 19 letters fit
 Accessibility,Accessibilité,,short: about 19 letters fit
 Last redirect,Dernier renvoi,,short: about 19 letters fit
+Indigo,Indigo,,short: about 12 letters fit
+Orange,Orange,,short: about 12 letters fit
+Teal,Sarcelle,,short: about 12 letters fit
+Purple,Violet,,short: about 12 letters fit
+Pink,Rose,,short: about 12 letters fit
+Blue,Bleu,,short: about 12 letters fit
+Green,Vert,,short: about 12 letters fit
+Red,Rouge,,short: about 12 letters fit
+Files,Fichiers,,short: about 12 letters fit
+Flow Wall,Flow Wall,,short: about 15 letters fit
 Update to %1$s,Mettre à jour vers %1$s,,keep %1$s (filled in by Flow)
 %1$s isn't available to download yet,%1$s n'est pas encore disponible au téléchargement,,keep %1$s (filled in by Flow)
 "Allow Flow to install apps, then select %1$s again.","Autorisez Flow à installer des apps, puis sélectionnez %1$s à nouveau.",,keep %1$s (filled in by Flow)
@@ -567,47 +577,53 @@ Couldn't get photos right now. Flow Wall Shuffle tries again later,Impossible d'
 Turn on Flow in Accessibility to use the sleep timer,Activez Flow dans Accessibilité pour utiliser la mise en veille,,
 Swipe up for full screen,Balayez vers le haut pour le plein écran,,short: about 30 letters fit
 Swipe up to explore content,Balayez vers le haut pour explorer le contenu,,
+Arrow and Label,Flèche et texte,,short: about 21 letters fit
+Arrow Only,Flèche uniquement,,short: about 16 letters fit
 Show,Afficher,,short: about 12 letters fit
 Auto-hide,Masquage auto,,short: about 15 letters fit
 Transparent Focus,Focus transparent,,short: about 23 letters fit
 PAGES,PAGES,,short: about 12 letters fit
 Choose what Home shows. Top Shelf: what's above the dock for the app in focus. Arrange apps: sort or group the app grid.,Choisissez ce qu'affiche l'accueil. Étagère supérieure : contenu au-dessus du Dock pour l'app sélectionnée. Organiser les apps : trier ou grouper la grille.,,
+Time and home icon,Heure et icône Accueil,,short: about 24 letters fit
+Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,Choisissez quand afficher l'horloge et l'icône Accueil. Masquage auto les affiche avec Haut. Masquer cache l'horloge ; appuyez sur Haut pour Paramètres.,,
+How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,Format de l'heure à côté de l'icône Accueil. Automatique suit le réglage 24 h du téléviseur. La pilule s'adapte à la largeur.,,
+Arrange Apps,Organiser les apps,,short: about 18 letters fit
+How apps below the dock are arranged. The apps in the dock stay pinned. Manual restores your own order and folders.,Organisation des apps sous le Dock. Les apps du Dock restent épinglées. Manuel rétablit votre ordre et vos dossiers.,,
 Show In,Afficher dans,,short: about 13 letters fit
 SHOW,AFFICHER,,short: about 12 letters fit
 Show For,Afficher pour,,short: about 14 letters fit
 Show in Clock Pill,Afficher dans la pilule d'horloge,,short: about 24 letters fit
 Layout,Disposition,,short: about 12 letters fit
 APPEARANCE,APPARENCE,,short: about 16 letters fit
+Flow Apps Bar,Barre des apps Flow,,short: about 19 letters fit
 Immersive,Immersif,,short: about 15 letters fit
-Time and home icon,Heure et icône Accueil,,short: about 24 letters fit
 Transition,Transition,,short: about 16 letters fit
 Pause Video Wallpaper,Mettre en pause la vidéo,,short: about 27 letters fit
 Clear with Recents,Effacer avec Récents,,short: about 24 letters fit
 None,Aucun,,short: about 12 letters fit
 %d ignored,%d ignorée(s),,keep %d (filled in by Flow)
-Choose when the clock and home icon appear. Auto-hide reveals them when you press Up. Hide keeps the clock hidden; press Up for Settings.,Choisissez quand afficher l'horloge et l'icône Accueil. Masquage auto les affiche avec Haut. Masquer cache l'horloge ; appuyez sur Haut pour Paramètres.,,
+Press Left from the clock to open the bar. Choose a color to move an app there. Off restores its place on Home.,"Depuis l’horloge, appuyez à gauche pour ouvrir la barre. Choisissez une couleur pour y placer une app. Désactivé la remet à sa place sur l’accueil.",,
 Cover Art,Pochette,,short: about 15 letters fit
 Blurred Cover,Pochette floutée,,short: about 19 letters fit
 Wallpaper,Fond d'écran,,short: about 15 letters fit
 Blurred Wallpaper,Fond flouté,,short: about 23 letters fit
 Cover Colours,Couleurs pochette,,short: about 19 letters fit
-How the time beside the home icon reads. Automatic follows the TV's 24-hour setting. The pill fits the time.,Format de l'heure à côté de l'icône Accueil. Automatique suit le réglage 24 h du téléviseur. La pilule s'adapte à la largeur.,,
 Always Show Indicator,Indicateur permanent,,short: about 27 letters fit
 INDICATOR,INDICATEUR,,short: about 15 letters fit
 Track Info,Infos du titre,,short: about 16 letters fit
 Audio Bars,Barres audio,,short: about 16 letters fit
 Mix,Mixte,,short: about 12 letters fit
-Arrange Apps,Organiser les apps,,short: about 18 letters fit
 Now Playing Tile,Tuile Lecture en cours,,short: about 22 letters fit
 Playing App & Tile,Appli active et tuile,,short: about 24 letters fit
 All Apps,Toutes les applis,,short: about 14 letters fit
-How apps below the dock are arranged. The apps in the dock stay pinned. Manual restores your own order and folders.,Organisation des apps sous le Dock. Les apps du Dock restent épinglées. Manuel rétablit votre ordre et vos dossiers.,,
-Both,Les deux,,short: about 12 letters fit
 Dock Pages,Pages du Dock,,short: about 16 letters fit
+Both,Les deux,,short: about 12 letters fit
 How many pages of six the dock holds. Press Left or Right twice at its end to turn to the next page.,Nombre de pages de six icônes dans le Dock. Appuyez deux fois sur Gauche ou Droite à l'extrémité pour changer de page.,,
 "Choose where Now Playing shows: on Home, in Control Center, in both, or off. Layout: Card, Compact, Stage, or Split with full-bleed cover art and controls. Immersive: after a while, the dock slides away and the music takes the screen. Press OK on the progress bar to minimize the widget to Control Center.","Choisissez où afficher Lecture en cours : sur l'accueil, dans le Centre de contrôle, les deux ou désactivé. Disposition : Carte, Compact, Scène ou Partagé avec pochette pleine hauteur et commandes. Immersif : le Dock s'efface et la musique occupe l'écran. Appuyez sur OK sur la barre de progression pour réduire le widget.",,
 Clock Pill Info,Infos dans l'horloge,,short: about 21 letters fit
 "With the clock pill in focus, press Left or Right to see these pages in it. Back or Down returns to the time.","Avec l'horloge sélectionnée, appuyez sur Gauche ou Droite pour y voir ces pages. Retour ou Bas revient à l'heure.",,
+Focus Color,Couleur de focus,,short: about 17 letters fit
+Focus color for the clock pill and Flow Apps Bar. Default follows the theme's focus color.,Couleur de focus pour la pilule d’horloge et la barre des apps Flow. Par défaut suit la couleur de focus du thème.,,
 Dock Chevron,Chevron du Dock,,short: about 18 letters fit
 Choose the swipe-up indicator above the dock. Arrow and Label adds a hint below the arrow when Up opens full screen or content.,Choisissez l’indicateur au-dessus du dock. Flèche et texte affiche un indice lorsque Haut ouvre le plein écran ou du contenu.,,
 Clock Pill,Pastille horloge,,short: about 16 letters fit
@@ -621,8 +637,6 @@ APPS,APPS,,short: about 12 letters fit
 Settings Tile,Vignette Paramètres,,short: about 19 letters fit
 Android Settings,Paramètres Android,,short: about 22 letters fit
 NOW PLAYING,LECTURE EN COURS,,short: about 17 letters fit
-Arrow and Label,Flèche et texte,,short: about 21 letters fit
-Arrow Only,Flèche uniquement,,short: about 16 letters fit
 This TV has no Usage access screen; Recents will show app icons instead,Ce téléviseur n'a pas d'écran d'accès aux données d'utilisation ; Récents affichera les icônes,,
 This TV has no file access screen,Ce téléviseur n'a pas d'écran d'accès aux fichiers,,
 Choose Flow as the Home app. Some TVs don't allow changing the launcher.,Choisissez Flow comme application d'accueil. Certains téléviseurs ne permettent pas de changer de lanceur.,,
@@ -631,11 +645,11 @@ From Photos,Depuis Photos,,short: about 17 letters fit
 CLEAR,EFFACER,,short: about 12 letters fit
 SPACE,ESPACE,,short: about 12 letters fit
 Couldn't open that,Impossible d'ouvrir,,short: about 24 letters fit
-Manual,Manuel,,short: about 12 letters fit
-Name (A–Z),Nom (A–Z),,short: about 16 letters fit
 This TV doesn't provide default launcher settings,Ce téléviseur ne propose pas de paramètre de lanceur par défaut,,
-Most Used,Plus utilisées,,short: about 15 letters fit
+Manual,Manuel,,short: about 12 letters fit
 Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Le lanceur par défaut n'a pas changé. Essayez Paramètres Android → Applications → Applications par défaut.,,
+Name (A–Z),Nom (A–Z),,short: about 16 letters fit
+Most Used,Plus utilisées,,short: about 15 letters fit
 Category Folders,Dossiers par catégorie,,short: about 22 letters fit
 Categorized Grid,Grille par catégorie,,short: about 22 letters fit
 Install Date,Date d'install.,,short: about 18 letters fit
@@ -788,8 +802,21 @@ Aurora,Aurore boréale,,short: about 12 letters fit
 Color Drift,Couleurs en mouvement,,short: about 17 letters fit
 Live Earth,Terre en direct,,short: about 16 letters fit
 Skywatch,Vue du ciel,,short: about 14 letters fit
+Custom,Personnalisé,,short: about 12 letters fit
 Settings Tips,Astuces paramètres,,short: about 19 letters fit
 NOTIFICATIONS & HELP,NOTIFICATIONS ET AIDE,,short: about 26 letters fit
+Folder & Menu Sounds,Sons des dossiers et menus,,short: about 26 letters fit
+Upload from Phone,Envoyer depuis le téléphone,,short: about 23 letters fit
+Upload Navigation Sounds,Envoyer des sons de navigation,,short: about 30 letters fit
+Scan the code with a phone on the same Wi-Fi to upload custom sounds for each action. It works while this shows.,Scannez le code avec un téléphone sur le même Wi-Fi pour envoyer des sons personnalisés pour chaque action. Fonctionne tant que ceci est affiché.,,
+CUSTOM SOUNDS,SONS PERSONNALISÉS,,short: about 19 letters fit
+Reset to Default,Rétablir par défaut,,short: about 22 letters fit
+Keep,Conserver,,short: about 12 letters fit
+Reset All to Default,Tout réinitialiser,,short: about 26 letters fit
+Appearance,Apparence,,short: about 16 letters fit
+"Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
+Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Choisissez un thème sombre ou clair et un fond d'écran. Automatique bascule aux heures définies. Effets règle la matière et la profondeur.
+Sons de navigation : un léger clic au déplacement et à la sélection. Profondeur des icônes : relief des tuiles.",,keep the line breaks
 Position,Position,,short: about 14 letters fit
 Style,Style,,short: about 12 letters fit
 Theme,Thème,,short: about 12 letters fit
@@ -797,74 +824,71 @@ Bluetooth Alerts,Alertes Bluetooth,,short: about 22 letters fit
 Allow,Autoriser,,short: about 12 letters fit
 FILTERS,FILTRES,,short: about 13 letters fit
 Ignore Media Playback,Ignorer la lecture média,,short: about 27 letters fit
-Appearance,Apparence,,short: about 16 letters fit
+"Flow turns light at the first time and dark at the second, every day. Press to move a time on by an hour.","Flow passe en mode clair à la première heure et en mode sombre à la seconde, chaque jour. Appuyez pour avancer d'une heure.",,
 Notification Sound,Son de notification,,short: about 24 letters fit
-"Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
-Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Choisissez un thème sombre ou clair et un fond d'écran. Automatique bascule aux heures définies. Effets règle la matière et la profondeur.
-Sons de navigation : un léger clic au déplacement et à la sélection. Profondeur des icônes : relief des tuiles.",,keep the line breaks
 SOUND,SON,,short: about 12 letters fit
 Bluetooth Sound,Son Bluetooth,,short: about 21 letters fit
 Sound Volume,Volume du son,,short: about 18 letters fit
+Theme & Effects,Thème et effets,,short: about 21 letters fit
 Quiet During Playback,Silencieux en lecture,,short: about 27 letters fit
 Preview Banner,Aperçu de bannière,,short: about 20 letters fit
 This is how banners will appear.,Voici l'aspect des bannières.,,
-Open Permissions and allow Nearby devices,Ouvrez Autorisations et autorisez Appareils à proximité,,
-"Flow turns light at the first time and dark at the second, every day. Press to move a time on by an hour.","Flow passe en mode clair à la première heure et en mode sombre à la seconde, chaque jour. Appuyez pour avancer d'une heure.",,
-Theme & Effects,Thème et effets,,short: about 21 letters fit
-Custom,Personnalisé,,short: about 12 letters fit
 "Surface Material controls how Flow draws glass, translucency and motion. Layout lets you mix and match Settings rows, Control Center, Menus and Dock corners independently of the material.","Matériau de surface règle le rendu du verre, de la translucidité et des mouvements. Disposition permet de personnaliser les lignes, le Centre de contrôle, les menus et les coins du Dock séparément.",,
+Open Permissions and allow Nearby devices,Ouvrez Autorisations et autorisez Appareils à proximité,,
+Glass Settings,Paramètres Verre,,short: about 20 letters fit
 Light from,Clair dès,,short: about 16 letters fit
 Dark from,Sombre dès,,short: about 15 letters fit
+"Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.",Verre liquide déforme l'arrière-plan. Verre clair est plus léger et fluide. Verre dépoli adoucit les images chargées. Ultra liquide (Expérimental) : optique pleine résolution et vidéo en direct ; ses réglages apparaissent dessous.,,
 OPENING,OUVERTURE,,short: about 13 letters fit
-Glass Settings,Paramètres Verre,,short: about 20 letters fit
 Show App Icon,Afficher l'icône d'app,,short: about 19 letters fit
 CLOSING,FERMETURE,,short: about 13 letters fit
-"Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.",Verre liquide déforme l'arrière-plan. Verre clair est plus léger et fluide. Verre dépoli adoucit les images chargées. Ultra liquide (Expérimental) : optique pleine résolution et vidéo en direct ; ses réglages apparaissent dessous.,,
+Tint by Surface,Teinte par surface,,short: about 21 letters fit
+"Each surface follows Glass Tint until you give it a level of its own. Press past Strong to follow Glass Tint again.
+Clock Pill and Folders have settings of their own.","Chaque surface suit la teinte du verre jusqu'à ce que vous lui donniez son propre niveau. Appuyez après « Fort » pour la suivre à nouveau.
+Pastille horloge et Dossiers ont leurs propres réglages.",,keep the line breaks
 SURFACE MATERIAL,MATÉRIAU DE SURFACE,,short: about 22 letters fit
 Settings Rows,Lignes Paramètres,,short: about 19 letters fit
 LAYOUT,DISPOSITION,,short: about 12 letters fit
 Dock Corners,Coins du Dock,,short: about 18 letters fit
 Settings Style,Style des réglages,,short: about 20 letters fit
-Tint by Surface,Teinte par surface,,short: about 21 letters fit
 Focus in Light,Focus en clair,,short: about 20 letters fit
 White,Blanc,,short: about 12 letters fit
 Reset Layout to Defaults,Réinitialiser la disposition,,short: about 30 letters fit
 Layout reset to defaults,Disposition réinitialisée,,short: about 30 letters fit
-"Each surface follows Glass Tint until you give it a level of its own. Press past Strong to follow Glass Tint again.
-Clock Pill and Folders have settings of their own.","Chaque surface suit la teinte du verre jusqu'à ce que vous lui donniez son propre niveau. Appuyez après « Fort » pour la suivre à nouveau.
-Pastille horloge et Dossiers ont leurs propres réglages.",,keep the line breaks
+Grey Tint gives the clock pill the dock's grey. Glass Digits lets the colour behind show through the time.,Teinte grise donne à la pastille horloge le gris du dock. Chiffres en verre laisse la couleur derrière transparaître dans l'heure.,,
+Glass Folders makes folder tiles see-through.,Dossiers en verre rend les dossiers translucides.,,
 Refraction,Réfraction,,short: about 16 letters fit
+App Animations,Animations des apps,,short: about 20 letters fit
 ULTRA LIQUID,ULTRA LIQUIDE,,short: about 18 letters fit
 Colour Split,Dispersion couleur,,short: about 18 letters fit
 Motion Effects,Effets de mouvement,,short: about 20 letters fit
-Grey Tint gives the clock pill the dock's grey. Glass Digits lets the colour behind show through the time.,Teinte grise donne à la pastille horloge le gris du dock. Chiffres en verre laisse la couleur derrière transparaître dans l'heure.,,
 TINT & FOLDERS,TEINTE ET DOSSIERS,,short: about 20 letters fit
+Choose how apps open and close separately. Flow Like expands the tile or brings it back. Zoom moves the whole Home screen. Show App Icon only affects opening.,Choisissez séparément les animations d’ouverture et de fermeture. Style Flow agrandit la tuile ou la ramène à sa place. Zoom déplace tout l’écran d’accueil. Afficher l’icône d’app ne concerne que l’ouverture.,,
 Glass Tint,Teinte du verre,,short: about 16 letters fit
 ALL GLASS,TOUT LE VERRE,,short: about 15 letters fit
 Tint Tone,Nuance de teinte,,short: about 15 letters fit
 BY SURFACE,PAR SURFACE,,short: about 16 letters fit
-Glass Folders makes folder tiles see-through.,Dossiers en verre rend les dossiers translucides.,,
 Use Glass Tint for All,Même teinte pour tout,,short: about 28 letters fit
-App Animations,Animations des apps,,short: about 20 letters fit
 Clock Tint,Teinte horloge,,short: about 16 letters fit
 Grey Tint,Teinte grise,,short: about 15 letters fit
 Glass Digits,Chiffres en verre,,short: about 18 letters fit
-Choose how apps open and close separately. Flow Like expands the tile or brings it back. Zoom moves the whole Home screen. Show App Icon only affects opening.,Choisissez séparément les animations d’ouverture et de fermeture. Style Flow agrandit la tuile ou la ramène à sa place. Zoom déplace tout l’écran d’accueil. Afficher l’icône d’app ne concerne que l’ouverture.,,
+Focus Transitions,Transitions de focus,,short: about 23 letters fit
 Glass Folders,Dossiers en verre,,short: about 19 letters fit
 Folder Tint,Teinte des dossiers,,short: about 17 letters fit
+"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Comment l'image derrière Home change quand le focus bouge : vers le visuel ou la Scène classique d'une app, d'app en app, de scène en scène, et retour au fond d'écran. Appuyez sur OK pour changer un style.",,
 Default (%1$s),Par défaut (%1$s),,keep %1$s (filled in by Flow)
 Smoother,Plus fluide,,short: about 14 letters fit
 Needs Android 12,Android 12 requis,,short: about 22 letters fit
+Navigation Sounds,Sons de navigation,,short: about 23 letters fit
 Bends light,Courbe la lumière,,short: about 17 letters fit
 Softer behind,Plus doux derrière,,short: about 19 letters fit
 Experimental · Live,Expérimental · Direct,,short: about 25 letters fit
-Focus Transitions,Transitions de focus,,short: about 23 letters fit
-"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Comment l'image derrière Home change quand le focus bouge : vers le visuel ou la Scène classique d'une app, d'app en app, de scène en scène, et retour au fond d'écran. Appuyez sur OK pour changer un style.",,
+"Play sounds as you move, select and go back. Upload your own short audio clips from a phone on the same Wi-Fi, or press any action to preview.","Joue des sons lors des déplacements, sélections et retours. Envoyez vos propres courts extraits audio depuis un téléphone sur le même Wi-Fi ou appuyez sur une action pour l’écouter.",,
 Glass,Verre,,short: about 12 letters fit
+Notification Banners,Bannières de notif.,,short: about 26 letters fit
 Opaque,Opaque,,short: about 12 letters fit
 Reduced Transparency,Transparence réduite,,short: about 26 letters fit
 Reduced Motion,Animations réduites,,short: about 20 letters fit
-Notification Banners,Bannières de notif.,,short: about 26 letters fit
 "Show floating notifications over any app for apps and Bluetooth accessories. Choose their position, style, sound, and which apps to ignore.","Affiche des notifications flottantes au-dessus de toute application pour les apps et accessoires Bluetooth. Choisissez position, style, son et apps ignorées.",,
 "%1$s needs Android 12 or newer, and this TV runs Android %2$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","%1$s nécessite Android 12 ou plus, et ce téléviseur utilise Android %2$s. Ici, Verre s'affiche en Verre clair : transparent, sans flou. Pour un aspect givré, utilisez Translucide.",,keep %1$s %2$s (filled in by Flow)
 "Liquid, Frosted and Ultra Liquid Glass need Android 12 or newer, and this TV runs Android %1$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","Verre liquide, Givré et Ultra liquide nécessitent Android 12 ou plus, et ce téléviseur utilise Android %1$s. Ici, Verre s'affiche en Verre clair : transparent, sans flou. Pour un aspect givré, utilisez Translucide.",,keep %1$s (filled in by Flow)
@@ -876,7 +900,6 @@ STYLE,STYLE,,short: about 12 letters fit
 Icon Depth,Profondeur d'icônes,,short: about 16 letters fit
 Font,Police,,short: about 12 letters fit
 MOTION & SOUND,MOUVEMENT ET SON,,short: about 20 letters fit
-Navigation Sounds,Sons de navigation,,short: about 23 letters fit
 Flow Launcher Required,Flow Launcher requis,,short: about 28 letters fit
 Set Flow as Default Launcher,Définir Flow comme lanceur par défaut,,
 FlowTV is a companion app for Flow Launcher. Install Flow Launcher on your TV to use FlowTV.,FlowTV est une application compagnon pour Flow Launcher. Installez Flow Launcher sur votre TV pour utiliser FlowTV.,,
@@ -1011,10 +1034,10 @@ Fast forward,Avance rapide,,short: about 18 letters fit
 Up,Haut,,short: about 12 letters fit
 Down,Bas,,short: about 12 letters fit
 Left,Gauche,,short: about 12 letters fit
+Send photos and videos or manage wallpaper sources from your phone.,Envoyez des photos et des vidéos ou gérez les sources de fonds d’écran depuis votre téléphone.,,
 "Scan the code with a phone on the same Wi-Fi to send pictures, add API keys and keep backups. It works while this shows.","Scannez le code avec un téléphone sur le même Wi-Fi pour envoyer des images, ajouter des clés API et garder des sauvegardes. Cela fonctionne tant que ceci est affiché.",,
 Wallpaper received & applied,Fond d'écran reçu et appliqué,,
 Saved %1$s,%1$s enregistré,,keep %1$s (filled in by Flow)
-Send photos and videos or manage wallpaper sources from your phone.,Envoyez des photos et des vidéos ou gérez les sources de fonds d’écran depuis votre téléphone.,,
 "Live TV from your playlists, made for Flow.","La TV en direct depuis vos playlists, conçue pour Flow.",,
 LIVE TV,TV EN DIRECT,,short: about 13 letters fit
 Colour,Couleur,,short: about 12 letters fit
@@ -1056,7 +1079,6 @@ Midnight,Minuit,,short: about 14 letters fit
 Slate,Ardoise,,short: about 12 letters fit
 Forest,Forêt,,short: about 12 letters fit
 Burgundy,Bordeaux,,short: about 14 letters fit
-Indigo,Indigo,,short: about 12 letters fit
 Cards,Cartes,,short: about 12 letters fit
 Posters,Affiches,,short: about 13 letters fit
 Continue Watching,Reprendre,,short: about 23 letters fit
@@ -1091,7 +1113,6 @@ Background Color,Couleur de fond,,short: about 22 letters fit
 Classic Stage,Scène classique,,short: about 19 letters fit
 Flow like,Style Flow,,short: about 15 letters fit
 Default Style,Style par défaut,,short: about 19 letters fit
-Reset All to Default,Tout réinitialiser,,short: about 26 letters fit
 No apps with content yet,Aucune app avec contenu,,short: about 30 letters fit
 PER-APP STYLE,STYLE PAR APP,,short: about 19 letters fit
 Reset all apps?,Tout réinitialiser ?,,short: about 21 letters fit
@@ -1136,7 +1157,6 @@ Sunrise,Lever,,short: about 13 letters fit
 Sunset,Coucher,,short: about 12 letters fit
 Shuffle,Aléatoire,,short: about 13 letters fit
 Aerials,Aerials,,short: about 13 letters fit
-Flow Wall,Flow Wall,,short: about 15 letters fit
 Slideshows,Diaporamas,,short: about 16 letters fit
 Pure Black (OLED),Noir pur (OLED),,short: about 23 letters fit
 opens Flow,ouvre Flow,,short: about 16 letters fit
@@ -1146,6 +1166,9 @@ Flow couldn't pair. Choose Pair device with pairing code again.,Impossible d'ass
 Flow is paired. Starting Shizuku…,Flow est associé. Démarrage de Shizuku…,,
 Bluetooth Device,Appareil Bluetooth,,short: about 22 letters fit
 Pairing with %1$s…,Association avec %1$s…,,keep %1$s (filled in by Flow)
+Move (Home),Déplacer (Accueil),,short: about 17 letters fit
+Move (Menus),Déplacer (Menus),,short: about 18 letters fit
+Select,Sélectionner,,short: about 12 letters fit
 Shizuku stopped. Start it again in the Shizuku app to join networks here.,Shizuku s'est arrêté. Relancez-le dans l'app Shizuku pour rejoindre des réseaux ici.,,
 Password,Mot de passe,,short: about 14 letters fit
 Enter the password for “%1$s”.,Saisissez le mot de passe pour « %1$s ».,,keep %1$s (filled in by Flow)
@@ -1232,76 +1255,75 @@ Refresh Photos,Recharger les photos,,short: about 20 letters fit
 Fetching Flow Wall photos…,Récupération des photos Flow Wall…,,
 Include,Inclure,,short: about 13 letters fit
 "Can you see this clearly? Without an answer, the TV goes back in %1$d seconds.","L'affichage est-il net ? Sans réponse, le téléviseur reviendra en arrière dans %1$d secondes.",,keep %1$d (filled in by Flow)
-How this TV sends picture and sound. Resolution and formats come from your TV or receiver over HDMI.,Définit la sortie image et son. La résolution et les formats proviennent de votre téléviseur ou ampli via HDMI.,,
 Forget This Network,Oublier ce réseau,,short: about 25 letters fit
 The TV leaves %1$s now and won't join it again until you enter its password.,Le téléviseur quittera %1$s et ne s'y reconnectera plus sans saisir son mot de passe.,,keep %1$s (filled in by Flow)
 The TV won't join %1$s again until you enter its password.,Le téléviseur ne se reconnectera plus à %1$s sans saisir son mot de passe.,,keep %1$s (filled in by Flow)
+How this TV sends picture and sound. Resolution and formats come from your TV or receiver over HDMI.,Définit la sortie image et son. La résolution et les formats proviennent de votre téléviseur ou ampli via HDMI.,,
 Choose the screen saver you want to use. Press Up while it's running to switch screen savers live. Left and Right skip.,Choisissez l'économiseur d'écran à utiliser. Appuyez sur Haut pendant qu'il s'affiche pour en changer en direct. Gauche et Droite passent au suivant ou au précédent.,,
 Choose what Flow Clock displays. Aerials and Flow Wall cache media automatically for smooth playback.,Choisissez ce qu'affiche Flow Clock. Aerials et Flow Wall mettent les médias en cache automatiquement pour une lecture fluide.,,
 Connection,Connexion,,short: about 16 letters fit
 Not connected,Non connecté,,short: about 19 letters fit
 No internet,Pas d'internet,,short: about 17 letters fit
 CONNECTION,CONNEXION,,short: about 16 letters fit
-"Choose which videos play, and see who filmed them. Videos are downloaded and cached automatically.",Choisissez les vidéos à lire et voyez qui les a filmées. Elles sont téléchargées et mises en cache automatiquement.,,
 Wi‑Fi Networks,Réseaux Wi-Fi,,short: about 20 letters fit
 Network Name,Nom du réseau,,short: about 18 letters fit
+"Choose which videos play, and see who filmed them. Videos are downloaded and cached automatically.",Choisissez les vidéos à lire et voyez qui les a filmées. Elles sont téléchargées et mises en cache automatiquement.,,
 Signal,Signal,,short: about 12 letters fit
 IP Address,Adresse IP,,short: about 16 letters fit
 Subnet Mask,Masque sous-réseau,,short: about 17 letters fit
-"Curated HD photography from Flow Wall's free sources, with gentle Ken Burns motion and optional titles.","Photos HD choisies parmi les sources gratuites de Flow Wall, avec un léger effet Ken Burns et des titres facultatifs.",,
 Router,Routeur,,short: about 12 letters fit
 DNS,DNS,,short: about 12 letters fit
+"Curated HD photography from Flow Wall's free sources, with gentle Ken Burns motion and optional titles.","Photos HD choisies parmi les sources gratuites de Flow Wall, avec un léger effet Ken Burns et des titres facultatifs.",,
 Pair a Remote or Device,Associer télécommande/app.,,short: about 29 letters fit
 PAIRED DEVICES,APPAREILS ASSOCIÉS,,short: about 20 letters fit
-"Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.","Dossiers, disposition de l'accueil et tous les réglages, conservés sur ce téléviseur. Avant chaque mise à jour, Flow crée une sauvegarde automatique. Stockage TV garde des copies dans Download › Flow Backups.",,
 Show Paired Devices,Afficher les appareils,,short: about 25 letters fit
+"Folders, Home's layout and every setting, kept on this TV. Before each update Flow saves them by itself, under the version they're from. TV Storage keeps copies in Download › Flow Backups.","Dossiers, disposition de l'accueil et tous les réglages, conservés sur ce téléviseur. Avant chaque mise à jour, Flow crée une sauvegarde automatique. Stockage TV garde des copies dans Download › Flow Backups.",,
 No paired devices,Aucun appareil associé,,short: about 23 letters fit
 Control TV (HDMI-CEC),Contrôler TV (HDMI-CEC),,short: about 27 letters fit
 TV CONTROL,CONTRÔLE TV,,short: about 16 letters fit
-"Restore puts these settings back, and Flow restarts. Delete removes this backup from the TV for good.",Restaurer rétablit ces paramètres et redémarre Flow. Supprimer efface définitivement cette sauvegarde du téléviseur.,,
 Headphones,Casque,,short: about 16 letters fit
+"Restore puts these settings back, and Flow restarts. Delete removes this backup from the TV for good.",Restaurer rétablit ces paramètres et redémarre Flow. Supprimer efface définitivement cette sauvegarde du téléviseur.,,
 Speaker,Haut-parleur,,short: about 13 letters fit
 Controller,Manette,,short: about 16 letters fit
 Remote,Télécommande,,short: about 12 letters fit
 Phone,Téléphone,,short: about 12 letters fit
-Android forgets a pairing left unused for a week; Flow checks in daily. Always keeps every computer paired with this TV trusted for good: choose it only if you trust each of them.,Android oublie un appairage inutilisé pendant une semaine ; Flow vérifie chaque jour. Toujours garde chaque ordinateur associé approuvé indéfiniment : ne l'activez que si vous leur faites confiance.,,
 Computer,Ordinateur,,short: about 14 letters fit
+Android forgets a pairing left unused for a week; Flow checks in daily. Always keeps every computer paired with this TV trusted for good: choose it only if you trust each of them.,Android oublie un appairage inutilisé pendant une semaine ; Flow vérifie chaque jour. Toujours garde chaque ordinateur associé approuvé indéfiniment : ne l'activez que si vous leur faites confiance.,,
 How long each photo stays before the next one fades in. Videos play to their end.,Durée d'affichage de chaque photo avant le fondu vers la suivante. Les vidéos sont lues jusqu'au bout.,,
 How this TV connects to the internet. Wi‑Fi networks opens Android's page to join or forget one.,Comment ce téléviseur se connecte à Internet. Réseaux Wi-Fi ouvre la page Android pour rejoindre ou oublier un réseau.,,
 INSTALLED APPS,APPS INSTALLÉES,,short: about 20 letters fit
-"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.","Télécommandes, manettes et casques associés à ce téléviseur, et actions des boutons. Les boutons nécessitent Flow dans Accessibilité.",,
 All Apps in Android,Toutes les apps Android,,short: about 25 letters fit
 Available,Disponible,,short: about 15 letters fit
 %1$s of %2$s,%1$s sur %2$s,,keep %1$s %2$s (filled in by Flow)
-Files,Fichiers,,short: about 12 letters fit
+"Remotes, controllers and headphones paired with this TV, and what the remote's buttons do. The buttons need Flow turned on in Accessibility.","Télécommandes, manettes et casques associés à ce téléviseur, et actions des boutons. Les boutons nécessitent Flow dans Accessibilité.",,
 "Apps on this TV and the space they use. Hide Apps keeps them off Home. Select one for its permissions, storage and notifications.","Apps installées et espace utilisé. Masquer apps les retire de l'accueil. Sélectionnez-en une pour ses autorisations, son stockage et ses notifications.",,
-Shown after the TV sits idle. Off goes straight to sleep instead.,Affiché après une période d'inactivité. Désactivé met directement en veille.,,
 Date and Time,Date et heure,,short: about 19 letters fit
 REGION,RÉGION,,short: about 12 letters fit
+Shown after the TV sits idle. Off goes straight to sleep instead.,Affiché après une période d'inactivité. Désactivé met directement en veille.,,
 "How long the TV waits, idle, before the screen saver starts.",Délai d'inactivité avant le lancement de l'économiseur d'écran.,,
-"How long the TV stays on, idle, before it goes to sleep.",Délai d'inactivité avant la mise en veille du téléviseur.,,
 Back Up Now,Sauvegarder,,short: about 17 letters fit
 Your Backup,Votre sauvegarde,,short: about 17 letters fit
 Couldn't save a backup,Échec de la sauvegarde,,short: about 28 letters fit
-Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,Adapte la fréquence d'images du téléviseur à celle de la vidéo. Fluide uniquement bascule seulement sans écran noir.,,
+"How long the TV stays on, idle, before it goes to sleep.",Délai d'inactivité avant la mise en veille du téléviseur.,,
 TV Storage,Stockage TV,,short: about 16 letters fit
 Copies On,Copies actives,,short: about 15 letters fit
 No backups yet,Aucune sauvegarde,,short: about 20 letters fit
 RESTORE,RESTAURER,,short: about 13 letters fit
-Auto sends Dolby and DTS sound when your TV or receiver says it plays them. Always sends them anyway.,Auto envoie l'audio Dolby et DTS si votre téléviseur ou ampli les prend en charge. Toujours les envoie dans tous les cas.,,
+Switch the TV to a video's own frame rate. Seamless only switches when your TV can without a black flash.,Adapte la fréquence d'images du téléviseur à celle de la vidéo. Fluide uniquement bascule seulement sans écran noir.,,
 Restore,Restaurer,,short: about 13 letters fit
 "Flow's folders, Home's layout and settings go back to how they were then. Flow restarts.","Les dossiers, la disposition de l'accueil et les réglages de Flow reviennent à cet état. Flow va redémarrer.",,
+Auto sends Dolby and DTS sound when your TV or receiver says it plays them. Always sends them anyway.,Auto envoie l'audio Dolby et DTS si votre téléviseur ou ampli les prend en charge. Toujours les envoie dans tous les cas.,,
 Couldn't restore this backup,Impossible de restaurer cette sauvegarde,,
 "This backup is removed from the TV, its copy on TV Storage too. It can't be brought back.","Cette sauvegarde est supprimée du téléviseur, ainsi que sa copie dans le stockage TV. Cette action est irréversible.",,
 Couldn't delete this backup,Impossible de supprimer cette sauvegarde,,
 Wi‑Fi networks near this TV. Choose one to join it. Changing networks stops Shizuku: start it again after.,Réseaux Wi-Fi à proximité. Choisissez-en un pour le rejoindre. Changer de réseau arrête Shizuku : relancez-le ensuite.,,
 "Automatic lets the TV and this box agree on the best mode. A chosen one asks to be kept, and goes back if it isn't.",Automatique choisit le meilleur mode entre le téléviseur et le boîtier. Un mode manuel demande confirmation avant d'être conservé.,,
-"Stop it, free its space, or remove it. Permissions and notifications open Android's page.","Arrêtez-la, libérez son espace ou supprimez-la. Autorisations et notifications ouvrent la page Android.",,
 FLOW KEYBOARD,FLOW KEYBOARD,,short: about 19 letters fit
+"Stop it, free its space, or remove it. Permissions and notifications open Android's page.","Arrêtez-la, libérez son espace ou supprimez-la. Autorisations et notifications ouvrent la page Android.",,
 "Lets this box turn your TV on and off, switch its input, and lets the TV remote work here.","Permet à ce boîtier d'allumer et d'éteindre votre téléviseur, de changer de source et d'utiliser la télécommande du téléviseur.",,
 A saved network. Forget it to stop joining it.,Réseau enregistré. Oubliez-le pour ne plus vous y connecter.,,
-The TV sets its clock from the internet. Turn that off to set it by hand on Android's page.,Le téléviseur règle son horloge via Internet. Désactivez cette option pour la régler manuellement sur Android.,,
 %1$s is unavailable on this TV,%1$s n'est pas disponible sur ce téléviseur,,keep %1$s (filled in by Flow)
+The TV sets its clock from the internet. Turn that off to set it by hand on Android's page.,Le téléviseur règle son horloge via Internet. Désactivez cette option pour la régler manuellement sur Android.,,
 "Where this TV keeps its clock. Where it can find its own zone, choosing one turns that off.","Fuseau horaire de ce téléviseur. S'il le détecte automatiquement, en choisir un désactive cette détection.",,
 "Menus and apps use this language, where they have it.",Les menus et les apps utilisent cette langue lorsqu'elle est disponible.,,
 This TV and Flow. Flow shows its version and updates; Legal and More opens Android's page.,Ce téléviseur et Flow. Flow affiche sa version et ses mises à jour ; Mentions légales ouvre la page Android.,,
@@ -1440,14 +1462,14 @@ Open · %1$s,Ouvert · %1$s,,keep %1$s (filled in by Flow)
 Searching,Recherche…,,short: about 15 letters fit
 Nothing found. Search again,Aucun résultat. Rechercher à nouveau,,
 Other network,Autre réseau,,short: about 19 letters fit
+Date,Date,,short: about 12 letters fit
+Uptime,Temps de marche,,short: about 12 letters fit
 %1$s MB/s,%1$s Mo/s,,keep %1$s (filled in by Flow)
 %1$s KB/s,%1$s Ko/s,,keep %1$s (filled in by Flow)
 %1$d d %2$d h,%1$d j %2$d h,,keep %1$d %2$d (filled in by Flow)
 %1$d h,%1$d h,,keep %1$d (filled in by Flow)
 %1$d min,%1$d min,,keep %1$d (filled in by Flow)
 CPU,Processeur,,short: about 12 letters fit
-Date,Date,,short: about 12 letters fit
-Uptime,Temps de marche,,short: about 12 letters fit
 Icon and name,Icône et nom,,short: about 19 letters fit
 Icon on dark,Icône sur fond sombre,,short: about 18 letters fit
 Name only,Nom uniquement,,short: about 15 letters fit
@@ -1774,12 +1796,12 @@ Set up Shizuku,Configurer Shizuku,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,La vidéo de Flow. Ce téléviseur affiche son image fixe ; elle se lit avec les effets Haute qualité.,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.","Une nouvelle photo toutes les quelques heures depuis Flow Wall : nature, villes, art et espace.",,
 Art from your apps: the shows and movies they suggest.,Les images de vos apps : les séries et films qu'elles suggèrent.,,
-"Content Cards, Your Way",Cartes à votre façon,,short: about 29 letters fit
-"Cards or posters in one or two rows, three sizes, and a blur or colour behind them, for each app.","Cartes ou affiches sur une ou deux rangées, trois tailles, et un flou ou une couleur derrière, pour chaque app.",,
-Top Shelf can show just the title above the dock; press Up for the details.,Top Shelf peut n'afficher que le titre au-dessus du dock ; appuyez sur Haut pour les détails.,,
-A Slimmer Clock Pill,Une horloge plus fine,,short: about 26 letters fit
-"A narrower pill with glass digits, and an optional grey tint to match the dock.","Une pastille plus étroite aux chiffres en verre, avec une teinte grise en option assortie au dock.",,
-Smoother Return to Home,Retour à l'accueil plus fluide,,short: about 29 letters fit
-"Coming back from a music app, Home and Now Playing are already in place.","En revenant d'une app de musique, l'accueil et la lecture en cours sont déjà en place.",,
+Flow's own apps in glass pills beside the clock. Press Left from the clock to open it.,Les apps de Flow en pastilles de verre à côté de l'horloge. Appuyez sur Gauche depuis l'horloge pour l'ouvrir.,,
+Your Own Navigation Sounds,Vos propres sons,,
+"Upload a sound for moving, selecting and going back, right from your phone.","Envoyez depuis votre téléphone un son pour se déplacer, sélectionner et revenir.",,
+"Weather Panels, Your Way",Panneaux Météo à votre goût,,short: about 30 letters fit
+"Liquid Glass, Clear Glass, Translucent or Off, with smoother moves in and out.","Verre liquide, Verre clair, Translucide ou Désactivé, avec des transitions plus douces.",,
+Smoother Glass,Un verre plus doux,,short: about 20 letters fit
+"Crisper glass edges and clock pill, capsule menu rows, and a dock that settles cleanly.","Bords de verre et pastille horloge plus nets, menus en capsules et un dock qui se pose proprement.",,
 Invalid Xtream username or password,Nom d'utilisateur ou mot de passe Xtream invalide,,
 Account status: %1$s,État du compte : %1$s,,keep %1$s (filled in by Flow)
