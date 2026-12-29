@@ -10,7 +10,7 @@
 
 [![Download APK](https://img.shields.io/badge/Download-Latest%20APK-007AFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sghmire/flow-launcher-tv/releases/latest)
 
-![Top Shelf cards in two rows above the glass dock](docs/images/top-shelf-spotify-v040.webp)
+![Top Shelf cards in two rows above the glass dock](docs/images/home-v040.webp)
 
 [Features](#features) · [Screenshots](#screenshots) · [Install](#install) · [Controls](#controls) · [Advanced mode](#advanced-mode-shizuku) · [Translate](#help-translate-flow) · [Feedback](#feature-requests)
 
