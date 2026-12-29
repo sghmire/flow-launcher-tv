@@ -1,83 +1,48 @@
 <div align="center">
 
+<img src="docs/images/flow-icon.png" alt="Flow icon" width="112">
+
 # Flow Launcher
 
 **An Apple TV-style home screen for Android TV and Google TV.**
 
-Liquid Glass, spring animations, a Top Shelf, Control Center and an app switcher, in a small native APK with no third-party libraries.
-
-[![Latest release](https://img.shields.io/github/v/release/sghmire/flow-launcher-tv?style=flat-square&label=latest&color=007AFF)](https://github.com/sghmire/flow-launcher-tv/releases/latest) [![Downloads](https://img.shields.io/github/downloads/sghmire/flow-launcher-tv/total?style=flat-square&color=34C759)](https://github.com/sghmire/flow-launcher-tv/releases) [![Free forever](https://img.shields.io/badge/price-free%20forever-34C759?style=flat-square)](#free-forever) [![Android TV 9+](https://img.shields.io/badge/Android%20TV%20%2F%20Google%20TV-9%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#installation)
+[![Latest release](https://img.shields.io/github/v/release/sghmire/flow-launcher-tv?style=flat-square&label=latest&color=007AFF)](https://github.com/sghmire/flow-launcher-tv/releases/latest) [![Downloads](https://img.shields.io/github/downloads/sghmire/flow-launcher-tv/total?style=flat-square&color=34C759)](https://github.com/sghmire/flow-launcher-tv/releases) [![Free forever](https://img.shields.io/badge/price-free%20forever-34C759?style=flat-square)](#about-flow) [![Android TV 9+](https://img.shields.io/badge/Android%20TV%20%2F%20Google%20TV-9%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#install)
 
 [![Download APK](https://img.shields.io/badge/Download-Latest%20APK-007AFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sghmire/flow-launcher-tv/releases/latest)
 
-![Flow home screen with Liquid Glass](docs/images/home-v011.webp)
+![Top Shelf cards in two rows above the glass dock](docs/images/top-shelf-spotify-v040.webp)
 
-[Features](#key-features) · [Screenshots](#screenshots) · [Install](#installation) · [Advanced mode](#advanced-mode-shizuku) · [Controls](#controls) · [Translate](#help-translate-flow) · [Feedback](#feature-requests)
+[Features](#features) · [Screenshots](#screenshots) · [Install](#install) · [Controls](#controls) · [Advanced mode](#advanced-mode-shizuku) · [Translate](#help-translate-flow) · [Feedback](#feature-requests)
 
 </div>
 
-> ## Free, forever
->
-> **Flow is free, and that's not changing.** I build it because I want a better TV home screen. If I ever have to step away, I'll put the code out there for anyone to pick up.
+## Features
 
-## Thank You
-
-Thank you to everyone who tests the betas, translates Flow into their language, reports bugs and shares ideas. Every issue and every message helps make Flow better.
-
-## Key Features
-
-- **tvOS-like Home** with a glass dock and a Top Shelf above it
-- **Liquid Glass, Clear Glass or Matte**, each in Dark and Light, with Settings and Flow's apps on your wallpaper
-- **Top Shelf rows** of Continue Watching and picks from your apps, as cards or posters in one or two rows, set for each app
-- **Featured and video wallpapers**, from your apps' art or your own photos and videos
-- **Live wallpapers**: Skywatch (the real sky over your city), Live Earth, Aurora, Color Drift and your local weather
-- **Up Next**, tonight's shows on one page: the last one you watched, Almost Done and New Episodes
-- **Search** with keys on glass beside the results: apps, shows, movies and settings
-- **Weather** in four layouts, with your own cities
-- **Now Playing** with the app's queue, a Sleep Timer and lyrics
-- **Flow Keyboard**, a full-screen tvOS-style keyboard
-- **Recents** (double-press Home) and **Control Center** (hold Home), with a VPN tab
-- **Flow Apps Bar**, Flow's own apps in glass pills beside the clock
-- **Search** across apps, shows, and Google TV
-- **Folders**, custom sorting, and app open and close animations
-- **Weather on Home**, your local sky with moving rain, snow, clouds and stars
-- **Aerials screen saver**, 19 videos of coasts, cities and Earth
-- **Phone Mouse**, your phone as the TV's trackpad
-- **Profiles, button mapping** and navigation sounds, including your own uploaded from a phone
-- **TV settings in Flow's style**, with more in [Advanced mode](#advanced-mode-shizuku)
+- **Top Shelf**: cards or posters from your apps, above a glass dock
+- **Liquid Glass, Clear Glass or Matte**, in Dark and Light
+- **Up Next**: what you're watching, almost done, and new episodes on one page
+- **Weather and Now Playing** right on Home
+- **Flow Wall and live wallpapers**: photos, videos, and the real sky over your city
+- **Control Center, Recents and Search**, a button press away
+- **Folders, profiles** and a Flow Apps Bar beside the clock
+- **Aerials screen saver**: 19 videos of coasts, cities and Earth
+- **Your phone as a trackpad**, button mapping and your own navigation sounds
+- **Small and native**, with no third-party libraries
 
 ## Screenshots
 
 | | |
 | :---: | :---: |
-| ![Apps without Top Shelf content fill the screen with their art](docs/images/home-stage-v011.webp) | ![The full app grid](docs/images/app-grid-v011.webp) |
-| **Home:** an app's art fills the screen when it has no Top Shelf content | **App grid:** move down from the dock to see all your apps |
-| ![Control Center](docs/images/control-center-v011.webp) | ![Search with Flow Keyboard](docs/images/search-keyboard-v011.webp) |
-| **Control Center:** hold Home for power, network, audio, and more | **Search with Flow Keyboard:** results update as you type |
-| ![Flow Settings](docs/images/settings-v011.webp) | ![Set Up Shizuku](docs/images/shizuku-setup-v011.webp) |
-| **Settings:** Flow's and the TV's settings in one tvOS-style list | **Set Up Shizuku:** each step and its status, in order |
+| ![Weather on the Top Shelf](docs/images/weather-v040.webp) | ![Now Playing on the Top Shelf](docs/images/now-playing-v040.webp) |
+| **Weather** | **Now Playing** |
+| ![Up Next](docs/images/up-next-v040.webp) | ![Flow Wall](docs/images/flow-wall-v040.webp) |
+| **Up Next** | **Flow Wall** |
+| ![Files](docs/images/files-v040.webp) | ![Choosing Aerials](docs/images/aerials-v040.webp) |
+| **Files** | **Aerials** |
+| ![Search with Flow Keyboard](docs/images/search-keyboard-v011.webp) | ![Flow Settings](docs/images/settings-v011.webp) |
+| **Search** | **Settings** |
 
-## Visual Demos
-
-### Open an app
-
-The focused tile grows to fill the screen and lands right in the app.
-
-![Opening an app](docs/images/flow_opening.webp)
-
-### Close an app
-
-Press Home and the app shrinks back into its tile. The app keeps running.
-
-![Closing an app](docs/images/flow_closing.webp)
-
-### Switch apps with Recents
-
-Double-press Home to fan out your recent apps, browse them, and jump straight back in.
-
-![Switching apps in Recents](docs/images/flow_recents.webp)
-
-## Installation
+## Install
 
 Requires **Android TV or Google TV on Android 9 or newer**.
 
@@ -90,13 +55,31 @@ Requires **Android TV or Google TV on Android 9 or newer**.
 
 To update, install the newer APK over the old one. Your layout and settings are kept. Flow can also check for updates in **Settings › System › Software Update**.
 
-Prefer ADB?
+<details>
+<summary>Install with ADB</summary>
+
 
 ```sh
 adb connect TV_IP:PORT
 adb install -r Flow-vX.Y.Z.apk
 adb shell cmd package set-home-activity com.gfs.flow/.HomeActivity
 ```
+
+</details>
+
+## Controls
+
+| Button | Action |
+| --- | --- |
+| **D-pad** | Move between apps and Top Shelf cards |
+| **OK** | Open the focused app, card, or folder |
+| **Hold OK** | App options: move, folders, change icon, app info |
+| **Back** | Close menus and folders; return to the dock |
+| **Home** | Return to Flow |
+| **Double Home** | Open Recents (where the TV allows it) |
+| **Hold Home** in an app | Open Control Center |
+| **Up in Recents** | Dismiss an app |
+| **Menu** | Flow Settings |
 
 ## Advanced Mode (Shizuku)
 
@@ -112,7 +95,8 @@ You only need to set it up once. After that, **Flow starts Shizuku by itself, ev
 
 **Before you start:** the TV must be on **Wi‑Fi**, because Shizuku starts through Wireless debugging. A TV on Ethernet only can't use it.
 
-### Setup
+<details>
+<summary>Setup, step by step</summary>
 
 Open **Flow Settings** (press **Menu** on Home) › **Advanced Settings** › **Shizuku** › **Set up**. The page lists each step with its status, and the step you need next is highlighted. Do them in order:
 
@@ -129,6 +113,8 @@ Open **Flow Settings** (press **Menu** on Home) › **Advanced Settings** › **
 | **7. Unlock Flow's settings** | Select **Unlock**. Every setting in Flow now works. |
 
 When every step shows a check, you're done. Flow keeps Shizuku running across restarts as long as Wi‑Fi and Wireless debugging stay on.
+
+</details>
 
 <details>
 <summary>Troubleshooting</summary>
@@ -154,32 +140,6 @@ Wi‑Fi, resolution, language, and Send a key still need Shizuku.
 
 </details>
 
-## Controls
-
-| Button | Action |
-| --- | --- |
-| **D-pad** | Move between apps and Top Shelf cards |
-| **OK** | Open the focused app, card, or folder |
-| **Hold OK** | App options: move, folders, change icon, app info |
-| **Back** | Close menus and folders; return to the dock |
-| **Home** | Return to Flow |
-| **Double Home** | Open Recents (where the TV allows it) |
-| **Hold Home** in an app | Open Control Center |
-| **Up in Recents** | Dismiss an app |
-| **Menu** | Flow Settings |
-
-## Made from scratch
-
-Flow takes its look from Apple TV, but nothing in it comes from Apple. No icons, images, sounds, fonts or code have been copied from Apple's products. The look, the motion and the sounds are all recreated in Flow's own code. The few outside assets Flow ships with, such as its fonts, aerial footage and Earth maps, are openly licensed.
-
-Flow is an independent project and isn't affiliated with or endorsed by Apple. Apple TV and tvOS are trademarks of Apple Inc.
-
-## Source Code & Collaboration
-
-Flow's source is private for now, and signed APKs are published on [GitHub Releases](https://github.com/sghmire/flow-launcher-tv/releases). As promised [above](#free-forever), Flow stays free, and if it can no longer be maintained properly its source will be released as open source.
-
-Want to collaborate? Android developers and designers are welcome, and access to the private source repository is available on request. Open a [GitHub Issue](https://github.com/sghmire/flow-launcher-tv/issues) or email **[contact@glideformstudio.com](mailto:contact@glideformstudio.com)**.
-
 ## What Flow can't change
 
 Flow is a launcher, and it runs without root. Even with [Advanced mode](#advanced-mode-shizuku), some things belong to Android and can't be changed by Flow:
@@ -203,3 +163,17 @@ Your language ships in the next update, under **Settings › General › Languag
 1. Requests are welcome, but they shouldn't change Flow's Apple TV-like look and experience.
 2. Each request is checked so it won't noticeably slow the launcher down.
 3. Please use the [issue forms](https://github.com/sghmire/flow-launcher-tv/issues/new/choose): one problem or idea per issue, tested on the latest release.
+
+## About Flow
+
+**Free, forever.** Flow is free, and that's not changing. I build it because I want a better TV home screen. If I ever have to step away, I'll put the code out there for anyone to pick up.
+
+**Made from scratch.** Flow takes its look from Apple TV, but nothing in it comes from Apple. No icons, images, sounds, fonts or code have been copied from Apple's products. The look, the motion and the sounds are all recreated in Flow's own code. The few outside assets Flow ships with, such as its fonts, aerial footage and Earth maps, are openly licensed.
+
+Flow is an independent project and isn't affiliated with or endorsed by Apple. Apple TV and tvOS are trademarks of Apple Inc.
+
+**Source code.** Flow's source is private for now, and signed APKs are published on [GitHub Releases](https://github.com/sghmire/flow-launcher-tv/releases). As promised above, Flow stays free, and if it can no longer be maintained properly its source will be released as open source.
+
+Want to collaborate? Android developers and designers are welcome, and access to the private source repository is available on request. Open a [GitHub Issue](https://github.com/sghmire/flow-launcher-tv/issues) or email **[contact@glideformstudio.com](mailto:contact@glideformstudio.com)**.
+
+**Thank you** to everyone who tests the betas, translates Flow into their language, reports bugs and shares ideas. Every issue and every message helps make Flow better.
