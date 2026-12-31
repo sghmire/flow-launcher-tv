@@ -454,10 +454,39 @@ TV Video,TV vaizdas,,short: about 14 letters fit
 TV Photo,TV nuotrauka,,short: about 14 letters fit
 Could not decode wallpaper,Nepavyko atidaryti fono,,
 Download failed,Atsisiųsti nepavyko,,short: about 21 letters fit
+Software Update,Programos naujinys,,short: about 21 letters fit
 Update Reminders,Naujinių priminimai,,short: about 22 letters fit
+Experimental,Eksperimentinis,,short: about 18 letters fit
 Make Flow Default,Padaryti pagrindine,,short: about 23 letters fit
 Active,Aktyvu,,short: about 12 letters fit
 Set Up Flow Again,Nustatyti iš naujo,,short: about 23 letters fit
+"Keep spare artwork for faster returns until memory pressure is high.
+Experimental for now: tell us how it runs on your TV.","Laikyti vaizdus greitam grįžimui, kol pradės trūkti atminties.
+Kol kas eksperimentinis: praneškite, kaip veikia jūsų televizoriuje.",,keep the line breaks
+"Keep fewer pictures and release spare artwork when Home is hidden.
+Experimental for now: tell us how it runs on your TV.","Laikyti mažiau vaizdų ir atlaisvinti nebenaudojamus paslėpus pradžios ekraną.
+Kol kas eksperimentinis: praneškite, kaip veikia jūsų televizoriuje.",,keep the line breaks
+"Flow adapts artwork caching to this TV’s memory. Press OK to change modes.
+Experimental for now: tell us how it runs on your TV.","„Flow“ pritaiko vaizdų podėlį prie televizoriaus atminties. Režimą pakeisite paspaudę OK.
+Kol kas eksperimentinis: praneškite, kaip veikia jūsų televizoriuje.",,keep the line breaks
+Choose Flow as Android’s Home app if your TV allows it. A Home button shortcut is separate.,"Jei televizorius leidžia, pasirinkite „Flow“ kaip „Android“ pradžios programą. Pradžios mygtuko nuoroda veikia atskirai.",,
+Time from Home creation or resume until the app grid is ready to draw.,Laikas nuo paleidimo arba grįžimo iki pasirengimo rodyti programų tinklelį.,,
+Android 11 or later can report why the previous Flow process stopped.,"Nuo „Android 11“ galima sužinoti, kodėl nutrūko ankstesnis „Flow“ procesas.",,
+Android’s memory priority for Flow. Lower scores mean more protection.,„Flow“ atminties prioritetas „Android“ sistemoje. Mažesnis skaičius reiškia didesnę apsaugą.,,
+Memory use changes while apps run. Refresh to read the current values. A dash means no reading is available.,"Atminties naudojimas keičiasi. Atnaujinkite rodmenis. Brūkšnys reiškia, kad nėra duomenų.",,
+Mode,Režimas,,short: about 12 letters fit
+Shortcut,Nuoroda,,short: about 14 letters fit
+Flow memory (PSS),„Flow“ atmintis (PSS),,short: about 23 letters fit
+Available memory,Laisva atmintis,,short: about 22 letters fit
+Memory pressure,Atminties apkrova,,short: about 21 letters fit
+Normal,Įprasta,,short: about 12 letters fit
+Process uptime,Veikimo laikas,,short: about 20 letters fit
+Home startup,Paleidimas,,short: about 18 letters fit
+Home return,Grįžimas,,short: about 17 letters fit
+Previous exit,Paskutinė pabaiga,,short: about 19 letters fit
+OOM adjustment,OOM vertė,,short: about 20 letters fit
+Refresh,Naujinti,,short: about 13 letters fit
+%1$d ms,%1$d ms,,keep %1$d (filled in by Flow)
 Unavailable,Nepasiekiama,,short: about 17 letters fit
 Version,Versija,,short: about 13 letters fit
 VERSION,VERSIJA,,short: about 13 letters fit
@@ -472,15 +501,22 @@ MORE,DAUGIAU,,short: about 12 letters fit
 Manage from Phone,Valdyti iš telefono,,short: about 23 letters fit
 GOOD TO KNOW,VERTA ŽINOTI,,short: about 18 letters fit
 No web browser on this TV. Visit %1$s on your phone.,Šiame televizoriuje nėra naršyklės. Telefone atverkite %1$s.,,keep %1$s (filled in by Flow)
-Try again,Bandyti vėl,,short: about 15 letters fit
-Looking for apps,Ieškoma programų,,short: about 22 letters fit
 Your Privacy,Jūsų privatumas,,short: about 18 letters fit
 "Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
 
 Flow goes online only for features you use: to fetch wallpapers in Flow Wall, app logos from Simple Icons, artwork your apps publish, and (if you add your own key) TMDB metadata. Those servers see an ordinary request from your TV, as any website would, and nothing more.","„Flow“ jūsų neseka. Nėra analizės, reklamų ar paskyrų, ir niekur nesiunčiama jokia informacija apie jus ar tai, ką žiūrite. Nustatymai lieka šiame televizoriuje.
 
 „Flow“ jungiasi prie interneto tik jūsų naudojamoms funkcijoms: gauti „Flow Wall“ fonus, programų logotipus iš „Simple Icons“, jūsų programų skelbiamus paveikslėlius ir (jei įvedėte savo raktą) TMDB duomenis. Tie serveriai mato įprastą jūsų televizoriaus užklausą, kaip ir bet kuri svetainė, ir nieko daugiau.",,keep the line breaks
+Try again,Bandyti vėl,,short: about 15 letters fit
+Looking for apps,Ieškoma programų,,short: about 22 letters fit
+A Fun Project,Smagus projektas,,short: about 19 letters fit
+"Flow is a personal project, made for fun and offered as it is, without warranty.","„Flow“ yra asmeninis projektas, kuriamas savo malonumui ir teikiamas toks, koks yra, be garantijos.",,
 Flow %1$s is available. Select again to install.,Galima įdiegti „Flow“ %1$s. Pasirinkite dar kartą.,,keep %1$s (filled in by Flow)
+"Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
+
+Flow goes online only to check GitHub for its own updates, to download Shizuku when you ask, to fetch app logos from Simple Icons, and to load artwork your apps publish. Those servers see an ordinary request from your TV, as any website would, and nothing more.","„Flow“ jūsų neseka. Nėra analizės, reklamų ar paskyrų, ir niekur nesiunčiama jokia informacija apie jus ar tai, ką žiūrite. Nustatymai lieka šiame televizoriuje.
+
+„Flow“ jungiasi prie interneto tik tam, kad patikrintų savo naujinius „GitHub“, jums paprašius atsisiųstų „Shizuku“, gautų programų logotipus iš „Simple Icons“ ir įkeltų jūsų programų skelbiamus paveikslėlius. Tie serveriai mato įprastą jūsų televizoriaus užklausą, kaip ir bet kuri svetainė, ir nieko daugiau.",,keep the line breaks
 API Key,API raktas,,short: about 13 letters fit
 Set,Nustatyta,,short: about 12 letters fit
 Not set,Nenustatyta,,short: about 13 letters fit
@@ -491,22 +527,16 @@ Use for Featured,Rekomendacijoms,,short: about 22 letters fit
 "The country TMDB's lists are for, as two letters (US, GB, DE, IN). Leave blank to follow this TV.","Šalis, kuriai skirti TMDB sąrašai, dviem raidėmis (LT, US, GB, DE). Palikite tuščią, kad būtų kaip televizoriaus.",,
 "Use two letters, like US or GB","Naudokite dvi raides, pvz., LT arba US",,
 Country code,Šalies kodas,,short: about 18 letters fit
-A Fun Project,Smagus projektas,,short: about 19 letters fit
-"Flow is a personal project, made for fun and offered as it is, without warranty.","„Flow“ yra asmeninis projektas, kuriamas savo malonumui ir teikiamas toks, koks yra, be garantijos.",,
-"Flow doesn't track you. There are no analytics, ads or accounts, and nothing about you or what you watch is sent anywhere. Your settings stay on this TV.
-
-Flow goes online only to check GitHub for its own updates, to download Shizuku when you ask, to fetch app logos from Simple Icons, and to load artwork your apps publish. Those servers see an ordinary request from your TV, as any website would, and nothing more.","„Flow“ jūsų neseka. Nėra analizės, reklamų ar paskyrų, ir niekur nesiunčiama jokia informacija apie jus ar tai, ką žiūrite. Nustatymai lieka šiame televizoriuje.
-
-„Flow“ jungiasi prie interneto tik tam, kad patikrintų savo naujinius „GitHub“, jums paprašius atsisiųstų „Shizuku“, gautų programų logotipus iš „Simple Icons“ ir įkeltų jūsų programų skelbiamus paveikslėlius. Tie serveriai mato įprastą jūsų televizoriaus užklausą, kaip ir bet kuri svetainė, ir nieko daugiau.",,keep the line breaks
-TMDB API Key,TMDB API raktas,,short: about 18 letters fit
-"Upgrades Top Shelf artwork, ratings, descriptions and trailers. Uses the TMDB API (not endorsed by TMDB). Leave blank to turn off.","Pagerina viršaus lentynos paveikslėlius, įvertinimus, aprašymus ir anonsus. Naudoja TMDB API (TMDB to nepatvirtino). Palikite tuščią, kad išjungtumėte.",,
-API key or token,API raktas ar žetonas,,short: about 22 letters fit
 Using Shizuku,Naudojant „Shizuku“,,short: about 19 letters fit
 "Shizuku lets Flow do what a computer connected over adb could: change system settings, add and remove profiles, choose a profile's apps and more. Flow only does what you choose in it, but it's powerful access, so use it at your own risk.
 
 Everything Flow does without it keeps working, and you can take it back any time: stop Shizuku, or turn Flow off in Shizuku's list of allowed apps.","„Shizuku“ leidžia „Flow“ daryti tai, ką galėtų per adb prijungtas kompiuteris: keisti sistemos nustatymus, pridėti ir šalinti profilius, parinkti jų programas ir dar daugiau. „Flow“ daro tik tai, ką joje pasirenkate, bet prieiga plati, todėl naudokite savo atsakomybe.
 
 Viskas, ką „Flow“ daro be jos, veikia ir toliau, o leidimą galite bet kada atšaukti: sustabdykite „Shizuku“ arba išjunkite „Flow“ jos leidžiamų programų sąraše.",,keep the line breaks
+TMDB API Key,TMDB API raktas,,short: about 18 letters fit
+"Upgrades Top Shelf artwork, ratings, descriptions and trailers. Uses the TMDB API (not endorsed by TMDB). Leave blank to turn off.","Pagerina viršaus lentynos paveikslėlius, įvertinimus, aprašymus ir anonsus. Naudoja TMDB API (TMDB to nepatvirtino). Palikite tuščią, kad išjungtumėte.",,
+API key or token,API raktas ar žetonas,,short: about 22 letters fit
+Memory Management,Atminties valdymas,,short: about 23 letters fit
 General,Bendrieji,,short: about 13 letters fit
 "About Flow, language, TMDB, and managing Flow from your phone.","Apie „Flow“, kalba, TMDB ir „Flow“ valdymas iš telefono.",,
 "Flow's advanced settings and updates, more apps made for Flow, and About Flow.
@@ -525,7 +555,6 @@ Get More Flow Apps,Kitos „Flow“ programos,,short: about 24 letters fit
 "Apps made for Flow, by Flow's maker. Each is checked to come from Flow's maker before it's installed.","„Flow“ skirtos programos iš jos kūrėjo. Prieš diegiant patikrinama, ar kiekviena tikrai iš „Flow“ kūrėjo.",,
 What's New,Kas naujo,,short: about 16 letters fit
 System Default,Sistemos numatytoji,,short: about 20 letters fit
-Software Update,Programos naujinys,,short: about 21 letters fit
 No guide information,Nėra TV programos,,short: about 26 letters fit
 Wi-Fi sign-in required. Open Network Settings to sign in.,Reikia prisijungti prie „Wi-Fi“. Atidarykite tinklo nustatymus.,,
 Loading apps…,Įkeliama…,,short: about 19 letters fit
@@ -577,6 +606,8 @@ Couldn't get photos right now. Flow Wall Shuffle tries again later,Dabar nuotrau
 Turn on Flow in Accessibility to use the sleep timer,Miego laikmačiui pritaikomumo nustatymuose įjunkite „Flow“,,
 Swipe up for full screen,Aukštyn – visas ekranas,,short: about 30 letters fit
 Swipe up to explore content,Braukite aukštyn ir naršykite turinį,,
+Keep Ready,Laikyti paruoštą,,short: about 16 letters fit
+Memory Saver,Taupyti atmintį,,short: about 18 letters fit
 Arrow and Label,Rodyklė ir tekstas,,short: about 21 letters fit
 Arrow Only,Tik rodyklė,,short: about 16 letters fit
 Show,Rodyti,,short: about 12 letters fit
@@ -645,14 +676,18 @@ From Photos,Iš nuotraukų,,short: about 17 letters fit
 CLEAR,VALYTI,,short: about 12 letters fit
 SPACE,TARPAS,,short: about 12 letters fit
 Couldn't open that,Atidaryti nepavyko,,short: about 24 letters fit
-This TV doesn't provide default launcher settings,Šis televizorius neturi numatytosios paleidyklės nustatymų,,
+Open Permissions and allow TV listings access,Atidarykite leidimus ir leiskite prieigą prie TV programos,,
+Content access settings are unavailable on this TV,Šiame televizoriuje prieigos prie turinio nustatymų nėra,,
+Content access is off. Select Content access to try again.,"Prieiga prie turinio išjungta. Pasirinkite ją, kad bandytumėte dar kartą.",,
 Manual,Rankinis,,short: about 12 letters fit
-Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Numatytoji paleidyklė nepakeista. Bandykite „Android“ nustatymai → Programos → Numatytosios programos.,,
+Flow is already your default launcher,„Flow“ jau yra numatytoji paleidyklė,,
 Name (A–Z),Pagal abėcėlę,,short: about 16 letters fit
 Most Used,Dažniausios,,short: about 15 letters fit
 Category Folders,Kategorijų aplankai,,short: about 22 letters fit
 Categorized Grid,Pagal kategorijas,,short: about 22 letters fit
+This TV doesn't provide default launcher settings,Šis televizorius neturi numatytosios paleidyklės nustatymų,,
 Install Date,Diegimo data,,short: about 18 letters fit
+Default launcher wasn't changed. Try Android Settings → Apps → Default apps.,Numatytoji paleidyklė nepakeista. Bandykite „Android“ nustatymai → Programos → Numatytosios programos.,,
 12-hour with AM/PM,12 val. su AM/PM,,short: about 24 letters fit
 Settings in %1$s needs the PIN.,„%1$s“ nustatymams reikia PIN kodo.,,keep %1$s (filled in by Flow)
 Home Button,Pradžios mygtukas,,short: about 17 letters fit
@@ -665,10 +700,6 @@ Sideloaded Apps,Įdiegtos iš šalies,,short: about 21 letters fit
 %d hidden,Paslėpta: %d,,keep %d (filled in by Flow)
 RECENTS,NAUJAUSIOS,,short: about 13 letters fit
 Choose Photos & Videos,Rinktis nuotraukas ir įrašus,,short: about 28 letters fit
-Open Permissions and allow TV listings access,Atidarykite leidimus ir leiskite prieigą prie TV programos,,
-Content access settings are unavailable on this TV,Šiame televizoriuje prieigos prie turinio nustatymų nėra,,
-Content access is off. Select Content access to try again.,"Prieiga prie turinio išjungta. Pasirinkite ją, kad bandytumėte dar kartą.",,
-Flow is already your default launcher,„Flow“ jau yra numatytoji paleidyklė,,
 Show in Live TV,Tiesioginėje TV,,short: about 21 letters fit
 "Which playlist the Live TV tab shows, or all of them.","Kurį grojaraštį rodo tiesioginės TV skirtukas, ar visus.",,
 Hidden categories,Paslėptos kategorijos,,short: about 23 letters fit
@@ -708,7 +739,6 @@ All categories are shown on Live TV.,Tiesioginėje TV rodomos visos kategorijos.
 Select to put %1$s back on the category row.,"Pasirinkite, kad grąžintumėte „%1$s“ į kategorijų eilutę.",,keep %1$s (filled in by Flow)
 Add an M3U or Xtream playlist.,Pridėkite M3U arba „Xtream“ grojaraštį.,,
 Show only this playlist on the Live TV tab.,Tiesioginės TV skirtuke rodyti tik šį grojaraštį.,,
-Refresh,Naujinti,,short: about 13 letters fit
 Refreshing…,Naujinama…,,short: about 17 letters fit
 Playlist,Grojaraštis,,short: about 14 letters fit
 Change how this playlist is named in FlowTV.,"Pakeiskite, kaip šis grojaraštis vadinamas programoje „FlowTV“.",,
@@ -806,14 +836,15 @@ Custom,Savas,,short: about 12 letters fit
 Settings Tips,Nustatymų patarimai,,short: about 19 letters fit
 NOTIFICATIONS & HELP,PRANEŠIMAI IR PAGALBA,,short: about 26 letters fit
 Folder & Menu Sounds,Aplankų ir meniu garsai,,short: about 26 letters fit
+Sound Volume,Garsumas,,short: about 18 letters fit
 Upload from Phone,Įkelti iš telefono,,short: about 23 letters fit
 Upload Navigation Sounds,Įkelti naršymo garsus,,short: about 30 letters fit
 Scan the code with a phone on the same Wi-Fi to upload custom sounds for each action. It works while this shows.,"Nuskaitykite kodą telefonu tame pačiame „Wi-Fi“ tinkle, kad įkeltumėte pasirinktinius garsus kiekvienam veiksmui. Veikia, kol rodomas šis langas.",,
 CUSTOM SOUNDS,PASIRINKTINIAI GARSAI,,short: about 19 letters fit
 Reset to Default,Atkurti numatytąjį,,short: about 22 letters fit
+Appearance,Išvaizda,,short: about 16 letters fit
 Keep,Palikti,,short: about 12 letters fit
 Reset All to Default,Atkurti viską,,short: about 26 letters fit
-Appearance,Išvaizda,,short: about 16 letters fit
 "Choose a dark or light look and a wallpaper. Automatic switches between them at the times you set. Effects sets the material and how much depth Flow draws.
 Navigation Sounds: a soft tick as you move, a click as you choose. Icon Depth: how raised the app tiles look.","Pasirinkite tamsią ar šviesią išvaizdą ir foną. „Automatiškai“ jas perjungia jūsų nustatytu laiku. „Efektai“ nustato medžiagą ir gylį.
 Naršymo garsai: tylus tikstelėjimas judant ir spragtelėjimas pasirinkus. Piktogramų gylis: kiek iškilios atrodo programų plytelės.",,keep the line breaks
@@ -822,23 +853,22 @@ Style,Stilius,,short: about 12 letters fit
 Theme,Tema,,short: about 12 letters fit
 Bluetooth Alerts,„Bluetooth“ pranešimai,,short: about 22 letters fit
 Allow,Leisti,,short: about 12 letters fit
+"Flow turns light at the first time and dark at the second, every day. Press to move a time on by an hour.","Kasdien pirmu nurodytu laiku „Flow“ tampa šviesi, antru – tamsi. Paspauskite, kad laiką pastumtumėte valanda.",,
 FILTERS,FILTRAI,,short: about 13 letters fit
 Ignore Media Playback,Nepaisyti medijos,,short: about 27 letters fit
-"Flow turns light at the first time and dark at the second, every day. Press to move a time on by an hour.","Kasdien pirmu nurodytu laiku „Flow“ tampa šviesi, antru – tamsi. Paspauskite, kad laiką pastumtumėte valanda.",,
 Notification Sound,Pranešimo garsas,,short: about 24 letters fit
 SOUND,GARSAS,,short: about 12 letters fit
-Bluetooth Sound,„Bluetooth“ garsas,,short: about 21 letters fit
-Sound Volume,Garsumas,,short: about 18 letters fit
 Theme & Effects,Tema ir efektai,,short: about 21 letters fit
+Bluetooth Sound,„Bluetooth“ garsas,,short: about 21 letters fit
+"Surface Material controls how Flow draws glass, translucency and motion. Layout lets you mix and match Settings rows, Control Center, Menus and Dock corners independently of the material.","Paviršiaus medžiaga lemia, kaip „Flow“ piešia stiklą, skaidrumą ir judesį. Išdėstymas leidžia nustatymų eilutes, valdymo centrą, meniu ir doko kampus derinti atskirai nuo medžiagos.",,
 Quiet During Playback,Tyla atkuriant,,short: about 27 letters fit
 Preview Banner,Peržiūrėti pranešimą,,short: about 20 letters fit
 This is how banners will appear.,Taip atrodys pranešimai.,,
-"Surface Material controls how Flow draws glass, translucency and motion. Layout lets you mix and match Settings rows, Control Center, Menus and Dock corners independently of the material.","Paviršiaus medžiaga lemia, kaip „Flow“ piešia stiklą, skaidrumą ir judesį. Išdėstymas leidžia nustatymų eilutes, valdymo centrą, meniu ir doko kampus derinti atskirai nuo medžiagos.",,
 Open Permissions and allow Nearby devices,Atidarykite leidimus ir leiskite prieigą prie netoliese esančių įrenginių,,
 Glass Settings,Stiklo nustatymai,,short: about 20 letters fit
+"Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.","Skystas stiklas iškreipia tai, kas už jo. Skaidrus stiklas lengvesnis ir sklandesnis. Matinis stiklas vaizdą sušvelnina ir ramiai atrodo ant margų paveikslėlių. Itin skystas (eksperimentinis): visos raiškos optika ir gyvas vaizdas; jo nustatymai rodomi žemiau.",,
 Light from,Šviesi nuo,,short: about 16 letters fit
 Dark from,Tamsi nuo,,short: about 15 letters fit
-"Liquid Glass bends what's behind it. Clear Glass is lighter and smoother. Frosted Glass softens it, calm over busy pictures. Ultra Liquid (Experimental): full-res optics and live video; its own settings show under it.","Skystas stiklas iškreipia tai, kas už jo. Skaidrus stiklas lengvesnis ir sklandesnis. Matinis stiklas vaizdą sušvelnina ir ramiai atrodo ant margų paveikslėlių. Itin skystas (eksperimentinis): visos raiškos optika ir gyvas vaizdas; jo nustatymai rodomi žemiau.",,
 OPENING,ATIDARYMAS,,short: about 13 letters fit
 Show App Icon,Rodyti piktogramą,,short: about 19 letters fit
 CLOSING,UŽDARYMAS,,short: about 13 letters fit
@@ -853,43 +883,43 @@ Dock Corners,Doko kampai,,short: about 18 letters fit
 Settings Style,Nustatymų stilius,,short: about 20 letters fit
 Focus in Light,Žymeklis šviesoje,,short: about 20 letters fit
 White,Baltas,,short: about 12 letters fit
+Grey Tint gives the clock pill the dock's grey. Glass Digits lets the colour behind show through the time.,Pilkumas suteikia laiko piliulei doko atspalvį. Stiklo skaičiai praleidžia už jų esančią spalvą.,,
 Reset Layout to Defaults,Atkurti išdėstymą,,short: about 30 letters fit
 Layout reset to defaults,Išdėstymas atkurtas,,short: about 30 letters fit
-Grey Tint gives the clock pill the dock's grey. Glass Digits lets the colour behind show through the time.,Pilkumas suteikia laiko piliulei doko atspalvį. Stiklo skaičiai praleidžia už jų esančią spalvą.,,
 Glass Folders makes folder tiles see-through.,Stikliniai aplankai padaro aplankų plyteles permatomas.,,
-Refraction,Lūžis,,short: about 16 letters fit
 App Animations,Programų animacijos,,short: about 20 letters fit
+Choose how apps open and close separately. Flow Like expands the tile or brings it back. Zoom moves the whole Home screen. Show App Icon only affects opening.,"Atskirai pasirinkite, kaip programos atsidaro ir užsidaro. „Flow“ stilius išplečia plytelę arba ją grąžina. „Mastelis“ judina visą pradžios ekraną. „Rodyti piktogramą“ veikia tik atidarant.",,
+Refraction,Lūžis,,short: about 16 letters fit
 ULTRA LIQUID,ITIN SKYSTAS,,short: about 18 letters fit
 Colour Split,Spalvų skilimas,,short: about 18 letters fit
 Motion Effects,Judesio efektai,,short: about 20 letters fit
 TINT & FOLDERS,"ATSPALVIAI, APLANKAI",,short: about 20 letters fit
-Choose how apps open and close separately. Flow Like expands the tile or brings it back. Zoom moves the whole Home screen. Show App Icon only affects opening.,"Atskirai pasirinkite, kaip programos atsidaro ir užsidaro. „Flow“ stilius išplečia plytelę arba ją grąžina. „Mastelis“ judina visą pradžios ekraną. „Rodyti piktogramą“ veikia tik atidarant.",,
 Glass Tint,Stiklo atspalvis,,short: about 16 letters fit
 ALL GLASS,VISAS STIKLAS,,short: about 15 letters fit
 Tint Tone,Atspalvio tonas,,short: about 15 letters fit
 BY SURFACE,PAGAL PAVIRŠIŲ,,short: about 16 letters fit
 Use Glass Tint for All,Stiklo atspalvis visiems,,short: about 28 letters fit
+Focus Transitions,Žymėjimo perėjimai,,short: about 23 letters fit
 Clock Tint,Laiko atspalvis,,short: about 16 letters fit
 Grey Tint,Pilkumas,,short: about 15 letters fit
+"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Kaip keičiasi pradžios fonas judant žymekliui: į programos paveikslėlį ar klasikinę sceną, iš programos į programą, iš scenos į sceną ir atgal į foną. Paspauskite OK, kad pakeistumėte stilių.",,
 Glass Digits,Stiklo skaičiai,,short: about 18 letters fit
-Focus Transitions,Žymėjimo perėjimai,,short: about 23 letters fit
 Glass Folders,Stikliniai aplankai,,short: about 19 letters fit
 Folder Tint,Aplankų atspalvis,,short: about 17 letters fit
-"How the picture behind Home changes as focus moves: onto an app's art or Classic Stage, from app to app, from stage to stage, and off it back to the wallpaper. Press OK to change a style.","Kaip keičiasi pradžios fonas judant žymekliui: į programos paveikslėlį ar klasikinę sceną, iš programos į programą, iš scenos į sceną ir atgal į foną. Paspauskite OK, kad pakeistumėte stilių.",,
 Default (%1$s),Numatytasis (%1$s),,keep %1$s (filled in by Flow)
+Navigation Sounds,Naršymo garsai,,short: about 23 letters fit
+"Play sounds as you move, select and go back. Upload your own short audio clips from a phone on the same Wi-Fi, or press any action to preview.","Leidžia garsus judant, pasirenkant ir grįžtant atgal. Įkelkite trumpus garso įrašus iš telefono tame pačiame „Wi-Fi“ tinkle arba paspauskite bet kurį veiksmą peržiūrai.",,
 Smoother,Sklandesnis,,short: about 14 letters fit
 Needs Android 12,Reikia „Android 12“,,short: about 22 letters fit
-Navigation Sounds,Naršymo garsai,,short: about 23 letters fit
 Bends light,Laužia šviesą,,short: about 17 letters fit
 Softer behind,Švelnesnis fonas,,short: about 19 letters fit
 Experimental · Live,Eksperimentinis · gyvas,,short: about 25 letters fit
-"Play sounds as you move, select and go back. Upload your own short audio clips from a phone on the same Wi-Fi, or press any action to preview.","Leidžia garsus judant, pasirenkant ir grįžtant atgal. Įkelkite trumpus garso įrašus iš telefono tame pačiame „Wi-Fi“ tinkle arba paspauskite bet kurį veiksmą peržiūrai.",,
-Glass,Stiklas,,short: about 12 letters fit
 Notification Banners,Iššokantys pranešimai,,short: about 26 letters fit
+"Show floating notifications over any app for apps and Bluetooth accessories. Choose their position, style, sound, and which apps to ignore.","Rodo programų ir „Bluetooth“ priedų pranešimus virš bet kurios programos. Pasirinkite jų padėtį, stilių, garsą ir ignoruojamas programas.",,
+Glass,Stiklas,,short: about 12 letters fit
 Opaque,Nepermatomas,,short: about 12 letters fit
 Reduced Transparency,Mažiau skaidrumo,,short: about 26 letters fit
 Reduced Motion,Mažiau judesio,,short: about 20 letters fit
-"Show floating notifications over any app for apps and Bluetooth accessories. Choose their position, style, sound, and which apps to ignore.","Rodo programų ir „Bluetooth“ priedų pranešimus virš bet kurios programos. Pasirinkite jų padėtį, stilių, garsą ir ignoruojamas programas.",,
 "%1$s needs Android 12 or newer, and this TV runs Android %2$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","„%1$s“ reikia „Android 12“ ar naujesnės, o šiame televizoriuje – „Android“ %2$s. Čia stiklas rodomas kaip skaidrus, be suliejimo. Norėdami matinio vaizdo, rinkitės „Pusskaidris“.",,keep %1$s %2$s (filled in by Flow)
 "Liquid, Frosted and Ultra Liquid Glass need Android 12 or newer, and this TV runs Android %1$s. Here Glass shows as Clear Glass: see-through, without the blur. For a frosted look, use Translucent.","Skystam, matiniam ir itin skystam stiklui reikia „Android 12“ ar naujesnės, o šiame televizoriuje – „Android“ %1$s. Čia stiklas rodomas kaip skaidrus, be suliejimo. Norėdami matinio vaizdo, rinkitės „Pusskaidris“.",,keep %1$s (filled in by Flow)
 Clear Glass on this TV,Šiame TV – skaidrus stiklas,,short: about 28 letters fit
@@ -907,7 +937,12 @@ FlowTV requires Flow Launcher to be set as your TV's default Home launcher.,"„
 Open Flow Launcher,Atidaryti paleidyklę,,short: about 24 letters fit
 Close,Uždaryti,,short: about 12 letters fit
 Make yourself at home. Manage your launcher and Android settings. Press Menu on the launcher to return here.,"Jauskitės kaip namie. Tvarkykite paleidyklės ir „Android“ nustatymus. Paleidyklėje paspauskite „Meniu“, kad čia grįžtumėte.",,
-THIS TV,ŠIS TV,,short: about 13 letters fit
+Low memory,Mažai atminties,,short: about 16 letters fit
+Unresponsive,Neatsako,,short: about 18 letters fit
+Crash,Strigtis,,short: about 12 letters fit
+User request,Naudotojo prašymu,,short: about 18 letters fit
+Signal,Signalas,,short: about 12 letters fit
+Other,Kita,,short: about 12 letters fit
 Play Now,Leisti dabar,,short: about 14 letters fit
 Hide Lyrics,Slėpti žodžius,,short: about 17 letters fit
 Lyrics,Žodžiai,,short: about 12 letters fit
@@ -1087,7 +1122,6 @@ New,Nauja,,short: about 12 letters fit
 Watchlist,Norimi,,short: about 15 letters fit
 Movies,Filmai,,short: about 12 letters fit
 TV Shows,Serialai,,short: about 14 letters fit
-Other,Kita,,short: about 12 letters fit
 Small,Mažas,,short: about 12 letters fit
 Large,Didelis,,short: about 12 letters fit
 1 Row,1 eilutė,,short: about 12 letters fit
@@ -1226,6 +1260,7 @@ The TV restarts now. Shizuku stops: start it again after.,Televizorius bus palei
 Set Date and Time,Nustatyti datą ir laiką,,short: about 23 letters fit
 TIME ZONE,LAIKO JUOSTA,,short: about 15 letters fit
 FORMAT,FORMATAS,,short: about 12 letters fit
+THIS TV,ŠIS TV,,short: about 13 letters fit
 Model,Modelis,,short: about 12 letters fit
 Manufacturer,Gamintojas,,short: about 18 letters fit
 Android,Android,,short: about 13 letters fit
@@ -1268,7 +1303,6 @@ CONNECTION,RYŠYS,,short: about 16 letters fit
 Wi‑Fi Networks,„Wi‑Fi“ tinklai,,short: about 20 letters fit
 Network Name,Tinklo pavadinimas,,short: about 18 letters fit
 "Choose which videos play, and see who filmed them. Videos are downloaded and cached automatically.","Pasirinkite, kurie vaizdo įrašai rodomi, ir sužinokite, kas juos filmavo. Įrašai atsisiunčiami ir laikomi automatiškai.",,
-Signal,Signalas,,short: about 12 letters fit
 IP Address,IP adresas,,short: about 16 letters fit
 Subnet Mask,Potinklio kaukė,,short: about 17 letters fit
 Router,Maršrutizat.,,short: about 12 letters fit
@@ -1493,6 +1527,8 @@ No TV inputs available,TV įvesčių nėra,,short: about 28 letters fit
 Can't read TV inputs,TV įvestys neprieinamos,,short: about 26 letters fit
 Use your TV remote’s Input button,Naudokite televizoriaus pulto įvesties mygtuką,,
 Standby,Budėjimas,,short: about 13 letters fit
+New Episode,Nauja serija,,short: about 17 letters fit
+Pick Up Where You Left Off,"Tęskite nuo ten, kur baigėte",,
 Almost Done,Beveik baigta,,short: about 17 letters fit
 New Episodes,Naujos serijos,,short: about 18 letters fit
 Start Something New,Pradėkite ką nors naujo,,short: about 25 letters fit
@@ -1515,8 +1551,6 @@ Apps that share what you watch with the TV fill it in.,"Ją užpildo programos, 
 Good morning,Labas rytas,,short: about 18 letters fit
 Good afternoon,Laba diena,,short: about 20 letters fit
 Good evening,Labas vakaras,,short: about 18 letters fit
-New Episode,Nauja serija,,short: about 17 letters fit
-Pick Up Where You Left Off,"Tęskite nuo ten, kur baigėte",,
 Configuration,Konfigūracija,,short: about 19 letters fit
 Disconnecting…,Atsijungiama…,,short: about 20 letters fit
 Open your VPN app to disconnect,"Norėdami atsijungti, atidarykite savo VPN programą",,
@@ -1796,12 +1830,12 @@ Set up Shizuku,Nustatyti „Shizuku“,,short: about 20 letters fit
 Flow's own video. This TV shows its still; it plays with High Quality effects.,„Flow“ vaizdo įrašas. Šis televizorius rodo stop kadrą; įrašas rodomas su aukštos kokybės efektais.,,
 "A new photo every few hours from Flow Wall: nature, cities, art and space.","Kas kelias valandas nauja „Flow Wall“ nuotrauka: gamta, miestai, menas ir kosmosas.",,
 Art from your apps: the shows and movies they suggest.,Paveikslėliai iš jūsų programų: jų siūlomi serialai ir filmai.,,
-Flow's own apps in glass pills beside the clock. Press Left from the clock to open it.,"„Flow“ programos stiklo piliulėse šalia laikrodžio. Nuo laikrodžio paspauskite kairėn, kad atidarytumėte.",,
-Your Own Navigation Sounds,Savi naršymo garsai,,
-"Upload a sound for moving, selecting and going back, right from your phone.","Iš telefono įkelkite garsą judėjimui, pasirinkimui ir grįžimui.",,
-"Weather Panels, Your Way",Orų skydeliai pagal jus,,short: about 30 letters fit
-"Liquid Glass, Clear Glass, Translucent or Off, with smoother moves in and out.","Skystas stiklas, Skaidrus stiklas, Pusskaidris arba Išjungta, su sklandesniais perėjimais.",,
-Smoother Glass,Sklandesnis stiklas,,short: about 20 letters fit
-"Crisper glass edges and clock pill, capsule menu rows, and a dock that settles cleanly.","Ryškesni stiklo kraštai ir laiko piliulė, meniu eilutės kapsulėmis ir sklandžiai nurimstantis dokas.",,
+Smoother Grid Blur,Švelnesnis suliejimas,,short: about 24 letters fit
+"Every background blurs gradually into the app grid, and sharpens as soon as you go back.","Kiekvienas fonas pamažu susilieja į programų tinklelį ir paryškėja, vos grįžtate.",,
+"Weather, Ready at Once","Orai, paruošti iškart",,short: about 28 letters fit
+"The Weather Top Shelf shows its sky in half a second, with the last forecast while a new one loads.","Orų Viršaus lentyna parodo dangų per pusę sekundės, su paskutine prognoze, kol įkeliama nauja.",,
+"Experimental for now: Automatic, Keep Ready or Memory Saver in Settings › General.","Kol kas eksperimentinis: Automatinis, Laikyti paruoštą arba Taupyti atmintį skiltyje Nustatymai › Bendrieji.",,
+Home Remembers Your Place,Pradžia prisimena jūsų vietą,,
+"If Android closes Flow in the background, Home comes back on the same tile.","Jei Android uždaro „Flow“ fone, Pradžia grįžta į tą pačią plytelę.",,
 Invalid Xtream username or password,Neteisingas „Xtream“ naudotojo vardas arba slaptažodis,,
 Account status: %1$s,Paskyros būsena: %1$s,,keep %1$s (filled in by Flow)
