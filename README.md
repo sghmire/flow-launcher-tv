@@ -8,7 +8,7 @@
 
 [![Latest release](https://img.shields.io/github/v/release/sghmire/flow-launcher-tv?style=flat-square&label=latest&color=007AFF)](https://github.com/sghmire/flow-launcher-tv/releases/latest) [![Downloads](https://img.shields.io/github/downloads/sghmire/flow-launcher-tv/total?style=flat-square&color=34C759)](https://github.com/sghmire/flow-launcher-tv/releases) [![Free forever](https://img.shields.io/badge/price-free%20forever-34C759?style=flat-square)](#about-flow) [![Android TV 9+](https://img.shields.io/badge/Android%20TV%20%2F%20Google%20TV-9%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#install)
 
-[![Download APK](https://img.shields.io/badge/Download-Latest%20APK-007AFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sghmire/flow-launcher-tv/releases/latest)
+[![Get it on Google Play](https://img.shields.io/badge/Get%20it%20on-Google%20Play-01875F?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.gfs.flowlauncher) [![Download APK](https://img.shields.io/badge/Download-Latest%20APK-007AFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sghmire/flow-launcher-tv/releases/latest)
 
 ![Top Shelf cards in two rows above the glass dock](docs/images/home-v040.webp)
 
@@ -45,6 +45,8 @@
 ## Install
 
 Requires **Android TV or Google TV on Android 9 or newer**.
+
+The easiest way is [Flow on Google Play](https://play.google.com/store/apps/details?id=com.gfs.flowlauncher). To install the APK instead:
 
 1. Download the `.apk` from the [latest release](https://github.com/sghmire/flow-launcher-tv/releases/latest).
 2. Copy it to your TV (with a USB drive or an app like **Send Files to TV**). Open it in a file manager, allow **Install unknown apps** if asked, then choose **Install**.
